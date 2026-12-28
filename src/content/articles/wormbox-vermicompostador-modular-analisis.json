@@ -1,0 +1,219 @@
+{
+  "id": 131,
+  "slug": "wormbox-vermicompostador-modular-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "vermicompostadoras-lombrices",
+  "title": "WormBox Modular (3 y 4 Bandejas): Análisis y Opiniones",
+  "metaDescription": "Evaluamos el vermicompostador francés WormBox en Amazon España: plástico 100% reciclado con 15 años de garantía, macetero superior opcional y ruedas.",
+  "primaryKeyword": "wormbox vermicompostador",
+  "secondaryKeywords": [
+    "wormbox opiniones",
+    "wormbox 4 bandejas amazon",
+    "vermicompostador con ruedas",
+    "wormbox espana"
+  ],
+  "searchIntentSummary": "Reseña comercial del modelo WormBox Modular.",
+  "amazonBrandsModels": [
+    "WormBox Modular 4 Bandejas",
+    "Plastia Urbalive Worm Farm",
+    "Tumbleweed Can-O-Worms"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "4 bandejas (64 litros útiles)",
+    "methodOrPhase": "Vermicompostaje vertical modular",
+    "cycleOrTemp": "Garantía 15 años / 100 % reciclado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-02",
+  "publishedAt": "2027-02-02",
+  "updatedAt": "2027-02-02",
+  "readTime": "7 min de lectura",
+  "wordCount": 1473,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El vermicompostador WormBox Modular de 3 o 4 bandejas es la opción más robusta y duradera del mercado europeo para producir humus en pisos, terrazas o patios. Fabricado en Francia con polipropileno 100 % reciclado y 15 años de garantía, destaca por sus ruedas giratorias incluidas, su estabilidad estructural y la posibilidad de añadir una bandeja-macetero en la parte superior.",
+  "comparisonTable": {
+    "caption": "Comparativa: WormBox Modular 4 Bandejas frente a Urbalive y Can-O-Worms",
+    "headers": [
+      "Modelo",
+      "Capacidad útil",
+      "Bandejas",
+      "Movilidad",
+      "Garantía / Material",
+      "Perfil ideal"
+    ],
+    "rows": [
+      [
+        "WormBox Modular 4 Bandejas",
+        "64 L (16 L/bandeja)",
+        "4 (+ macetero opcional)",
+        "4 ruedas giratorias incluidas",
+        "15 años / PP reciclado Francia",
+        "Familias 2–5 personas, terraza o cocina"
+      ],
+      [
+        "Plastia Urbalive Worm Farm",
+        "~40 L (2 bandejas base)",
+        "2 (ampliable)",
+        "Patas fijas de madera",
+        "2–5 años / PP virgen diseño",
+        "Interiores de diseño, 1–3 personas"
+      ],
+      [
+        "Tumbleweed Can-O-Worms",
+        "~60 L (3 bandejas redondas)",
+        "3 bandejas circulares",
+        "Patas fijas plásticas",
+        "5 años / PP reciclado",
+        "Jardines y patios exteriores"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "WormBox Modular 4 Bandejas",
+      "badge": "Más Robusto y Modular",
+      "bestFor": "Hogares de 2 a 5 personas que buscan capacidad, movilidad con ruedas y larga vida útil",
+      "capacity": "64 litros en 4 bandejas (ampliable hasta 5 o macetero)",
+      "method": "Migración vertical de lombrices Eisenia fetida con grifo de lixiviado",
+      "cycleTime": "3 a 4 meses para primera cosecha",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Polipropileno 100 % reciclado de pared gruesa con 15 años de garantía del fabricante",
+        "Base con 4 ruedas robustas que soportan el peso lleno para moverlo al limpiar",
+        "Disponible en múltiples colores y con bandeja superior opcional tipo jardinera"
+      ],
+      "pros": [
+        "Las ruedas facilitan muchísimo desplazar 40–50 kg de humus para fregar el suelo",
+        "Paredes rígidas que no se deforman ni se abren con el peso de las bandejas superiores",
+        "Excelente ventilación pasiva sin fugas de lombrices por las juntas"
+      ],
+      "cons": [
+        "El grifo plástico de la base conviene apretarlo con cinta de teflón para evitar goteos",
+        "Estética más funcional de cubo técnico que el diseño nórdico de Urbalive"
+      ],
+      "analysis": "El WormBox Modular se ha ganado una reputación sólida en España y Francia por resolver los problemas cotidianos que sufren otros vermicompostadores más endebles. Cuando cuatro bandejas están llenas de restos húmedos y humus maduro, la torre supera fácilmente los 45 kilos. Poder empujarla con suavidad gracias a sus cuatro ruedas giratorias es una ventaja enorme en terrazas y cocinas. Además, sus bandejas tienen bordes planos bien mecanizados que encajan sin holguras, evitando que se cuelen mosquitas de la fruta por los laterales. El detalle estrella es su ecosistema modular: puedes empezar con 3 bandejas y añadir una cuarta más adelante si aumenta tu volumen de residuos, o coronar la torre con la bandeja macetero para cultivar fresas o aromáticas aprovechando el calor suave que sube del compostaje.",
+      "queryES": "WormBox vermicompostador 4 bandejas",
+      "queryUS": "WormBox modular worm composter"
+    },
+    {
+      "name": "Plastia Urbalive Worm Farm",
+      "badge": "Mejor Diseño Interior",
+      "bestFor": "Salones, cocinas modernas o estudios donde la estética es prioritaria",
+      "capacity": "2 bandejas activas (~40 litros)",
+      "method": "Vermicompostaje vertical sobre patas de madera",
+      "cycleTime": "3 a 4 meses",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Diseño premiado con patas de madera de fresno y acabados mate",
+        "Incluye manta de cáñamo inicial en la mayoría de kits",
+        "Bandeja inferior con depósito anti-ahogamiento para lombrices"
+      ],
+      "pros": [
+        "No parece un contenedor de residuos; encaja en cualquier cocina moderna",
+        "Tapa muy bien ajustada y excelente ventilación superior"
+      ],
+      "cons": [
+        "Sin ruedas: moverlo lleno requiere levantarlo a pulso",
+        "Menor capacidad de serie (solo 2 bandejas frente a las 4 de WormBox)"
+      ],
+      "analysis": "Si vas a tener el vermicompostador a la vista en el salón o la cocina, el Plastia Urbalive es visualmente imbatible frente al WormBox. Sin embargo, en términos estrictos de capacidad por euro y comodidad de manejo, el WormBox de 4 bandejas ofrece el doble de volumen operativo y ruedas de serie por un precio similar.",
+      "queryES": "Plastia Urbalive vermicompostador",
+      "queryUS": "Plastia Urbalive Worm Farm"
+    },
+    {
+      "name": "Tumbleweed Can-O-Worms",
+      "badge": "Clásico Circular",
+      "bestFor": "Terrazas cubiertas y patios que prefieren formato redondo",
+      "capacity": "3 bandejas circulares (~60 litros)",
+      "method": "Migración vertical con rampa interna de rescate",
+      "cycleTime": "3 a 4 meses",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Geometría circular que elimina esquinas muertas",
+        "Rampa interna en el depósito de líquidos para que las lombrices suban si caen",
+        "Patas resistentes con buena altura libre para jarra bajo el grifo"
+      ],
+      "pros": [
+        "Marca veterana con décadas de fiabilidad probada",
+        "Altura del grifo muy cómoda para vaciar el té de lombriz"
+      ],
+      "cons": [
+        "La forma redonda aprovecha peor las esquinas en pisos pequeños",
+        "Sin ruedas incluidas"
+      ],
+      "analysis": "El Tumbleweed Can-O-Worms fue uno de los pioneros del vermicompostaje doméstico y sigue siendo un competidor muy capaz. Frente al WormBox, su forma circular ocupa algo más de espacio útil en rincones estrechos y carece de ruedas, aunque su rampa de rescate en la bandeja inferior está muy bien resuelta para principiantes que riegan de más.",
+      "queryES": "Tumbleweed Can O Worms vermicompostador",
+      "queryUS": "Tumbleweed Can-O-Worms Composter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "version-3-bandejas-vs-4-bandejas-cual-elegir",
+      "heading": "WormBox de 3 o de 4 bandejas: cómo elegir según personas en casa",
+      "level": 2,
+      "paragraphs": [
+        "WormBox se comercializa habitualmente en configuraciones de 3 bandejas (48 L) y 4 bandejas (64 L), además de packs que incluyen bloque de fibra de coco y lombrices. Si sois 1 o 2 personas y generáis en torno a 1–1,5 kg de restos vegetales a la semana, el modelo de 3 bandejas es suficiente para mantener un ciclo fluido.",
+        "Para familias de 3 a 5 personas o aficionados al huerto urbano que añaden restos de poda tierna y posos de café a diario, la versión de 4 bandejas es mucho más cómoda: mientras las lombrices terminan de refinar el humus de la primera bandeja, tienes tres pisos adicionales de margen para seguir alimentando sin quedarte sin espacio."
+      ],
+      "bullets": [
+        "Bandeja 1 (inferior de trabajo): se llena en 4–6 semanas.",
+        "Bandeja 2 y 3: permiten rotación continua mientras madura la inferior.",
+        "El macetero superior opcional sustituye a la tapa ciega y aporta unos 15 L extra de cultivo."
+      ]
+    },
+    {
+      "id": "puesta-en-marcha-y-control-del-grifo-inferior",
+      "heading": "Puesta en marcha sin fugas y ajuste del grifo de lixiviados",
+      "level": 2,
+      "paragraphs": [
+        "Al montar el WormBox por primera vez, presta especial atención al grifo de drenaje de la bandeja colectora. Aunque incluye junta de goma, en envíos largos conviene dar dos vueltas de cinta de teflón de fontanería en la rosca antes de apretar la tuerca interior; así te aseguras cero goteos sobre el parqué o las baldosas.",
+        "Para iniciar el lecho en la primera bandeja, hidrata un bloque de fibra de coco con agua sin cloro, añade un buen puñado de cartón corrugado troceado y coloca tu núcleo inicial (mínimo 500 g de Eisenia fetida, unas 500–1.000 lombrices). Deja la bandeja vacía superior guardada hasta que la primera esté llena a un dedo del borde superior."
+      ],
+      "callout": {
+        "label": "Truco del Grifo",
+        "text": "Deja el grifo del WormBox abierto de forma permanente con un recipiente o botella cortada debajo. Así evitas que se acumule líquido estancado en el fondo si un día te pasas con restos muy jugosos como sandía o melón."
+      }
+    },
+    {
+      "id": "merece-la-pena-el-macetero-superior-de-wormbox",
+      "heading": "¿Merece la pena la bandeja-macetero superior opcional?",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los accesorios más llamativos de WormBox es su bandeja superior perforada diseñada para cultivar plantas directamente encima de la torre. Funciona bien con aromáticas de raíz superficial (albahaca, perejil, menta) o fresas, siempre que tengas el vermicompostador en una terraza luminosa.",
+        "Si vas a colocar el WormBox dentro de la cocina, en un garaje o en un balcón muy sombreado sin sol directo, ahorra el dinero del macetero y quédate con la tapa plana normal: sin luz suficiente, las plantas se ahilarán y el riego del macetero añadirá humedad extra innecesaria a las bandejas inferiores."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: cuándo elegir WormBox frente a otros vermicompostadores",
+    "paragraphs": [
+      "El WormBox Modular de 4 bandejas es la compra más racional si buscas un vermicompostador definitivo para 10 o 15 años, valoras la comodidad de las ruedas para limpiar debajo y prefieres una gran capacidad en planta compacta (aproximadamente 39 x 39 cm). Su plástico reciclado grueso aguanta sin problemas en terrazas cubiertas durante todo el año.",
+      "Elige otro modelo solo si vas a ponerlo en un salón minimalista donde el diseño decorativo sea decisivo (en ese caso mira Plastia Urbalive) o si buscas gastar menos de la mitad con una bolsa textil colgante como la Urban Worm Bag."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El WormBox incluye las lombrices dentro de la caja?",
+      "answer": "Depende del anuncio de Amazon que elijas. La versión estándar trae únicamente la estructura de plástico y las ruedas; existen packs específicos que incluyen un bono o envío diferido de lombrices Eisenia fetida y fibra de coco."
+    },
+    {
+      "question": "¿Puedo dejar el WormBox en la terraza en invierno y verano?",
+      "answer": "Sí, pero siempre a la sombra en verano y resguardado de heladas fuertes en invierno. Si la temperatura ambiental supera los 30 °C o baja de 0 °C durante días, conviene entrarlo temporalmente a un lavadero o galería."
+    },
+    {
+      "question": "¿Cada cuánto tiempo se cosecha una bandeja completa de humus?",
+      "answer": "Una vez que la población de lombrices se estabiliza (a partir del tercer mes), cada bandeja inferior suele quedar completamente transformada en humus oscuro y lista para cosechar cada 8 a 12 semanas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-vermicompostadoras-domesticas-lombrices",
+    "plastia-urbalive-vermicompostador-analisis",
+    "worm-factory-360-vermicompostadora-bandejas",
+    "urban-worm-bag-version-2-analisis"
+  ]
+}

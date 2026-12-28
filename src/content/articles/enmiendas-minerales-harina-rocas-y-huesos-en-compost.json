@@ -1,0 +1,199 @@
+{
+  "id": 244,
+  "slug": "enmiendas-minerales-harina-rocas-y-huesos-en-compost",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-aceleradores-compost",
+  "title": "Harina de Rocas Basálticas y Huesos como Enmiendas del Compost",
+  "metaDescription": "Cómo enriquecer tu compost doméstico con calcio, fósforo de liberación lenta y oligoelementos remineralizantes para verduras más nutritivas.",
+  "primaryKeyword": "harina de rocas y huesos en compost",
+  "secondaryKeywords": [
+    "remineralizar compost casero",
+    "harina basalto huerto",
+    "fosforo natural abono"
+  ],
+  "searchIntentSummary": "Guía avanzada de remineralización orgánica.",
+  "amazonBrandsModels": [
+    "Luster Leaf Rapitest 1601",
+    "Massó Acelerador de Compost"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "1–2 kg por m³ de pila",
+    "methodOrPhase": "Remineralización microbiana",
+    "cycleOrTemp": "Liberación lenta Ca, P, Mg, Si"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-30",
+  "publishedAt": "2027-03-30",
+  "updatedAt": "2027-03-30",
+  "readTime": "5 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Añadir harina de rocas basálticas y harina de huesos durante el compostaje transforma minerales insolubles en nutrientes biodisponibles gracias a los ácidos orgánicos que liberan bacterias y hongos. La dosis segura es de 1 a 2 kg de polvo de basalto y 0,5 a 1 kg de harina de huesos por cada metro cúbico de pila (o unos 50–80 g por cubo semanal), logrando un compost rico en fósforo, calcio, magnesio y oligoelementos sin quemar raíces.",
+  "comparisonTable": {
+    "caption": "Perfil nutricional y dosis recomendada de enmiendas minerales en compost",
+    "headers": [
+      "Enmienda mineral",
+      "Aporte principal",
+      "Efecto en pH del compost",
+      "Dosis orientativa por m³"
+    ],
+    "rows": [
+      [
+        "Harina de basalto volcánico",
+        "Silicio, hierro, magnesio, calcio y >40 oligoelementos",
+        "Neutro a ligeramente alcalino (pH 7,2–8,0)",
+        "1,5 – 2,5 kg"
+      ],
+      [
+        "Harina de huesos (bone meal)",
+        "Fósforo (15–22 % P₂O₅) y calcio (20–24 %)",
+        "Ligeramente alcalino",
+        "0,5 – 1,0 kg"
+      ],
+      [
+        "Polvo de roca fosfórica",
+        "Fósforo de liberación muy lenta + calcio",
+        "Neutro-alcalino",
+        "1,0 – 1,5 kg"
+      ],
+      [
+        "Dolomita (caliza magnésica)",
+        "Calcio y magnesio (corrige acidez)",
+        "Muy alcalino (sube pH rápido)",
+        "0,3 – 0,6 kg (solo si pH < 6,0)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Luster Leaf Rapitest 1601",
+      "badge": "Diagnóstico NPK y pH",
+      "bestFor": "Medir pH, nitrógeno, fósforo y potasio del compost antes y después de enmendar",
+      "capacity": "Kit para 40 pruebas (10 por parámetro)",
+      "method": "Test colorimétrico por cápsulas reactivas",
+      "cycleTime": "Resultados en 5–10 minutos",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Evalúa pH, N, P y K de forma independiente",
+        "Ideal para comprobar si tu compost necesita fósforo o corrección de acidez",
+        "Estuche compacto con tubos comparadores codificados por color"
+      ],
+      "pros": [
+        "Evita añadir harina de huesos o dolomita a ciegas en compost ya alcalinos",
+        "Muy útil tanto para analizar la pila madura como el suelo del huerto"
+      ],
+      "cons": [
+        "Requiere preparar una muestra filtrada en agua destilada con paciencia"
+      ],
+      "analysis": "Antes de incorporar enmiendas minerales alcalinas como la harina de huesos o el polvo de roca, conviene conocer el punto de partida de tu compost. El kit Luster Leaf Rapitest 1601 permite comprobar en pocos minutos si tu abono tiene déficit real de fósforo o si su pH está por debajo de 6,5. Si tu compost ya marca un pH de 7,5 o superior, añadir exceso de calcio y huesos puede bloquear la absorción de hierro en cultivos acidófilos, por lo que medir primero ahorra dinero y desequilibrios en el huerto.",
+      "queryES": "Luster Leaf Rapitest 1601 kit suelo",
+      "queryUS": "Luster Leaf Rapitest 1601 Soil Test Kit"
+    },
+    {
+      "name": "Massó Acelerador de Compost",
+      "badge": "Activador con aporte mineral",
+      "bestFor": "Acelerar pilas ricas en restos leñosos aportando nitrógeno y sales minerales",
+      "capacity": "Envase de 1 kg (trata hasta 2 m³)",
+      "method": "Activador granulado orgánico-mineral",
+      "cycleTime": "Reduce el ciclo entre un 25 % y un 35 %",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Formulado para activar microorganismos celulolíticos",
+        "Espolvoreado directo entre capas de 15–20 cm",
+        "Aporta nutrientes de arranque para pilas con exceso de hojas o madera"
+      ],
+      "pros": [
+        "Muy fácil de dosificar por capas sin levantar polvo fino",
+        "Ayuda a que la pila arranque rápido cuando falta material verde"
+      ],
+      "cons": [
+        "No sustituye al basalto en riqueza de oligoelementos volcánicos"
+      ],
+      "analysis": "Si tu objetivo es combinar una descomposición ágil con un extra nutricional, el acelerador de Massó funciona como complemento práctico al construir pilas con abundante hoja seca o restos de poda triturados. Al aportar nitrógeno asimilable y minerales traza entre capas, los microorganismos multiplican su actividad y generan los ácidos orgánicos que ayudarán a disolver cualquier harina de rocas que espolvorees en la misma tanda.",
+      "queryES": "Masso acelerador compost 1kg",
+      "queryUS": "compost starter accelerator natural"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-compostar-minerales-y-no-echarlos-directo",
+      "heading": "Por qué es mejor añadir la harina de rocas al compost que directo al suelo",
+      "level": 2,
+      "paragraphs": [
+        "Si espolvoreas polvo de basalto o roca fosfórica directamente sobre la tierra del huerto, una gran parte permanecerá inerte durante meses porque los minerales primarios de la roca son poco solubles en agua pura. En cambio, cuando los mezclas dentro de una pila de compost activa, las bacterias, actinomicetos y hongos micorrícicos segregan ácidos orgánicos (cítrico, oxálico, húmico) y enzimas fosfatasas que atacan la superficie micrométrica del polvo mineral.",
+        "Este proceso de biodisponibilidad quelata los cationes de calcio, magnesio, hierro y fósforo junto a la materia húmica. Al aplicar el compost maduro, las plantas no solo reciben nitrógeno, sino un complejo órgano-mineral listo para ser absorbido sin lixiviarse con la primera lluvia."
+      ],
+      "bullets": [
+        "El basalto finamente molido (< 100 micras) ofrece mayor superficie de ataque microbiano.",
+        "Aumenta la capacidad de intercambio catiónico (CIC) del humus final.",
+        "Ayuda a fijar parte del amonio volátil, reduciendo pérdidas de nitrógeno y malos olores."
+      ]
+    },
+    {
+      "id": "harina-de-basalto-oligoelementos-y-silicio",
+      "heading": "Harina de basalto volcánico: silicio y más de 40 oligoelementos",
+      "level": 2,
+      "paragraphs": [
+        "El basalto es una roca ígnea oscura extremadamente rica en silicio, magnesio, hierro y micronutrientes traza (boro, zinc, manganeso, cobre, molibdeno) que suelen agotarse en huertos intensivos tras varias temporadas de cultivo. A diferencia de la caliza agrícola, el basalto no dispara el pH de forma agresiva, por lo que puedes usarlo casi en cualquier tipo de compostaje doméstico.",
+        "El silicio biodisponible que se libera tras el compostaje refuerza las paredes celulares de hortalizas como tomates, pepinos y fresas, haciéndolas mecánicamente más resistentes frente a hongos foliares como el oídio y frente al ataque de pulgones."
+      ]
+    },
+    {
+      "id": "harina-de-huesos-fosforo-y-precauciones",
+      "heading": "Harina de huesos: fósforo natural y precauciones con animales",
+      "level": 2,
+      "paragraphs": [
+        "La harina de huesos al vapor es una de las fuentes orgánicas más concentradas de fósforo (entre un 15 % y un 22 % de P₂O₅) y calcio (alrededor del 22 %). Es especialmente valiosa cuando tu compost se basa sobre todo en restos de cocina y hojas, materiales que suelen ser ricos en nitrógeno y potasio pero algo justos en fósforo para cultivos de fruto y raíz (zanahorias, patatas, tomates, pimientos).",
+        "Un detalle práctico importante: aunque esté esterilizada al vapor, la harina de huesos conserva un ligero olor animal que puede atraer a perros o zorros si la dejas en la capa superior de un compostador abierto. Mézclala siempre en el núcleo húmedo de la pila o cúbrela con 10 cm de hojas secas y compost viejo."
+      ],
+      "callout": {
+        "label": "Precaución con el pH",
+        "text": "Si tu suelo o agua de riego ya son muy calcáreos (pH > 7,5), reduce la harina de huesos a la mitad o usa solo basalto, ya que el exceso de calcio a pH alto bloquea el fósforo."
+      }
+    },
+    {
+      "id": "dosis-exactas-y-metodo-de-aplicacion-por-capas",
+      "heading": "Dosis exactas por capas y frecuencia en compostadores domésticos",
+      "level": 2,
+      "paragraphs": [
+        "En mineralización de compost, más no es mejor. Un exceso de polvo de roca fino (por encima de 5 kg por m³) puede apelmazar la mezcla, reducir los poros de aireación y frenar la fase termófila al actuar como lastre térmico. Mantente siempre en el rango de 1 a 2 kg de basalto y 0,5 a 1 kg de harina de huesos por metro cúbico.",
+        "En un compostador doméstico de 300 a 400 litros que vas llenando cada semana, equivale a espolvorear un puñado generoso (unos 40–60 gramos) de mezcla mineral cada vez que añades un cubo de cocina de 5–7 litros y su correspondiente capa marrón. Hazlo con mascarilla antipolvo si el viento sopla fuerte para no inhalar polvo de sílice."
+      ]
+    },
+    {
+      "id": "diferencias-con-vermicompostaje-y-lombrices",
+      "heading": "Uso en vermicompostadoras: qué aceptan las lombrices",
+      "level": 2,
+      "paragraphs": [
+        "Las lombrices rojas (Eisenia fetida) no solo toleran el polvo de basalto fino, sino que lo necesitan: carecen de dientes y utilizan pequeñas partículas minerales en su molleja para triturar la materia vegetal. Una cucharada sopera de harina de basalto por bandeja cada dos semanas mejora la digestión de las lombrices y enriquece el humus resultante.",
+        "Con la harina de huesos hay que ser mucho más conservador en vermicompostaje: su alto contenido proteico residual puede fermentar y generar amoníaco si echas demasiada cantidad de golpe. Limítate a una cucharadita rasa por bandeja al mes, bien mezclada con fibra de coco o cartón húmedo."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Puedo usar ceniza de madera en lugar de harina de rocas?",
+      "answer": "La ceniza aporta potasio y mucho calcio, pero sube el pH de forma muy brusca (pH 10–12) y apenas contiene silicio o fósforo comparable al basalto y los huesos. Úsala en dosis mínimas (un puñado por capa) y nunca en vermicompostadoras."
+    },
+    {
+      "question": "¿La harina de rocas acelera o frena la descomposición?",
+      "answer": "En dosis de 1 a 2 kg por m³ suele favorecer ligeramente el proceso porque tampona variaciones bruscas de pH y aporta cofactores minerales a las enzimas bacterianas. Solo frena la pila si se añade en exceso y apelmaza la aireación."
+    },
+    {
+      "question": "¿Es segura la harina de huesos comercial en agricultura ecológica?",
+      "answer": "Sí, siempre que compres harina de huesos esterilizada al vapor certificada para agricultura ecológica (indicado en el envase como apta para uso en huerto orgánico). Evita huesos crudos caseros, que atraen roedores y tardan años en degradarse."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-aireadores-tamices-aceleradores-compost",
+    "como-hacer-te-de-compost-aireado-aact",
+    "diferencia-te-de-compost-extracto-y-lixiviado",
+    "purin-de-ortigas-casero-receta-y-dilucion"
+  ]
+}

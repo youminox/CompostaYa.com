@@ -1,0 +1,192 @@
+{
+  "id": 66,
+  "slug": "por-que-mi-compostador-no-se-calienta-como-activarlo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termometros-medidores-compost",
+  "title": "Por Qué Mi Compost No Se Calienta y Cómo Activarlo Rápido",
+  "metaDescription": "Las 4 causas que dejan fría una pila (falta de masa < 300L, sequedad, exceso de carbono o falta de aire) y el plan de choque para subir a 55 °C.",
+  "primaryKeyword": "por que mi compost no se calienta",
+  "secondaryKeywords": [
+    "reactivar pila compost fria",
+    "activar compostaje detenido",
+    "subir temperatura compostador"
+  ],
+  "searchIntentSummary": "Guía de diagnóstico térmico de compost frío.",
+  "amazonBrandsModels": [
+    "REOTEMP Backyard 20\"",
+    "Jobe's Organics Compost Starter"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "C:N 25:1 a 30:1",
+    "methodOrPhase": "Activación Termófila",
+    "cycleOrTemp": "50 - 65 °C / 50 % humedad"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-31",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si tu compostador marca menos de 30 °C, casi siempre se debe a una de estas cuatro causas: falta de masa crítica (menos de 300 litros de mezcla acumulada de golpe), sequedad interna por debajo del 35 % de humedad, exceso de carbono leñoso sin nitrógeno o falta de oxígeno por compactación. Para reactivarlo en 48 horas, voltea toda la pila, riega hasta el punto de esponja escurrida e intercala un aporte fresco rico en nitrógeno.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido según la lectura del termómetro y aspecto de la pila",
+    "headers": [
+      "Temperatura",
+      "Aspecto y olor",
+      "Causa probable",
+      "Acción correctiva"
+    ],
+    "rows": [
+      [
+        "< 25 °C (fría y seca)",
+        "Hojas intactas, polvo al remover",
+        "Falta de humedad o exceso de carbono",
+        "Regar por capas + añadir verde/café"
+      ],
+      [
+        "< 25 °C (fría y húmeda)",
+        "Masa apelmazada, olor agrio o podrido",
+        "Asfixia anaeróbica (falta oxígeno)",
+        "Voltear entero + mezclar rama seca"
+      ],
+      [
+        "30 - 40 °C (tibia)",
+        "Aspecto correcto, avance lento",
+        "Masa crítica insuficiente (< 300 L)",
+        "Aislar paredes o acumular más carga"
+      ],
+      [
+        "50 - 65 °C (activa)",
+        "Vapor suave, olor a tierra húmeda",
+        "Fase termófila óptima",
+        "Mantener y voltear cada 4-5 días"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "REOTEMP Backyard 20\"",
+      "badge": "Diagnóstico Preciso",
+      "bestFor": "Medir la temperatura real en el núcleo de la pila sin adivinar a ojo",
+      "capacity": "Vástago de 50 cm (20 pulgadas)",
+      "method": "Termómetro bimetálico analógico en acero inoxidable",
+      "cycleTime": "Lectura estabilizada en 30-45 segundos",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Esfera con zonas codificadas por color (Steady / Active / Hot)",
+        "Sellado hermético anti-empañamiento en vidrio templado",
+        "Vástago rígido de 6,35 mm que penetra pilas densas sin doblarse"
+      ],
+      "pros": [
+        "Permite saber en segundos si el volteo o el riego surtieron efecto",
+        "No requiere pilas ni calibración electrónica"
+      ],
+      "cons": [
+        "Solo mide temperatura; la humedad se comprueba aparte con la mano"
+      ],
+      "analysis": "Sin un termómetro de sonda larga es imposible saber si una pila está fría o simplemente en fase mesófila estable. El REOTEMP Backyard de 50 cm llega justo al corazón de un compostador de 400 litros, indicando al instante si las bacterias han arrancado tras una reactivación.",
+      "queryES": "REOTEMP termometro compost sonda larga",
+      "queryUS": "REOTEMP Backyard Compost Thermometer 20 inch"
+    },
+    {
+      "name": "Jobe's Organics Compost Starter",
+      "badge": "Acelerador Biológico",
+      "bestFor": "Poner en marcha pilas nuevas o reactivar montones cargados de hojas secas",
+      "capacity": "Bolsa granulada de 1,8 kg",
+      "method": "Inóculo de bacterias termófilas + nitrógeno orgánico",
+      "cycleTime": "Activa la fermentación en 48 - 72 horas",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Contiene consorcio Biozome® y nutrientes de liberación rápida",
+        "Certificado OMRI para agricultura ecológica",
+        "Fácil dosificación por capas durante el volteo"
+      ],
+      "pros": [
+        "Muy útil cuando no dispones de estiércol fresco ni césped verde"
+      ],
+      "cons": [
+        "No sustituye la humedad ni la aireación si la pila está seca o compactada"
+      ],
+      "analysis": "Cuando el bloqueo se debe a un exceso de hojas otoñales o serrín sin fuentes de nitrógeno a mano, un activador granulado como Jobe's aporta la chispa proteica que las bacterias necesitan para multiplicarse y elevar la temperatura.",
+      "queryES": "activador compost organico Jobe",
+      "queryUS": "Jobe's Organics Compost Starter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "causa-1-masa-critica-insuficiente",
+      "heading": "1. Falta de masa crítica: por qué los aportes pequeños no calientan",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al empezar es echar un cubo de peladuras cada tres días esperando que el compostador se ponga a 60 °C. El calor del compostaje no viene de la máquina, sino de miles de millones de bacterias respirando al mismo tiempo. Si el volumen acumulado no alcanza al menos unos 300 litros (un cubo de unos 70x70x70 cm), el calor se disipa por los laterales antes de acumularse.",
+        "Esto no significa que tu compost esté estropeado: simplemente trabaja en compostaje frío o mesófilo (entre 20 y 35 °C), que tarda de 5 a 9 meses en lugar de 6 semanas, pero produce un humus excelente igualmente."
+      ]
+    },
+    {
+      "id": "causa-2-sequedad-interna",
+      "heading": "2. Humedad por debajo del 35 %: bacterias en letargo",
+      "level": 2,
+      "paragraphs": [
+        "Las bacterias descomponedoras viven en la película microscópica de agua que recubre cada partícula orgánica. Si el interior del compostador está seco al tacto, la actividad biológica se detiene en seco aunque la relación de materiales sea perfecta.",
+        "Haz la prueba del puño: coge un puñado de mezcla del centro (a 30 cm de profundidad) y apriétalo fuerte. Debe sentirse fresco, dejar la palma ligeramente húmeda y no soltar más de una o dos gotas entre los dedos. Si se desmorona seco, toca regar por capas mientras volteas."
+      ]
+    },
+    {
+      "id": "causa-3-exceso-carbono-sin-nitrogeno",
+      "heading": "3. Desequilibrio C:N por exceso de hojas secas, paja o madera",
+      "level": 2,
+      "paragraphs": [
+        "Cuando llenas el compostador con hojas de otoño, cartón o ramas trituradas, estás aportando carbono casi puro (relación C:N de 60:1 a 200:1). Sin nitrógeno suficiente para construir nuevas células bacterianas, los microorganismos no pueden reproducirse ni generar calor.",
+        "Para corregir una pila fría rica en carbono necesitas incorporar un 30 % en volumen de materiales ricos en nitrógeno (verdes): césped recién cortado, posos de café, restos de verdura cruda, ortigas picadas o un par de paladas de estiércol curado o gallinaza."
+      ]
+    },
+    {
+      "id": "causa-4-asfixia-anaerobica",
+      "heading": "4. Compactación y falta de oxígeno en el núcleo",
+      "level": 2,
+      "paragraphs": [
+        "A veces ocurre el extremo opuesto: echas mucho césped húmedo y restos de cocina sin material estructurante. La masa se aplasta por su propio peso, expulsa el aire de los poros y pasa a fermentación anaeróbica fría, que además desprende olor ácido o a huevo podrido.",
+        "El remedio consiste en vaciar o remover el contenido entero con una horca e intercalar ramas finas troceadas, cáscaras de frutos secos o cartón rasgado para reconstruir canales de aireación."
+      ],
+      "callout": {
+        "label": "Plan de Choque en 48 Horas",
+        "text": "1) Vacía o voltea toda la pila. 2) Mezcla 2 partes de marrón por 1 parte de verde fresco (posos de café o césped). 3) Riega con regadera hasta lograr humedad de esponja escurrida. 4) Tapa para conservar el calor y mide con el termómetro a los 2 días."
+      }
+    },
+    {
+      "id": "como-medir-despues-de-activar",
+      "heading": "Cómo comprobar que la pila ha arrancado sin deshacer el trabajo",
+      "level": 2,
+      "paragraphs": [
+        "Tras aplicar el plan de choque, resiste la tentación de remover la pila al día siguiente: dejarías escapar el calor recién generado. Clava el termómetro de sonda larga en el centro a las 24 y a las 48 horas.",
+        "Si la mezcla tenía masa suficiente y humedad correcta, verás subir la aguja por encima de los 45-50 °C en dos días. A partir de ahí, solo vuelve a voltear cuando la temperatura empiece a descender o supere los 65 °C para evitar que el centro se reseque."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve echar levadura de pan o azúcar para calentar el compost?",
+      "answer": "Genera un pico muy breve de fermentación superficial pero no aporta el nitrógeno estructural que necesitan las bacterias termófilas. Es mucho más efectivo añadir posos de café, ortigas frescas, alfalfa o estiércol."
+    },
+    {
+      "question": "¿Es malo que mi compostador nunca pase de 35 °C?",
+      "answer": "No es malo en absoluto; el compostaje frío produce un abono muy rico en hongos y lombrices. La única diferencia es que tarda más meses y no destruye semillas de malas hierbas."
+    },
+    {
+      "question": "¿Puedo activar una pila fría en pleno invierno?",
+      "answer": "Sí, siempre que acumules al menos 350-400 litros bien mezclados de una sola vez y cubras la parte superior con una manta vieja, cartón o una capa de 15 cm de hojas secas aislantes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termometros-medidores-humedad-compost",
+    "reotemp-termometro-compost-acero-inoxidable",
+    "por-que-mi-compost-huele-mal-solucion-rapida",
+    "como-eliminar-mosquitas-de-la-fruta-en-el-compost"
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "id": 210,
+  "slug": "hongos-setas-y-micelio-blanco-en-el-compost",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termometros-medidores-compost",
+  "title": "Hongos, Setas y Micelio Blanco en el Compost: Qué Significan",
+  "metaDescription": "Por qué los actinomicetos blancos y el moho mucilaginoso amarillo (Fuligo septica) demuestran que tu compost está degradando lignina de maravilla.",
+  "primaryKeyword": "hongos blancos en el compost es bueno",
+  "secondaryKeywords": [
+    "setas saliendo del compostador",
+    "fuligo septica amarillo compost",
+    "actinomicetos blancos"
+  ],
+  "searchIntentSummary": "Guía tranquilizadora sobre micología del compost.",
+  "amazonBrandsModels": [
+    "REOTEMP Backyard 20\"",
+    "Bosch AXT 25 TC"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Degradan lignina y celulosa",
+    "methodOrPhase": "Fase mesófila y maduración",
+    "cycleOrTemp": "20–50 °C (según organismo)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-13",
+  "publishedAt": "2027-03-13",
+  "updatedAt": "2027-03-13",
+  "readTime": "6 min de lectura",
+  "wordCount": 1040,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Encontrar hilos blancos (micelio o actinomicetos), setas pequeñas o masas amarillas esponjosas (Fuligo septica) en tu compostador es casi siempre una excelente señal biológica. Estos organismos descomponen la lignina de la madera, las hojas secas y el cartón donde las bacterias no llegan, liberando ese característico olor agradable a tierra de bosque húmedo. No debes tirarlo ni aplicar fungicidas.",
+  "comparisonTable": {
+    "caption": "Guía visual de hongos, bacterias filamentosas y mohos habituales en el compost",
+    "headers": [
+      "Aspecto en la pila",
+      "Organismo probable",
+      "Qué indica sobre tu compost",
+      "Acción recomendada"
+    ],
+    "rows": [
+      [
+        "Telaraña blanca polvorienta con olor a bosque",
+        "Actinomicetos (bacterias filamentosas)",
+        "Fase final activa degradando celulosa y lignina",
+        "Ninguna: dejar trabajar o mezclar suavemente"
+      ],
+      [
+        "Masa amarilla brillante tipo espuma (vómito de perro)",
+        "Fuligo septica (moho mucilaginoso)",
+        "Abundancia de madera o mantillo húmedo",
+        "Inofensivo: desaparecerá solo en 3–5 días"
+      ],
+      [
+        "Setas pequeñas (tintas o sombreros finos)",
+        "Basidiomicetos saprófitos",
+        "Compost rico en material marrón y buena humedad",
+        "Dejar que se desintegren; no comerlas"
+      ],
+      [
+        "Moho verde/azul algodonoso sobre fruta fresca",
+        "Penicillium / Aspergillus superficial",
+        "Exceso de fruta cítrica o humedad sin enterrar",
+        "Enterrar bajo 5 cm de material marrón seco"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "REOTEMP Backyard 20\"",
+      "badge": "Control de Fase Térmica",
+      "bestFor": "Saber en qué fase biológica (mesófila o termófila) trabajan tus hongos y bacterias",
+      "capacity": "Vástago de 50 cm (20 pulgadas)",
+      "method": "Termómetro bimetálico analógico de esfera",
+      "cycleTime": "Lectura en 30–60 segundos",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Escala de 0 a 90 °C con zonas de color (Steady, Active, Hot)",
+        "Acero inoxidable calibrable en la parte trasera",
+        "Esfera sellada antiempañamiento para exterior"
+      ],
+      "pros": [
+        "Te confirma al instante si el micelio blanco está en fase de curado (25–45 °C)",
+        "Sin pilas ni electrónica que falle con la humedad",
+        "Muy resistente para clavar en pilas con ramas y cortezas"
+      ],
+      "cons": [
+        "En compostadores de +90 cm de altura mide hasta la mitad superior",
+        "Requiere un minuto para estabilizar la aguja"
+      ],
+      "analysis": "Cuando aparecen redes blancas por toda la pila, muchas personas dudan si el compost se ha estropeado o si simplemente está terminando su ciclo. Clavar un termómetro fiable como el REOTEMP Backyard 20\" disipa cualquier duda en medio minuto: verás que los actinomicetos y los hongos saprófitos colonizan masivamente la pila cuando la temperatura desciende de los 55 °C hacia la franja de 30–45 °C, o en pilas frías ricas en material leñoso. Además, te permite comprobar que el corazón del compost sigue aireado y activo sin necesidad de remover y romper las redes de micelio cada día.",
+      "queryES": "REOTEMP Backyard 20 termometro compost",
+      "queryUS": "REOTEMP Backyard Compost Thermometer 20 Inch"
+    },
+    {
+      "name": "Bosch AXT 25 TC",
+      "badge": "Acelerador de Material Leñoso",
+      "bestFor": "Triturar podas que luego alimentarán la flora fúngica del compost",
+      "capacity": "Ramas de hasta 45 mm",
+      "method": "Turbina silenciosa de corte y aplastamiento",
+      "cycleTime": "175 kg/h de rendimiento",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Motor de 2500 W con sistema Turbine-Cut anti-atascos",
+        "Caja recogedora de 53 litros integrada",
+        "Nivel sonoro reducido apto para zonas residenciales"
+      ],
+      "pros": [
+        "Astilla las ramas abriendo la madera para que el micelio la colonice rápido",
+        "No se bloquea fácilmente al mezclar hojas y tallos verdes",
+        "Tolva desmontable para guardarla en poco espacio"
+      ],
+      "cons": [
+        "No admite ramas verdes muy blandas y finas sin algo de madera seca",
+        "Inversión pensada para jardines con árboles o setos"
+      ],
+      "analysis": "Los hongos del compost adoran la madera, pero una rama entera de rosal o frutal tarda años en descomponerse porque la corteza protege la lignina interior. Al pasar los restos de poda por la Bosch AXT 25 TC, la turbina aplasta y astilla la fibra vegetal aumentando cientos de veces la superficie expuesta. En cuestión de semanas, esas astillas astilladas se cubren de micelio blanco benigno que transforma la madera en humus esponjoso de larga duración.",
+      "queryES": "Bosch AXT 25 TC biotrituradora",
+      "queryUS": "Bosch AXT 25 TC shredder"
+    }
+  ],
+  "sections": [
+    {
+      "id": "actinomicetos-y-micelio-blanco-los-obreros-del-bosque",
+      "heading": "Actinomicetos y micelio blanco: los responsables del olor a tierra de bosque",
+      "level": 2,
+      "paragraphs": [
+        "Si al abrir la tapa o remover las capas superiores ves filamentos blancos grisáceos que parecen telarañas o polvo fino sobre hojas y astillas, estás contemplando actinomicetos (bacterias filamentosas) y micelio fúngico trabajando en equipo.",
+        "Estos microorganismos son los encargados de romper moléculas complejas como la celulosa dura, la quitina y la lignina de la madera, que las bacterias termófilas rápidas no pueden digerir. De hecho, el inconfundible aroma limpio a bosque húmedo tras la lluvia (producido por la geosmina) proviene precisamente de los actinomicetos y confirma que tu compost avanza hacia una madurez excelente."
+      ],
+      "bullets": [
+        "Aparecen con más fuerza cuando la pila baja de 50 °C y entra en maduración.",
+        "Prefieren ambientes bien aireados y ligeramente secos respecto a una pasta húmeda.",
+        "Mejoran la estructura del suelo futuro porque ayudan a formar agregados estables."
+      ]
+    },
+    {
+      "id": "setas-y-fuligo-septica-moho-amarillo",
+      "heading": "Setas en la superficie y el famoso moho amarillo (Fuligo septica)",
+      "level": 2,
+      "paragraphs": [
+        "Que broten pequeñas setas de sombrero fino (como Coprinus o pequeños agáricos) tras una semana de lluvias significa que tu compostador tiene abundante materia leñosa (viruta, paja, cartón o hojas) y humedad equilibrada. Las setas son solo el cuerpo fructífero temporal de una red de hongos que lleva semanas mejorando tu abono; se marchitarán en pocos días reincorporándose al montón.",
+        "Más llamativo resulta el Fuligo septica, conocido popularmente como 'moho vómito de perro': una masa amarilla brillante o naranja de textura esponjosa que aparece de la noche a la mañana sobre astillas húmedas. Aunque su aspecto asusta, no es un hongo patógeno sino un mixomiceto inofensivo que se alimenta de bacterias y esporas. En tres o cuatro días se seca en polvo oscuro sin dañar las plantas."
+      ],
+      "callout": {
+        "label": "Seguridad Básica",
+        "text": "Aunque las setas saprófitas del compost benefician a tu huerto, nunca consumas setas silvestres nacidas en una compostera y usa guantes o mascarilla si eres alérgico al moho al voltear pilas muy polvorientas."
+      }
+    },
+    {
+      "id": "mohos-en-la-vermicompostera-o-cubo-bokashi",
+      "heading": "Qué significa el moho blanco o verde en cubos Bokashi y vermicomposteras",
+      "level": 2,
+      "paragraphs": [
+        "En un cubo Bokashi hermético, ver una capa blanca algodonosa en la superficie es el indicador clásico de que la fermentación con lactobacilos y levaduras funciona de maravilla. En cambio, un moho negro o verde intenso acompañado de olor fétido a huevo podrido indica entrada de aire y pudrición.",
+        "En una vermicompostera de lombrices, es normal que salga algo de moho blanco o azulado si dejas fruta muy azucarada al descubierto. No afecta a las lombrices (de hecho comen el micelio), pero para evitar mosquitas conviene cubrir siempre la comida con 3 cm de cartón húmedo o fibra de coco."
+      ]
+    },
+    {
+      "id": "puede-ese-compost-enfermar-a-mis-plantas",
+      "heading": "¿Pueden los hongos del compost infectar las raíces de mi huerto?",
+      "level": 2,
+      "paragraphs": [
+        "Esta es la duda más repetida entre jardineros principiantes, y la respuesta agronómica es tranquilizadora: los hongos que descomponen madera y hojas muertas en el compost son saprófitos, es decir, solo se alimentan de tejido vegetal muerto.",
+        "Los hongos patógenos que atacan plantas vivas (como Fusarium o Verticillium) son organismos distintos que, además, mueren cuando la pila alcanza 55–60 °C durante la fase termófila o son desplazados por la enorme biodiversidad de hongos beneficiosos del compost maduro, como Trichoderma."
+      ]
+    },
+    {
+      "id": "cuando-si-conviene-intervenir-en-la-pila",
+      "heading": "Cuándo conviene intervenir aunque los hongos sean benignos",
+      "level": 2,
+      "paragraphs": [
+        "Solo debes actuar si observas dos extremos: o bien el compostador está tan seco y lleno de serrín que el micelio blanco forma costras hidrófugas que repelen el agua, o bien hay una capa gruesa de moho verde-gris sobre restos de cocina sin tapar que está atrayendo insectos.",
+        "En el primer caso, riega suavemente mientras remueves con un aireador para rehidratar al 55 % de humedad. En el segundo caso, simplemente entierra los restos frescos bajo material marrón y deja que la biología siga su curso."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Debo echar bicarbonato o fungicida si salen setas en el compostador?",
+      "answer": "Nunca apliques fungicidas ni productos químicos al compostador: destruirías los hongos beneficiosos encargados de descomponer la fibra vegetal y contaminarías el futuro abono de tu huerto."
+    },
+    {
+      "question": "¿Por qué salen muchas setas blancas después de usar acolchado de madera o viruta?",
+      "answer": "Porque la madera y la corteza contienen un alto porcentaje de lignina, un polímero que prácticamente solo los hongos basidiomicetos y los actinomicetos pueden degradar con eficiencia."
+    },
+    {
+      "question": "¿Es peligroso respirar el polvo blanco al voltear compost muy maduro?",
+      "answer": "En personas sanas y al aire libre el riesgo es muy bajo, pero las esporas de hongos y actinomicetos secos pueden irritar las vías respiratorias si eres asmático o alérgico. Humedece ligeramente la pila antes de voltear y usa mascarilla FFP2 si levantas mucho polvo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termometros-medidores-humedad-compost",
+    "reotemp-termometro-compost-acero-inoxidable",
+    "por-que-mi-compost-huele-mal-solucion-rapida",
+    "como-eliminar-mosquitas-de-la-fruta-en-el-compost"
+  ]
+}

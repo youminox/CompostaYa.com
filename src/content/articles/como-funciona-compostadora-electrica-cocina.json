@@ -1,0 +1,202 @@
+{
+  "id": 33,
+  "slug": "como-funciona-compostadora-electrica-cocina",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "compostadoras-electricas",
+  "title": "Cómo Funciona una Compostadora Eléctrica de Cocina Paso a Paso",
+  "metaDescription": "Descubre las fases de secado, triturado, enfriamiento y filtración con carbón activo de un reciclador eléctrico y en qué se diferencia del compost tradicional.",
+  "primaryKeyword": "como funciona compostadora electrica",
+  "secondaryKeywords": [
+    "funcionamiento reciclador comida",
+    "deshidratador vs compostaje",
+    "ciclo compostadora electrica"
+  ],
+  "searchIntentSummary": "Guía educativa del mecanismo interno de compostadoras eléctricas.",
+  "amazonBrandsModels": [
+    "Pela Lomi Classic",
+    "Reencle Prime"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Reducción 80-90 % volumen",
+    "methodOrPhase": "Deshidratación / Microbiano",
+    "cycleOrTemp": "60 - 110 °C (4 - 24 h)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1401,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una compostadora eléctrica de cocina reduce hasta un 90 % el volumen de restos orgánicos mediante tres fases automáticas: calentamiento para evaporar la humedad (70-110 °C), triturado mecánico con cuchillas de acero y enfriamiento ventilado. El aire expulsado atraviesa cartuchos de carbón activado que neutralizan los olores. Mientras los modelos deshidratadores entregan un pre-compost seco en 4-8 horas, los equipos microbianos fermentan los residuos a 40-50 °C durante 24 horas.",
+  "comparisonTable": {
+    "caption": "Diferencias técnicas entre deshidratador térmico y compostador eléctrico microbiano",
+    "headers": [
+      "Parámetro técnico",
+      "Deshidratador térmico (ej. Lomi)",
+      "Compostador microbiano (ej. Reencle)"
+    ],
+    "rows": [
+      [
+        "Temperatura de trabajo",
+        "70 °C a 110 °C (esterilización parcial)",
+        "40 °C a 55 °C (mesófila controlada)"
+      ],
+      [
+        "Duración del ciclo",
+        "4 a 8 horas por lote cerrado",
+        "Continuo (adición diaria, 12-24 h)"
+      ],
+      [
+        "Estado del resultado",
+        "Polvo seco estéril (requiere curado)",
+        "Pre-compost húmedo biológicamente activo"
+      ],
+      [
+        "Humedad final",
+        "Inferior al 10 %",
+        "Entre 30 % y 40 %"
+      ],
+      [
+        "Mantenimiento",
+        "Lavado de cubeta y cambio de carbón cada 3 meses",
+        "Inoculación inicial y reposición de carbón cada 6-9 meses"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pela Lomi Classic",
+      "badge": "Deshidratador Referente",
+      "bestFor": "Cocinas urbanas que buscan reducir basura diaria en pocas horas sin olores",
+      "capacity": "3 litros por ciclo",
+      "method": "Deshidratación térmica + triturado + pastilla LomiPod opcional",
+      "cycleTime": "4 a 20 horas según modo",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Tres modos programables: Eco-Express, Grow y Lomi Approved",
+        "Doble filtro de carbón activado recargable",
+        "Cubeta de aluminio antiadherente apta para lavavajillas"
+      ],
+      "pros": [
+        "Ciclo rápido de 4 horas en modo Express con reducción del 80 %",
+        "Nivel sonoro contenido por debajo de 60 dB",
+        "Manejo mediante un único botón frontal"
+      ],
+      "cons": [
+        "El resultado del modo rápido no es compost maduro inmediato",
+        "Requiere recambio periódico de carbón activo cada 90 ciclos"
+      ],
+      "analysis": "La Pela Lomi Classic ejemplifica el funcionamiento de los recicladores térmicos de encimera. Su resistencia inferior calienta la cubeta de aluminio hasta rondar los 85-95 °C mientras un eje central gira lentamente a bajas revoluciones pero con alto par motor. Ese movimiento combinado rompe fibras vegetales, cáscaras de huevo y posos de café conforme pierden agua. Al terminar la fase de secado, un ventilador interno enfría el polvo restante hasta temperatura ambiente para evitar condensación. Si utilizas el modo Grow de 16-20 horas con una pastilla microbiana, la máquina modula la temperatura en un rango más suave antes del secado final, preservando parte de la flora añadida.",
+      "queryES": "Pela Lomi compostadora electrica",
+      "queryUS": "Pela Lomi Classic composter"
+    },
+    {
+      "name": "Reencle Prime",
+      "badge": "Compostador Microbiano Real",
+      "bestFor": "Usuarios que desean compost vivo continuo sin vaciar lotes diarios",
+      "capacity": "14 litros (hasta 1 kg/día)",
+      "method": "Fermentación aeróbica continua con cepas termotolerantes",
+      "cycleTime": "Proceso continuo en 24 horas",
+      "priceRange": "€€€€ / $$$$",
+      "keySpecs": [
+        "Cultivo iniciador de microorganismos resistentes al calor y la sal",
+        "Sensor automático de apertura sin contacto",
+        "Sistema triple de filtración con carbón activo y catalizador"
+      ],
+      "pros": [
+        "Produce abono biológicamente activo listo tras breve reposo",
+        "Admite restos cocinados y pequeñas porciones proteicas",
+        "Silencioso (alrededor de 28 dB en funcionamiento normal)"
+      ],
+      "cons": [
+        "Ocupa más espacio bajo o sobre la encimera que un deshidratador",
+        "Debe permanecer conectado de forma ininterrumpida"
+      ],
+      "analysis": "A diferencia de los deshidratadores rápidos, Reencle Prime replica en miniatura una pila de compostaje aeróbico acelerado. En su cámara de 14 litros convive un lecho de microorganismos Bacillus termotolerantes con viruta de madera o sustrato base. La temperatura se mantiene estable entre 45 °C y 55 °C, el umbral óptimo para degradar celulosa y almidones sin cocinar ni esterilizar las bacterias beneficiosas. Una pala mezcladora gira despacio para introducir oxígeno en toda la masa y evitar bolsas anaeróbicas malolientes. Puedes abrir la tapa en cualquier momento para echar restos nuevos y retirar humus únicamente cuando la cámara alcanza la línea máxima.",
+      "queryES": "Reencle Prime compostador electrico",
+      "queryUS": "Reencle Prime food waste composter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fase-calentamiento-evaporacion",
+      "heading": "Fase 1: Calentamiento y evaporación de humedad",
+      "level": 2,
+      "paragraphs": [
+        "Los restos de frutas y verduras contienen entre un 75 % y un 90 % de agua en peso. El primer paso dentro de una compostadora eléctrica tipo deshidratador consiste en elevar la temperatura de la cubeta entre 70 °C y 110 °C mediante una placa calefactora inferior. Al evaporar esa agua rápidamente, desaparece el medio líquido que necesitan las bacterias anaeróbicas responsables de la putrefacción y el olor a ácido sulfhídrico.",
+        "Durante esta etapa, el vapor generado asciende hacia la tapa sellada con junta de silicona. Un ventilador extractor dirige el aire húmedo hacia un conducto posterior o lateral, evitando que la presión interna se acumule. En los modelos microbianos, la temperatura nunca supera los 55 °C para no matar las cepas bacterianas encargadas de digerir la materia orgánica."
+      ],
+      "bullets": [
+        "Reducción de peso húmedo: 1 kg de restos pasa a unos 150-200 g de material seco.",
+        "Humedad residual objetivo en deshidratadores: 5 % a 10 %.",
+        "Humedad constante en compostadores microbianos: 35 % a 45 %."
+      ]
+    },
+    {
+      "id": "fase-triturado-mecanico",
+      "heading": "Fase 2: Triturado mecánico y aumento de superficie",
+      "level": 2,
+      "paragraphs": [
+        "Mientras la materia orgánica pierde elasticidad por el calor, un motor eléctrico de alto par hace girar dos cuchillas o paletas robustas ubicadas en el fondo de la cubeta. No se trata de cuchillas afiladas de alta velocidad como las de una batidora, sino de brazos romos de acero endurecido que aplastan y desgarran fibras contra salientes fijos en la pared del recipiente.",
+        "Reducir el tamaño de partícula a menos de 3 milímetros multiplica exponencialmente la superficie de contacto disponible para los microorganismos del suelo cuando el sustrato se entierre después. Si introduces huesos duros o huesos de aguacate enteros, los sensores de corriente detectan el bloqueo y revierten el giro del motor automáticamente para proteger los engranajes."
+      ],
+      "callout": {
+        "label": "Dato Técnico",
+        "text": "Un tamaño de partícula de 2-3 mm acelera hasta cuatro veces la mineralización posterior en maceta frente a restos cortados a cuchillo, siempre que se mezcle con tierra viva."
+      }
+    },
+    {
+      "id": "filtracion-carbon-activo",
+      "heading": "Fase 3: Filtración con carbón activado y control de olores",
+      "level": 2,
+      "paragraphs": [
+        "El vapor que arrastra compuestos orgánicos volátiles —como terpenos de cítricos, compuestos azufrados de cebolla o ácidos grasos— no se libera directamente a la cocina. Antes de salir al exterior, atraviesa uno o dos cartuchos rellenos de pellets de carbón activado de cáscara de coco o carbón bituminoso.",
+        "La estructura microporosa del carbón activado ofrece cientos de metros cuadrados de superficie por gramo, reteniendo por adsorción física las moléculas causantes del mal olor. Cuando el carbón se satura tras 3 a 6 meses de uso, empieza a percibirse un aroma tostado o ligeramente ácido durante el ciclo, señal inequívoca de que toca sustituir el granulado."
+      ]
+    },
+    {
+      "id": "fase-enfriamiento-descarga",
+      "heading": "Fase 4: Enfriamiento ventilado y estado del producto final",
+      "level": 2,
+      "paragraphs": [
+        "Una vez completado el desmenuzado y alcanzada la sequedad programada, la resistencia térmica se apaga pero el ventilador continúa funcionando entre 20 y 45 minutos. Esta fase de enfriamiento evita quemaduras al manipular la cubeta y frena la condensación de vapor en las paredes internas si se deja el aparato cerrado hasta la mañana siguiente.",
+        "El polvo resultante tiene textura similar a posos de café gruesos o tierra seca y un pH ligeramente ácido (entre 5,5 y 6,5 según los restos introducidos). Al carecer de humedad, puede almacenarse en un tarro hermético durante meses sin fermentar ni atraer moscas de la fruta."
+      ]
+    },
+    {
+      "id": "diferencia-compost-tradicional",
+      "heading": "En qué se diferencia del compostaje tradicional",
+      "level": 2,
+      "paragraphs": [
+        "Llamar compost al polvo seco de una deshidratadora de 4 horas es técnicamente inexacto. El compostaje real es un proceso biológico en el que hongos, actinomicetos y bacterias transforman moléculas complejas en ácidos húmicos y fúlvicos estables durante semanas. Un deshidratador simplemente seca y pulveriza el alimento; la estabilización biológica ocurre después, al mezclarlo con tierra húmeda.",
+        "Esto no resta utilidad al aparato en un piso sin jardín: elimina el volumen, el peso y el lixiviado maloliente del cubo orgánico diario, convirtiendo desperdicios perecederos en una enmienda seca estable lista para incorporar al sustrato o entregar en un punto de compostaje comunitario."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El resultado de una compostadora eléctrica sirve directamente para macetas?",
+      "answer": "En modelos deshidratadores rápidos (4-8 horas), el polvo seco es un pre-compost rico en nutrientes sin estabilizar. Debe mezclarse en proporción máxima de 1 parte por 10 de tierra y dejarse curar 2 a 4 semanas antes de plantar para evitar picos de calor microbiano o moho superficial."
+    },
+    {
+      "question": "¿Se pueden meter huesos o restos de carne en una compostadora eléctrica?",
+      "answer": "Los restos blandos de carne o pescado suelen admitirse en pequeñas cantidades porque se deshidratan y no generan gusanos, pero los huesos duros de vaca o cerdo y las cáscaras de marisco pueden dañar las cuchillas y bloquear el eje motor."
+    },
+    {
+      "question": "¿Hace mucho ruido durante el ciclo nocturno?",
+      "answer": "El nivel sonoro habitual oscila entre 45 y 60 dB durante los picos de triturado, equivalente a una conversación suave o un lavavajillas moderno, mientras que la fase de secado apenas emite el zumbido del ventilador."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadoras-electricas-cocina",
+    "pela-lomi-compostadora-electrica-opiniones",
+    "reencle-prime-compostador-microbiano-analisis",
+    "mejores-compostadoras-domesticas-casa-piso-jardin"
+  ]
+}

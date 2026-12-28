@@ -1,0 +1,246 @@
+{
+  "id": 191,
+  "slug": "compostadores-giratorios-termicos-aislados-invierno",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "compostadores-giratorios",
+  "title": "Compostadores Giratorios Térmicos Aislados para Climas Fríos",
+  "metaDescription": "Cómo mantener la fase termófila en invierno: comparativa de tambores con espuma aislante de pared gruesa que no se congelan bajo cero.",
+  "primaryKeyword": "compostador giratorio termico aislado",
+  "secondaryKeywords": [
+    "compostador termico invierno",
+    "tambor compostaje aislado",
+    "compostador anti heladas",
+    "joraform termico"
+  ],
+  "searchIntentSummary": "Guía comercial por característica térmica para climas fríos.",
+  "amazonBrandsModels": [
+    "Joraform Jora JK125",
+    "Joraform Jora JK270",
+    "Graf Thermo-King 400L"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "125 a 400 litros",
+    "methodOrPhase": "Pared aislada anti-heladas",
+    "cycleOrTemp": "55-70 °C todo el año"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-04",
+  "publishedAt": "2027-03-04",
+  "updatedAt": "2027-03-04",
+  "readTime": "8 min de lectura",
+  "wordCount": 1410,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En zonas con heladas invernales frecuentes, los tambores giratorios de plástico fino pierden calor rápido y se congelan al estar elevados del suelo. Los compostadores giratorios térmicos con aislamiento de espuma de polietileno (30-50 mm), como la gama sueca Joraform Jora JK125 y JK270, mantienen la fase termófila entre 55 °C y 70 °C bajo cero. Como alternativa estática en suelo con pared espumada, destaca el Graf Thermo-King 400L.",
+  "comparisonTable": {
+    "caption": "Comparativa de compostadores térmicos aislados para climas fríos",
+    "headers": [
+      "Modelo",
+      "Tipo",
+      "Capacidad",
+      "Aislamiento",
+      "Cámaras",
+      "Mejor uso"
+    ],
+    "rows": [
+      [
+        "Joraform Jora JK125",
+        "Tambor giratorio",
+        "125 litros",
+        "Espuma PE 35 mm + acero",
+        "2 independientes",
+        "Hogares 2-3 personas con frío intenso"
+      ],
+      [
+        "Joraform Jora JK270",
+        "Tambor giratorio",
+        "270 litros",
+        "Espuma PE 45 mm + acero",
+        "2 independientes",
+        "Familias de 4+ personas y clima alpino"
+      ],
+      [
+        "Joraform Jora JK400",
+        "Tambor giratorio",
+        "400 litros",
+        "Espuma PE 50 mm + acero",
+        "2 grandes cámaras",
+        "Huertos, escuelas o restaurantes"
+      ],
+      [
+        "Graf Thermo-King 400L",
+        "Estático en suelo",
+        "400 litros",
+        "Thermolen espumado grueso",
+        "1 cámara continua",
+        "Alternativa térmica económica en tierra"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Joraform Jora JK125",
+      "badge": "Ganador Compacto",
+      "bestFor": "Casas y chalets de montaña de 2 a 3 personas que compostan restos de cocina todo el año",
+      "capacity": "125 litros (2 x 62,5 L)",
+      "method": "Tambor giratorio térmico de acero galvanizado aislado",
+      "cycleTime": "6 a 8 semanas",
+      "priceRange": "€€€€",
+      "keySpecs": [
+        "Revestimiento interior de espuma de polietileno de 35 mm resistente a roedores",
+        "Doble cámara con tabique divisor para alternar llenado y maduración",
+        "Chasis de acero pintado al polvo elevado del suelo"
+      ],
+      "pros": [
+        "Alcanza 60-65 °C con nieve y heladas exteriores de -10 °C",
+        "Totalmente a prueba de ratas, mapaches y jabalíes pequeños",
+        "Apenas requiere mantenimiento y dura más de 15 años"
+      ],
+      "cons": [
+        "Precio elevado frente a tambores de plástico sin aislar",
+        "Capacidad limitada si generas mucha poda verde de jardín"
+      ],
+      "analysis": "El Joraform Jora JK125 es el compostador giratorio térmico de referencia en países nórdicos y zonas de montaña. Su secreto no está en ningún aditivo mágico, sino en la física básica: una carcasa exterior de acero galvanizado forrada por dentro con 35 mm de polietileno expandido de célula cerrada que impide que el calor metabólico de las bacterias se disipe al aire helado. Gracias a sus dos cámaras independientes, llenas el lado izquierdo durante 4 o 5 semanas y luego cierras su compuerta para que madure a alta temperatura mientras pasas a llenar el lado derecho. Incluso en enero, al girar el tambor notas cómo sale vapor tibio por las rendijas de ventilación y obtienes un precompost higienizado libre de semillas de malas hierbas.",
+      "queryES": "Joraform Jora JK125 compostador",
+      "queryUS": "Joraform JK125 insulated tumbler composter"
+    },
+    {
+      "name": "Joraform Jora JK270",
+      "badge": "Mejor Familiar",
+      "bestFor": "Familias de 4 a 6 personas o huertos con mezcla de cocina y restos de jardín",
+      "capacity": "270 litros (2 x 135 L)",
+      "method": "Tambor giratorio térmico de gran masa crítica",
+      "cycleTime": "4 a 6 semanas",
+      "priceRange": "€€€€",
+      "keySpecs": [
+        "Aislamiento interno de 45 mm que retiene calor incluso en cargas parciales",
+        "Admite hasta 25-30 litros de residuos orgánicos semanales",
+        "Puertas correderas anchas para vaciado cómodo con carretilla debajo"
+      ],
+      "pros": [
+        "Mayor masa térmica que el JK125: arranca la fase termófila en pocos días",
+        "Altura libre inferior perfecta para colocar una carretilla al vaciar",
+        "Admite restos cocinados en pequeñas dosis al higienizar a >60 °C"
+      ],
+      "cons": [
+        "Requiere ayuda de dos personas para el montaje inicial",
+        "Lleno pesa bastante al girarlo si no se mantiene equilibrada la humedad"
+      ],
+      "analysis": "El Joraform Jora JK270 da el salto de masa crítica que marca la diferencia en climas muy fríos. Al duplicar con creces el volumen respecto al JK125 y aumentar el grosor del aislamiento a 45 mm, cada cámara de 135 litros alcanza temperaturas de higienización (60-70 °C) con mucha mayor facilidad y las mantiene durante más días seguidos. Esto permite compostar con seguridad restos de cocina variados —mezclados siempre con un 30-40 % de serrín, pellets de madera o viruta seca para absorber humedad— sin atraer plagas ni generar malos olores. Su estructura elevada deja hueco suficiente debajo para situar un cubo ancho o carretilla y vaciar la cámara madura en dos minutos.",
+      "queryES": "Joraform Jora JK270 compostador termico",
+      "queryUS": "Joraform JK270 insulated composter"
+    },
+    {
+      "name": "Joraform Jora JK400",
+      "badge": "Gran Escala",
+      "bestFor": "Fincas grandes, huertos comunitarios, colegios o casas rurales",
+      "capacity": "400 litros (2 x 200 L)",
+      "method": "Tambor giratorio térmico profesional con manivela reforzada",
+      "cycleTime": "4 a 6 semanas",
+      "priceRange": "€€€€",
+      "keySpecs": [
+        "Pared aislante de 50 mm de espesor para inviernos extremos",
+        "Doble cámara de 200 litros cada una sobre eje de acero macizo",
+        "Capacidad para procesar entre 35 y 50 litros semanales"
+      ],
+      "pros": [
+        "Inercia térmica excepcional incluso a -20 °C",
+        "Construcción industrial preparada para uso diario intensivo",
+        "Cierre hermético robusto sin huecos para roedores"
+      ],
+      "cons": [
+        "Inversión muy alta fuera del alcance de un jardín urbano pequeño",
+        "Ocupa más de 1,4 metros de largo y pesa casi 60 kg en vacío"
+      ],
+      "analysis": "El Joraform Jora JK400 lleva el compostaje giratorio aislado a escala semi-profesional. Con 50 mm de espuma aislante y dos compartimentos de 200 litros, funciona prácticamente como un biorreactor pasivo capaz de mantener actividad termófila continua en inviernos severos. Al tener tanto volumen, conviene vigilar que la mezcla incluya suficiente material marrón estructurante (viruta de madera no tratada o cartón troceado) para que el oxígeno llegue al centro al girar y evitar que el peso húmedo apelmace el fondo.",
+      "queryES": "Joraform Jora JK400 compostador",
+      "queryUS": "Joraform JK400 commercial insulated composter"
+    },
+    {
+      "name": "Graf Thermo-King 400L",
+      "badge": "Alternativa Económica",
+      "bestFor": "Jardines sobre tierra que buscan aislamiento térmico sin pagar el precio de un Joraform",
+      "capacity": "400 litros",
+      "method": "Compostador estático de suelo en polipropileno espumado Thermolen",
+      "cycleTime": "3 a 5 meses",
+      "priceRange": "€€",
+      "keySpecs": [
+        "Paredes de Thermolen con cámara de aire aislante resistente a rayos UV",
+        "Tapa con bloqueo de dos posiciones (verano/invierno) para regular ventilación",
+        "Sin fondo: contacto directo con tierra y lombrices del jardín"
+      ],
+      "pros": [
+        "Cuesta menos de una cuarta parte que un tambor metálico aislado",
+        "Aprobecha la inercia térmica del suelo para evitar congelaciones desde abajo",
+        "Montaje rápido sin tornillos mediante sistema Easy-Lock"
+      ],
+      "cons": [
+        "No es giratorio: requiere airear manualmente con horca o espiral",
+        "Si hay ratones en la zona conviene añadir rejilla metálica en la base"
+      ],
+      "analysis": "Aunque no es un tambor giratorio, el Graf Thermo-King 400L merece estar en cualquier comparativa invernal como la alternativa térmica más sensata por presupuesto cuando dispones de un rincón de tierra en el jardín. Sus paredes de Thermolen —un polipropileno expandido con microcélulas aislantes— conservan mucho mejor el calor que los arcones de plástico fino convencional, y su tapa con modo invierno reduce el tiro de aire frío superior. Al apoyarse directamente sobre el suelo, el calor geotérmico de la tierra protege la base de la pila y permite que lombrices e insectos bajen a resguardarse durante las olas de frío.",
+      "queryES": "Graf Garantia Thermo-King 400L compostador",
+      "queryUS": "Graf Thermo-King 400L thermal composter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-el-aislamiento-en-tambores",
+      "heading": "Por qué un tambor sin aislar falla bajo cero y uno térmico alcanza 65 °C",
+      "level": 2,
+      "paragraphs": [
+        "Las bacterias termófilas generan calor de forma natural al oxidar azúcares y proteínas, pero ese calor se pierde por conducción y convección a través de las paredes del recipiente. En un tambor de plástico negro de 3 mm suspendido en el aire, una noche a -2 °C roba más energía térmica de la que pueden producir 50 litros de restos vegetales.",
+        "Al añadir entre 35 y 50 mm de espuma aislante de célula cerrada en todo el perímetro, la resistencia térmica (valor R) se multiplica. El calor queda atrapado en el núcleo, la temperatura sube rápidamente por encima de 55 °C y la propia actividad bacteriana retroalimenta el sistema durante todo el invierno."
+      ],
+      "bullets": [
+        "Higienización real: por encima de 55 °C durante 3 días mueren patógenos y semillas de malas hierbas.",
+        "Ahorro de espacio: los modelos de doble cámara compactos procesan el doble al acortar el ciclo.",
+        "Menor olor: el aislamiento evita que el proceso se congele y luego se pudra de golpe en primavera."
+      ]
+    },
+    {
+      "id": "material-marron-ideal-para-tambores-termicos",
+      "heading": "El truco del serrín y los pellets de madera en tambores aislados",
+      "level": 2,
+      "paragraphs": [
+        "Los compostadores térmicos aislados retienen tanto el calor como la humedad interior. Si echas restos de cocina húmedos con hojas mojadas o papel fino, la mezcla se convierte en una masa pegajosa en pocos días.",
+        "Los fabricantes suecos recomiendan añadir en cada carga entre un 25 % y un 35 % de serrín de madera virgen sin tratar o pellets de madera prensada (los mismos que se usan para estufas o lecho de gatos sin aditivos). Los pellets absorben el exceso de agua al instante, aportan carbono de liberación gradual y mantienen la mezcla suelta al girar."
+      ],
+      "callout": {
+        "label": "Regla de Carga",
+        "text": "En un Joraform JK125 o JK270, echa un vaso de pellets o serrín seco por cada cubo pequeño de restos de cocina para mantener el 50 % de humedad ideal."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: cuándo compensa invertir en un tambor térmico aislado",
+    "paragraphs": [
+      "Un compostador giratorio aislado como el Joraform supone una inversión importante (entre 350 y 800 euros según tamaño), por lo que solo tiene sentido si cumples al menos dos de estas condiciones: vives en una zona con heladas frecuentes durante el invierno, necesitas compostar restos de cocina todo el año sin pausas, o tienes presencia de roedores que perforarían un arcón de plástico normal.",
+      "Si tu clima es mediterráneo suave con heladas muy puntuales y tienes suelo de tierra, un compostador térmico estático de pared espumada como el Graf Thermo-King 400L te dará un rendimiento excelente por mucho menos dinero. Reserva el tambor metálico aislado para climas fríos reales, uso en terrazas pavimentadas o búsqueda de higienización rápida en 6 semanas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los pellets de madera para estufa sirven como material marrón en un Joraform?",
+      "answer": "Sí, siempre que sean pellets 100 % madera natural (pino o haya) sin colas, barnices ni aceleradores químicos. Se deshacen con la humedad de los restos de cocina y equilibran la relación C:N al instante."
+    },
+    {
+      "question": "¿Se oxida la carcasa metálica de los compostadores térmicos con la lluvia?",
+      "answer": "Los modelos de Joraform utilizan acero galvanizado con recubrimiento en polvo resistente a la intemperie y espuma interior que separa los ácidos del compost del metal, superando fácilmente los 10-15 años de vida útil."
+    },
+    {
+      "question": "¿Cuánto tarda en salir compost maduro en pleno invierno?",
+      "answer": "En un tambor térmico bien equilibrado con serrín y restos de cocina, la fase caliente dura unas 4-6 semanas y el material sale higienizado y oscuro, listo para usar tras 2-3 semanas adicionales de curado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadores-giratorios-tambor",
+    "fcmp-outdoor-im4000-compostador-giratorio",
+    "joraform-jora-jk125-compostador-termico-giratorio",
+    "vivosun-compostador-giratorio-160l-analisis"
+  ]
+}

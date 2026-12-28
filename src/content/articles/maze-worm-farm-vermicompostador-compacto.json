@@ -1,0 +1,221 @@
+{
+  "id": 147,
+  "slug": "maze-worm-farm-vermicompostador-compacto",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "vermicompostadoras-lombrices",
+  "title": "Maze Worm Farm: Análisis del Vermicompostador Compacto",
+  "metaDescription": "Analizamos el Maze Worm Farm: formato estilizado para balcones estrechos, patas de clip, bandeja colectora y comparativa frente a VermiHut.",
+  "primaryKeyword": "maze worm farm",
+  "secondaryKeywords": [
+    "maze worm farm opiniones",
+    "vermicompostador maze amazon",
+    "lombricompostera balcon estrecho",
+    "maze worm farm bandejas"
+  ],
+  "searchIntentSummary": "Reseña comercial del modelo Maze Worm Farm.",
+  "amazonBrandsModels": [
+    "Maze Worm Farm",
+    "VermiHut Plus 5-Tray",
+    "Plastia Urbalive Worm Farm"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "2 bandejas base (ampliable)",
+    "methodOrPhase": "Vermicompostaje vertical modular",
+    "cycleOrTemp": "15 °C a 25 °C ideales"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-10",
+  "publishedAt": "2027-02-10",
+  "updatedAt": "2027-02-10",
+  "readTime": "7 min de lectura",
+  "wordCount": 1380,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Maze Worm Farm es un vermicompostador compacto pensado para balcones estrechos, terrazas urbanas y lavaderos interiores. Destaca por su base estrecha, patas de encaje rápido sin tornillos, grifo lateral para recoger té de lombriz y bandejas perforadas fáciles de levantar sin cargar demasiado peso.",
+  "comparisonTable": {
+    "caption": "Maze Worm Farm frente a sus rivales directos de bandejas apilables",
+    "headers": [
+      "Modelo",
+      "Bandejas de serie",
+      "Huella aproximada",
+      "Sistema de drenaje",
+      "Diseño y ubicación",
+      "Precio"
+    ],
+    "rows": [
+      [
+        "Maze Worm Farm",
+        "2 bandejas de trabajo + colector (ampliable)",
+        "Estrecha (~50 x 38 cm)",
+        "Bandeja colectora inferior extraíble / grifo",
+        "Compacto para balcones estrechos",
+        "€€"
+      ],
+      [
+        "VermiHut Plus 5-Tray",
+        "5 bandejas de trabajo",
+        "Cuadrada (~41 x 41 cm)",
+        "Grifo inferior con bandeja salva-lombrices",
+        "Modular de alta capacidad",
+        "€€"
+      ],
+      [
+        "Plastia Urbalive Worm Farm",
+        "2 bandejas (ampliable)",
+        "Ovalada (~50 x 38 cm)",
+        "Grifo frontal de vaciado",
+        "Estética interior de diseño con patas de madera",
+        "€€€"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Maze Worm Farm",
+      "badge": "Protagonista / Especial Balcón Estrecho",
+      "bestFor": "Pisos con balcón estrecho o galería que quieren vermicompostar con poco peso por bandeja",
+      "capacity": "2 bandejas iniciales (ampliable con módulos extra)",
+      "method": "Vermicompostaje por migración vertical con Eisenia fetida",
+      "cycleTime": "8 a 12 semanas por primera bandeja llena",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Montaje por clic de patas y cuerpo en plástico reciclado UV",
+        "Bandejas con asas laterales y fondo perforado de migración fluida",
+        "Tapa ventilada con ranuras que bloquean la luz directa"
+      ],
+      "pros": [
+        "Muy manejable: cada bandeja llena pesa menos que en modelos anchos",
+        "Ocupa poco fondo, encajando pegado a la pared del balcón",
+        "Buena ventilación pasiva que evita condensación excesiva en verano"
+      ],
+      "cons": [
+        "Con solo 2 bandejas de serie puede quedarse justo para familias grandes",
+        "Plástico algo más ligero que el de Plastia Urbalive"
+      ],
+      "analysis": "El Maze Worm Farm está diseñado con un criterio muy práctico: la mayoría de los habitantes de pisos no tienen un jardín amplio, sino un balcón o galería donde cada centímetro de fondo cuenta. Sus proporciones estilizadas permiten pegarlo a la barandilla o a una pared sin estorbar el paso, y sus patas de clip elevan la unidad lo suficiente para colocar debajo un recipiente plano o jarra al vaciar el líquido drenado. Otro acierto ergonómico es la profundidad moderada de sus bandejas: cuando una bandeja se llena de humus húmedo, levantarla para revisar la inferior resulta cómodo y no castiga la espalda. En el arranque incluye dos bandejas de trabajo más el depósito colector inferior, volumen suficiente para un hogar de 1 a 3 personas (aproximadamente 1 a 1,5 kg de restos vegetales por semana). Si tu generación de residuos crece, la marca vende bandejas adicionales apilables. Frente a modelos más caros de estética nórdica, Maze sacrifica algo de grosor plástico pero ofrece un sistema funcional, aireado y muy fácil de limpiar.",
+      "queryES": "Maze Worm Farm vermicompostador",
+      "queryUS": "Maze Worm Farm Composter"
+    },
+    {
+      "name": "VermiHut Plus 5-Tray",
+      "badge": "Mayor Capacidad Modular",
+      "bestFor": "Hogares de 3 a 5 personas que quieren 5 bandejas incluidas desde el primer día",
+      "capacity": "5 bandejas de trabajo",
+      "method": "Vermicompostaje vertical de alta capacidad",
+      "cycleTime": "6 a 10 semanas por ciclo continuo",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Incluye 5 bandejas apilables + base con grifo y placa salva-lombrices",
+        "Tapa con filtro de coco/algodón para atrapar mosquitos",
+        "Estructura cuadrada robusta con flujo de aire optimizado"
+      ],
+      "pros": [
+        "Mucho mayor volumen total por un precio similar al pack básico de Maze",
+        "La placa M-Board evita que las lombrices caigan al depósito líquido",
+        "Ideal si generas restos vegetales todos los días"
+      ],
+      "cons": [
+        "Cuando apilas las 5 bandejas gana bastante altura y peso",
+        "Estética más utilitaria que decorativa"
+      ],
+      "analysis": "El VermiHut Plus de 5 bandejas es el rival más duro del Maze Worm Farm en Amazon. Por un coste parecido, entrega cinco bandejas operativas desde la caja, lo que multiplica la capacidad de procesado semanal y permite espaciar mucho más las cosechas de humus. Su diseño incluye una malla especial bajo la primera bandeja para frenar la caída de lombrices al lixiviado y ventilación perimetral que controla bien la humedad. Si tienes espacio para una torre cuadrada de 41 x 41 cm y cocinas para varias personas, VermiHut ofrece más litros por euro; si necesitas un formato más estrecho y manejable con menor peso por módulo, Maze encaja mejor.",
+      "queryES": "VermiHut Plus 5 bandejas vermicompostador",
+      "queryUS": "VermiHut Plus 5-Tray Worm Compost Bin"
+    },
+    {
+      "name": "Plastia Urbalive Worm Farm",
+      "badge": "Diseño Premium Interior",
+      "bestFor": "Quienes quieren colocar la vermicompostera dentro de la cocina o salón sin que parezca un cubo de basura",
+      "capacity": "2 bandejas (ampliable a 3-4)",
+      "method": "Vermicompostaje de diseño en bandejas",
+      "cycleTime": "8 a 12 semanas",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Patas de madera maciza con estética premiada (Red Dot)",
+        "Bandejas de polipropileno grueso de ajuste preciso",
+        "Grifo frontal integrado y bandeja colectora con rampa"
+      ],
+      "pros": [
+        "Acabado visual impecable para tenerlo dentro de casa",
+        "Ajuste hermético entre bandejas que bloquea casi por completo las moscas",
+        "Materiales muy robustos y duraderos"
+      ],
+      "cons": [
+        "Precio sensiblemente más alto que Maze y VermiHut",
+        "Las patas de madera requieren protegerlas de lluvia directa en exterior"
+      ],
+      "analysis": "La Plastia Urbalive juega en la liga del diseño de interiores, sustituyendo las patas plásticas del Maze por patas de madera torneada y ofreciendo colores neutros que combinan con muebles de cocina. En funcionamiento biológico es equivalente al Maze Worm Farm —ambos parten de dos bandejas iniciales ampliables—, aunque las juntas del Urbalive cierran con mayor precisión para evitar fugas de mosquitas en interiores. Si el vermicompostador va a ir en el balcón o trastero, pagar el sobrecoste del Urbalive no aporta mayor producción de humus que el Maze; si va a estar a la vista en el comedor o cocina, la diferencia estética lo justifica.",
+      "queryES": "Plastia Urbalive vermicompostador",
+      "queryUS": "Plastia Urbalive Worm Farm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-arrancar-el-maze-worm-farm-sin-fugas",
+      "heading": "Puesta en marcha correcta del Maze Worm Farm en los primeros 15 días",
+      "level": 2,
+      "paragraphs": [
+        "El error más común al estrenar cualquier vermicompostador de bandejas es echar restos de comida el primer día con las lombrices recién llegadas. Antes de añadir comida, prepara una cama húmeda de 8 a 10 centímetros en la primera bandeja usando fibra de coco hidratada, cartón ondulado en tiras mojadas y un puñado de hojas secas o tierra de maceta sin abonos químicos.",
+        "Introduce entre 250 y 500 gramos de lombriz roja californiana (Eisenia fetida) sobre esa cama, deja la tapa puesta y espera 48 horas para que se adapten y exploren el sustrato. A partir del tercer día, empieza con raciones pequeñas (un puñado de peladuras troceadas enterradas en una esquina) y aumenta poco a poco según veas que desaparecen."
+      ],
+      "bullets": [
+        "Coloca el Maze a la sombra total: el sol directo sobre plástico oscuro supera los 35 °C y resulta letal para las lombrices.",
+        "Mantén la humedad como una esponja escurrida: al apretar un puñado de sustrato deben caer 1 o 2 gotas, nunca un chorro.",
+        "Evita cítricos en exceso, cebolla cruda, ajo, carnes y lácteos en los dos primeros meses."
+      ]
+    },
+    {
+      "id": "flujo-de-bandejas-y-recogida-de-humus",
+      "heading": "Cómo rotar las bandejas y cosechar humus puro",
+      "level": 2,
+      "paragraphs": [
+        "Cuando la primera bandeja alcance unos 2 o 3 centímetros por debajo del borde superior, coloca encima la segunda bandeja vacía asegurándote de que su fondo perforado toca ligeramente la superficie de la bandeja inferior. Empieza a echar los restos frescos exclusivamente en la bandeja superior.",
+        "Al cabo de 3 o 4 semanas, las lombrices habrán migrado hacia arriba atraídas por el alimento nuevo, dejando la bandeja inferior llena de humus oscuro, suelto y sin apenas gusanos. Retírala, deja secar el humus un par de días si está algo pastoso y aplícalo directamente en tus macetas o huerto."
+      ],
+      "callout": {
+        "label": "Consejo de cosecha",
+        "text": "Si al retirar la bandeja inferior todavía quedan algunas lombrices rezagadas, extiéndela sobre una lona al sol durante 15 minutos: huirán hacia el fondo huyendo de la luz y podrás recoger el humus limpio de la superficie."
+      }
+    },
+    {
+      "id": "mantenimiento-colector-y-control-de-olores",
+      "heading": "Bandeja colectora inferior: lixiviado y ventilación",
+      "level": 2,
+      "paragraphs": [
+        "La bandeja base del Maze recoge el exceso de agua que escurre desde las capas superiores. Revisa y vacía este líquido cada semana para evitar que se estanque o que las lombrices que bajen por curiosidad queden sumergidas. Diluido 1:10 en agua, sirve como riego nutritivo suave para plantas de interior y balcón.",
+        "Un vermicompostador sano huele a tierra húmeda de bosque, nunca a basura podrida. Si notas olor agrio, significa que has echado demasiada fruta húmeda de golpe: deja de alimentar durante una semana y mezcla cartón de hueveras troceado para absorber humedad y aportar carbono."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: cuándo elegir el Maze Worm Farm",
+    "paragraphs": [
+      "El Maze Worm Farm es una opción muy acertada si dispones de poco espacio en balcón, terraza o galería y buscas un sistema ligero, fácil de montar sin herramientas y con bandejas cómodas de levantar incluso cuando están cargadas de humus húmedo.",
+      "Antes de comprarlo, ten en cuenta que las lombrices no vienen incluidas en la caja (salvo packs específicos de vivero) y deberás adquirir al menos 250-500 g de Eisenia fetida por separado. Si tu familia supera los 3 miembros y cocináis mucha verdura a diario, plantéate añadir una bandeja extra desde el principio o comparar con el VermiHut de 5 bandejas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Maze Worm Farm incluye las lombrices en la caja?",
+      "answer": "Por norma general en Amazon se vende solo el vermicompostador vacío (junto con manual y accesorios de base). Las lombrices Eisenia fetida se compran aparte en granjas de lombricultura."
+    },
+    {
+      "question": "¿Cuántos restos de cocina procesa a la semana?",
+      "answer": "Con una colonia estable de unos 500 g de lombrices, procesa cómodamente entre 1 y 1,5 kg de restos vegetales a la semana."
+    },
+    {
+      "question": "¿Se puede tener el Maze Worm Farm dentro de casa en invierno?",
+      "answer": "Sí, de hecho las lombrices trabajan mejor entre 15 y 25 °C. Si en tu zona hiela, meterlo en un lavadero, garaje o cocina evita que la colonia ralentice su actividad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-vermicompostadoras-domesticas-lombrices",
+    "plastia-urbalive-vermicompostador-analisis",
+    "worm-factory-360-vermicompostadora-bandejas",
+    "urban-worm-bag-version-2-analisis"
+  ]
+}

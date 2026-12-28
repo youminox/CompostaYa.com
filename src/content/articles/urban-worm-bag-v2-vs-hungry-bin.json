@@ -1,0 +1,211 @@
+{
+  "id": 289,
+  "slug": "urban-worm-bag-v2-vs-hungry-bin",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "vermicompostadoras-lombrices",
+  "title": "Urban Worm Bag V2 vs Hungry Bin: Duelo de Flujo Continuo",
+  "metaDescription": "Comparamos tela transpirable plegable contra tolva rígida con ruedas: control de humedad, facilidad de cosecha, resistencia exterior y coste.",
+  "primaryKeyword": "urban worm bag vs hungry bin",
+  "secondaryKeywords": [
+    "urban worm bag o hungry bin",
+    "mejor cft lombrices",
+    "comparativa flujo continuo",
+    "hungry bin vs worm bag"
+  ],
+  "searchIntentSummary": "Comparativa directa Urban Worm Bag V2 vs Hungry Bin.",
+  "amazonBrandsModels": [
+    "Urban Worm Bag Version 2",
+    "Hungry Bin Flow-Through"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "160 L vs 100 L",
+    "methodOrPhase": "CFT Tela vs Tolva rígida",
+    "cycleOrTemp": "Cosecha inferior continua"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-22",
+  "publishedAt": "2027-04-22",
+  "updatedAt": "2027-04-22",
+  "readTime": "8 min de lectura",
+  "wordCount": 1323,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Tanto el Urban Worm Bag V2 como el Hungry Bin son vermicompostadores de flujo continuo (CFT) que permiten alimentar por arriba y cosechar humus por abajo sin desmontar bandejas. El Urban Worm Bag V2 cuesta casi la mitad y ofrece máxima transpiración gracias a su tela Oxford 900D, mientras que el Hungry Bin gana en limpieza interior, recogida de lixiviados y movilidad con ruedas.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de flujo continuo: Urban Worm Bag V2 vs Hungry Bin",
+    "headers": [
+      "Parámetro",
+      "Urban Worm Bag Version 2",
+      "Hungry Bin Flow-Through"
+    ],
+    "rows": [
+      [
+        "Material del cuerpo",
+        "Tela Oxford 900D transpirable + marco hierro",
+        "Polipropileno rígido de alta resistencia"
+      ],
+      [
+        "Capacidad operativa",
+        "~150–160 litros (superficie 0,37 m²)",
+        "~100 litros (tolva cónica)"
+      ],
+      [
+        "Bandeja de lixiviados",
+        "No (evapora humedad por tela)",
+        "Sí (bandeja inferior acoplada)"
+      ],
+      [
+        "Movilidad",
+        "Fija (estructura de tubos ensamblados)",
+        "2 ruedas integradas muy estables"
+      ],
+      [
+        "Método de cosecha",
+        "Cremallera inferior + cordón tensor",
+        "Suelo inferior desmontable con clips"
+      ],
+      [
+        "Aislamiento / Intemperie",
+        "Bajo techo o porche cubierto",
+        "Apta exterior sombreado e interior"
+      ],
+      [
+        "Precio aproximado",
+        "€€ / $$",
+        "€€€ / $$$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Urban Worm Bag Version 2",
+      "badge": "Mejor Relación Capacidad/Precio",
+      "bestFor": "Garajes, porches cubiertos y usuarios que buscan gran superficie de alimentación sin gastar de más",
+      "capacity": "160 litros aprox.",
+      "method": "Flujo continuo en saco textil transpirable",
+      "cycleTime": "Primera cosecha en 4–6 meses",
+      "priceRange": "€€",
+      "keySpecs": [
+        "Tejido Oxford 900D impermeable por dentro pero micro-transpirable",
+        "Marco de tubos metálicos encajables sin herramientas",
+        "Cremallera inferior reforzada en versión V2"
+      ],
+      "pros": [
+        "Oxigenación lateral superior que evita zonas anaeróbicas y malos olores",
+        "Casi un 45 % más económica que los sistemas CFT rígidos",
+        "Se pliega por completo si necesitas guardarla o mudarte"
+      ],
+      "cons": [
+        "No tiene bandeja recoge-lixiviados: si riegas de más puede gotear al suelo",
+        "Las cremalleras requieren cepillado suave de restos secos antes de cerrar"
+      ],
+      "analysis": "La Urban Worm Bag Version 2 perfeccionó los puntos débiles de la primera generación incorporando un bastidor metálico más firme y una cremallera inferior robusta pensada para soportar decenas de kilos de humus húmedo. Su mayor virtud frente a las cajas de plástico reside en la física del tejido: las paredes dejan escapar el exceso de vapor de agua y permiten la entrada difusa de oxígeno por todo el perímetro, manteniendo a las lombrices cómodas incluso en veranos templados. Al medir unos 60 × 60 cm de boca superior, ofrece una superficie generosa para enterrar restos en cuatro cuadrantes rotativos. Eso sí, requiere una bandeja protectora debajo si la colocas sobre tarima o suelo poroso.",
+      "queryES": "Urban Worm Bag Version 2 vermicompostador",
+      "queryUS": "Urban Worm Bag Version 2"
+    },
+    {
+      "name": "Hungry Bin Flow-Through",
+      "badge": "Más Limpio y Cómodo",
+      "bestFor": "Cocinas amplias, terrazas y usuarios que priorizan limpieza, ruedas y recogida de lixiviado",
+      "capacity": "100 litros aprox.",
+      "method": "Flujo continuo en tolva cónica rígida",
+      "cycleTime": "Primera cosecha en 4–5 meses",
+      "priceRange": "€€€",
+      "keySpecs": [
+        "Tolva cónica patentada que comprime suavemente el humus terminado al bajar",
+        "Dos ruedas traseras para moverla llena sin esfuerzo",
+        "Bandeja inferior integrada que recoge líquidos sobrantes"
+      ],
+      "pros": [
+        "Cosecha limpísima soltando los clips del suelo inferior",
+        "Cero goteos al suelo gracias a la bandeja de lixiviados",
+        "Resiste lluvia ligera y sol indirecto en patios exteriores"
+      ],
+      "cons": [
+        "Precio elevado que casi duplica al de la Urban Worm Bag",
+        "Si alimentas con demasiada fruta aguada sin cartón, puede retener humedad"
+      ],
+      "analysis": "El Hungry Bin es probablemente la vermicompostera doméstica mejor acabada a nivel industrial. Su diseño en forma de tolva estrecha hacia abajo aprovecha la gravedad: a medida que cosechas humus maduro por la tapa inferior desmontable, toda la columna desciende suavemente y se compacta justo lo necesario para expulsar a las lombrices hacia la capa superior rica en oxígeno y alimento fresco. Las dos ruedas integradas permiten sacarlo al jardín para vaciar la bandeja inferior y devolverlo a su rincón bajo techo en segundos. Es una inversión alta, pero pensada para durar más de quince años sin piezas textiles ni cremalleras que sufran desgaste.",
+      "queryES": "Hungry Bin vermicompostador",
+      "queryUS": "Hungry Bin Flow-Through Worm Composter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-flujo-continuo-cft",
+      "heading": "Por qué ambos sistemas superan a las bandejas apilables tradicionales",
+      "level": 2,
+      "paragraphs": [
+        "En una vermicompostera clásica de bandejas apiladas, tarde o temprano debes levantar cajas pesadas llenas de sustrato húmedo para revisar si las lombrices ya subieron a la bandeja superior. Los reactores de flujo continuo (CFT) eliminan ese trabajo: todo ocurre en una única cámara vertical.",
+        "Empiezas creando una base de cartón y fibra de coco abajo, añades las lombrices y alimentas siempre por la parte superior. Conforme pasan los meses, las lombrices siguen el alimento hacia arriba dejando abajo una capa pura de humus maduro sin lombrices, lista para extraer por la abertura inferior."
+      ],
+      "bullets": [
+        "Cero levantamiento de bandejas pesadas.",
+        "Menor perturbación de cocones y lombrices jóvenes.",
+        "Producción continua de humus una vez estabilizado el reactor."
+      ]
+    },
+    {
+      "id": "control-humedad-tela-vs-plastico",
+      "heading": "Gestión de humedad: transpiración textil frente a tolva estanca",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia operativa más marcada entre ambos modelos aparece al controlar el agua. La Urban Worm Bag V2 evapora el exceso de humedad a través de sus paredes de tela y parte superior abierta con cremallera, por lo que es casi imposible ahogar la colonia por accidente. A cambio, en climas secos de interior necesitarás pulverizar agua o usar una manta húmeda sobre la superficie con más frecuencia.",
+        "El Hungry Bin retiene toda el agua dentro de su cuerpo de polipropileno rígido. Eso resulta fantástico en zonas áridas porque reduce la evaporación, pero exige disciplina con la mezcla: debes aportar cartón picado o fibra seca en cada carga de cocina para que el humus del fondo salga suelto y no hecho un bloque pastoso."
+      ]
+    },
+    {
+      "id": "cosecha-inferior-y-mantenimiento",
+      "heading": "Experiencia real de cosecha por abajo",
+      "level": 2,
+      "paragraphs": [
+        "Para cosechar en la Urban Worm Bag V2, colocas una bandeja plana en el suelo bajo el saco, abres la cremallera circular inferior, aflojas el cordón de retención y rascas con la mano o una pala pequeña los primeros 5 a 8 cm de humus maduro. Después vuelves a cerrar el cordón y subes la cremallera.",
+        "En el Hungry Bin, la operación es todavía más limpia: sueltas los cuatro clips de la placa inferior, dejas caer el bloque compacto de humus directamente sobre un cubo colocado debajo y vuelves a encajar la tapa. Un detalle importante en ambos sistemas es colocar papel o cartón grueso en la base durante el primer mes para formar un tapón sólido antes de que el peso aumente."
+      ],
+      "callout": {
+        "label": "Consejo de Arranque",
+        "text": "En ambos modelos CFT, no intentes cosechar antes de que la columna alcance al menos 35–40 cm de altura de material; si abres antes de tiempo, el lecho suelto caerá entero."
+      }
+    },
+    {
+      "id": "veredicto-urban-worm-bag-o-hungry-bin",
+      "heading": "Veredicto final: cuál comprar según tu espacio y presupuesto",
+      "level": 2,
+      "paragraphs": [
+        "Elige la Urban Worm Bag V2 si tienes un presupuesto moderado, cuentas con un garaje, trastero o porche cubierto y valoras una gran superficie superior para procesar hasta 2–3 kg semanales de restos vegetales con mínima probabilidad de malos olores.",
+        "Invierte en el Hungry Bin si buscas un equipo definitivo para interior o terraza cubierta, necesitas moverlo sobre ruedas para limpiar alrededor y prefieres una carcasa rígida lavable con bandeja anti-goteo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida para elegir tu vermicompostera de flujo continuo",
+    "paragraphs": [
+      "Calcula primero el núcleo inicial de lombrices que vas a comprar. Aunque ambos modelos admiten arrancar con 500 gramos (unas 1.000 lombrices Eisenia fetida), su gran volumen permite trabajar cómodamente con 1 kg inicial si quieres alcanzar velocidad de crucero en la mitad de tiempo.",
+      "Revisa también las dimensiones de paso: el Hungry Bin mide unos 65 × 60 cm con una altura cercana a los 95 cm, mientras que la Urban Worm Bag V2 ocupa aproximadamente 61 × 61 cm y 76 cm de alto. Asegúrate de dejar espacio libre alrededor para agacharte cómodamente en el momento de la cosecha."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se escapan las lombrices por la cremallera inferior de la Urban Worm Bag V2?",
+      "answer": "No si el saco está bien lleno y el fondo tiene humus maduro ya digerido. Las lombrices permanecen en los 15 cm superiores donde hay comida fresca y oxígeno."
+    },
+    {
+      "question": "¿Puede estar el Hungry Bin al aire libre bajo la lluvia?",
+      "answer": "Resiste lluvia ligera gracias a su tapa encajada, pero siempre debe colocarse a la sombra total. El sol directo sobre el plástico negro elevaría la temperatura interior por encima de 35 °C y mataría a las lombrices."
+    },
+    {
+      "question": "¿Cuánto humus produce al mes cada uno de estos sistemas?",
+      "answer": "Con una colonia madura de 1,5 a 2 kg de lombrices y alimentación constante, ambos sistemas producen entre 10 y 18 litros de humus de lombriz puro cada mes una vez superada la fase inicial de llenado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-vermicompostadoras-domesticas-lombrices",
+    "plastia-urbalive-vermicompostador-analisis",
+    "worm-factory-360-vermicompostadora-bandejas",
+    "urban-worm-bag-version-2-analisis"
+  ]
+}

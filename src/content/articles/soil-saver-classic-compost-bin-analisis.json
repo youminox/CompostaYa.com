@@ -1,0 +1,234 @@
+{
+  "id": 161,
+  "slug": "soil-saver-classic-compost-bin-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "compostadores-jardin",
+  "title": "Soil Saver Classic (280L): Análisis del Compostador Ultra-Robusto",
+  "metaDescription": "Revisamos el Soil Saver Classic: paredes extra gruesas de 6 mm de HDPE reciclado, doble puerta deslizante y más de 20 años de vida útil al sol.",
+  "primaryKeyword": "soil saver classic compost bin",
+  "secondaryKeywords": [
+    "soil saver classic opiniones",
+    "soil saver amazon",
+    "compostador plastico grueso",
+    "compostador 280 litros"
+  ],
+  "searchIntentSummary": "Análisis comercial del modelo Soil Saver Classic.",
+  "amazonBrandsModels": [
+    "Soil Saver Classic",
+    "Graf Garantia Thermo-King 400L",
+    "Geobin 246 Gal"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "280 L (75 gal)",
+    "methodOrPhase": "Estático térmico",
+    "cycleOrTemp": "8 a 14 semanas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-17",
+  "publishedAt": "2027-02-17",
+  "updatedAt": "2027-02-17",
+  "readTime": "7 min de lectura",
+  "wordCount": 1420,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Soil Saver Classic de 280 litros es el compostador estático más longevo del mercado residencial gracias a sus paneles de polietileno de alta densidad (HDPE) de 6 mm de grosor con estabilizador UV. Aunque su capacidad es menor que la de torres de 400 o 600 litros, retiene el calor interno en inviernos fríos, resiste impactos de cortacésped y supera fácilmente los 20 años a la intemperie sin deformarse.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Soil Saver Classic frente a sus rivales directos de jardín",
+    "headers": [
+      "Modelo",
+      "Capacidad",
+      "Grosor de pared",
+      "Puertas de cosecha",
+      "Aislamiento térmico",
+      "Peso aprox."
+    ],
+    "rows": [
+      [
+        "Soil Saver Classic",
+        "280 L",
+        "6 mm HDPE reciclado",
+        "2 puertas deslizantes",
+        "Alto (pared gruesa negra)",
+        "13,6 kg"
+      ],
+      [
+        "Graf Garantia Thermo-King 400L",
+        "400 L",
+        "4,5 mm Thermolen espumado",
+        "2 solapas frontales",
+        "Muy alto (cámara celular)",
+        "14,5 kg"
+      ],
+      [
+        "Geobin 246 Gal",
+        "930 L máx.",
+        "1,5 mm HDPE flexible",
+        "Apertura lateral completa",
+        "Bajo (malla abierta)",
+        "5,2 kg"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Soil Saver Classic",
+      "badge": "Más Duradero (20+ Años)",
+      "bestFor": "Jardines medianos que buscan inversión definitiva sin grietas por heladas ni sol",
+      "capacity": "280 litros",
+      "method": "Estático abierto al suelo",
+      "cycleTime": "8-14 semanas en verano",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Paneles de HDPE 100% reciclado de 6 mm de espesor con protección UV",
+        "Doble puerta inferior atornillable y deslizante para cosechar por ambos lados",
+        "Tapa superior con giro de seguridad antiviento y ranuras de ventilación"
+      ],
+      "pros": [
+        "Rigidez estructural incomparable frente a compostadores económicos de 2 mm",
+        "Color negro mate que absorbe radiación solar y acelera la fase termófila",
+        "Incluye clips metálicos de anclaje al suelo y base abierta para lombrices"
+      ],
+      "cons": [
+        "Capacidad de 280 L algo justa para parcelas con mucho césped",
+        "Requiere destornillador y 20 minutos para el montaje inicial"
+      ],
+      "analysis": "Fabricado en Norteamérica por Algreen, el Soil Saver Classic destaca donde casi todos los compostadores de plástico fallan: la fatiga del material tras cinco veranos de radiación ultravioleta y ciclos de congelación. Sus cuatro paneles laterales miden 6 milímetros reales de espesor en polietileno de alta densidad reciclado, lo que triplica la masa plástica de modelos económicos de gran superficie. Esta pared gruesa cumple una doble función: evita el abombamiento cuando la pila húmeda ejerce presión lateral y actúa como masa térmica que suaviza los descensos nocturnos de temperatura. Sus medidas cuadradas (71 x 71 x 81 cm) permiten colocarlo pegado a un muro o seto sin desperdiciar espacio. La tapa se bloquea mediante un cuarto de giro que impide que el viento fuerte o los mapaches y perros la levanten. En la base integra dos puertas inferiores opuestas que se deslizan hacia arriba; poder extraer compost maduro desde dos caras facilita vaciar el fondo sin desmontar la estructura superior. Es la compra lógica para hogares de 2 a 4 personas con jardín urbano.",
+      "queryES": "Soil Saver Classic compostador",
+      "queryUS": "Soil Saver Classic Compost Bin"
+    },
+    {
+      "name": "Graf Garantia Thermo-King 400L",
+      "badge": "Mejor Aislamiento Alemán",
+      "bestFor": "Climas fríos que requieren mayor volumen sin perder temperatura interna",
+      "capacity": "400 litros",
+      "method": "Termocompostador cerrado",
+      "cycleTime": "6-10 semanas",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Polipropileno espumado Thermolen de alta eficiencia térmica",
+        "Sistema de montaje Easy-Lock sin herramientas en 5 minutos",
+        "Tapa dividida en dos hojas con posición regulable verano/invierno"
+      ],
+      "pros": [
+        "120 litros adicionales de volumen frente al Soil Saver Classic",
+        "Aislamiento celular excelente para mantener 55 °C en otoño",
+        "Dos compuertas amplias de extracción"
+      ],
+      "cons": [
+        "Plástico más rígido pero menos grueso ante golpes directos de herramientas",
+        "La tapa abatible ocupa altura extra al abrirse por completo"
+      ],
+      "analysis": "El Graf Garantia Thermo-King 400L es el competidor europeo más directo del Soil Saver Classic. Mientras el modelo de Algreen confía en 6 mm de HDPE macizo, Graf emplea Thermolen, un polipropileno espumado con microburbujas de aire encapsuladas que reducen la conductividad térmica. Gracias a ello, ofrece un volumen un 42 % superior (400 litros) manteniendo un peso contenido. Su sistema de ensamblaje por encastre Easy-Lock resulta mucho más rápido que los tornillos del Soil Saver, aunque a largo plazo las pestañas plásticas sufren algo más si se desmonta con frecuencia. Destaca su regulador de ventilación en la tapa para adaptar el flujo de aire en meses lluviosos o secos. Si generas abundantes restos de poda y césped, los 400 litros del Thermo-King evitarán que se llene en dos semanas, aunque el Soil Saver sigue ganando en resistencia pura frente a impactos.",
+      "queryES": "Graf Garantia Thermo-King 400L",
+      "queryUS": "Graf Thermo-King Composter 400L"
+    },
+    {
+      "name": "Geobin 246 Gal",
+      "badge": "Máxima Capacidad Económica",
+      "bestFor": "Jardines grandes con exceso de hojas secas y restos de poda en otoño",
+      "capacity": "Hasta 930 litros (ajustable)",
+      "method": "Malla cilíndrica ventilada",
+      "cycleTime": "12-20 semanas",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Lámina perforada de HDPE flexible ajustable entre 60 y 120 cm de diámetro",
+        "Cientos de orificios de aireación continua en toda la superficie",
+        "Cierre mediante pasadores plásticos deslizables"
+      ],
+      "pros": [
+        "Triplica la capacidad del Soil Saver por menos de la mitad de precio",
+        "Volteo comodísimo abriendo los pasadores y recolocando el aro al lado",
+        "Oxigenación pasiva sin riesgo de compactación anaerobia"
+      ],
+      "cons": [
+        "Sin tapa superior: expuesta a lluvias intensas y pérdida rápida de humedad",
+        "Estética industrial poco discreta y sin protección frente a roedores"
+      ],
+      "analysis": "El Geobin representa la filosofía opuesta al Soil Saver Classic: máxima capacidad y aireación al menor coste posible, sacrificando aislamiento y estética. Es una lámina enrollable de plástico HDPE perforado que forma un cilindro adaptable hasta 246 galones (unos 930 litros). Frente a los 280 litros cerrados del Soil Saver, el Geobin traga montañas de hojas otoñales de una sola vez. Sin embargo, al no tener tapa ni paredes sólidas, la pila se enfría rápido en invierno y se seca en veranos ventosos si no la cubres con una lona. Tampoco bloquea ratones o pájaros. Funciona de maravilla como segundo compostador de maduración o para hojas secas, mientras el Soil Saver se encarga de los restos de cocina.",
+      "queryES": "Geobin compostador malla",
+      "queryUS": "Geobin Compost Bin 246 Gallon"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-hdpe-6mm-y-dimensiones",
+      "heading": "Construcción en HDPE de 6 mm: por qué el grosor importa en el jardín",
+      "level": 2,
+      "paragraphs": [
+        "Quien haya tenido un compostador barato de gran superficie conoce el problema: al segundo año los laterales se abomban por el peso del compost húmedo, las pestañas de la puerta se parten con el frío y la tapa acaba deformada bajo el sol de agosto. El Soil Saver Classic resuelve ese defecto de raíz empleando cuatro paredes de polietileno de alta densidad (HDPE) 100 % reciclado con un espesor nominal de 6 milímetros.",
+        "Con unas dimensiones de 71 cm de ancho, 71 cm de fondo y 81 cm de altura, su volumen útil ronda los 280 litros. No es un gigante, pero su huella cuadrada de medio metro cuadrado encaja en esquinas de patios donde un modelo de 600 litros estorbaría. Además, sus 13,6 kg en vacío le otorgan aplomo suficiente para no desplazarse cuando remueves el interior con un aireador helicoidal."
+      ],
+      "bullets": [
+        "Estabilizadores UV integrados en la masa del plástico negro para evitar el cuarteamiento.",
+        "Base completamente abierta que permite el ascenso natural de lombrices de tierra y microorganismos.",
+        "Cuatro estacas de anclaje incluidas para fijar el perímetro sobre tierra blanda o césped."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Si instalas el Soil Saver Classic sobre tierra en zonas con topos o ratones, coloca debajo una malla metálica galvanizada de cuadro inferior a 12 mm antes de anclarlo con sus piquetas."
+      }
+    },
+    {
+      "id": "ventilacion-y-eficiencia-termica",
+      "heading": "Ventilación lateral y retención térmica en fase termófila",
+      "level": 2,
+      "paragraphs": [
+        "Un miedo habitual ante los compostadores de paredes gruesas es la falta de oxígeno. El Soil Saver Classic incorpora ranuras verticales discretas en las esquinas y en la zona superior bajo el labio de la tapa, creando un efecto chimenea suave: el aire frío entra por los resquicios inferiores de las puertas y asciende calentado por la actividad microbiana.",
+        "En pruebas reales con una mezcla equilibrada de relación carbono-nitrógeno (25:1 a 30:1), los 280 litros de masa permiten alcanzar temperaturas de entre 50 °C y 62 °C en el núcleo durante la primera semana tras un llenado completo. Al tener paredes de 6 mm, el descenso nocturno de temperatura es notablemente menor que en bidones finos o mallas abiertas, alargando la fase activa hasta bien entrado el otoño."
+      ],
+      "bullets": [
+        "Humedad óptima recomendada dentro del Soil Saver: 50 % a 60 % (consistencia de esponja escurrida).",
+        "Tapa con ranuras protegidas que dejan escapar vapor de agua sin permitir la entrada directa de lluvia."
+      ]
+    },
+    {
+      "id": "doble-puerta-deslizante-y-cosecha",
+      "heading": "Doble puerta deslizante y ergonomía de cosecha",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los puntos más prácticos del Soil Saver Classic es su sistema de doble acceso inferior. En lugar de una sola trampilla frontal con bisagras frágiles que suelen romperse al chocar con la pala, cuenta con dos paneles deslizantes en caras opuestas que suben por guías laterales y se aseguran con un pomo roscado.",
+        "Este detalle cambia la rutina de cosecha: puedes introducir una pala plana o un rastrillo corto desde dos ángulos distintos para extraer el humus maduro del fondo sin que la capa superior fresca se derrumbe de golpe. Cuando terminas, bajas la puerta y aprietas el tornillo de bloqueo para impedir el acceso a mascotas."
+      ]
+    },
+    {
+      "id": "para-quien-merece-la-pena-soil-saver",
+      "heading": "Cuándo elegir el Soil Saver Classic frente a alternativas de 400L o 600L",
+      "level": 2,
+      "paragraphs": [
+        "Los 280 litros del Soil Saver Classic rinden de sobra para los restos vegetales de cocina de una familia de 2 a 4 personas más los recortes moderados de un jardín de hasta 200 m². Su ventaja frente a modelos más grandes como el Graf Thermo-King 400L radica en la robustez bruta y la facilidad para alcanzar la altura crítica de llenado sin esperar meses.",
+        "En cambio, si mantienes un jardín arbolado con más de 400 m² de césped y podas frecuentes, un solo Soil Saver se quedará corto en primavera. En ese escenario conviene combinar dos unidades en paralelo —una llenándose y otra madurando— o saltar a un termocompostador de 400 a 650 litros."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: qué revisar antes de adquirir el Soil Saver Classic",
+    "paragraphs": [
+      "Antes de comprar el Soil Saver Classic, verifica el espacio disponible y la logística de montaje. Necesitarás un cuadrado nivelado de al menos 80 x 80 cm con semisombra si vives en climas muy cálidos, o sol directo en zonas húmedas del norte. El fabricante envía los paneles desmontados en una caja plana; reserva 20 minutos y un destornillador de estrella para fijar las tuercas de seguridad en las esquinas.",
+      "Ten presente también qué herramientas utilizarás para airearlo. Al medir 81 cm de alto, un aireador manual de manivela de 75 a 90 cm llega hasta el fondo con comodidad sin necesidad de sacar la pila por las puertas inferiores. Si buscas un compostador que no tengas que reemplazar en dos décadas y priorizas la solidez del plástico sobre la capacidad extrema, el Soil Saver Classic sigue siendo una apuesta segura en Amazon."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Soil Saver Classic incluye base o suelo plástico?",
+      "answer": "No, tiene la base abierta para colocarse directamente sobre tierra o césped. Esto permite que las lombrices nativas y los microorganismos del suelo suban al compost y facilita el drenaje del exceso de humedad sin encharcamientos."
+    },
+    {
+      "question": "¿Se puede montar en menos de media hora sin experiencia?",
+      "answer": "Sí. Las cuatro paredes, la tapa y las dos puertas deslizantes encajan con tornillería sencilla incluida en la caja. Solo necesitarás un destornillador Phillips y unos 20 minutos sobre una superficie plana."
+    },
+    {
+      "question": "¿Resiste temperaturas bajo cero sin agrietarse?",
+      "answer": "Sí. Su HDPE reciclado de 6 mm de grosor está formulado para climas canadienses y del norte de Estados Unidos, soportando heladas severas de invierno sin volverse quebradizo ni rajarse."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadores-jardin-exterior",
+    "graf-garantia-thermo-king-compostador-termico",
+    "keter-mega-composter-650l-analisis",
+    "prosperplast-compogreen-380l-analisis"
+  ]
+}

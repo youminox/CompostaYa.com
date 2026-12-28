@@ -1,0 +1,209 @@
+{
+  "id": 190,
+  "slug": "bolsitas-de-te-y-capsulas-cafe-compostables-microplasticos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bokashi-cubos-cocina",
+  "title": "Bolsitas de Té y Cápsulas de Café en el Compost: Microplásticos",
+  "metaDescription": "Cómo identificar pirámides de nailon o sellados de polipropileno antes de echarlas al compostador y qué cápsulas sí son compostables en casa.",
+  "primaryKeyword": "bolsitas de te en el compost",
+  "secondaryKeywords": [
+    "te en compost plastico",
+    "capsulas cafe compostables casa",
+    "filtros cafe compost"
+  ],
+  "searchIntentSummary": "Guía práctica contra microplásticos ocultos en cocina.",
+  "amazonBrandsModels": [
+    "OXO Good Grips Easy-Clean",
+    "Epica Stainless Steel 1.3 Gal"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "EN 13432 vs Home",
+    "methodOrPhase": "Detección de plásticos",
+    "cycleOrTemp": "Cero microplásticos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-03",
+  "publishedAt": "2027-03-03",
+  "updatedAt": "2027-03-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La mayoría de bolsitas de té comerciales tradicionales llevan polipropileno termosellado en sus bordes y las pirámides sedosas suelen estar fabricadas con nailon o PET, liberando miles de microplásticos en tu huerto. Del mismo modo, muchas cápsulas de café etiquetadas como compostables solo se degradan en plantas industriales a 60 °C, no en un compostador doméstico. Solo debes echar al compost papel sin sellado plástico o productos certificados OK Compost HOME.",
+  "comparisonTable": {
+    "caption": "Qué ocurre en el compostador doméstico con cada tipo de té y cápsula de café",
+    "headers": [
+      "Formato",
+      "Material habitual",
+      "¿Compostable en casa?",
+      "Qué hacer antes de compostar"
+    ],
+    "rows": [
+      [
+        "Bolsita de papel termosellada",
+        "Celulosa + 20-30 % polipropileno",
+        "Solo el té interior",
+        "Rasgar la bolsa, vaciar hojas y tirar el sobre"
+      ],
+      [
+        "Bolsita pirámide sedosa",
+        "Nailon o PET (a veces PLA)",
+        "No (salvo certificado Home)",
+        "Abrir y compostar solo las hojas sueltas"
+      ],
+      [
+        "Bolsita plegada con grapa/hilo",
+        "Papel sin blanquear + algodón",
+        "Sí (quitar grapa metálica)",
+        "Retirar grapa de acero y echar entera"
+      ],
+      [
+        "Cápsula compostable industrial (EN 13432)",
+        "Bioplástico PLA / PBAT",
+        "No en pilas frías o Bokashi",
+        "Abrir para sacar posos; cuerpo al contenedor marrón municipal"
+      ],
+      [
+        "Cápsula OK Compost HOME",
+        "Celulosa o biopolímeros blandos",
+        "Sí (lento: 4-8 meses)",
+        "Machacar ligeramente para acelerar entrada de microbios"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "OXO Good Grips Easy-Clean",
+      "badge": "Cubo Encimera Práctico",
+      "bestFor": "Separar posos de café, hojas de té sueltas y peladuras sin olores en la cocina",
+      "capacity": "2,8 litros (0,75 gal)",
+      "method": "Cubo de encimera con tapa abatible y asa",
+      "cycleTime": "Vaciado cada 2-3 días",
+      "priceRange": "€€",
+      "keySpecs": [
+        "Interior liso sin rincones que atrapen posos húmedos de café",
+        "Tapa que se mantiene abierta con una mano mientras vacías bolsitas",
+        "Apto para lavavajillas tras vaciarlo en el compostador"
+      ],
+      "pros": [
+        "Muy cómodo para rasgar bolsitas de té encima sin manchar la encimera",
+        "Controla olores cerrando herméticamente sin necesitar filtros caros",
+        "Tamaño perfecto junto a la cafetera"
+      ],
+      "cons": [
+        "Plástico blanco susceptible a teñirse levemente si dejas té muy concentrado días",
+        "Capacidad pensada para vaciado frecuente"
+      ],
+      "analysis": "El OXO Good Grips Easy-Clean de 2,8 litros es ideal para tenerlo al lado de la cafetera y el hervidor. Su tapa abatible se queda fija hacia atrás mientras abres las bolsitas de té o vacías el portafiltros de espresso, evitando que los posos caigan fuera. Al limpiarse en segundos bajo el grifo o en el lavavajillas, facilita mantener una rutina de cocina libre de microplásticos.",
+      "queryES": "OXO Good Grips cubo compost cocina",
+      "queryUS": "OXO Good Grips Easy-Clean compost bin"
+    },
+    {
+      "name": "Epica Stainless Steel 1.3 Gal",
+      "badge": "Acero Inoxidable",
+      "bestFor": "Cocinas que buscan mayor capacidad (4,9 L) y cero absorción de manchas de té o café",
+      "capacity": "4,9 litros (1,3 galones)",
+      "method": "Cubo de acero inoxidable 304 con filtro de carbón",
+      "cycleTime": "Vaciado cada 3-5 días",
+      "priceRange": "€€",
+      "keySpecs": [
+        "Cuerpo de una sola pieza en acero inoxidable 304 sin soldaduras",
+        "Tapa con filtro de carbón activado reemplazable contra olores",
+        "Asa metálica resistente para llevarlo al jardín o vermicompostera"
+      ],
+      "pros": [
+        "El acero inoxidable nunca absorbe el color oscuro ni el aroma del café",
+        "Capacidad generosa para familias cafeteras",
+        "Muy duradero frente a golpes y lavados frecuentes"
+      ],
+      "cons": [
+        "Hay que cambiar el filtro de carbón cada 3-4 meses",
+        "No debe lavarse la tapa con el filtro puesto"
+      ],
+      "analysis": "El Epica Stainless Steel de 1,3 galones resuelve el problema estético del café y el té en la encimera: mientras los cubos de plástico claro acaban amarilleando por los taninos, el acero inoxidable 304 permanece impecable durante años. Sus casi 5 litros permiten acumular restos vegetales y posos varios días antes de bajar al jardín o vaciar en el Bokashi.",
+      "queryES": "Epica cubo compost acero inoxidable",
+      "queryUS": "Epica stainless steel compost bin 1.3 gallon"
+    }
+  ],
+  "sections": [
+    {
+      "id": "el-plastico-oculto-en-las-bolsitas-de-te",
+      "heading": "Por qué muchas bolsitas de té dejan una red de plástico en tu compost",
+      "level": 2,
+      "paragraphs": [
+        "Si alguna vez has encontrado pequeños esqueletos traslúcidos intactos al tamizar compost maduro de un año, probablemente eran restos de bolsitas de té. Para cerrar las bolsas planas con calor en las máquinas envasadoras, la mayoría de fabricantes tradicionales mezclan un 20-30 % de fibras de polipropileno con la celulosa del papel.",
+        "El caso de las bolsitas piramidales es aún más evidente: su aspecto sedoso suele estar tejido con nailon o tereftalato de polietileno (PET). En el compostador doméstico, la hoja de té desaparece en tres semanas, pero la malla sintética se fragmenta en microplásticos invisibles que terminan en tus tomates o lechugas."
+      ],
+      "bullets": [
+        "Prueba rápida del fuego o estiramiento: si al estirar el borde sellado se deforma como plástico antes de rasgarse, contiene polímero.",
+        "Las marcas sin plástico suelen indicarlo explícitamente en la caja («100 % plastic-free» o sellado por ultrasonidos en PLA/celulosa).",
+        "Las grapas metálicas pequeñas no contaminan gravemente, pero conviene retirarlas para evitar óxido en el humus."
+      ]
+    },
+    {
+      "id": "diferencia-entre-compostable-industrial-y-domestico",
+      "heading": "Cápsulas de café compostables: trampa entre EN 13432 y OK Compost HOME",
+      "level": 2,
+      "paragraphs": [
+        "El auge de las cápsulas de café etiquetadas como «100 % compostables» ha llevado a muchos usuarios a echarlas enteras en su vermicompostera o tambor giratorio. Sin embargo, el sello europeo estándar EN 13432 (o ASTM D6400 en Estados Unidos) solo certifica que el bioplástico PLA se desintegra en plantas de compostaje industrial mantenidas por encima de 58-60 °C durante varias semanas.",
+        "En un compostador doméstico frío, un cubo Bokashi o una vermicompostera a 22 °C, una cápsula con sello únicamente industrial puede permanecer intacta durante dos o tres años. Solo los envases que llevan el logotipo específico «OK Compost HOME» (TÜV Austria) están formulados para degradarse a temperatura ambiente en casa."
+      ],
+      "callout": {
+        "label": "Solución Sin Riesgos",
+        "text": "La forma más ecológica y barata de evitar dudas es usar té en hebras con infusor de acero inoxidable y cafetera italiana, prensa francesa o cápsulas metálicas rellenables."
+      }
+    },
+    {
+      "id": "son-buenos-los-posos-de-cafe-y-hojas-de-te",
+      "heading": "Valor nutricional real de los posos de café y filtros de papel",
+      "level": 2,
+      "paragraphs": [
+        "Una vez separado el envase sintético, tanto el café molido usado como las hojas de té son ingredientes excelentes para el compost. Los posos de café tienen una relación carbono-nitrógeno cercana a 20:1 y aportan alrededor de un 2 % de nitrógeno, además de pequeñas cantidades de potasio, magnesio y fósforo.",
+        "Al contrario del mito habitual, los posos de café ya infusionados tienen un pH casi neutro (entre 6,5 y 6,8), porque los ácidos solubles se han ido en la taza. Los filtros de papel de cafetera de goteo (preferiblemente sin blanquear con cloro) también son 100 % compostables y actúan como material marrón equilibrante."
+      ]
+    },
+    {
+      "id": "cuidado-con-las-lombrices-y-la-cafeina",
+      "heading": "Precaución en vermicompostadoras: dosis segura de café",
+      "level": 2,
+      "paragraphs": [
+        "Aunque a las lombrices rojas les encantan los posos de café y utilizan sus partículas finas en la molleja para triturar otros alimentos, echar grandes cantidades de golpe puede provocar problemas. Un bloque compacto de café húmedo se apelmaza con facilidad, bloquea el aire y puede calentar en exceso la bandeja.",
+        "Como regla práctica en vermicompostaje, procura que los posos de café no superen el 15-20 % de la ración semanal y espárcelos en capa fina mezclados con cartón troceado o fibra de coco."
+      ]
+    },
+    {
+      "id": "como-recuperar-posos-si-usas-capsulas",
+      "heading": "Cómo aprovechar los posos si ya tienes cápsulas en casa",
+      "level": 2,
+      "paragraphs": [
+        "Si en casa utilizas cápsulas convencionales de aluminio o plástico y no quieres desperdiciar el café, puedes usar un abridor de cápsulas manual (cuesta apenas unos euros) para vaciar los posos en tu cubo de compost en dos segundos.",
+        "De ese modo recuperas toda la materia orgánica limpia para tu huerto o tus lombrices y reciclas la carcasa de aluminio vacía en el punto limpio o contenedor correspondiente, evitando contaminar tu compost."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Los filtros de papel blanco de cafetera tienen químicos peligrosos?",
+      "answer": "Los filtros blanqueados con oxígeno (TCF o ECF modernos) son seguros en el compost, aunque los filtros marrones sin blanquear resultan preferibles porque llevan menos procesado industrial."
+    },
+    {
+      "question": "¿Se puede echar la bolsa de té en un cubo Bokashi?",
+      "answer": "Solo si estás seguro de que es 100 % papel sin plástico ni grapa metálica. En Bokashi la fermentación es fría y anaeróbica, así que cualquier plástico o bioplástico PLA saldrá exactamente igual que entró."
+    },
+    {
+      "question": "¿El café descafeinado sirve igual para compostar?",
+      "answer": "Sí, aporta prácticamente el mismo nitrógeno y estructura mineral que el café normal, con la ventaja de tener menos cafeína residual si lo echas en la vermicompostera."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadoras-bokashi-cocina",
+    "mejores-cubos-compost-encimera-filtro-carbon",
+    "skaza-bokashi-organko-2-opiniones",
+    "hozelock-bokashi-kitchen-composter-16l"
+  ]
+}

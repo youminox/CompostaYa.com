@@ -1,0 +1,219 @@
+{
+  "id": 211,
+  "slug": "mantas-humedad-canamo-acondicionadores-vermicompost",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "vermicompostadoras-lombrices",
+  "title": "Mantas de Cáñamo, Carbonato Cálcico y Accesorios para Lombrices",
+  "metaDescription": "Los mejores accesorios que estabilizan el pH y la humedad en tu vermicompostera: mantas de fibra de cáñamo/yute, harina de concha y rastrillos.",
+  "primaryKeyword": "manta humedad vermicompostador",
+  "secondaryKeywords": [
+    "manta canamo lombrices",
+    "harina concha ostras pH",
+    "accesorios vermicompostaje",
+    "tapete humedad worm farm"
+  ],
+  "searchIntentSummary": "Guía comercial de accesorios de mantenimiento de vermicomposteras.",
+  "amazonBrandsModels": [
+    "Manta Humedad Canamo Urbalive",
+    "Harina Concha Ostras pH",
+    "XLUX T10 Moisture Meter"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "75–80 % humedad | pH 6,5–7,2",
+    "methodOrPhase": "Estabilización de lecho",
+    "cycleOrTemp": "Mantenimiento semanal"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-14",
+  "publishedAt": "2027-03-14",
+  "updatedAt": "2027-03-14",
+  "readTime": "7 min de lectura",
+  "wordCount": 1350,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las lombrices rojas (Eisenia fetida) respiran por la piel y dejan de reproducirse si el lecho baja del 65 % de humedad o se acidifica por debajo de pH 6,0. La Manta de Humedad de Cáñamo Urbalive evita la evaporación y bloquea mosquitas, la Harina de Concha de Ostras corrige la acidez sin quemar a la colonia y un higrómetro de sonda como el XLUX T10 confirma la humedad en segundos.",
+  "comparisonTable": {
+    "caption": "Accesorios esenciales para estabilizar humedad, pH y aireación en vermicomposteras",
+    "headers": [
+      "Accesorio / Producto",
+      "Función principal",
+      "Frecuencia de uso",
+      "Duración / Rendimiento"
+    ],
+    "rows": [
+      [
+        "Manta Humedad Cáñamo Urbalive",
+        "Retiene humedad, oscuridad y frena mosquitas",
+        "Cobertura permanente sobre bandeja superior",
+        "2 a 4 meses por manta (100 % biodegradable)"
+      ],
+      [
+        "Harina Concha de Ostras pH",
+        "Tampona acidez y aporta calcio (molleja)",
+        "1–2 cucharadas cada 15 días",
+        "Bolsa de 1–2 kg dura más de 1 año"
+      ],
+      [
+        "XLUX T10 Moisture Meter",
+        "Mide humedad profunda sin apelmazar el lecho",
+        "1 vez por semana o tras añadir secos",
+        "Sin pilas; vida útil de varios años"
+      ],
+      [
+        "Rastrillo cultivador de mano 3 púas",
+        "Airea las esquinas sin dañar lombrices",
+        "Cada 10–15 días al alimentar",
+        "Acero inoxidable permanente"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Manta Humedad Canamo Urbalive",
+      "badge": "Top Control Microclima",
+      "bestFor": "Mantener oscuridad, humedad constante y bloquear mosquitas en la bandeja activa",
+      "capacity": "Adaptable a bandejas estándar (recortable)",
+      "method": "Fieltro 100 % fibra natural de cáñamo sin químicos",
+      "cycleTime": "Se degrada en 8–16 semanas",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Tejido poroso de cáñamo prensado libre de pegamentos sintéticos",
+        "Retiene la condensación superficial sin asfixiar el intercambio de aire",
+        "Compostable al 100 %: las propias lombrices terminan devorándola"
+      ],
+      "pros": [
+        "Aumenta la actividad de las lombrices en los primeros centímetros del lecho",
+        "Reduce drásticamente la aparición de mosquitas de la fruta",
+        "Fácil de recortar con tijeras para WormBox, Worm Factory o cajas DIY"
+      ],
+      "cons": [
+        "Es un consumible: tras 2–4 meses se deshace y hay que reponerla",
+        "Si el lecho está demasiado encharcado conviene retirarla un par de días"
+      ],
+      "analysis": "La Manta de Humedad de Cáñamo Urbalive soluciona dos problemas habituales de las vermicomposteras domésticas: las lombrices que rehúyen la superficie seca y las mosquitas que depositan huevos sobre las peladuras de fruta. Al colocar este tapete de fibra natural humedecido directamente encima del sustrato de la bandeja superior, creas un microclima oscuro y húmedo donde las Eisenia fetida suben a alimentarse sin miedo a la luz cada vez que abres la tapa. Además, el fieltro de cáñamo actúa como barrera física limpia, mucho más manejable y duradera que poner hojas de periódico mojadas que se rompen en dos días. Con el paso de las semanas notarás cómo las lombrices van tejiendo su propio humus a través de las fibras hasta integrar la manta en la cosecha.",
+      "queryES": "manta humedad canamo Urbalive vermicompostador",
+      "queryUS": "hemp worm blanket composter"
+    },
+    {
+      "name": "Harina Concha Ostras pH",
+      "badge": "Tampón Natural Seguro",
+      "bestFor": "Neutralizar restos ácidos (café, tomate, cítricos) y aportar calcio",
+      "capacity": "Envase 1–2 kg (dosis de 15–30 g)",
+      "method": "Carbonato cálcico marino molido de liberación lenta",
+      "cycleTime": "Acción gradual durante 2–3 semanas",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Rico en carbonato cálcico natural (CaCO3) de origen marino",
+        "Grano fino micronizado que ayuda a la digestión en la molleja",
+        "No quema la piel de las lombrices (a diferencia de la cal viva)"
+      ],
+      "pros": [
+        "Corrige la acidez de forma progresiva sin picos bruscos de pH",
+        "Reduce la proliferación de ácaros blancos asociados a lechos ácidos",
+        "Mejora la calidad cálcica del humus para prevenir peseta en tomates"
+      ],
+      "cons": [
+        "No sustituye al material marrón seco cuando hay exceso de agua",
+        "Tarda unos días en subir el pH si el lecho ya está muy agrio"
+      ],
+      "analysis": "Muchos aficionados añaden cáscara de huevo triturada esperando corregir la acidez del lecho, pero la cáscara doméstica tarda meses en disolverse si no se pulveriza en molinillo eléctrico. La Harina de Concha de Ostras (también comercializada como grit o carbonato cálcico agrícola) viene molida al tamaño ideal para actuar en dos frentes: estabiliza el pH entre 6,5 y 7,2 neutralizando los ácidos de frutas y posos de café, y aporta pequeñas partículas minerales que las lombrices ingieren para triturar el alimento en su molleja. A diferencia de la cal viva o la ceniza de chimenea, que resultan cáusticas y pueden matar a toda la colonia en horas, la concha de ostras molida es completamente segura incluso si te pasas ligeramente con la dosis.",
+      "queryES": "harina concha ostras calcio pH",
+      "queryUS": "crushed oyster shell flour garden worm bin"
+    },
+    {
+      "name": "XLUX T10 Moisture Meter",
+      "badge": "Control de Humedad Sin Pilas",
+      "bestFor": "Verificar la humedad real en el fondo de la bandeja sin remover todo",
+      "capacity": "Sonda de 18 cm (aprox. 7 pulgadas)",
+      "method": "Higrómetro analógico de lectura inmediata",
+      "cycleTime": "Lectura instantánea",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Escala clara de 1 a 10 dividida en seco, húmedo y mojado",
+        "Funciona sin pilas ni calibración electrónica",
+        "Sonda metálica fina de punta redondeada que no daña lombrices"
+      ],
+      "pros": [
+        "Detecta encharcamientos ocultos en el fondo antes de que huelan mal",
+        "Evita que tengas que meter la mano en cada revisión semanal",
+        "Muy económico y duradero si se limpia la punta tras cada uso"
+      ],
+      "cons": [
+        "Solo mide humedad (no mide pH ni temperatura)",
+        "Si hay muchas bolsas de aire en cartón seco marca por debajo de lo real"
+      ],
+      "analysis": "A ojo, la superficie de una vermicompostera puede parecer seca mientras el fondo de esa misma bandeja está convertido en un lodo anaeróbico por el peso del humus. El XLUX T10 Moisture Meter permite sondear en dos segundos distintos puntos de la bandeja hasta tocar la rejilla inferior. En vermicompostaje buscamos siempre la zona verde alta de la escala (entre 7 y 8, equivalente a un 70–80 % de humedad, como una esponja escurrida). Si la aguja sube a 9–10 (zona azul), sabes al instante que debes espolvorear cartón picado seco y suspender el riego; si cae por debajo de 5, toca pulverizar agua reposada sobre la manta de cáñamo.",
+      "queryES": "XLUX T10 medidor humedad plantas suelo",
+      "queryUS": "XLUX T10 Soil Moisture Meter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-el-microclima-superficial",
+      "heading": "Por qué las mantas de cáñamo multiplican la velocidad de procesado",
+      "level": 2,
+      "paragraphs": [
+        "Las lombrices Eisenia fetida son detritívoras epigeas: en la naturaleza viven justo bajo la hojarasca húmeda del suelo, nunca expuestas al aire seco ni a la luz. Cuando dejas una bandeja de plástico destapada por dentro (solo con la tapa rígida superior a 10 cm de distancia), la capa superior del alimento se reseca y las lombrices se refugian abajo.",
+        "Una manta de cáñamo o yute humedecida descansa directamente sobre los restos vegetales, replicando esa capa natural de hojarasca. Al mantener la oscuridad y el 80 % de humedad justo en la superficie, toda la colonia trabaja hasta arriba del todo y procesa la comida hasta un 30 % más rápido."
+      ],
+      "bullets": [
+        "Humedece la manta nueva con un pulverizador antes de colocarla por primera vez.",
+        "Cuando vayas a alimentar, simplemente levanta una esquina de la manta, entierra los restos y vuelve a tapar.",
+        "Puedes sustituirla temporalmente por un trozo limpio de arpillera o saco de café de yute sin tratar."
+      ]
+    },
+    {
+      "id": "como-equilibrar-el-ph-sin-productos-peligrosos",
+      "heading": "Control de pH en vermicomposteras: concha de ostras frente a ceniza o cal",
+      "level": 2,
+      "paragraphs": [
+        "La fermentación inicial de restos de cocina ricos en azúcares libera ácidos orgánicos que hacen caer el pH hacia 5,5. En un entorno ácido proliferan los ácaros blancos (pequeños puntos móviles) y las lombrices sufren irritación en sus segmentos, perdiendo apetito.",
+        "Para corregirlo de forma segura, espolvorea una cucharada sopera de harina de concha de ostras (o cáscara de huevo pulverizada en molinillo de café) por cada kilo de restos frescos. Evita por completo añadir cal viva, cal hidratada o grandes dosis de ceniza de madera: provocan subidas bruscas por encima de pH 9 y deshidratan a las lombrices por alcalinidad."
+      ],
+      "callout": {
+        "label": "Señal de Alerta",
+        "text": "Si notas olor avinagrado y ves muchas lombrices subiendo por las paredes hacia la tapa, añade dos cucharadas de harina de concha de ostras y un puñado generoso de cartón picado seco."
+      }
+    },
+    {
+      "id": "herramientas-de-mano-seguras-para-airear",
+      "heading": "Airear las esquinas sin cortar lombrices: rastrillos y tenedores de mano",
+      "level": 2,
+      "paragraphs": [
+        "Aunque las propias lombrices airean el sustrato con sus galerías, las esquinas de las bandejas cuadradas tienden a compactarse con el paso de las semanas. Usar una pala afilada de jardinería dentro de una bandeja de 15 cm de alto puede seccionar decenas de ejemplares.",
+        "Un pequeño cultivador de mano de tres púas redondeadas o un rastrillo corto de plástico permite remover suavemente el perímetro cada dos semanas, levantando las capas inferiores sin cortar a los animales ni rasgar las rejillas de plástico."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué accesorios merecen la pena desde el primer día",
+    "paragraphs": [
+      "No necesitas llenar tu casa de cachivaches para tener éxito con las lombrices, pero tres elementos de bajo coste marcan la diferencia entre una bandeja problemática y un sistema sin olores: una manta de cáñamo (bloquea la luz y las mosquitas desde el día uno), un bote de harina de concha de ostras o dolomita suave para tamponar el pH cuando echas mucha fruta o café, y un higrómetro sencillo sin pilas como el XLUX T10 para aprender a calibrar la humedad a ojo durante los primeros meses.",
+      "Evita gastar dinero en 'aceleradores químicos para lombrices' o sprays perfumados anti-olores: una vermicompostera equilibrada con fibra de coco, cartón picado, calcio y buena aireación no necesita aditivos artificiales para funcionar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Con qué frecuencia tengo que cambiar la manta de humedad de cáñamo?",
+      "answer": "En una colonia activa tarda entre 2 y 4 meses en degradarse por completo. Cuando veas que queda menos de la mitad del espesor y se deshace al levantarla, deja los restos dentro de la bandeja para que se terminen de compostar y coloca una manta nueva encima."
+    },
+    {
+      "question": "¿Puedo usar cáscara de huevo en lugar de harina de concha de ostras?",
+      "answer": "Sí, pero debes lavarla, secarla y molerla hasta convertirla en polvo fino (con molinillo de café o mortero). Los trozos grandes de cáscara tardan más de un año en disolverse y no corrigen una bajada rápida de pH."
+    },
+    {
+      "question": "¿La manta de cáñamo sirve también para compostadoras de jardín?",
+      "answer": "No es necesaria en compostadores grandes de exterior, donde el volumen protege la humedad y la manta se degradaría muy rápido en fase caliente (55–65 °C). Está pensada específicamente para vermicomposteras de interior o terraza."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-vermicompostadoras-domesticas-lombrices",
+    "plastia-urbalive-vermicompostador-analisis",
+    "worm-factory-360-vermicompostadora-bandejas",
+    "urban-worm-bag-version-2-analisis"
+  ]
+}

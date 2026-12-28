@@ -1,0 +1,200 @@
+{
+  "id": 284,
+  "slug": "humedad-y-ph-ideales-en-vermicompostera",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "vermicompostadoras-lombrices",
+  "title": "Humedad (75–85%) y pH Ideal (6,5–7,5) en tu Vermicompostera",
+  "metaDescription": "Cómo medir ambos parámetros sin molestar a la colonia y cómo corregir acidez con cáscara de huevo molida o exceso de agua con cartón seco.",
+  "primaryKeyword": "humedad y ph vermicompostera",
+  "secondaryKeywords": [
+    "ph acido lombrices solucion",
+    "medir humedad humus",
+    "corregir acidez vermicompost"
+  ],
+  "searchIntentSummary": "Guía técnica de parámetros físico-químicos en lombricultura.",
+  "amazonBrandsModels": [
+    "XLUX T10",
+    "Bluelab Soil pH Pen"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "75–85% humedad",
+    "methodOrPhase": "pH óptimo 6,5–7,5",
+    "cycleOrTemp": "Lectura semanal"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-19",
+  "publishedAt": "2027-04-19",
+  "updatedAt": "2027-04-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1348,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las lombrices rojas californianas respiran a través de su piel húmeda y prosperan con una humedad del 75 % al 85 % (como una esponja escurrida) y un pH neutro entre 6,5 y 7,5. Si la humedad baja del 60 % se deshidratan; si el pH cae por debajo de 5,5 aparecen olores ácidos y fugas masivas de la bandeja.",
+  "comparisonTable": {
+    "caption": "Rangos de humedad y pH en vermicompostaje: síntomas y acción correctiva",
+    "headers": [
+      "Parámetro",
+      "Rango óptimo",
+      "Señal de alerta",
+      "Corrección inmediata"
+    ],
+    "rows": [
+      [
+        "Humedad < 60%",
+        "75–85%",
+        "Lombrices quietas o agrupadas en el fondo",
+        "Pulverizar agua sin cloro y tapar con manta húmeda"
+      ],
+      [
+        "Humedad > 90%",
+        "75–85%",
+        "Barro espeso, olor a pantano y lixiviado excesivo",
+        "Mezclar cartón troceado seco o fibra de coco"
+      ],
+      [
+        "pH ácido (< 6,0)",
+        "6,5–7,5",
+        "Fugas por las paredes y olor avinagrado",
+        "Espolvorear cáscara de huevo molida o dolomita"
+      ],
+      [
+        "pH alcalino (> 8,0)",
+        "6,5–7,5",
+        "Amoniaco o exceso de ceniza",
+        "Añadir posos de café, turba o fruta fresca"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "XLUX T10",
+      "badge": "Control de Humedad",
+      "bestFor": "Verificar humedad en el centro de las bandejas sin remover el lecho",
+      "capacity": "Sonda de 17 cm",
+      "method": "Medidor analógico sin pilas",
+      "cycleTime": "Lectura instantánea",
+      "priceRange": "€",
+      "keySpecs": [
+        "Escala clara de 1 a 10 dividida en seco, húmedo y mojado",
+        "No requiere baterías para funcionar",
+        "Sonda larga ideal para bandejas de vermicompostera"
+      ],
+      "pros": [
+        "Muy económico y rápido para comprobar las capas inferiores",
+        "Evita perturbar a las lombrices escarbando con las manos"
+      ],
+      "cons": [
+        "No mide el pH del sustrato",
+        "Debe limpiarse la punta tras cada uso para evitar oxidación"
+      ],
+      "analysis": "El XLUX T10 es una herramienta sencilla pero muy práctica para principiantes en lombricultura que dudan si su sustrato está demasiado seco o encharcado. Aunque suele comercializarse para macetas, su sonda de 17 cm alcanza sin esfuerzo el núcleo de las bandejas superiores e intermedias de cualquier vermicompostera doméstica. En la escala de 1 a 10, el rango ideal para Eisenia fetida se sitúa entre 7 y 8 (zona húmeda alta sin llegar al extremo de encharcamiento 9–10). Al no usar pilas y dar lectura en tres segundos, fomenta revisiones rápidas sin estresar a la colonia.",
+      "queryES": "XLUX T10 medidor humedad suelo",
+      "queryUS": "XLUX T10 soil moisture meter"
+    },
+    {
+      "name": "Bluelab Soil pH Pen",
+      "badge": "Precisión Profesional",
+      "bestFor": "Medir pH real directamente en humus húmedo o en lixiviados",
+      "capacity": "Electrodo directo de suelo",
+      "method": "Medidor digital de pH con sonda",
+      "cycleTime": "Lectura en segundos",
+      "priceRange": "€€€",
+      "keySpecs": [
+        "Punta lanzada diseñada para inserción directa en sustrato húmedo",
+        "Compensación automática de temperatura",
+        "Calibración en dos puntos con alta estabilidad"
+      ],
+      "pros": [
+        "Lectura fiable frente a las sondas baratas 3-en-1 de aguja",
+        "Sirve también para controlar el pH del agua de riego y del té de compost"
+      ],
+      "cons": [
+        "Precio elevado para uso doméstico ocasional",
+        "Requiere solución de almacenamiento KCl para cuidar el electrodo"
+      ],
+      "analysis": "Quienes hayan probado medidores de aguja económicos de 10 euros saben que sus lecturas de pH rara vez varían del 6,8 al 7,0 aunque el sustrato esté avinagrado. El Bluelab Soil pH Pen juega en otra liga: incorpora un electrodo de vidrio real protegido en punta de lanza que lee con exactitud la acidez del vermicompost húmedo. Resulta especialmente valioso si procesas muchos restos ácidos —cítricos, tomate, posos de café o restos fermentados— y quieres prevenir un colapso ácido antes de que las lombrices intenten escapar por la tapa.",
+      "queryES": "Bluelab Soil pH Pen medidor",
+      "queryUS": "Bluelab Soil pH Pen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-humedad-y-ph-son-vitales",
+      "heading": "Por qué la humedad y el pH determinan la supervivencia de la colonia",
+      "level": 2,
+      "paragraphs": [
+        "Las lombrices rojas californianas no tienen pulmones; intercambian oxígeno y dióxido de carbono directamente a través de la cutícula húmeda que recubre su cuerpo. Si el lecho de la vermicompostera baja del 60 % de humedad, la piel se reseca, la respiración se bloquea y las lombrices mueren o se enroscan en el fondo buscando la última gota de agua.",
+        "Por el lado contrario, un exceso de agua por encima del 90 % expulsa el aire de los poros del sustrato y favorece bacterias anaeróbicas que producen ácidos orgánicos, ácido sulfhídrico y amoniaco. A su vez, el pH regula la disponibilidad de nutrientes y el confort epidérmico de las lombrices: fuera del intervalo 6,5–7,5, la tasa de reproducción cae en picado y aumenta el riesgo de intoxicación proteica."
+      ],
+      "bullets": [
+        "Humedad óptima: 75 % a 85 % (el sustrato brilla ligeramente pero no gotea solo).",
+        "pH óptimo: 6,5 a 7,5 (neutro o muy ligeramente ácido).",
+        "Temperatura ideal asociada: 15 °C a 25 °C."
+      ]
+    },
+    {
+      "id": "como-medir-humedad-sin-sonda-prueba-puno",
+      "heading": "La prueba del puño: medir humedad en 5 segundos sin aparatos",
+      "level": 2,
+      "paragraphs": [
+        "Si no dispones de un higrómetro de sonda, la prueba del puño es el método estándar más fiable en lombricultura. Toma un puñado de sustrato de unos 5 cm por debajo de la superficie, procurando apartar antes las lombrices visibles, y apriétalo con fuerza moderada sobre la propia bandeja.",
+        "Si el material está en su punto ideal (75–85 %), notarás la palma fresca y húmeda y caerán entre una y tres gotas lentas entre los dedos. Si sale un chorro continuo de agua oscura, existe exceso hídrico y debes añadir material seco de inmediato. Si al abrir la mano el bloque se deshace en migas secas y no suelta ni una gota, toca pulverizar agua reposada."
+      ],
+      "callout": {
+        "label": "Consejo Práctico",
+        "text": "Usa siempre agua de lluvia o agua del grifo reposada 24 horas en un cubo abierto para que se evapore el cloro antes de humedecer el lecho."
+      }
+    },
+    {
+      "id": "como-medir-ph-tiras-reactivas-o-sonda",
+      "heading": "Cómo medir el pH de forma fiable con tiras reactivas o electrodo",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de los sensores digitales profesionales como el Bluelab, puedes medir el pH de forma muy económica utilizando tiras reactivas de rango estrecho (pH 4,5 a 9,0). Para hacerlo correctamente, mezcla una cucharada sopera de vermicompost de la zona media con dos cucharadas de agua destilada en un vaso limpio, remueve durante 30 segundos y deja reposar 5 minutos.",
+        "Sumerge la tira en el líquido claro superior durante dos segundos y compara el color al instante con la tabla del envase. Evita medir únicamente el lixiviado que cae al depósito inferior, ya que suele acumular ácidos lavados y puede marcar medio punto menos que el lecho real donde viven las lombrices."
+      ]
+    },
+    {
+      "id": "corregir-acidez-cascara-huevo-y-dolomita",
+      "heading": "Cómo subir el pH ácido con cáscara de huevo molida y carbonatos",
+      "level": 2,
+      "paragraphs": [
+        "La causa más frecuente de acidificación en vermicomposteras domésticas es un exceso de restos fermentescibles (fruta muy madura, tomate, cítricos o posos de café acumulados) combinado con poca aireación. Cuando el pH cae por debajo de 6,0, las lombrices trepan por las paredes buscando escapar y pueden aparecer pequeños gusanos blancos (enquitreidos) en masa.",
+        "El tampón más seguro y gratuito es la cáscara de huevo lavada, seca y triturada hasta convertirla en polvo fino con un molinillo. Espolvorea una o dos cucharadas soperas por bandeja cada semana: el carbonato cálcico neutraliza la acidez de forma progresiva sin provocar picos bruscos ni quemar a la colonia. Si necesitas una corrección más rápida tras un error grave de alimentación, puedes usar cal agrícola o dolomita en dosis muy bajas (una cucharadita rasa por cada 10 litros de lecho), mezclando suavemente."
+      ]
+    },
+    {
+      "id": "corregir-exceso-agua-carton-y-fibra-coco",
+      "heading": "Qué hacer cuando el lecho se encharca y empieza a oler mal",
+      "level": 2,
+      "paragraphs": [
+        "Un exceso de melón, sandía, lechuga o calabacín libera gran cantidad de agua al descomponerse. Si observas barro pastoso en el fondo de la bandeja de trabajo, suspende la alimentación húmeda durante cinco días y abre el grifo inferior para drenar cualquier líquido acumulado.",
+        "A continuación, incorpora tiras de cartón corrugado sin tinta, hueveras de cartón rotas o fibra de coco previamente desmenuzada en seco. Remueve con mucha delicadeza con los dedos usando guantes solo en los 5 cm superiores para no aplastar cocones y deja la tapa entreabierta unas horas bajo techo para facilitar la evaporación."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué no debo usar cal viva para subir el pH de la vermicompostera?",
+      "answer": "La cal viva (óxido de calcio) reacciona violentamente con la humedad liberando calor y elevando el pH por encima de 11 de golpe, lo que mata a toda la colonia de lombrices. Usa solo cáscara de huevo molida o carbonato cálcico agrícola."
+    },
+    {
+      "question": "¿Los posos de café acidifican mucho la vermicompostera?",
+      "answer": "Los posos de café ya infusionados tienen un pH cercano a 6,2–6,5, apenas ácido. El problema aparece cuando se echan en bloques compactos sin mezclar con cartón, ya que apelmazan el sustrato y bloquean el oxígeno."
+    },
+    {
+      "question": "¿Cada cuánto conviene revisar la humedad y el pH?",
+      "answer": "Comprueba la humedad visualmente o al tacto cada vez que alimentes (1 o 2 veces por semana) y mide el pH una vez al mes, o de inmediato si notas olor ácido o lombrices subiendo por la tapa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-vermicompostadoras-domesticas-lombrices",
+    "plastia-urbalive-vermicompostador-analisis",
+    "worm-factory-360-vermicompostadora-bandejas",
+    "urban-worm-bag-version-2-analisis"
+  ]
+}

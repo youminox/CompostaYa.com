@@ -1,0 +1,301 @@
+{
+  "id": 7,
+  "slug": "mejores-compostadores-jardin-exterior",
+  "type": "transactional",
+  "transactionalSubtype": "top-ranking",
+  "cluster": "compostadores-jardin",
+  "title": "Mejores Compostadores de Jardín y Exterior en Amazon",
+  "metaDescription": "Top definitivo de compostadores exteriores: Graf Thermo-King, Keter Mega 650L, Prosperplast Compogreen, AL-KO Jumbo 800 y Geobin 246 Gal.",
+  "primaryKeyword": "mejores compostadores de jardin",
+  "secondaryKeywords": [
+    "compostador jardin amazon",
+    "compostera exterior grande",
+    "termocompostador jardin",
+    "mejor compostador suelo"
+  ],
+  "searchIntentSummary": "Ranking pilar comercial de compostadores de jardín y exterior.",
+  "amazonBrandsModels": [
+    "Graf Garantia Thermo-King 400L",
+    "Keter Mega Composter 650L",
+    "Prosperplast Compogreen 380L",
+    "AL-KO Jumbo 800",
+    "Geobin 246 Gal"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "380 L - 930 L",
+    "methodOrPhase": "Estático de suelo / Termocompostador",
+    "cycleOrTemp": "3 - 6 meses (hasta 65 °C)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "9 min de lectura",
+  "wordCount": 1610,
+  "requiresImage": true,
+  "image": "/images/articles/mejores-compostadores-jardin-exterior.webp",
+  "imageAlt": "Compostador térmico de jardín verde mate sobre tierra natural junto a tomateras en crecimiento y una horca de madera",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "El Graf Garantia Thermo-King 400L es el mejor compostador de jardín por su aislamiento de Thermolen y su durabilidad superior a diez años. Si tienes una parcela grande y priorizas muchos litros a buen precio, el Keter Mega Composter 650L ofrece la mejor relación capacidad-coste. Para presupuestos ajustados, el Prosperplast Compogreen 380L cumple en jardines pequeños, mientras que Geobin 246 Gal destaca para gestionar grandes montones de hojas.",
+  "comparisonTable": {
+    "caption": "Comparativa de los 5 mejores compostadores de jardín en Amazon",
+    "headers": [
+      "Modelo",
+      "Capacidad",
+      "Material / Aislamiento",
+      "Sistema de extracción",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Graf Garantia Thermo-King 400L",
+        "400 litros",
+        "Thermolen espumado aislante",
+        "2 trampillas inferiores anchas",
+        "Jardines medios y climas fríos"
+      ],
+      [
+        "Keter Mega Composter 650L",
+        "650 litros",
+        "Resina reciclada ventilada",
+        "Puertas inferiores frontales",
+        "Parcelas grandes con mucho césped"
+      ],
+      [
+        "Prosperplast Compogreen 380L",
+        "380 litros",
+        "Polipropileno estándar UV",
+        "2 trampillas inferiores",
+        "Jardines pequeños y primer compostador"
+      ],
+      [
+        "AL-KO Jumbo 800",
+        "800 litros",
+        "Polipropileno reciclado grueso",
+        "Paneles frontales desmontables",
+        "Huertos extensos y poda abundante"
+      ],
+      [
+        "Geobin 246 Gal",
+        "930 litros (ajustable)",
+        "Malla perforada HDPE flexible",
+        "Apertura lateral completa",
+        "Hojas de otoño y pilas en caliente"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Graf Garantia Thermo-King 400L",
+      "badge": "Ganador Calidad-Durabilidad",
+      "bestFor": "Jardines de 150 a 400 m² que buscan compostaje rápido todo el año",
+      "capacity": "400 litros",
+      "method": "Termocompostador estático de suelo abierto",
+      "cycleTime": "3 a 5 meses",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Paredes de Thermolen espumado de alta capacidad aislante",
+        "Sistema de montaje Easy-Lock sin herramientas mediante encaje rápido",
+        "Tapa superior abatible con seguro antiviento verano/invierno"
+      ],
+      "pros": [
+        "Retiene muy bien el calor interno para acelerar la fase termófila en invierno",
+        "Plástico extremadamente rígido que no se abomba cuando se llena hasta arriba",
+        "Trampillas de cosecha amplias en dos caras para sacar humus maduro"
+      ],
+      "cons": [
+        "La rejilla de base anti-roedores se vende por separado en muchos lotes",
+        "Precio más elevado que los modelos de pared fina"
+      ],
+      "analysis": "Fabricado en Alemania, el Graf Garantia Thermo-King 400L es el estándar de referencia en Europa para compostaje estático de jardín. La clave está en el Thermolen, un polipropileno reciclado espumado con microcélulas de aire que actúa como aislante térmico natural. Mientras otros compostadores baratos se deforman al primer verano o pierden todo el calor de noche, el Thermo-King conserva la temperatura central entre 50 °C y 65 °C con facilidad. Además, el montaje Easy-Lock permite ensamblar las cuatro paredes en menos de 10 minutos sin un solo tornillo, y su tapa con pestillo regulable evita que el viento la arranque o que la lluvia encharque el interior.",
+      "queryES": "Graf Garantia Thermo-King 400L",
+      "queryUS": "Graf Garantia Thermo-King 400L composter"
+    },
+    {
+      "name": "Keter Mega Composter 650L",
+      "badge": "Mejor Gran Volumen",
+      "bestFor": "Jardines grandes de 400 a 1.000 m² con mucho corte de césped y restos de poda",
+      "capacity": "650 litros",
+      "method": "Compostador estático ventilado de gran formato",
+      "cycleTime": "4 a 6 meses",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "650 litros reales en una huella cuadrada de 87 x 87 cm",
+        "Resina de polipropileno reciclado con protección UV y textura imitación madera",
+        "Tapa superior con bisagra hidráulica ligera y ranuras perimetrales de aireación"
+      ],
+      "pros": [
+        "Excelente relación entre litros de capacidad y precio en Amazon",
+        "Muy buena ventilación lateral que reduce el riesgo de olor a césped podrido",
+        "Fácil de limpiar y no se oxida ni requiere barniz"
+      ],
+      "cons": [
+        "Al tener tantas ranuras de aireación, pierde humedad rápido en veranos muy secos",
+        "Conviene fijarlo al suelo con piquetas en zonas de viento fuerte si está vacío"
+      ],
+      "analysis": "El Keter Mega Composter 650L resuelve el problema típico de quedarse sin sitio cada vez que pasas el cortacésped en primavera. Sus 650 litros permiten acumular capas generosas de césped verde intercaladas con ramas trituradas y hojas secas sin desbordar la tapa. La estructura encaja mediante clips de presión firmes y presenta un acabado oscuro discreto que se integra bien junto a setos o vallas. En climas secos conviene regar ligeramente la pila al voltearla con aireador porque su abundante ventilación lateral evapora agua con rapidez.",
+      "queryES": "Keter Mega Composter 650L",
+      "queryUS": "Keter Mega Composter 650L"
+    },
+    {
+      "name": "Prosperplast Compogreen 380L",
+      "badge": "Mejor Económico",
+      "bestFor": "Presupuestos ajustados y jardines pequeños de hasta 150 m²",
+      "capacity": "380 litros",
+      "method": "Compostador estático modular de suelo abierto",
+      "cycleTime": "4 a 6 meses",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Diseño modular ligero con paredes de polipropileno resistente a heladas",
+        "Doble trampilla inferior deslizante para extraer compost",
+        "Sistema de riego por goteo integrado en los canales de la tapa"
+      ],
+      "pros": [
+        "Precio muy accesible para iniciarse en el compostaje de jardín",
+        "Ocupa poco espacio (72 x 72 cm) y se monta en 15 minutos"
+      ],
+      "cons": [
+        "Paredes más delgadas que pueden alabearse ligeramente si se compacta demasiado",
+        "Las trampillas inferiores tienen pestañas algo frágiles si se fuerzan con raíces"
+      ],
+      "analysis": "El Prosperplast Compogreen 380L es el superventas de gama de entrada en Amazon España. Por un precio muy contenido ofrece una caja negra o verde funcional, con buena entrada de aire y un sistema práctico de apertura superior en dos hojas. No tiene el grosor ni el aislamiento del Graf Thermo-King, pero si buscas gastar lo mínimo para procesar las peladuras de cocina y las hojas de un jardín pequeño, cumple perfectamente durante años si no lo golpeas con herramientas metálicas.",
+      "queryES": "Prosperplast Compogreen 380L",
+      "queryUS": "Prosperplast Compogreen 380L composter"
+    },
+    {
+      "name": "AL-KO Jumbo 800",
+      "badge": "Mejor para Huertos Extensos",
+      "bestFor": "Huertos productivos y parcelas con gran volumen de poda y restos vegetales",
+      "capacity": "800 litros",
+      "method": "Compostador estático de alta capacidad",
+      "cycleTime": "4 a 6 meses",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "800 litros útiles con planta octogonal amplia (115 cm)",
+        "Construcción robusta en polipropileno reciclado de pared gruesa",
+        "Grandes aberturas inferiores para trabajar con pala o horca"
+      ],
+      "pros": [
+        "Alcanza gran inercia térmica gracias al volumen de masa acumulada",
+        "Muy estable frente al viento por su amplia base octogonal"
+      ],
+      "cons": [
+        "Requiere espacio generoso y difícil alcance al fondo si no tienes aireador largo",
+        "Precio superior a la media de compostadores abiertos"
+      ],
+      "analysis": "El AL-KO Jumbo 800 está pensado para quienes producen tanta materia orgánica que un modelo de 400 litros se llena en un mes. Su volumen de 800 litros facilita que el núcleo alcance temperaturas termófilas estables sin necesidad de aislamiento espumado, siempre que mantengas la humedad adecuada. Es una gran opción para huertos familiares grandes.",
+      "queryES": "AL-KO Jumbo 800 compostador",
+      "queryUS": "AL-KO Jumbo 800 composter"
+    },
+    {
+      "name": "Geobin 246 Gal",
+      "badge": "Mejor para Hojas y Pilas",
+      "bestFor": "Recoger toneladas de hojas secas en otoño o hacer compostaje en caliente abierto",
+      "capacity": "Hasta 930 litros (246 galones)",
+      "method": "Cilindro abierto de malla HDPE ajustable",
+      "cycleTime": "3 a 6 meses",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Lámina continua perforada ajustable de 60 cm a 120 cm de diámetro",
+        "Instalación en 2 minutos mediante llaves de bloqueo incluidas",
+        "Se desenrolla por completo para voltear o cosechar toda la pila de golpe"
+      ],
+      "pros": [
+        "Capacidad gigantesca por un precio mínimo",
+        "Voltear la pila es facilísimo: abres las llaves, mueves el aro al lado y paleas dentro"
+      ],
+      "cons": [
+        "No incluye tapa ni protege frente a roedores o perros",
+        "Estética más rústica de huerto tradicional"
+      ],
+      "analysis": "El Geobin 246 Gal no es un cajón cerrado, sino un cilindro perforado de polietileno de alta densidad que puedes ajustar en diámetro según el material disponible. Su mayor ventaja aparece a la hora de airear o vaciar: en lugar de intentar sacar compost por una trampilla estrecha, sueltas las llaves plásticas, retiras el aro y tienes toda la pila accesible para voltearla con horca en diez minutos.",
+      "queryES": "Geobin compostador 246 galones",
+      "queryUS": "Geobin 246 gallon compost bin"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-capacidad-necesitas-segun-el-tamano-de-tu-jardin",
+      "heading": "Qué capacidad de compostador elegir según los metros de tu jardín",
+      "level": 2,
+      "paragraphs": [
+        "Comprar un compostador demasiado pequeño es la causa número uno de abandono. En primavera, un único corte de césped de 100 metros cuadrados junto con las malas hierbas de los arriates puede llenar casi medio compostador de 300 litros en una sola tarde.",
+        "Como regla práctica fiable, calcula entre 1 y 1,5 litros de capacidad por cada metro cuadrado de jardín si tienes césped, o al menos 350 litros por cada dos personas si solo vas a compostar restos de cocina y podas ligeras. Si tienes árboles caducifolios que sueltan mucha hoja en otoño, te conviene optar por modelos de 600 litros en adelante o complementar con un Geobin solo para mantillo de hojas."
+      ],
+      "table": {
+        "headers": [
+          "Superficie de jardín",
+          "Capacidad recomendada",
+          "Modelos ideales"
+        ],
+        "rows": [
+          [
+            "Hasta 150 m²",
+            "350 - 450 litros",
+            "Graf Thermo-King 400L / Compogreen 380L"
+          ],
+          [
+            "De 150 a 500 m²",
+            "600 - 800 litros",
+            "Keter Mega 650L / AL-KO Jumbo 800"
+          ],
+          [
+            "Más de 500 m² o mucho árbol",
+            "800 - 1.000+ litros (o doble unidad)",
+            "Geobin 246 Gal / Dos Thermo-King 600L"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-colocar-el-compostador-sobre-el-suelo-y-evitar-topos",
+      "heading": "Cómo instalar el compostador sobre tierra y bloquear roedores",
+      "level": 2,
+      "paragraphs": [
+        "Todos los compostadores de jardín de este ranking carecen de fondo sólido cerrado por diseño: el contacto directo con la tierra permite que las lombrices salvajes, colémbolos, cochinillas y bacterias del suelo suban de forma natural a colonizar la pila y drenen el exceso de agua de lluvia.",
+        "Sin embargo, ese fondo abierto también es una puerta de entrada para ratones de campo o topillos si tiras restos de cocina apetecibles. La solución profesional consiste en colocar una malla metálica galvanizada de cuadrícula fina (10 x 10 mm o rejilla base oficial del fabricante) bajo toda la huella del compostador antes de llenarlo, doblando 5 cm hacia arriba en los bordes. Así pasan las lombrices y el agua, pero ningún roedor puede excavar desde abajo."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Nunca instales un compostador estático sobre cemento liso sin drenaje; el exceso de humedad se acumulará en el fondo creando una capa anaeróbica maloliente. Si solo tienes suelo duro, pon una base de grava o palé drenante."
+      }
+    },
+    {
+      "id": "herramientas-imprescindibles-para-acelerar-un-compostador-estatico",
+      "heading": "Aireador espiral y termómetro: dos aliados para reducir el ciclo a la mitad",
+      "level": 2,
+      "paragraphs": [
+        "En un compostador de suelo, la materia tiende a compactarse por su propio peso tras las lluvias. Si no entra oxígeno al centro de la pila, la descomposición pasa de aeróbica rápida a anaeróbica lenta y aparecen olores a huevo podrido o amoníaco.",
+        "Usar un aireador manual en espiral (tipo sacarcorchos metálico) una vez cada diez días permite levantar y oxigenar las capas profundas sin tener que desmontar el cajón. Combinarlo con un termómetro de vástago largo de 50 cm te dirá de un vistazo si la pila está en fase activa (45 °C – 65 °C) o si pide un aporte extra de nitrógeno verde y agua."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra final para compostadores exteriores",
+    "paragraphs": [
+      "Elegir bien tu compostador exterior se reduce a equilibrar aislamiento, volumen y presupuesto. Si buscas una compra duradera para los próximos diez años y vives en una zona con inviernos frescos, el Graf Garantia Thermo-King 400L (o su hermano de 600L) es el líder indiscutible gracias a sus paredes de Thermolen y sus cierres resistentes al viento.",
+      "Si tu prioridad es absorber grandes volúmenes de césped y restos vegetales sin gastar demasiado, el Keter Mega Composter 650L ofrece un volumen generoso con buena ventilación. Y si lo que necesitas es convertir montañas de hojas de otoño en mantillo rico para bancales, el Geobin 246 Gal te dará casi un metro cúbico de capacidad por el precio más bajo del mercado."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es mejor un compostador de jardín verde o negro?",
+      "answer": "En climas fríos o zonas sombreadas, el color negro absorbe más radiación solar y ayuda a arrancar antes la pila. En climas muy calurosos del sur de España o Latinoamérica, el verde oscuro o gris disimula mejor en el jardín y evita que los bordes se resequen en exceso bajo el sol de agosto."
+    },
+    {
+      "question": "¿Cuánto tarda en salir el primer compost maduro?",
+      "answer": "En un compostador estático bien equilibrado (proporción 2:1 de marrón y verde, humedad al 50 % y aireación quincenal), las capas inferiores estarán listas en 3 a 5 meses en primavera-verano y en 6 a 8 meses si arrancas en otoño."
+    },
+    {
+      "question": "¿Puedo tirar restos de cocina dentro de un compostador de jardín?",
+      "answer": "Sí, es una combinación excelente porque los restos de cocina aportan nitrógeno y humedad. Eso sí, entiérralos siempre unos 15 cm bajo una capa de hojas secas o serrín para evitar moscas y olores."
+    }
+  ],
+  "relatedSlugs": [
+    "graf-garantia-thermo-king-compostador-termico",
+    "keter-mega-composter-650l-analisis",
+    "prosperplast-compogreen-380l-analisis",
+    "geobin-246-gallon-compost-bin-analisis"
+  ]
+}

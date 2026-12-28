@@ -1,0 +1,209 @@
+{
+  "id": 110,
+  "slug": "carne-pescado-lacteos-y-cocinados-en-bokashi",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bokashi-cubos-cocina",
+  "title": "Cómo Compostar Carne, Pescado, Queso y Cocinados con Bokashi",
+  "metaDescription": "Por qué el pH ácido de las bacterias lácticas inhibe patógenos y putrefacción permitiendo reciclar sobras cocinadas que el compost normal rechaza.",
+  "primaryKeyword": "compostar carne pescado lacteos bokashi",
+  "secondaryKeywords": [
+    "echar sobras comida bokashi",
+    "huesos pequeños bokashi",
+    "pan y pasta en bokashi"
+  ],
+  "searchIntentSummary": "Guía sobre la gran ventaja diferencial del método Bokashi.",
+  "amazonBrandsModels": [
+    "Skaza Bokashi Organko 1",
+    "SCD Probiotics All Seasons Bokashi"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "pH objetivo 3,5 - 4,0",
+    "methodOrPhase": "Fermentación láctica anaeróbica",
+    "cycleOrTemp": "14 días de sellado hermético"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-22",
+  "publishedAt": "2027-01-22",
+  "updatedAt": "2027-01-22",
+  "readTime": "6 min de lectura",
+  "wordCount": 1349,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El método Bokashi permite compostar carne, pescado, lácteos, pan y restos cocinados porque las bacterias ácido-lácticas del salvado fermentan los azúcares en ausencia de oxígeno, bajando el pH a 3,5-4,0. Este ambiente ácido bloquea las bacterias de la putrefacción, neutraliza patógenos y evita malos olores o plagas durante los 14 días de sellado.",
+  "comparisonTable": {
+    "caption": "Qué ocurre con restos cocinados y proteínas animales según el método de compostaje",
+    "headers": [
+      "Tipo de residuo",
+      "Compostador tradicional frío",
+      "Vermicompostera (lombrices)",
+      "Cubo Bokashi anaeróbico"
+    ],
+    "rows": [
+      [
+        "Carne y pescado cocinados",
+        "Riesgo alto de ratas y mal olor",
+        "Prohibido (putrefacción tóxica)",
+        "Permitido (fermenta sin pudrirse)"
+      ],
+      [
+        "Quesos, yogur y lácteos",
+        "Atrae moscas y mofetas/roedores",
+        "Prohibido (acidifica el lecho)",
+        "Permitido (escurrir exceso líquido)"
+      ],
+      [
+        "Pan, pasta y arroz cocidos",
+        "Atrae roedores si no se entierra",
+        "Solo en dosis mínimas",
+        "Excelente (rico en carbohidratos)"
+      ],
+      [
+        "Huesos pequeños de pollo",
+        "No se descomponen en años",
+        "No se descomponen",
+        "Se ablandan parcialmente al enterrar"
+      ],
+      [
+        "Aceites y salsas en cantidad",
+        "Impermeabiliza la pila",
+        "Asfixia a las lombrices",
+        "Solo restos adheridos al plato"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Skaza Bokashi Organko 1",
+      "badge": "Clásico Europeo 16L",
+      "bestFor": "Familias que reciclan sobras cocinadas, restos de carne y pescado a diario",
+      "capacity": "16 litros",
+      "method": "Fermentación anaeróbica con grifo inferior",
+      "cycleTime": "14 días de curado tras llenado",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Capacidad de 16 L ideal para restos familiares voluminosos",
+        "Incluye grifo de drenaje, colador, paleta prensadora y 1 kg de salvado",
+        "Tapa hermética a presión resistente a usos diarios"
+      ],
+      "pros": [
+        "Muy robusto y con buena capacidad para absorber restos de comidas completas",
+        "El grifo permite extraer el lixiviado ácido cada 3-4 días",
+        "Se comercializa con frecuencia en pack doble para rotar ciclos"
+      ],
+      "cons": [
+        "Estética utilitaria pensada para bajo fregadero o lavadero",
+        "Hay que limpiar bien la ranura de la tapa para asegurar hermeticidad"
+      ],
+      "analysis": "El Skaza Bokashi Organko 1 es el estándar de referencia en Europa para procesar todo tipo de restos de cocina, incluidas sobras proteicas. Su volumen de 16 litros permite compactar capas alternas de comida cocinada y salvado activo sin quedarse corto a mitad de semana.",
+      "queryES": "Skaza Bokashi Organko 1",
+      "queryUS": "Skaza Bokashi Organko 1"
+    },
+    {
+      "name": "SCD Probiotics All Seasons Bokashi",
+      "badge": "Referencia América 19L",
+      "bestFor": "Hogares en EE. UU. y Latinoamérica que procesan alto volumen de sobras cocinadas",
+      "capacity": "19 litros (5 galones)",
+      "method": "Fermentación láctica en cubo hermético con grifo",
+      "cycleTime": "14 días de fermentación cerrada",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Volumen de 5 galones con tapa a presión de cierre estanco",
+        "Incluye grifo inferior y bolsa de salvado SCD Probiotics",
+        "Plástico libre de BPA apto para contacto alimentario"
+      ],
+      "pros": [
+        "Gran capacidad para familias de 4 o más personas",
+        "Salvado oficial de alta viabilidad microbiana",
+        "Muy resistente al prensado intenso"
+      ],
+      "cons": [
+        "La tapa a presión requiere algo de fuerza para abrirla diariamente",
+        "Peso considerable al llenarse por completo"
+      ],
+      "analysis": "El SCD Probiotics All Seasons Bokashi de 19 litros domina el mercado estadounidense por su capacidad y por la potencia de su salvado inoculado, capaz de estabilizar sin olores restos de carne, pescado y quesos curados.",
+      "queryES": "SCD Probiotics Bokashi",
+      "queryUS": "SCD Probiotics All Seasons Bokashi"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ciencia-del-ph-acido-contra-putrefaccion",
+      "heading": "La ciencia del Bokashi: por qué el pH ácido frena la putrefacción",
+      "level": 2,
+      "paragraphs": [
+        "En un compostador abierto o en una vermicompostera, tirar carne o pescado desencadena la acción de bacterias proteolíticas anaeróbicas que liberan cadaverina, putrescina, amoníaco y ácido sulfhídrico. Esos compuestos generan el olor nauseabundo típico de la carne en mal estado y atraen moscas verdes y roedores a decenas de metros.",
+        "El método Bokashi sigue el mismo principio de conservación que el chucrut, el yogur o el ensilado agrícola. El salvado inoculado aporta lactobacilos y levaduras que consumen rápidamente los carbohidratos disponibles y producen ácido láctico. En pocos días, el pH interno del cubo desciende por debajo de 4,0. A esa acidez, las bacterias responsables de la putrefacción y la mayoría de patógenos quedan inhibidos, preservando las proteínas en un estado encurtido sin olor fétido."
+      ],
+      "bullets": [
+        "pH 3,5 - 4,0: barrera biológica natural contra bacterias de putrefacción.",
+        "Aroma esperado al abrir: agrio suave a vinagre de sidra o cerveza fermentada.",
+        "Presencia de moho blanco algodonoso en superficie: señal positiva de levaduras activas."
+      ]
+    },
+    {
+      "id": "reglas-practicas-para-carne-pescado-y-lacteos",
+      "heading": "Reglas prácticas para añadir carne, pescado y lácteos sin errores",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el Bokashi admite proteínas animales, no debes llenar el cubo únicamente de carne cruda o grasa líquida. Las proteínas puras tienen pocos azúcares fermentables para alimentar a los lactobacilos. Por eso conviene mezclar siempre los restos de carne, pescado o queso con restos ricos en carbohidratos (peladuras de fruta, restos de pan, arroz, pasta o posos de café) y duplicar ligeramente la dosis de salvado inoculado sobre esa capa.",
+        "Corta las piezas grandes de carne en trozos pequeños de 3 a 4 centímetros para que el salvado cubra toda la superficie y no queden bolsas de aire atrapadas. Con los lácteos líquidos (leche estropeada o suero de yogur), escúrrelos antes; un exceso de líquido lácteo puede saturar el fondo del cubo y generar olor agrio intenso en el grifo."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Si añades espinas de pescado o restos de carne, espolvorea dos cucharadas soperas de salvado Bokashi en lugar de una, y entierra esa capa debajo de peladuras vegetales antes de compactar con el pisón."
+      }
+    },
+    {
+      "id": "huesos-aceites-y-sobras-cocinadas",
+      "heading": "Qué hacer con huesos, aceites de fritura y comida muy salada",
+      "level": 2,
+      "paragraphs": [
+        "Los restos de guisos, pasta con tomate, pan duro y arroz cocido fermentan con extraordinaria rapidez en el cubo Bokashi. En cuanto a los huesos pequeños de pollo o conejo y las cáscaras de marisco, pueden entrar en el cubo sin problema: el medio ácido extrae parte de su calcio y los vuelve quebradizos, aunque seguirán tardando varios meses en deshacerse del todo una vez enterrados en el jardín.",
+        "Evita verter aceite de freidora usado o grandes cantidades de salsa muy aceitosa, ya que la grasa recubre el salvado e impide el contacto microbiano. Los restos normales de aceite adheridos a una ensalada o a un plato de carne, en cambio, son perfectamente tolerados."
+      ]
+    },
+    {
+      "id": "enterrado-y-fase-final-en-tierra",
+      "heading": "Cómo enterrar el Bokashi con proteínas sin atraer perros ni ratas",
+      "level": 2,
+      "paragraphs": [
+        "Tras completar los 14 días de fermentación sellada, la comida conserva su forma original pero está encurtida y ácida. Si tienes jardín, cava una zanja de al menos 25 a 30 centímetros de profundidad, vuelca el contenido, mézclalo con un poco de tierra del fondo y cúbrelo con un mínimo de 15 a 20 centímetros de tierra compactada encima.",
+        "Ese grosor de cobertura es fundamental cuando has fermentado carne o pescado: la acidez inicial del Bokashi ya resulta poco atractiva para los roedores, pero enterrarlo a buena profundidad bloquea cualquier rastro oloroso para perros curiosos durante las dos primeras semanas, mientras los microorganismos del suelo neutralizan el pH y disuelven por completo la materia."
+      ]
+    },
+    {
+      "id": "errores-que-estropean-la-fermentacion",
+      "heading": "Señales de alerta: cuándo ha fallado la fermentación y cómo rescatarla",
+      "level": 2,
+      "paragraphs": [
+        "Si al abrir la tapa percibes un olor intenso a amoníaco, basura podrida o ves moho negro o verde azulado extendido, significa que entró oxígeno (tapa mal cerrada), faltó salvado inoculado o quedó líquido acumulado sin drenar. No tires el cubo entero de inmediato.",
+        "Drena todo el líquido del fondo por el grifo, espolvorea un puñado generoso de salvado Bokashi fresco o incluso un chorro de melaza diluida, compacta con fuerza para expulsar el aire y sella el cubo revisando que la junta esté limpia. Si el mal olor persiste tras cuatro días, la opción más segura es enterrar esa tanda directamente en una zanja profunda del jardín."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Se puede echar carne cruda estropeada en el cubo Bokashi?",
+      "answer": "Si ya está en estado avanzado de putrefacción y huele mal antes de entrar, es mejor desecharla en el contenedor de orgánico municipal, porque las bacterias patógenas ya dominan la pieza. Si está fresca o recién cocinada, fermenta sin problema."
+    },
+    {
+      "question": "¿Puedo echar el Bokashi con carne y queso en una vermicompostera?",
+      "answer": "Sí, pero solo después de los 14 días de fermentación completa y en dosis pequeñas cada vez, enterrado en una esquina de la bandeja para que las lombrices puedan apartarse mientras el pH ácido se neutraliza en unos días."
+    },
+    {
+      "question": "¿La comida muy salada mata las bacterias del Bokashi?",
+      "answer": "Los restos de comida doméstica con sal normal de cocina no detienen la fermentación láctica. Únicamente debes evitar salmueras concentradas o agua de cocción saturada de sal."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadoras-bokashi-cocina",
+    "mejores-cubos-compost-encimera-filtro-carbon",
+    "skaza-bokashi-organko-2-opiniones",
+    "hozelock-bokashi-kitchen-composter-16l"
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "id": 129,
+  "slug": "al-ko-jumbo-800-compostador-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "compostadores-jardin",
+  "title": "AL-KO Jumbo 800L: Análisis del Compostador Hexagonal",
+  "metaDescription": "Revisamos el AL-KO Jumbo de 800 litros: geometría hexagonal que optimiza el flujo de aire, plástico reciclado grueso y capacidad para jardines amplios.",
+  "primaryKeyword": "al ko jumbo 800 compostador",
+  "secondaryKeywords": [
+    "al ko jumbo 800 opiniones",
+    "compostador al ko 800l",
+    "compostador hexagonal jardin",
+    "al ko k390"
+  ],
+  "searchIntentSummary": "Análisis comercial del modelo AL-KO Jumbo 800.",
+  "amazonBrandsModels": [
+    "AL-KO Jumbo 800",
+    "AL-KO K390",
+    "Keter Mega Composter 650L"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "800 litros (base hexagonal)",
+    "methodOrPhase": "Compostaje estático termófilo",
+    "cycleOrTemp": "Fase térmica 50–65 °C en grandes lotes"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-01",
+  "publishedAt": "2027-02-01",
+  "updatedAt": "2027-02-01",
+  "readTime": "7 min de lectura",
+  "wordCount": 1469,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El AL-KO Jumbo 800 es uno de los compostadores de jardín de mayor capacidad real para parcelas grandes (más de 500 m²) con abundante césped, hojas y poda triturada. Su geometría hexagonal mejora la circulación del aire hacia el núcleo y ofrece una estabilidad estructural superior a la de muchos modelos cuadrados económicos, aunque carece de base incluida y exige espacio amplio.",
+  "comparisonTable": {
+    "caption": "Comparativa de AL-KO Jumbo 800 frente a AL-KO K390 y Keter Mega Composter 650L",
+    "headers": [
+      "Modelo",
+      "Volumen útil",
+      "Geometría",
+      "Dimensiones aprox.",
+      "Puertas de extracción",
+      "Jardín recomendado"
+    ],
+    "rows": [
+      [
+        "AL-KO Jumbo 800",
+        "800 litros",
+        "Hexagonal (6 lados)",
+        "123 x 123 x 106 cm",
+        "Dos paneles inferiores amplios",
+        "500 a 1.500 m²"
+      ],
+      [
+        "AL-KO K390",
+        "390 litros",
+        "Hexagonal (6 lados)",
+        "96 x 96 x 84 cm",
+        "Extracción inferior frontal",
+        "150 a 400 m²"
+      ],
+      [
+        "Keter Mega Composter 650L",
+        "650 litros",
+        "Rectangular modular",
+        "87 x 87 x 107 cm",
+        "2 compuertas inferiores",
+        "350 a 800 m²"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "AL-KO Jumbo 800",
+      "badge": "Gran Capacidad Hexagonal",
+      "bestFor": "Jardines amplios (500–1.500 m²) con mucho césped, hojas de otoño y restos de huerto",
+      "capacity": "800 litros",
+      "method": "Compostador estático abierto al suelo con aireación perimetral",
+      "cycleTime": "3 a 6 meses según volteo y humedad",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Diseño hexagonal en polipropileno reciclado resistente a heladas y rayos UV",
+        "Tapa superior dividida en dos hojas abatibles para cargar con comodidad",
+        "Ranuras horizontales de ventilación en los seis paneles laterales"
+      ],
+      "pros": [
+        "Alcanza fácilmente temperaturas termófilas (55–65 °C) gracias a su enorme masa crítica",
+        "La forma hexagonal reduce las esquinas muertas frías donde el compost no madura",
+        "Montaje encajable sin tornillería compleja"
+      ],
+      "cons": [
+        "Ocupa más de 1,2 metros de ancho, difícil de esconder en jardines pequeños",
+        "No incluye rejilla de suelo antiroedores (debe comprarse aparte si hay topos o ratones)"
+      ],
+      "analysis": "El AL-KO Jumbo 800 destaca en un aspecto técnico que a menudo se ignora al comparar compostadores: la geometría. En un cajón cuadrado barato, las cuatro esquinas en ángulo recto suelen quedarse secas y frías mientras el centro fermenta. Al adoptar una planta hexagonal de seis lados, el Jumbo 800 se aproxima a un cilindro, repartiendo de forma mucho más homogénea el calor metabólico y permitiendo que las corrientes de convección suban desde la base por todo el perímetro. Con 800 litros de volumen, tiene masa suficiente para mantener la actividad térmica incluso durante inviernos fríos en el centro o norte de España. La tapa superior de doble hoja permite abrir solo medio compartimento para echar cubos de cocina sin perder calor, o abrir ambas para volcar sacos de hojas o el cesto del cortacésped.",
+      "queryES": "AL-KO Jumbo 800 compostador",
+      "queryUS": "AL-KO Jumbo 800L Composter"
+    },
+    {
+      "name": "AL-KO K390",
+      "badge": "Hermano Compacto",
+      "bestFor": "Jardines medianos de hasta 400 m² que buscan la misma calidad hexagonal en menos espacio",
+      "capacity": "390 litros",
+      "method": "Compostador estático hexagonal abierto",
+      "cycleTime": "4 a 6 meses",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Mismo concepto hexagonal que el Jumbo 800 pero con la mitad de volumen",
+        "Altura contenida de 84 cm muy cómoda para remover con horca",
+        "Plástico reciclado robusto estabilizado contra rayos UV"
+      ],
+      "pros": [
+        "Más manejable en jardines urbanos o adosados",
+        "Su menor altura facilita llegar al fondo con un aireador manual"
+      ],
+      "cons": [
+        "Se llena rápido en otoño si tienes varios árboles caducifolios",
+        "Menor inercia térmica en heladas prolongadas que el modelo de 800 L"
+      ],
+      "analysis": "El AL-KO K390 traslada todas las virtudes del diseño hexagonal del Jumbo a un formato de 390 litros apto para familias de 3 o 4 personas con un jardín estándar. Su altura de 84 cm resulta especialmente ergonómica para personas de estatura media que quieren airear la pila semanalmente sin chocar con los bordes superiores. Si dudas entre el K390 y el Jumbo 800, mide primero cuántas bolsas de césped y hojas recoges en primavera y otoño: si superas los 4–5 sacos grandes al mes, el K390 se te quedará pequeño en semanas.",
+      "queryES": "AL-KO K390 compostador",
+      "queryUS": "AL-KO K390 Composter"
+    },
+    {
+      "name": "Keter Mega Composter 650L",
+      "badge": "Rival Modular",
+      "bestFor": "Quienes prefieren paredes altas y estética tipo madera/resina oscura",
+      "capacity": "650 litros",
+      "method": "Compostador estático de resina con base opcional",
+      "cycleTime": "3 a 5 meses",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Estructura rectangular alta (107 cm) con menor huella en planta (87 x 87 cm)",
+        "Doble compuerta inferior para cosecha de compost maduro",
+        "Acabado de resina texturizada muy discreto visualmente"
+      ],
+      "pros": [
+        "Aprovecha mejor el espacio vertical si tienes un rincón estrecho",
+        "Buena relación volumen-precio en Amazon"
+      ],
+      "cons": [
+        "Paredes más delgadas que pueden abombarse ligeramente al compactarse el compost",
+        "Las esquinas de 90 grados retienen algo más de material seco sin descomponer"
+      ],
+      "analysis": "El Keter Mega Composter 650L es el competidor más directo del AL-KO Jumbo 800 cuando buscas gran capacidad sin gastar demasiado. Su principal ventaja es la huella en el suelo: ocupa apenas 87 x 87 cm frente a los 123 x 123 cm del AL-KO, ganando volumen hacia arriba. A cambio, los paneles de Keter son algo menos rígidos bajo presión lateral intensa y su altura de 107 cm hace un poco más incómodo voltear el fondo con pala o horca.",
+      "queryES": "Keter Mega Composter 650L",
+      "queryUS": "Keter Mega Composter 650L"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-el-diseno-hexagonal-en-800-litros",
+      "heading": "Por qué importa la geometría hexagonal en compostadores de 800 litros",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un compostador supera los 600 litros, el peso de la materia orgánica húmeda ejerce una presión considerable hacia los laterales. En cajas cuadradas de plástico fino, esa presión acaba abombando las paredes centrales y desencajando las pestañas de las tapas.",
+        "La estructura hexagonal del AL-KO Jumbo 800 distribuye la carga radialmente a través de seis ángulos obtusos, aumentando la rigidez mecánica sin necesidad de barras metálicas internas. Además, al acercarse a una sección circular, las bacterias aeróbicas trabajan de forma más uniforme en todo el perímetro, reduciendo las bolsas de material seco en los vértices."
+      ]
+    },
+    {
+      "id": "instalacion-sobre-tierra-y-proteccion-antiroedores",
+      "heading": "Instalación correcta sobre tierra y protección contra roedores",
+      "level": 2,
+      "paragraphs": [
+        "Al ser un compostador abierto en la base, el AL-KO Jumbo 800 debe colocarse siempre directamente sobre tierra desnuda o césped nivelado (nunca sobre hormigón si buscas drenaje natural y acceso de lombrices de tierra). Ese contacto permite que los microorganismos autóctonos, escarabajos y lombrices suban de forma natural a colonizar la pila.",
+        "Si vives en una zona rural o cerca de campos donde hay topillos o ratones, coloca antes de montar el compostador una malla metálica galvanizada de cuadro fino (máximo 10 x 10 mm) grapada o asentada bajo el perímetro hexagonal. Así dejas pasar el agua y las lombrices, pero bloqueas cualquier excavación de roedores."
+      ],
+      "callout": {
+        "label": "Base Estructurante",
+        "text": "Antes de echar restos de cocina o césped en el Jumbo 800 recién montado, cubre el suelo interior con una cama de 15 cm de ramas gruesas partidas. Ese colchón drenará el exceso de lluvia y permitirá que entre aire por debajo."
+      }
+    },
+    {
+      "id": "como-cosechar-sin-desmontar-el-compostador",
+      "heading": "Cómo cosechar compost maduro por abajo sin desmontar los paneles",
+      "level": 2,
+      "paragraphs": [
+        "El AL-KO Jumbo 800 incorpora paneles inferiores extraíbles para sacar el compost maduro de la base mientras sigues cargando restos frescos por arriba. Sin embargo, cuando una pila de 800 litros está bien asentada, el peso superior puede hacer que el material forme un puente y no baje solo al abrir la compuerta.",
+        "Para cosechar con comodidad, utiliza un rastrillo de mano o una pala estrecha para retirar el compost oscuro del fondo, y empuja después con un aireador desde arriba para asentar las capas intermedias. Una vez al año, muchos usuarios prefieren desmontar dos paneles laterales en primavera, sacar todo el compost maduro de golpe, tamizarlo y volver a encajar la estructura en diez minutos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: ¿necesitas realmente 800 litros o te basta con menos?",
+    "paragraphs": [
+      "El AL-KO Jumbo 800 es la elección acertada si tienes un jardín de al menos 500 m² con césped, setos y árboles, o si gestionas un huerto familiar amplio donde generas muchos restos vegetales de golpe. En ese escenario, un compostador de 300–400 litros se desborda en la primera poda de primavera.",
+      "Por el contrario, si tu parcela es un jardín pequeño de menos de 250 m² y solo generas restos de cocina y algo de hojarasca, un volumen de 800 litros tardará demasiado en llenarse para alcanzar temperatura termófila; en ese caso te conviene mucho más su hermano pequeño, el AL-KO K390, o un modelo de 400 litros con paredes térmicas aisladas como el Graf Thermo-King."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El AL-KO Jumbo 800 incluye rejilla de suelo o base plástica?",
+      "answer": "No, viene abierto por abajo para favorecer el contacto directo con la tierra, el drenaje del agua y la entrada natural de lombrices y microorganismos del suelo."
+    },
+    {
+      "question": "¿Cuánto tarda en llenarse y producir compost?",
+      "answer": "En un jardín de 600–800 m², suele llenarse por completo en 3 a 5 meses combinando restos de cocina, césped y poda triturada. El primer compost maduro de la capa inferior se cosecha a los 4–6 meses."
+    },
+    {
+      "question": "¿Resiste bien las heladas y el viento fuerte?",
+      "answer": "Sí, su polipropileno reciclado grueso soporta temperaturas bajo cero sin quebrarse. Cuando está vacío al principio, conviene anclarlo con unas piquetas o llenar la base con ramas pesadas para que el viento fuerte no lo desplace."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadores-jardin-exterior",
+    "graf-garantia-thermo-king-compostador-termico",
+    "keter-mega-composter-650l-analisis",
+    "prosperplast-compogreen-380l-analisis"
+  ]
+}

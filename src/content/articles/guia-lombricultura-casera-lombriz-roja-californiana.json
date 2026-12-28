@@ -1,0 +1,202 @@
+{
+  "id": 43,
+  "slug": "guia-lombricultura-casera-lombriz-roja-californiana",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "vermicompostadoras-lombrices",
+  "title": "Guía Completa de Lombricultura Casera con Lombriz Californiana",
+  "metaDescription": "Todo para empezar tu criadero doméstico de Eisenia fetida en piso o patio: cama inicial, alimentación semanal, humedad, cosecha y reproducción.",
+  "primaryKeyword": "lombricultura casera lombriz roja californiana",
+  "secondaryKeywords": [
+    "como criar lombrices californianas",
+    "vermicompostaje paso a paso",
+    "hacer humus de lombriz en casa"
+  ],
+  "searchIntentSummary": "Artículo pilar informativo de lombricultura doméstica.",
+  "amazonBrandsModels": [
+    "Plastia Urbalive Worm Farm",
+    "Worm Factory 360"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "15 - 25 °C · Humedad 75-80 %",
+    "methodOrPhase": "Vermicompostaje continuo",
+    "cycleOrTemp": "pH 6,5 - 7,5 · Humus en 3 meses"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1256,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La lombricultura casera utiliza lombrices rojas californianas (Eisenia fetida) para transformar restos vegetales en humus de lombriz sin olores, ideal incluso dentro de un piso. Requiere una temperatura de 15 a 25 °C, humedad del 75-80 % (más alta que el compost tradicional) y pH neutro (6,5-7,5). Una población inicial de 500 lombrices digiere unos 250 g diarios y se duplica cada 90 días.",
+  "comparisonTable": {
+    "caption": "Parámetros vitales de la lombriz roja californiana (Eisenia fetida)",
+    "headers": [
+      "Parámetro",
+      "Rango óptimo",
+      "Límite crítico de supervivencia",
+      "Cómo controlarlo en casa"
+    ],
+    "rows": [
+      [
+        "Temperatura del lecho",
+        "18 °C a 24 °C",
+        "< 5 °C (letargo) / > 32 °C (muerte)",
+        "Ubicar a la sombra en interior, balcón o garaje"
+      ],
+      [
+        "Humedad del sustrato",
+        "75 % a 80 %",
+        "< 50 % (asfixia cutánea)",
+        "Al apretar un puñado caen 2 o 3 gotas de agua"
+      ],
+      [
+        "pH del medio",
+        "6,5 a 7,5",
+        "< 5,5 (acidez letal) / > 8,5",
+        "Añadir cáscara de huevo molida y evitar exceso de cítricos"
+      ],
+      [
+        "Tasa de alimentación",
+        "50 % de su peso al día",
+        "Sobreproteína (> 100 % peso)",
+        "Empezar con puñados pequeños 1-2 veces/semana"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Plastia Urbalive Worm Farm",
+      "badge": "Diseño Más Limpio para Interior",
+      "bestFor": "Pisos, cocinas y terrazas cubiertas que buscan estética y cero olores",
+      "capacity": "2 bandejas de trabajo de 20 L + depósito de lixiviados",
+      "method": "Vermicompostaje vertical por bandejas migratorias",
+      "cycleTime": "2 a 3 meses por bandeja",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Diseño premiado con patas de madera maciza y acabados mates",
+        "Grifo inferior para drenar té o lixiviado de lombriz sin fugas",
+        "Tapa ajustada con ventilación perimetral antimosquitas"
+      ],
+      "pros": [
+        "Se integra como un mueble moderno en cocina o lavadero",
+        "Fácil limpieza de bandejas y vaciado cómodo del líquido",
+        "Muy estable térmicamente dentro de casa"
+      ],
+      "cons": [
+        "Incluye solo dos bandejas de serie (ampliables aparte)",
+        "Precio superior a modelos básicos de plástico"
+      ],
+      "analysis": "La Plastia Urbalive Worm Farm elimina el prejuicio de que criar lombrices en casa da mal aspecto o huele a establo. Su sistema de bandejas perforadas aprovecha el instinto natural de la Eisenia fetida de subir hacia la comida fresca: cuando la bandeja inferior está llena de humus oscuro, colocas encima la segunda bandeja con restos nuevos y las lombrices migran hacia arriba en 2 o 3 semanas, dejando el abono casi libre de ejemplares para cosecharlo limpio.",
+      "queryES": "Plastia Urbalive vermicompostadora",
+      "queryUS": "Urbalive Worm Farm composter"
+    },
+    {
+      "name": "Worm Factory 360",
+      "badge": "Mayor Capacidad Modular",
+      "bestFor": "Familias que generan más residuos y quieren hasta 4 o 5 bandejas",
+      "capacity": "4 bandejas apilables (ampliable a 6)",
+      "method": "Vermicompostaje en torre de flujo ascendente",
+      "cycleTime": "2 a 4 meses por ciclo completo",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Tapa termodinámica que favorece la circulación ascendente de aire",
+        "Incluye bloque de fibra de coco, piedra pómez, papel y guía",
+        "Base con grifo colector de lixiviado y escalera antiahogamiento"
+      ],
+      "pros": [
+        "Gran capacidad de procesamiento semanal con 4 bandejas",
+        "Rampa interior en el depósito inferior para que las lombrices suban si caen",
+        "Muy robusta y fácil de apilar sin atascos"
+      ],
+      "cons": [
+        "Estética más utilitaria, pensada para galería, patio o garaje",
+        "Con todas las bandejas llenas pesa bastante al moverla"
+      ],
+      "analysis": "La Worm Factory 360 es uno de los sistemas más probados en lombricultura doméstica. Su rampa de rescate en la bandeja base evita que las lombrices que bajan accidentalmente mueran ahogadas en el lixiviado acumulado. Al contar con cuatro bandejas de serie, permite mantener una rotación muy fluida para hogares de 3 a 4 personas sin saturar la población.",
+      "queryES": "Worm Factory 360 vermicompostadora",
+      "queryUS": "Worm Factory 360 worm composter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-elegir-lombricultura-en-piso",
+      "heading": "Por qué la lombricultura funciona dentro de casa sin olores",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia del compostaje termófilo de jardín, la vermicompostera no necesita alcanzar altas temperaturas ni acumular cientos de litros para funcionar. Las lombrices rojas californianas respiran a través de la piel y consumen bacterias y hongos que colonizan los restos blandos en la superficie, manteniendo un entorno 100 % aeróbico.",
+        "Cuando el lecho está bien aireado y no hay exceso de comida pudriéndose, el único aroma al abrir la tapa es el de tierra húmeda de bosque. Ocupa menos de medio metro cuadrado en una cocina, balcón sombreado o trastero ventilado."
+      ]
+    },
+    {
+      "id": "arranque-cama-inicial-y-poblacion",
+      "heading": "Paso 1: Montar la cama inicial y soltar el pie de cría",
+      "level": 2,
+      "paragraphs": [
+        "Antes de introducir tus lombrices, prepara una cama esponjosa de 8 a 10 cm de espesor mezclando fibra de coco hidratada sin sales y cartón marrón troceado húmedo. Añade un puñado pequeño de tierra de jardín o arena fina lavada (ayuda a su molleja a triturar fibras) y media cucharada de cáscara de huevo molida para tamponar el pH.",
+        "Suelta encima entre 500 y 1.000 lombrices adultas (unos 250-500 g). Deja la luz encendida encima las primeras 24 horas: como son fotofóbicas, se enterrarán rápido en la cama en lugar de explorar las paredes."
+      ],
+      "callout": {
+        "label": "Regla de Inicio",
+        "text": "Espera 48 a 72 horas tras soltar las lombrices antes de echar la primera ración de comida; necesitan adaptarse primero a su nuevo hogar."
+      }
+    },
+    {
+      "id": "alimentacion-semanal-y-proporcion",
+      "heading": "Paso 2: Cómo alimentar sin provocar acidificación ni mosquitas",
+      "level": 2,
+      "paragraphs": [
+        "Durante el primer mes, alimenta con moderación: unos 150-200 g dos veces por semana para 500 lombrices. Entierra siempre los restos frescos (peladuras de fruta, verdura, posos de café, bolsitas de té sin grapas) bajo 3 o 4 cm de cartón húmedo o del propio sustrato de la cama.",
+        "Esta cobertura cumple una doble función: impide que las moscas de la fruta (Drosophila) pongan huevos sobre la fruta expuesta y absorbe la humedad excesiva de las verduras. No eches comida nueva hasta que hayan consumido al menos el 80 % de la tanda anterior."
+      ]
+    },
+    {
+      "id": "control-humedad-temperatura-y-lixiviado",
+      "heading": "Paso 3: Control de humedad, temperatura y uso del lixiviado",
+      "level": 2,
+      "paragraphs": [
+        "Las lombrices respiran por la piel, por lo que necesitan una humedad alta y constante del 75 % al 80 %, pero sin encharcamiento. Si al apretar un puñado del lecho no cae ni una gota, pulveriza agua sin cloro. Si gotea a chorro, añade cartón seco troceado y deja el grifo inferior abierto.",
+        "El líquido oscuro que cae al depósito inferior (lixiviado) no es «té de humus» puro, sino agua sobrante con nutrientes arrastrados. Dilúyelo siempre al 1:10 con agua limpia antes de regar macetas y úsalo en pocos días para que no fermente."
+      ]
+    },
+    {
+      "id": "cosecha-del-humus-y-reproduccion",
+      "heading": "Paso 4: Cosecha limpia del humus y ritmo de reproducción",
+      "level": 2,
+      "paragraphs": [
+        "En una vermicompostera de bandejas, la primera bandeja suele llenarse de humus negro con textura de posos de café en 2 a 4 meses. Al colocar la segunda bandeja perforada encima y alimentar únicamente arriba, casi todas las lombrices subirán por los agujeros en 15-21 días buscando alimento.",
+        "En condiciones estables (20 °C y buena alimentación), una población sana de Eisenia fetida duplica su número cada 90 días, autorregulándose según el espacio y la comida disponible sin desbordar el recipiente."
+      ],
+      "bullets": [
+        "Humus sólido maduro: color negro intenso, sin restos reconocibles, pH ~7,0.",
+        "Dosis en macetas: mezcla 15-20 % de humus con sustrato universal o aplica 2 cucharadas en superficie.",
+        "Cocones (huevos): pequeñas cápsulas amarillentas del tamaño de un grano de arroz; devuélvelos a la bandeja activa si los ves al cosechar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántas lombrices necesito para empezar en casa?",
+      "answer": "Para una persona o pareja, un núcleo de 500 lombrices (aprox. 250 g) es suficiente para arrancar. Para familias de 3 o 4 personas que generan más restos diarios, conviene empezar con 1.000 ejemplares."
+    },
+    {
+      "question": "¿Las lombrices se escapan por la casa?",
+      "answer": "No si el entorno es confortable. Solo intentan salir de la vermicompostera si hay exceso de acidez (pH < 5,5), falta de oxígeno por encharcamiento, calor extremo (> 30 °C) o vibraciones continuas."
+    },
+    {
+      "question": "¿Qué hago si me voy de vacaciones 2 o 3 semanas?",
+      "answer": "Aliméntalas con una ración normal más un par de hojas de cartón húmedo y un trozo grande de calabaza o melón que tarda más en degradarse; aguantan perfectamente 3 semanas sin atención si no pasan calor extremo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-vermicompostadoras-domesticas-lombrices",
+    "plastia-urbalive-vermicompostador-analisis",
+    "worm-factory-360-vermicompostadora-bandejas",
+    "urban-worm-bag-version-2-analisis"
+  ]
+}

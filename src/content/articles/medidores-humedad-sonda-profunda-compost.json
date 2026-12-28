@@ -1,0 +1,246 @@
+{
+  "id": 185,
+  "slug": "medidores-humedad-sonda-profunda-compost",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "termometros-medidores-compost",
+  "title": "Medidores de Humedad de Sonda Profunda para Compostaje",
+  "metaDescription": "Comparamos sondas de humedad analógicas y calibrables para mantener el 50% en pilas de jardín y el 80% en vermicompostadoras sin pudriciones.",
+  "primaryKeyword": "medidor humedad compostaje",
+  "secondaryKeywords": [
+    "higrometro compostaje",
+    "sonda humedad profunda",
+    "controlar humedad vermicompost",
+    "medidor humedad tierra largo"
+  ],
+  "searchIntentSummary": "Guía comercial de medidores de humedad para compost.",
+  "amazonBrandsModels": [
+    "REOTEMP Garden and Compost Moisture Meter",
+    "XLUX T10",
+    "Sonkir 3-in-1"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Sondas de 18 a 38 cm",
+    "methodOrPhase": "Rango óptimo 45-65 %",
+    "cycleOrTemp": "Sin pilas / lectura directa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-01",
+  "publishedAt": "2027-03-01",
+  "updatedAt": "2027-03-01",
+  "readTime": "8 min de lectura",
+  "wordCount": 1430,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un medidor de humedad de sonda profunda evita que tu pila de compost se seque por debajo del 40 % o se pudra por encima del 70 % sin necesidad de escarbar con la mano. El modelo más preciso y robusto para pilas profundas y vermicompostadoras es el REOTEMP Garden and Compost Moisture Meter (sonda de 38 cm calibrable), mientras que XLUX T10 y Sonkir 3-in-1 ofrecen opciones económicas para jardineras y macetas.",
+  "comparisonTable": {
+    "caption": "Comparativa de medidores de humedad para compost y vermicompostaje",
+    "headers": [
+      "Modelo",
+      "Longitud sonda",
+      "Calibrable",
+      "Alimentación",
+      "Escala",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "REOTEMP Garden & Compost",
+        "38 cm (15\")",
+        "Sí (tornillo de ajuste)",
+        "1 pila AA (electrodo activo)",
+        "0 a 10 (seco a mojado)",
+        "Pilas de compost y tambores"
+      ],
+      [
+        "XLUX T10",
+        "18,5 cm",
+        "No",
+        "Sin pilas",
+        "1 a 10 (Dry / Moist / Wet)",
+        "Vermicompostadoras y macetas"
+      ],
+      [
+        "Sonkir 3-in-1",
+        "17,5 cm",
+        "No",
+        "Sin pilas",
+        "1 a 10 + pH + luz",
+        "Semilleros, huerta y sustrato"
+      ],
+      [
+        "Dr.meter S10",
+        "20 cm",
+        "No",
+        "Sin pilas",
+        "1 a 10 (código colores)",
+        "Uso básico económico"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "REOTEMP Garden and Compost Moisture Meter",
+      "badge": "Profesional",
+      "bestFor": "Pilas de compostaje grandes, compostadores de jardín y control de tambores giratorios",
+      "capacity": "Sonda de 38 cm de acero inoxidable",
+      "method": "Medición eléctrica calibrable por conductividad",
+      "cycleTime": "Lectura instantánea por botón",
+      "priceRange": "€€€",
+      "keySpecs": [
+        "Vástago largo de 38 cm (15 pulgadas) resistente a la torsión",
+        "Dial de calibración manual para ajustar la referencia húmedo/seco",
+        "Funciona con 1 pila AA para ofrecer lecturas estables en materia fibrosa"
+      ],
+      "pros": [
+        "Único modelo doméstico diseñado específicamente para la textura gruesa del compost",
+        "Alcanza el núcleo de la pila sin ensuciarte los brazos",
+        "Permite calibrar el punto óptimo (45-55 %) según tu mezcla habitual"
+      ],
+      "cons": [
+        "Precio notablemente superior a las sondas de jardín sencillas",
+        "Depende de una pila AA para activar la lectura"
+      ],
+      "analysis": "La mayoría de higrómetros baratos fallan en el compost porque están pensados para tierra fina de maceta, no para una mezcla esponjosa con cáscaras, cartón y viruta. El REOTEMP Garden and Compost Moisture Meter resuelve este problema con una sonda de 38 cm de acero inoxidable grueso y un circuito activo alimentado por pila AA que mide con fiabilidad al pulsar el botón superior. Su gran ventaja diferencial es la rueda de calibración: puedes hacer una vez la prueba del puño (cuando el compost está húmedo como una esponja escurrida) y fijar esa marca en el dial. A partir de ese día, bastará clavar la sonda en dos o tres puntos del compostador para saber en segundos si toca regar o añadir material marrón seco.",
+      "queryES": "REOTEMP medidor humedad compost",
+      "queryUS": "REOTEMP Garden and Compost Moisture Meter"
+    },
+    {
+      "name": "XLUX T10",
+      "badge": "Más Vendido",
+      "bestFor": "Vermicompostadoras de bandejas, Bokashi en tierra y macetas de huerto urbano",
+      "capacity": "Sonda simple de 18,5 cm",
+      "method": "Medición pasiva sin pilas por diferencia de potencial",
+      "cycleTime": "Lectura en 5-10 segundos",
+      "priceRange": "€",
+      "keySpecs": [
+        "Sonda única de metal pulido que daña menos las raíces y lombrices",
+        "No requiere pilas ni baterías externas",
+        "Esfera grande y clara dividida en rojo (seco), verde (húmedo) y azul (mojado)"
+      ],
+      "pros": [
+        "Muy económico y extremadamente sencillo de leer",
+        "Ideal para bandejas de vermicompost de 15 a 20 cm de altura",
+        "Cero mantenimiento salvo limpiar la punta tras cada uso"
+      ],
+      "cons": [
+        "Demasiado corto para pilas de jardín de más de 50 cm",
+        "Si hay grandes bolsas de aire en compost grueso la aguja oscila"
+      ],
+      "analysis": "El XLUX T10 es el medidor de sonda más popular para controlar la humedad en sistemas de menor profundidad, especialmente vermicompostadoras de bandejas donde las lombrices rojas necesitan entre un 75 % y un 85 % de humedad constante. Su sonda única es menos invasiva que las horquillas dobles y penetra con suavidad en el lecho de fibra de coco y humus sin romper agregados ni lastimar lombrices. Al no llevar pilas, siempre está listo en un cajón. Para obtener una lectura fiel en compostaje, conviene presionar ligeramente la mezcla alrededor de la punta para asegurar buen contacto eléctrico y esperar 10 segundos antes de leer la aguja. Si se queda en la zona azul oscura (8-10), es señal de añadir cartón seco troceado.",
+      "queryES": "XLUX T10 medidor humedad suelo",
+      "queryUS": "XLUX T10 soil moisture meter"
+    },
+    {
+      "name": "Sonkir 3-in-1",
+      "badge": "Multifunción",
+      "bestFor": "Aficionados al huerto que desean revisar humedad, pH del compost maduro y luz",
+      "capacity": "Doble sonda de 17,5 cm",
+      "method": "Medición pasiva bimetálica 3 en 1",
+      "cycleTime": "Lectura en 30-60 segundos",
+      "priceRange": "€",
+      "keySpecs": [
+        "Selector frontal para alternar entre humedad, pH (3,5-8) y luz",
+        "Doble sonda de cobre y aluminio sin necesidad de pilas",
+        "Peso ultraligero ideal para llevar en el bolsillo del delantal"
+      ],
+      "pros": [
+        "Permite vigilar tanto la humedad como la acidez aproximada del compost terminado",
+        "Muy asequible y fácil de encontrar en Amazon España y USA",
+        "Útil también para semilleros y macetas tras tamizar el humus"
+      ],
+      "cons": [
+        "La medición de pH es orientativa y menos precisa que un peachímetro digital",
+        "Las dos sondas finas pueden doblarse si topan con ramas duras"
+      ],
+      "analysis": "El Sonkir 3-in-1 destaca por su versatilidad si, además de vigilar la humedad en bandejas de compost o vermicompost, quieres comprobar de forma orientativa si tu compost maduro ha alcanzado un pH neutro (6,5 a 7,5) antes de aplicarlo a las plantas. Aunque su escala de pH analógica no sustituye a un medidor químico de laboratorio, resulta muy práctica para detectar si una tanda con demasiados cítricos o precompost Bokashi sigue demasiado ácida. Sus dos puntas de 17,5 cm trabajan bien en compost tamizado, sustratos para semilleros y cubos pequeños; en cambio, conviene evitar clavarlo con fuerza en pilas con ramas gruesas para no doblar los electrodos.",
+      "queryES": "Sonkir 3 en 1 medidor humedad pH",
+      "queryUS": "Sonkir soil pH moisture meter 3 in 1"
+    },
+    {
+      "name": "Dr.meter S10",
+      "badge": "Económico",
+      "bestFor": "Control rápido de sustratos y pilas pequeñas con presupuesto mínimo",
+      "capacity": "Sonda de 20 cm",
+      "method": "Electrodo analógico sin pilas",
+      "cycleTime": "Lectura inmediata",
+      "priceRange": "€",
+      "keySpecs": [
+        "Varilla de 20 cm con escala numérica del 1 al 10",
+        "Cuerpo compacto de plástico ABS ligero",
+        "Sin baterías ni calibración compleja"
+      ],
+      "pros": [
+        "Un par de centímetros más largo que otros modelos básicos",
+        "Lectura directa rápida para detectar zonas secas en cajones",
+        "Precio muy bajo de entrada"
+      ],
+      "cons": [
+        "No debe dejarse clavado de forma permanente porque se oxida la punta",
+        "Construcción sencilla sensible a golpes"
+      ],
+      "analysis": "El Dr.meter S10 cumple con solvencia como primer higrómetro de apoyo para compostadores domésticos pequeños o jardineras profundas. Sus 20 cm de varilla llegan algo más abajo que los modelos estándar de 17 cm, permitiendo detectar si la capa superior está seca mientras el fondo acumula demasiada agua. Como ocurre con todas las sondas pasivas económicas, su durabilidad depende de limpiarla con un paño seco después de cada medición y no dejarla nunca enterrada de forma permanente en el compost húmedo, ya que los ácidos orgánicos corroen el metal en pocas semanas.",
+      "queryES": "Dr.meter S10 medidor humedad",
+      "queryUS": "Dr.meter S10 soil moisture meter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "humedad-ideal-compost-vs-vermicompost",
+      "heading": "Humedad ideal según tu método: pila caliente frente a lombrices",
+      "level": 2,
+      "paragraphs": [
+        "Controlar el porcentaje de agua es tan decisivo como equilibrar el carbono y el nitrógeno. Si una pila de compost tradicional baja del 40 % de humedad, las bacterias entran en latencia y el montón no coge temperatura aunque esté lleno de restos verdes. Si supera el 65-70 %, el agua expulsa el oxígeno de los poros y aparecen bacterias anaeróbicas responsables del olor a huevo podrido.",
+        "En una vermicompostadora el margen cambia: las lombrices rojas (Eisenia fetida) respiran a través de su piel húmeda y trabajan mejor entre un 75 % y un 85 % de humedad. Con una sonda profunda evitas adivinar a ojo y sabes exactamente cuándo pulverizar agua o cuándo añadir cartón seco."
+      ],
+      "bullets": [
+        "Compostaje aeróbico en pila o tambor: rango óptimo entre 45 % y 60 % (marca 4-6 en sonda).",
+        "Vermicompostaje con lombrices: rango óptimo entre 75 % y 85 % (marca 7-8 en sonda).",
+        "Compost maduro almacenado: entre 30 % y 40 % para evitar enmohecimiento."
+      ]
+    },
+    {
+      "id": "como-medir-correctamente-en-compost-grueso",
+      "heading": "Cómo evitar falsas lecturas en compost con bolsas de aire",
+      "level": 2,
+      "paragraphs": [
+        "Todos los medidores de humedad miden en realidad la conductividad eléctrica entre dos puntos metálicos de la sonda: cuanta más agua y sales disueltas hay, más sube la aguja. Si clavas la sonda en un hueco lleno de aire entre dos ramas o cáscaras secas, la lectura caerá en picado aunque el resto de la pila esté empapada.",
+        "Por eso debes realizar al menos tres mediciones en puntos distintos (centro, borde superior y tercio inferior) y presionar ligeramente la mezcla con la mano alrededor de la varilla antes de leer el dial. Además, limpia siempre la punta con un estropajo suave o paño seco tras cada uso para eliminar la película grasa o de cal que aísla el sensor."
+      ],
+      "callout": {
+        "label": "Error Común",
+        "text": "Nunca dejes la sonda clavada en el compostador entre mediciones: los ácidos húmicos oxidan la punta metálica y arruinan la calibración en pocos días."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: elegir sonda según la profundidad de tu compostador",
+    "paragraphs": [
+      "La longitud del vástago es el primer filtro técnico. Si usas un compostador de jardín de 300 a 600 litros o una pila en el suelo, una sonda corta de 17 cm solo leerá la corteza superficial, que casi siempre está más seca por evaporación. En esos casos necesitas una sonda larga de 35 a 40 cm como la del REOTEMP.",
+      "En cambio, para bandejas de vermicompostaje, macetas grandes o semilleros de compost tamizado, una sonda compacta de 18 a 20 cm como la XLUX T10 resulta más manejable, económica y precisa. Evita los modelos con pantallas digitales baratas si van a sufrir humedad constante en exterior: los diales analógicos sellados soportan mucho mejor el rocío y la suciedad del huerto."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué mi medidor marca seco si el compost se ve húmedo?",
+      "answer": "Puede deberse a que hay una bolsa de aire alrededor de la punta metálica o a que la mezcla tiene muy pocas sales minerales (por ejemplo, exceso de serrín limpio). Compacta suavemente el material junto a la sonda o calibra con la prueba del puño."
+    },
+    {
+      "question": "¿Sirve un medidor de humedad de plantas normal para compost?",
+      "answer": "Sirve para bandejas de lombrices o compost ya fino y tamizado, pero en pilas gruesas de jardín se queda corto de longitud y suele dar lecturas erráticas por los huecos de aire."
+    },
+    {
+      "question": "¿Qué diferencia hay entre la prueba del puño y usar una sonda?",
+      "answer": "La prueba del puño te obliga a cavar hasta el centro de la pila y apretar un puñado con la mano; la sonda te da una referencia rápida en 10 segundos sin ensuciarte ni enfriar el núcleo del compost."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termometros-medidores-humedad-compost",
+    "reotemp-termometro-compost-acero-inoxidable",
+    "por-que-mi-compost-huele-mal-solucion-rapida",
+    "como-eliminar-mosquitas-de-la-fruta-en-el-compost"
+  ]
+}

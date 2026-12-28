@@ -1,0 +1,203 @@
+{
+  "id": 198,
+  "slug": "como-cuidar-microbiota-compostador-microbiano-reencle-geme",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "compostadoras-electricas",
+  "title": "Cómo Mantener Sana la Microbiota de un Compostador Microbiano",
+  "metaDescription": "Guía de alimentación, humedad ideal, control de salinidad y recuperación del cultivo de bacterias Bacillus en compostadores vivos tipo Reencle o GEME.",
+  "primaryKeyword": "cuidar bacterias compostador microbiano",
+  "secondaryKeywords": [
+    "mantener cultivo reencle",
+    "bacterias bacillus compost",
+    "reiniciar compostador microbiano"
+  ],
+  "searchIntentSummary": "Guía de cuidado biológico para compostadores eléctricos microbianos.",
+  "amazonBrandsModels": [
+    "Reencle Prime",
+    "GEME Bio Composter"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Humedad 40-50 %",
+    "methodOrPhase": "Cultivo vivo Bacillus",
+    "cycleOrTemp": "40 °C a 50 °C"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-07",
+  "publishedAt": "2027-03-07",
+  "updatedAt": "2027-03-07",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los compostadores eléctricos microbianos como Reencle o GEME funcionan gracias a un cultivo vivo de bacterias termotolerantes (principalmente del género Bacillus) que trabajan entre 40 °C y 50 °C. Para no matar la microbiota debes mantener la cama suelta y húmeda como tierra fresca (40-50 %), evitar el exceso de sal, vinagre o aceite, respetar el límite diario de carga y no vaciar nunca la cubeta por completo al cosechar.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido del estado de la microbiota en Reencle y GEME",
+    "headers": [
+      "Aspecto de la cama",
+      "Diagnóstico biológico",
+      "Causa probable",
+      "Solución inmediata"
+    ],
+    "rows": [
+      [
+        "Gránulos oscuros sueltos, olor a café o tierra",
+        "Microbiota sana y activa",
+        "Equilibrio correcto aire/humedad",
+        "Seguir alimentando con normalidad"
+      ],
+      [
+        "Masa pegajosa en bolas, olor agrio o amoniaco",
+        "Exceso de agua / falta de O2",
+        "Demasiada fruta acuosa o sopa de golpe",
+        "Pausar 48 h y añadir 1 taza de serrín o pan seco"
+      ],
+      [
+        "Polvo muy seco grisáceo, los restos no desaparecen",
+        "Deshidratación bacteriana",
+        "Muchos días sin restos húmedos",
+        "Añadir 200-300 ml de agua tibia poco a poco"
+      ],
+      [
+        "Olor salado/químico y restos intactos días",
+        "Choque salino o ácido",
+        "Exceso de salmuera, cítricos o aceite",
+        "Retirar parte de la cama y rehidratar con resto limpio"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Reencle Prime",
+      "badge": "Cultivo Activo 14 L",
+      "bestFor": "Cocinas que buscan compostaje microbiano continuo y silencioso hasta 1 kg diario",
+      "capacity": "14 litros",
+      "method": "Biorreactor aeróbico continuo con cultivo ReencleMicrobe",
+      "cycleTime": "24 horas continuas",
+      "priceRange": "€€€€",
+      "keySpecs": [
+        "Cama base de microorganismos Bacillus resistentes al calor y acidez moderada",
+        "Agitación automática lenta y calefacción suave regulada",
+        "Sensor de apertura frontal por pie y filtro multicapa"
+      ],
+      "pros": [
+        "No requiere comprar pastillas cada ciclo: el cultivo se autorreproduce",
+        "Nivel sonoro mínimo (28 dB) apto para funcionamiento ininterrumpido",
+        "Produce compost activo aprovechable en macetas tras corto reposo"
+      ],
+      "cons": [
+        "Exige respetar la línea mínima al vaciar para conservar la colonia",
+        "Sobrecargar con mucha agua de golpe puede formar grumos"
+      ],
+      "analysis": "El Reencle Prime mantiene una colonia viva de bacterias aeróbicas dentro de una cama fibrosa tibia. Si respetas la marca mínima de llenado al extraer compost y alternas restos húmedos con algo de fibra seca cuando cocinas mucha fruta, el cultivo original puede durar años sin tener que comprar bolsas de sustrato nuevo.",
+      "queryES": "Reencle Prime compostador microbiano",
+      "queryUS": "Reencle Prime home composter"
+    },
+    {
+      "name": "GEME Bio Composter",
+      "badge": "Alta Capacidad 19 L",
+      "bestFor": "Familias que generan hasta 2 kg diarios de residuos orgánicos y buscan máxima robustez",
+      "capacity": "19 litros",
+      "method": "Compostaje microbiano Kobold de alta tolerancia",
+      "cycleTime": "6 a 24 horas",
+      "priceRange": "€€€€",
+      "keySpecs": [
+        "Cámara de 19 litros con mayor inercia biológica frente a cargas húmedas",
+        "Inóculo GEME-Kobold de bacterias termófilas de rápida reproducción",
+        "Filtro de catalizador permanente sin recambios de carbón"
+      ],
+      "pros": [
+        "Su mayor volumen amortigua mejor errores puntuales de humedad o acidez",
+        "Degrada restos blandos de carne o lácteos en pequeñas dosis",
+        "Cero gasto en filtros de carbón activado"
+      ],
+      "cons": [
+        "Ocupa espacio de suelo junto a la encimera",
+        "Inversión inicial elevada"
+      ],
+      "analysis": "Gracias a sus 19 litros de volumen, el GEME Bio Composter ofrece un colchón biológico más amplio que los modelos pequeños: una tanda puntual de restos muy húmedos se diluye en una masa mayor de bacterias activas sin enfriar ni ahogar el sistema.",
+      "queryES": "GEME Bio Composter",
+      "queryUS": "GEME Bio Composter 19L"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-de-la-linea-minima-al-cosechar",
+      "heading": "Nunca vacíes la cubeta entera: la regla de la línea mínima",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de una trituradora térmica que se vacía por completo tras cada ciclo, un compostador microbiano funciona como una masa madre de pan: necesitas conservar parte del cultivo activo para fermentar la siguiente tanda.",
+        "Tanto Reencle como GEME tienen una línea interior de nivel mínimo (normalmente alrededor de un tercio de la cubeta). Cuando el compost suba hasta la línea máxima, extrae solo el exceso superior con una pala y deja siempre el fondo activo dentro para que las bacterias sigan multiplicándose."
+      ],
+      "bullets": [
+        "Frecuencia habitual de cosecha: cada 3 a 6 semanas según carga diaria.",
+        "Antes de extraer compost, espera 24 horas sin echar restos frescos para que la última tanda se integre.",
+        "Guarda un tarro pequeño del compost sano en lugar fresco como reserva de seguridad."
+      ]
+    },
+    {
+      "id": "control-de-humedad-entre-40-y-50",
+      "heading": "Cómo mantener la humedad entre el 40 % y el 50 %",
+      "level": 2,
+      "paragraphs": [
+        "Las bacterias Bacillus necesitan una película fina de agua para absorber nutrientes, pero mueren o pasan a modo anaeróbico si la cama se convierte en barro. Si echas mucha sandía, tomate, posos de café muy mojados o sopas escurridas, las palas formarán bolas compactas que huelen a amoniaco.",
+        "Si ves que la mezcla se apelmaza, deja la máquina 24-48 horas sin añadir restos nuevos para que el ventilador evapore el exceso de agua, o añade un puñado de serrín limpio, pellets de madera o pan duro muy seco picado."
+      ]
+    },
+    {
+      "id": "enemigos-de-la-microbiota-sal-y-acidez",
+      "heading": "Sal, vinagre, aceites y otros enemigos invisibles del cultivo",
+      "level": 2,
+      "paragraphs": [
+        "Las bacterias vivas son muy sensibles a los choques osmóticos y de pH extremo. Aunque estos equipos toleran restos cocinados normales, verter salsas muy saladas, salmuera de aceitunas, escabeches con mucho vinagre o aceite de fritura mata rápidamente la flora microbiana.",
+        "Escurre siempre los caldos y enjuaga brevemente los restos muy salados o con exceso de limón antes de introducirlos. Asimismo, evita echar huesos grandes, cáscaras de almeja o semillas duras de aguacate que pueden bloquear el eje mezclador."
+      ],
+      "callout": {
+        "label": "Dato Técnico",
+        "text": "Un pH estable entre 6,0 y 7,5 mantiene al máximo la velocidad de degradación de proteínas y almidones sin generar olores ácidos."
+      }
+    },
+    {
+      "id": "que-hacer-cuando-te-vas-de-vacaciones",
+      "heading": "Modo vacaciones: cómo dejar la máquina 2 o 3 semanas",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a viajar unos días, no es necesario desenchufar ni tirar el cultivo. Deja de añadir restos frescos un día antes para que la máquina estabilice la mezcla y déjala encendida en modo normal (o modo eco/ahorro si tu modelo dispone de él).",
+        "Al volver, la cama estará más seca y suelta. Bastará con añadir un vaso de agua tibia junto con las primeras peladuras de fruta para que las esporas de Bacillus reactiven su metabolismo en pocas horas."
+      ]
+    },
+    {
+      "id": "como-recuperar-un-cultivo-danado-sin-comprar-otro",
+      "heading": "Cómo rescatar un cultivo bloqueado antes de reiniciarlo",
+      "level": 2,
+      "paragraphs": [
+        "Si un día cometiste un exceso de sal o agua y el compostador huele mal o no deshace los restos, no tires todo de golpe. Retira la mitad de la masa dañada, añade dos puñados de fibra de coco seca o serrín limpio, un vaso de agua tibia y un poco de azúcar o pan blanco desmigado como energía rápida.",
+        "En 48 horas de aireación continua sin añadir más restos de cocina, las bacterias supervivientes suelen recolonizar toda la cubeta y recuperar el aroma limpio a tierra húmeda."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Cada cuánto hay que comprar bolsas de bacterias nuevas para Reencle o GEME?",
+      "answer": "En condiciones normales, nunca o casi nunca: el cultivo inicial es autorreplicante. Solo necesitarías comprar un paquete nuevo si matas la colonia por un vertido químico, lejía o un corte eléctrico prolongado con exceso de agua."
+    },
+    {
+      "question": "¿Puedo usar el compost recién sacado directamente en macetas?",
+      "answer": "Aunque está mucho más estabilizado que el de una trituradora térmica, conviene mezclarlo con tierra en proporción máxima de 1:4 (20-25 % compost) y dejarlo reposar 1-2 semanas antes de plantar semillas delicadas."
+    },
+    {
+      "question": "¿Es normal que salga vapor ligero al abrir la tapa?",
+      "answer": "Sí, indica que la calefacción interna (40-50 °C) y el metabolismo bacteriano están evaporando correctamente la humedad de los alimentos frescos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadoras-electricas-cocina",
+    "pela-lomi-compostadora-electrica-opiniones",
+    "reencle-prime-compostador-microbiano-analisis",
+    "mejores-compostadoras-domesticas-casa-piso-jardin"
+  ]
+}

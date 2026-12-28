@@ -1,0 +1,201 @@
+{
+  "id": 52,
+  "slug": "como-usar-ramas-trituradas-en-el-compost-y-acolchado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "biotrituradoras-trituradoras",
+  "title": "Cómo Usar Ramas Trituradas en Compost y Acolchado (Mulching)",
+  "metaDescription": "Diferencia entre madera verde (BRF rico en hongos) y poda seca, tamaño ideal de viruta (< 3 cm) y cómo evitar el bloqueo de nitrógeno en el suelo.",
+  "primaryKeyword": "usar ramas trituradas compost acolchado",
+  "secondaryKeywords": [
+    "madera ramial fragmentada brf",
+    "viruta poda en compostador",
+    "acolchado ramas trituradas"
+  ],
+  "searchIntentSummary": "Guía agronómica de aprovechamiento de restos triturados.",
+  "amazonBrandsModels": [
+    "Bosch AXT 25 TC",
+    "Makita UD2500"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Viruta < 3 cm / C:N 60:1 a 200:1",
+    "methodOrPhase": "Compost estructurante vs Mulching",
+    "cycleOrTemp": "Capa acolchado 5 - 8 cm"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1110,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las ramas trituradas a menos de 3 cm aportan estructura aireada y carbono al compostador (en proporción 2:1 frente a restos húmedos de cocina) o actúan como acolchado protector en capas de 5 a 8 cm sobre el suelo. Para evitar el bloqueo de nitrógeno en hortalizas, nunca entierres viruta seca en el suelo: úsala solo en superficie o pré-compóstala primero con materiales verdes.",
+  "comparisonTable": {
+    "caption": "Uso recomendado según tipo de madera triturada y destino en el huerto",
+    "headers": [
+      "Tipo de triturado",
+      "Relación C:N aprox.",
+      "Uso en compostador",
+      "Uso como acolchado (mulching)"
+    ],
+    "rows": [
+      [
+        "Rama verde joven (< 7 cm diámetro, con hojas)",
+        "40:1 a 60:1",
+        "Ideal en mezcla 1:1 con restos de cocina",
+        "Excelente (BRF) para frutales, arbustos y bancales"
+      ],
+      [
+        "Poda seca y leña vieja triturada",
+        "150:1 a 300:1",
+        "Reserva marrón para equilibrar exceso de césped o cocina",
+        "Muy duradera (18–24 meses) para caminos y setos"
+      ],
+      [
+        "Coníferas (pino, ciprés, tuya)",
+        "120:1 a 200:1",
+        "Máximo 20 % del volumen total por sus resinas",
+        "Ideal para plantas acidófilas (arándanos, hortensias, fresas)"
+      ],
+      [
+        "Nogal negro o eucalipto fresco",
+        "80:1 a 150:1",
+        "Dejar curar 6 meses en pila caliente antes de usar",
+        "Evitar fresco junto a hortalizas por compuestos alelopáticos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch AXT 25 TC",
+      "badge": "Astilla Homogénea",
+      "bestFor": "Obtener viruta uniforme menor de 3 cm apta para compost rápido y mulching",
+      "capacity": "Hasta 45 mm / Cajón 53 L",
+      "method": "Turbine-Cut 2.500 W",
+      "cycleTime": "190 kg/h",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Corte limpio con turbina cónica sin hilachas largas",
+        "Apto para ramas verdes frondosas (BRF) y poda seca",
+        "Cajón rígido de 53 L fácil de volcar al compostador"
+      ],
+      "pros": [
+        "Produce trozos de 1,5 a 2,5 cm ideales para airear pilas",
+        "No se atasca cuando trituras ramas tiernas con brotes",
+        "Muy silenciosa para trabajar en fin de semana"
+      ],
+      "cons": [
+        "Inversión inicial más alta que una trituradora de cuchillas",
+        "Peso elevado (30,5 kg) para subir escalones"
+      ],
+      "analysis": "Para aprovechar las ramas trituradas tanto en el compostador como en el acolchado del huerto, la uniformidad de la viruta es determinante. La Bosch AXT 25 TC genera astillas cortas de entre 1,5 y 2,5 cm con bordes ligeramente desfibrados, lo que facilita que el agua y los hongos colonicen la madera sin que las piezas se entrelacen formando tapones impermeables. Su turbina cónica procesa igual de bien ramas verdes de poda de primavera —ricas en savia y nutrientes para fabricar madera ramial fragmentada— que madera seca de invierno acumulada para aportar carbono seco a la pila.",
+      "queryES": "Bosch AXT 25 TC",
+      "queryUS": "Bosch AXT 25 TC"
+    },
+    {
+      "name": "Makita UD2500",
+      "badge": "Rodillo Robusto",
+      "bestFor": "Grandes volúmenes de poda leñosa y mantenimiento sencillo",
+      "capacity": "Hasta 45 mm / Depósito 67 L",
+      "method": "Rodillo fresador silencioso 2.500 W",
+      "cycleTime": "Arrastre automático",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Depósito integrado de gran capacidad (67 litros)",
+        "Motor de 2.500 W con inversión de giro automática anti-atascos",
+        "Rodillo de acero de bajo ruido (84 dB)"
+      ],
+      "pros": [
+        "Cajón de 67 L reduce los viajes hasta el compostador",
+        "Aplasta la fibra leñosa acelerando su degradación",
+        "Panel de control intuitivo con LED de estado"
+      ],
+      "cons": [
+        "Las hojas verdes muy blandas pueden requerir alternar con madera",
+        "Volumen amplio para almacenar en casetas pequeñas"
+      ],
+      "analysis": "La Makita UD2500 destaca cuando tienes mucha poda de frutales, rosales o arbustos leñosos y quieres convertirla rápidamente en material estructurante para compost o cobertura de caminos. Su rodillo fresador aplasta la rama mientras la corta en fragmentos de 2 a 3 cm, rompiendo la corteza para que la humedad entre al núcleo leñoso. Además, su depósito traslúcido de 67 litros permite ver de un vistazo cuándo está lleno y trasladar una buena cantidad de carbono seco en cada viaje hasta la zona de compostaje.",
+      "queryES": "Makita UD2500 biotrituradora",
+      "queryUS": "Makita UD2500 shredder"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-entre-madera-verde-y-poda-seca",
+      "heading": "Diferencia agronómica entre madera verde (viva) y poda seca",
+      "level": 2,
+      "paragraphs": [
+        "No todas las ramas trituradas se comportan igual en el jardín. Las ramas finas cortadas en verde —con un diámetro menor de 7 cm y aún con savia— contienen azúcares solubles, aminoácidos y minerales concentrados en el cambium y las yemas. Su relación Carbono-Nitrógeno ronda entre 40:1 y 60:1, por lo que los hongos del suelo la descomponen con rapidez.",
+        "En cambio, la madera seca y gruesa de podas invernales antiguas ha perdido la savia y está compuesta casi exclusivamente por celulosa y lignina, con una relación C:N de 150:1 a 300:1. Esta viruta seca tarda de 12 a 24 meses en degradarse sola, pero es un tesoro como reserva de carbono seco para equilibrar el compostador durante todo el año."
+      ]
+    },
+    {
+      "id": "tamano-ideal-de-viruta-para-compost",
+      "heading": "Tamaño ideal de viruta (< 3 cm) y cómo dosificarla en el compostador",
+      "level": 2,
+      "paragraphs": [
+        "Para que la madera no aparezca intacta cuando tamices el compost a los 4 meses, tritura las ramas a un tamaño inferior a 3 cm (idealmente entre 1 y 2,5 cm). Si pasas ramas muy finas o el triturado queda largo, vuelve a pasarlo una segunda vez por la tolva mezclándolo con restos más gruesos.",
+        "Dentro del compostador, la viruta cumple dos misiones: aporta carbono energético y crea microcanales de aire para que la pila no se apelmace. Guarda un saco grande de ramas secas trituradas junto al compostador y añade una capa de 3 a 5 cm cada vez que vuelques restos húmedos de cocina o césped recién cortado."
+      ],
+      "bullets": [
+        "Proporción equilibrada en compostador: 2 cubos de viruta/hojas secas por cada 1 cubo de restos verdes húmedos.",
+        "Si usas césped fresco (C:N 15:1), mézclalo íntimamente con viruta triturada para evitar que forme una masa viscosa sin oxígeno."
+      ]
+    },
+    {
+      "id": "como-evitar-el-bloqueo-de-nitrogeno-en-el-suelo",
+      "heading": "El fenómeno del «robo de nitrógeno» y cómo evitarlo al acolchar",
+      "level": 2,
+      "paragraphs": [
+        "Muchos hortelanos temen usar ramas trituradas porque han visto amarillear sus plantas tras aplicar viruta. Ese efecto —conocido como bloqueo o inmovilización de nitrógeno— ocurre únicamente cuando se entierra madera seca cruda mezclándola con la tierra de cultivo donde crecen las raíces.",
+        "Al enterrar carbono puro (C:N 200:1), las bacterias del suelo necesitan nitrógeno para construir sus proteínas y multiplicarse, así que consumen el nitrato disponible en la tierra dejando sin alimento temporalmente a las lechugas o tomates. La solución es sencilla: aplica el triturado siempre en superficie como acolchado sin labrar ni enterrar, o compóstalo primero durante 3 meses antes de mezclarlo con el sustrato."
+      ],
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "Si quieres colocar acolchado de viruta muy seca sobre un bancal de hortalizas jóvenes, espolvorea primero una fina capa de humus de lombriz o compost maduro sobre la tierra antes de extender las ramas trituradas."
+      }
+    },
+    {
+      "id": "espesor-del-acolchado-y-beneficios-hidricos",
+      "heading": "Cómo aplicar el acolchado (mulching) en capas de 5 a 8 cm",
+      "level": 2,
+      "paragraphs": [
+        "Sobre árboles frutales, setos, rosales y caminos del huerto, extiende las ramas trituradas formando una manta de 5 a 8 cm de grosor, dejando siempre un anillo libre de 5 cm alrededor del tronco para evitar pudriciones del cuello por exceso de humedad.",
+        "Esta cobertura bloquea la luz impidiendo la germinación de hierbas adventicias anuales, reduce la evaporación del agua de riego hasta en un 50 % durante el verano y amortigua los cambios bruscos de temperatura en las raíces superficiales."
+      ]
+    },
+    {
+      "id": "especies-que-requieren-precaucion-o-curado",
+      "heading": "Especies de poda que conviene limitar o curar antes de usar",
+      "level": 2,
+      "paragraphs": [
+        "Casi todas las frondosas caducifolias (frutales, rosales, vid, olivo, almendro, fresno, arce) dan un triturado excelente de uso inmediato. Sin embargo, las coníferas (pino, ciprés, tuya) contienen resinas y terpenos que ralentizan la descomposición; en compostador no superes el 20 % del volumen total y resérvalas como acolchado para plantas acidófilas como arándanos o fresas.",
+        "Por su parte, las hojas y ramas frescas de nogal negro contienen juglona y las de eucalipto aceites esenciales que pueden inhibir la germinación de semillas pequeñas. Si podas estas especies, apílalas aparte y déjalas compostar en caliente o curar a la intemperie durante 6 meses antes de llevarlas al huerto."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo triturar ramas con hojas verdes y echarlas directamente al compostador?",
+      "answer": "Sí, es una mezcla excelente porque las hojas aportan nitrógeno y la madera carbono y aireación. Si son muchas hojas húmedas, añade un poco de cartón o poda seca para mantener la esponjosidad."
+    },
+    {
+      "question": "¿El acolchado de ramas trituradas atrae termitas o caracoles?",
+      "answer": "No atrae termitas hacia la vivienda si mantienes el acolchado separado al menos 50 cm de las paredes de madera. En zonas muy húmedas puede dar refugio a babosas, por lo que en hortalizas tiernas conviene usar capas más finas (3–4 cm)."
+    },
+    {
+      "question": "¿Cuánto tarda en descomponerse una capa de ramas trituradas en el jardín?",
+      "answer": "Una capa de 6 cm de madera verde (BRF) se integra en el suelo en 12 a 18 meses; la poda seca de madera dura o coníferas puede durar entre 2 y 3 años antes de requerir reposición."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-biotrituradoras-jardin-ramas-compost",
+    "bosch-axt-25-tc-biotrituradora-turbina",
+    "makita-ud2500-biotrituradora-electrica-analisis",
+    "einhell-gc-rs-2540-rodillo-silenciosa"
+  ]
+}

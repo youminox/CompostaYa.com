@@ -1,0 +1,201 @@
+{
+  "id": 100,
+  "slug": "mezcla-sustrato-macetas-con-compost-fibra-coco-perlita",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-aceleradores-compost",
+  "title": "Mezcla Ideal de Sustrato para Macetas con Compost Casero",
+  "metaDescription": "Por qué jamás debes plantar en 100% compost puro: fórmulas exactas (30% compost, 50% fibra de coco, 20% perlita/vermiculita) para drenaje perfecto.",
+  "primaryKeyword": "mezcla sustrato macetas con compost",
+  "secondaryKeywords": [
+    "proporcion compost en macetas",
+    "hacer tierra para macetas casera",
+    "sustrato huerto urbano"
+  ],
+  "searchIntentSummary": "Guía práctica de formulación de sustratos urbanos.",
+  "amazonBrandsModels": [
+    "Bloque Fibra de Coco sin Sales",
+    "Garland Rotary Soil Sieve"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "30 % Compost / 50 % Coco / 20 % Perlita",
+    "methodOrPhase": "Formulación de Sustrato",
+    "cycleOrTemp": "Drenaje y Aireación 25–30 %"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-17",
+  "publishedAt": "2027-01-17",
+  "updatedAt": "2027-01-17",
+  "readTime": "5 min de lectura",
+  "wordCount": 985,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Nunca plantes directamente en un 100 % de compost puro dentro de una maceta: se apelmaza con los riegos, retiene demasiada agua, asfixia las raíces y puede quemar plántulas por exceso de sales. La fórmula universal equilibrada para huerto urbano en macetas es un 30 % de compost maduro tamizado, un 50 % de fibra de coco lavada (base esponjosa) y un 20 % de perlita o vermiculita para garantizar drenaje y aireación.",
+  "comparisonTable": {
+    "caption": "Fórmulas exactas de sustrato casero según tipo de cultivo en maceta",
+    "headers": [
+      "Tipo de planta",
+      "Compost / Humus",
+      "Fibra de coco",
+      "Perlita / Aireante",
+      "Justificación agronómica"
+    ],
+    "rows": [
+      [
+        "Huerto urbano general (tomate, pimiento, lechuga)",
+        "30 % (25 % compost + 5 % humus)",
+        "50 %",
+        "20 % (perlita o arlita fina)",
+        "Retiene agua sin encharcar y nutre 3–4 meses"
+      ],
+      [
+        "Semilleros y esquejes tiernos",
+        "15 % (tamizado fino 3 mm)",
+        "60 %",
+        "25 % (vermiculita + perlita)",
+        "Baja conductividad salina y raíz fácil"
+      ],
+      [
+        "Aromáticas mediterráneas (romero, lavanda, tomillo)",
+        "15 %",
+        "45 %",
+        "40 % (arena gruesa + perlita)",
+        "Drenaje rápido para evitar pudrición radicular"
+      ],
+      [
+        "Plantas de interior tropicales",
+        "20 % humus de lombriz",
+        "50 % (con chip de coco)",
+        "30 % (perlita + corteza pino)",
+        "Estructura muy aireada de larga duración"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bloque Fibra de Coco sin Sales",
+      "badge": "Base Estructural Sostenible",
+      "bestFor": "Sustituir a la turba y aligerar el compost casero en macetas",
+      "capacity": "Bloque prensado de 5 kg (rinde 65–70 litros hidratado)",
+      "method": "Fibra de coco lavada baja en conductividad eléctrica (< 0,5 mS/cm)",
+      "cycleTime": "Hidratación en 15 minutos con agua tibia",
+      "priceRange": "€€",
+      "keySpecs": [
+        "Lavada en agua dulce para eliminar sales de sodio marinas",
+        "pH neutro estable entre 5,8 y 6,5",
+        "No se hidrofobiza si se seca por completo como la turba"
+      ],
+      "pros": [
+        "Ocupa muy poco espacio de almacenamiento hasta que la hidratas",
+        "Retiene hasta 8 veces su peso en agua manteniendo poros de aire"
+      ],
+      "cons": [
+        "Es inerte en nutrientes (por eso necesita combinarse con 25–30 % de compost)"
+      ],
+      "analysis": "La fibra de coco es el compañero perfecto de tu compost casero porque resuelve sus dos puntos débiles en maceta: el peso y la compactación. Al elegir un bloque prensado, asegúrate de que indique claramente que está lavado y tamponado (bajo en sales); la fibra barata sin lavar contiene exceso de sodio y potasio que bloquean la absorción de calcio en tomates y pimientos.",
+      "queryES": "bloque fibra de coco sustrato sin sales",
+      "queryUS": "buffered coco coir brick low ec"
+    },
+    {
+      "name": "Garland Rotary Soil Sieve",
+      "badge": "Criba para Preparar el 30 % de Compost",
+      "bestFor": "Obtener compost fino y suelto antes de mezclar con coco y perlita",
+      "capacity": "Tambor de 40 cm con malla de 6–8 mm",
+      "method": "Tamizado rotativo sobre carretilla",
+      "cycleTime": "15 L en 1 minuto",
+      "priceRange": "€€",
+      "keySpecs": [
+        "Malla metálica resistente para trabajo continuo",
+        "Manivela cómoda para mezclar y cribar grandes tandas",
+        "Apoyo estable sobre capazos de mezcla"
+      ],
+      "pros": [
+        "Elimina ramas y huesos que crean huecos irregulares en macetas pequeñas",
+        "Deja el compost con granulometría uniforme ideal para mezclar"
+      ],
+      "cons": [
+        "Requiere que el compost no esté completamente embarrado"
+      ],
+      "analysis": "Antes de formular cualquier sustrato para macetas, pasar el compost casero por el tamiz rotativo Garland evita que palos grandes o piedras rompan las raíces al trasplantar y garantiza que ese 30 % de abono se reparta de forma homogénea entre la fibra de coco y la perlita.",
+      "queryES": "Garland Rotary Soil Sieve tamiz",
+      "queryUS": "Garland Rotary Soil Sieve"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-plantar-en-100-por-ciento-compost",
+      "heading": "Por qué jamás debes llenar una maceta con 100 % compost puro",
+      "level": 2,
+      "paragraphs": [
+        "Es una tentación comprensible cuando cosechas tu primer lote de compost oscuro y esponjoso, pero plantar directamente en compost puro dentro de un contenedor cerrado suele acabar mal. A medida que riegas semana tras semana, la materia orgánica sigue descomponiéndose, pierde volumen, se hunde y se transforma en una masa densa sin poros de aire.",
+        "Además, el compost de restos de cocina suele tener una conductividad eléctrica (concentración de sales minerales) demasiado alta para raíces confinadas en maceta, lo que provoca puntas quemadas en las hojas o pudrición radicular por encharcamiento."
+      ]
+    },
+    {
+      "id": "funcion-de-cada-ingrediente-en-la-formula",
+      "heading": "La función exacta de cada ingrediente: 30 % compost, 50 % coco, 20 % perlita",
+      "level": 2,
+      "paragraphs": [
+        "Una buena mezcla de maceta imita el equilibrio entre fase sólida, agua y aire (25–30 % de espacio poroso). Cada componente cumple un papel insustituible:"
+      ],
+      "bullets": [
+        "30 % Compost maduro tamizado (puedes hacer 20 % compost + 10 % humus de lombriz): aporta nutrientes de liberación lenta, ácidos húmicos y microbiota viva.",
+        "50 % Fibra de coco hidratada: aporta volumen ligero, esponjosidad duradera y retención de humedad uniforme durante años sin compactarse.",
+        "20 % Perlita (o piedra pómez / arlita fina): crea microcanales permanentes de drenaje para que el exceso de riego salga por los agujeros inferiores."
+      ]
+    },
+    {
+      "id": "como-preparar-y-hidratar-la-mezcla",
+      "heading": "Cómo hidratar y mezclar 50 litros de sustrato casero en 15 minutos",
+      "level": 2,
+      "paragraphs": [
+        "Coloca el bloque de fibra de coco en un capazo grande o carretilla y añade unos 20–25 litros de agua poco a poco hasta que se deshaga en un serrín húmedo y suelto sin agua estancada en el fondo. Si usas perlita seca, humedécela ligeramente con un pulverizador antes de volcarla para no respirar su polvo mineral fino.",
+        "Añade el compost tamizado y mezcla con una pala o con las manos hasta obtener un color marrón uniforme. Haz la prueba del puño: al apretar, la mezcla debe mantener ligeramente la forma y deshacerse al tocarla con un dedo sin soltar gotas."
+      ],
+      "callout": {
+        "label": "Consejo para Tomates y Calabacines",
+        "text": "Si cultivas hortalizas muy voraces en macetas de 20–40 litros, puedes añadir un puñado extra de humus de lombriz y dos cucharadas de harina de huesos o basalto volcánico por cada 20 litros de mezcla."
+      }
+    },
+    {
+      "id": "perlita-vs-vermiculita-vs-arena",
+      "heading": "Perlita frente a vermiculita o arena de río: cuándo usar cada una",
+      "level": 2,
+      "paragraphs": [
+        "La perlita (gránulos blancos de roca volcánica expandida) no absorbe agua en su interior, por lo que maximiza el drenaje y la aireación; es la mejor opción para climas húmedos o plantas sensibles al exceso de agua. La vermiculita, en cambio, tiene estructura laminar que retiene agua y potasio como una microesponja, siendo ideal para semilleros o terrazas muy calurosas donde las macetas se secan en horas.",
+        "Si prefieres evitar minerales procesados o no encuentras perlita, puedes usar arena silícea gruesa lavada (de 2 a 4 mm, nunca arena fina de playa con sal) o grava volcánica fina (puzolana)."
+      ]
+    },
+    {
+      "id": "como-rejuvenecer-sustrato-usado",
+      "heading": "Cómo reutilizar y recargar el sustrato de tus macetas cada temporada",
+      "level": 2,
+      "paragraphs": [
+        "No tires la tierra de tus macetas al terminar el verano. Vuelca el contenido sobre una lona, retira las raíces viejas gruesas (que van directas al compostador) y rejuvenece el sustrato antiguo mezclando 2 partes de tierra usada con 1 parte de compost maduro nuevo y un 10 % extra de fibra de coco o perlita para restaurar los nutrientes y la esponjosidad."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar humus de lombriz en lugar de compost normal en la mezcla?",
+      "answer": "Sí, incluso es mejor para macetas pequeñas porque es más fino y rico en microbiota, aunque conviene no pasar del 20–25 % de humus de lombriz en la mezcla total."
+    },
+    {
+      "question": "¿Qué hago si mi compost casero trae semillas de tomate o malas hierbas?",
+      "answer": "Si no alcanzó los 55 °C en el compostador, puede germinar alguna semilla en la maceta. Basta con arrancarlas cuando son plántulas pequeñas o cubrir los últimos 2 cm de la maceta con fibra de coco pura."
+    },
+    {
+      "question": "¿Puedo sustituir la fibra de coco por tierra de jardín en macetas?",
+      "answer": "En macetas conviene evitar la tierra arcillosa de jardín porque pesa mucho y se compacta como un ladrillo al secarse. Si usas tierra de huerto, no superes el 20 % y compénsala con más coco y perlita."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-aireadores-tamices-aceleradores-compost",
+    "como-hacer-te-de-compost-aireado-aact",
+    "diferencia-te-de-compost-extracto-y-lixiviado",
+    "purin-de-ortigas-casero-receta-y-dilucion"
+  ]
+}

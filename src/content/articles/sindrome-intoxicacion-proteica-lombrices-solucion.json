@@ -1,0 +1,202 @@
+{
+  "id": 156,
+  "slug": "sindrome-intoxicacion-proteica-lombrices-solucion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "vermicompostadoras-lombrices",
+  "title": "Intoxicación Proteica (Rosario) en Lombrices: Cómo Salvarlas",
+  "metaDescription": "Identifica los estrechamientos tipo collar de perlas causados por fermentación ácida y exceso de proteínas, y aplica el rescate con cartón y calcio.",
+  "primaryKeyword": "intoxicacion proteica lombrices",
+  "secondaryKeywords": [
+    "string of pearls lombrices",
+    "lombrices deformadas acidez",
+    "enfermedades lombriz californiana"
+  ],
+  "searchIntentSummary": "Guía veterinaria/biológica de rescate en vermicompostaje.",
+  "amazonBrandsModels": [
+    "Harina Concha Ostras pH",
+    "Bluelab Soil pH Pen"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "pH objetivo: 6,5 a 7,2",
+    "methodOrPhase": "Rescate alcalino + carbono seco",
+    "cycleOrTemp": "Recuperación en 48-72 horas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-14",
+  "publishedAt": "2027-02-14",
+  "updatedAt": "2027-02-14",
+  "readTime": "6 min de lectura",
+  "wordCount": 1010,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La intoxicación proteica (conocida en inglés como 'string of pearls' o collar de perlas) ocurre cuando las lombrices ingieren restos en fermentación ácida o exceso de proteínas sin suficiente material seco rico en carbono, formando gases internos y bultos en su cuerpo. Para salvarlas, deja de alimentar, retira la comida podrida, añade cartón troceado seco y espolvorea carbonato cálcico o cáscara de huevo pulverizada.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido: intoxicación proteica frente a otros problemas del vermicompostador",
+    "headers": [
+      "Síntoma visible",
+      "Causa probable",
+      "Gravedad",
+      "Acción inmediata"
+    ],
+    "rows": [
+      [
+        "Lombrices con bultos y estrechamientos como un rosario",
+        "Intoxicación proteica por fermentación ácida y exceso de nitrógeno",
+        "Alta (mortal si no se corrige)",
+        "Retirar restos ácidos, añadir cartón y harina de concha/huevo"
+      ],
+      [
+        "Lombrices sanas subiendo por las paredes hacia la tapa",
+        "Falta de oxígeno, exceso de agua o calor (> 28 °C)",
+        "Media-alta",
+        "Airear el lecho, secar con cartón y mover a sombra"
+      ],
+      [
+        "Lombrices pálidas, delgadas y lentas",
+        "Falta de alimento o sustrato demasiado seco (< 50 %)",
+        "Baja",
+        "Humedecer con pulverizador y dar papilla vegetal suave"
+      ],
+      [
+        "Olor fuerte a vinagre o amoniaco en la bandeja",
+        "Acidificación del sustrato (pH < 5,5)",
+        "Alta",
+        "Suspender comida 10 días y tamponar con calcio"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Harina Concha Ostras pH",
+      "badge": "Tampón de pH y Calcio",
+      "bestFor": "Neutralizar la acidez del vermicompostador sin quemar a las lombrices y aportar gravilla digestiva",
+      "capacity": "Envase 1 - 2 kg",
+      "method": "Tamponado suave de carbonato cálcico natural",
+      "cycleTime": "Actúa progresivamente en 24-48 horas",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Rica en carbonato cálcico de liberación segura (no sube el pH de golpe)",
+        "Aporta partículas minerales finas necesarias para la molleja de la lombriz",
+        "Apta para agricultura ecológica y vermicompostaje"
+      ],
+      "pros": [
+        "Mucho más segura que la cal viva o cal agrícola rápida",
+        "Corrige la acidez y previene futuros episodios de collar de perlas",
+        "Fácil de espolvorear en cada bandeja nueva"
+      ],
+      "cons": [
+        "No sustituye a la reducción de restos ácidos ni al aporte de cartón",
+        "Si está en grano muy grueso tarda más en disolverse"
+      ],
+      "analysis": "La harina de concha de ostras triturada es el suplemento mineral más seguro para rescatar y estabilizar un vermicompostador acidificado. A diferencia de la cal hidratada o las cenizas de madera —que pueden provocar un pico cáustico mortal para la piel húmeda de Eisenia fetida—, el carbonato cálcico de la concha marina solo reacciona cuando el medio está ácido, neutralizando el exceso de protones hasta devolver el pH a la franja segura de 6,5-7,0. Además, las lombrices ingieren las partículas finas para triturar la comida en su molleja.",
+      "queryES": "harina concha ostras calcio jardineria pH",
+      "queryUS": "Oyster Shell Flour Soil Amendment"
+    },
+    {
+      "name": "Bluelab Soil pH Pen",
+      "badge": "Control Preciso de pH",
+      "bestFor": "Medir en segundos si el sustrato de la vermicompostera ha caído por debajo de pH 5,8",
+      "capacity": "Medición directa",
+      "method": "Electrodo de pH para sustratos húmedos",
+      "cycleTime": "Lectura instantánea",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Mide directamente en el humus húmedo sin esperar disoluciones",
+        "Precisión de ±0,1 pH",
+        "Resistente al agua y fácil de limpiar"
+      ],
+      "pros": [
+        "Detecta la acidificación días antes de que aparezcan lombrices enfermas",
+        "Permite verificar cuándo se ha estabilizado el lecho tras el rescate",
+        "Útil también para el huerto y mezclas de macetas"
+      ],
+      "cons": [
+        "Inversión elevada si solo tienes una vermicompostera pequeña",
+        "Requiere solución de mantenimiento del electrodo"
+      ],
+      "analysis": "El Bluelab Soil pH Pen permite anticiparse a la intoxicación proteica midiendo el pH real dentro de la bandeja activa sin esperar a que las lombrices enfermen. Cuando alimentas con mucho café, tomates o fruta dulce, el sustrato puede bajar silenciosamente a pH 5,2 antes de oler mal. Pinchar la sonda en varios puntos te confirma al instante si necesitas añadir carbonato cálcico o si el medio sigue estable entre 6,5 y 7,2.",
+      "queryES": "Bluelab Soil pH Pen medidor",
+      "queryUS": "Bluelab Soil pH Pen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-exactamente-el-sindrome-collar-de-perlas",
+      "heading": "Cómo reconocer la intoxicación proteica antes de perder la colonia",
+      "level": 2,
+      "paragraphs": [
+        "A pesar de su nombre, el síndrome de intoxicación proteica no es una enfermedad infecciosa contagiosa, sino un trastorno fisiológico causado por una dieta desequilibrada y un entorno ácido. Las lombrices carecen de dientes y digieren alimentos blandos en descomposición; cuando el lecho contiene demasiada proteína o azúcares fermentando sin oxígeno, las bacterias generan ácidos orgánicos y gas.",
+        "Al ingerir ese alimento fermentado en un medio ácido (pH por debajo de 5,5), el tracto digestivo de la lombriz acumula burbujas de gas. El cuerpo desarrolla hinchazones seguidas de estrangulamientos muy marcados, adoptando el aspecto característico de un rosario o collar de perlas. Si no se actúa rápido, la piel se rompe y la lombriz muere en 24 a 48 horas."
+      ]
+    },
+    {
+      "id": "causas-principales-que-desencadenan-el-problema",
+      "heading": "Los cuatro errores que provocan la fermentación ácida en las bandejas",
+      "level": 2,
+      "paragraphs": [
+        "Casi todos los brotes aparecen tras un exceso de entusiasmo al alimentar la vermicompostera. Echar demasiada comida de golpe —sobre todo si supera lo que la colonia puede comer en 3 o 4 días— hace que los restos se pudran antes de ser consumidos.",
+        "El problema se agrava si faltan materiales secos ricos en carbono (cartón, papel kraft, fibra de coco) o si se añaden alimentos muy ricos en proteínas como restos de carne, pienso de mascotas, legumbres cocidas en cantidad, harina de cereales o grandes volúmenes de posos de café sin equilibrar."
+      ],
+      "bullets": [
+        "Sobrealimentación con restos húmedos (fruta pasada, tomate, melón) sin capa de cartón.",
+        "Aporte excesivo de proteínas vegetales o animales (legumbres, lácteos, pan en masa).",
+        "Falta de ventilación y exceso de agua que compacta el sustrato.",
+        "Ausencia de gravilla mineral o calcio para tamponar los ácidos de la fermentación."
+      ]
+    },
+    {
+      "id": "protocolo-de-rescate-paso-a-paso-en-48-horas",
+      "heading": "Protocolo de rescate paso a paso para salvar a las lombrices",
+      "level": 2,
+      "paragraphs": [
+        "En cuanto veas la primera lombriz con estrechamientos en forma de rosario o notes olor agrio al abrir la tapa, actúa de inmediato en este orden. Primero, retira con una pala o guantes todos los restos de comida fresca o podrida visibles en la bandeja superior.",
+        "Segundo, añade una capa generosa de cartón ondulado troceado seco o fibra de coco ligeramente humedecida y mezcla con suavidad para introducir oxígeno y bajar la humedad. Tercero, espolvorea por toda la superficie 2 o 3 cucharadas de harina de concha de ostras o cáscara de huevo lavada, seca y molida hasta hacerla polvo fino."
+      ],
+      "callout": {
+        "label": "Advertencia clave",
+        "text": "Nunca uses cal viva, cal apagada ni bicarbonato sódico en grandes dosis para subir el pH de emergencia: el sodio y la causticidad queman la piel de las lombrices. Usa siempre carbonato cálcico suave (cáscara de huevo en polvo o concha de ostras)."
+      }
+    },
+    {
+      "id": "cuanto-tiempo-esperar-antes-de-volver-a-alimentar",
+      "heading": "Ayuno de recuperación y cómo reanudar la alimentación sin recaídas",
+      "level": 2,
+      "paragraphs": [
+        "Tras limpiar y tamponar la bandeja, deja la vermicompostera en ayuno completo durante al menos 7 a 10 días. Las lombrices sanas sobrevivirán perfectamente comiendo los microorganismos del cartón húmedo y el humus parcial mientras el pH vuelve a situarse entre 6,5 y 7,2.",
+        "Pasada esa semana, reanuda la alimentación con dosis muy pequeñas de verdura cruda picada fina, siempre enterrada bajo una capa de cartón húmedo en proporción 1:1 en volumen respecto a la comida."
+      ]
+    },
+    {
+      "id": "prevencion-permanente-con-calcio-y-carbono",
+      "heading": "Cómo prevenir el collar de perlas para siempre",
+      "level": 2,
+      "paragraphs": [
+        "La prevención exige apenas diez segundos en cada toma de comida: cada vez que eches un puñado de peladuras de cocina, añade el mismo volumen de cartón de hueveras o papel triturado y espolvorea una pizca de polvo de cáscara de huevo una vez por semana. Con esa rutina el lecho permanece aireado, suelto y tamponado todo el año."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se recuperan las lombrices que ya tienen forma de rosario?",
+      "answer": "Las que tienen burbujas leves pueden recuperarse si pasan a un entorno limpio y aireado; las que presentan estrangulamientos muy profundos suelen morir, pero corrigiendo el lecho a tiempo salvas al resto de la colonia y los capullos (huevos)."
+    },
+    {
+      "question": "¿Cuánta cáscara de huevo molida debo echar en el rescate?",
+      "answer": "Para una bandeja estándar de 40 x 40 cm, bastan 2 o 3 cucharadas soperas bien molidas en molinillo de café, repartidas de forma uniforme sobre la superficie húmeda."
+    },
+    {
+      "question": "¿Los posos de café causan intoxicación proteica?",
+      "answer": "En pequeñas cantidades no, pero si echas grandes volúmenes de café sin mezclar con cartón seco pueden compactar el sustrato, acidificarlo y desencadenar el problema."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-vermicompostadoras-domesticas-lombrices",
+    "plastia-urbalive-vermicompostador-analisis",
+    "worm-factory-360-vermicompostadora-bandejas",
+    "urban-worm-bag-version-2-analisis"
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "id": 70,
+  "slug": "que-se-puede-echar-compostadora-electrica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "compostadoras-electricas",
+  "title": "Qué Se Puede Echar y Qué NO en una Compostadora Eléctrica",
+  "metaDescription": "Lista detallada de alimentos seguros, huesos blandos, cáscaras fibrosas y materiales prohibidos que atascan las cuchillas o dañan la cubeta antiadherente.",
+  "primaryKeyword": "que echar en compostadora electrica",
+  "secondaryKeywords": [
+    "alimentos prohibidos lomi",
+    "se pueden echar huesos foodcycler",
+    "que poner en reciclador comida"
+  ],
+  "searchIntentSummary": "Guía de residuos admitidos y prohibidos en compostadores eléctricos.",
+  "amazonBrandsModels": [
+    "Vitamix FoodCycler FC-50",
+    "Airthereal Revive R500"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "70 % húmedo / 30 % fibra",
+    "methodOrPhase": "Deshidratado + Triturado",
+    "cycleOrTemp": "60 - 80 °C (3 - 6 horas)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-02",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "readTime": "6 min de lectura",
+  "wordCount": 1035,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En una compostadora eléctrica de encimera (como FoodCycler, Lomi o Airthereal) puedes echar peladuras de frutas y verduras, posos de café, cáscaras de huevo, sobras de comida cocinada y huesos pequeños de pollo. Debes evitar absolutamente huesos duros de vacuno o cerdo, carozos de aguacate o melocotón, aceite líquido en cantidad, exceso de azúcar o almidón puro y plásticos convencionales, ya que bloquean el eje o queman el recubrimiento antiadherente.",
+  "comparisonTable": {
+    "caption": "Clasificación rápida de residuos en compostadoras eléctricas de cuchillas",
+    "headers": [
+      "Categoría de residuo",
+      "¿Admitido?",
+      "Límite / Preparación",
+      "Motivo técnico"
+    ],
+    "rows": [
+      [
+        "Frutas, verduras y posos de café",
+        "Sí (base ideal)",
+        "Escurridos sin caldo líquido",
+        "Se deshidratan y muelen sin esfuerzo"
+      ],
+      [
+        "Huesos finos de pollo y espinas",
+        "Sí (con moderación)",
+        "Máx. 10-15 % de la cubeta",
+        "Aportan calcio y fósforo triturados"
+      ],
+      [
+        "Huesos de ternera / cerdo y carozos",
+        "No",
+        "Prohibido",
+        "Bloquean las aspas y parten engranajes"
+      ],
+      [
+        "Arroz, pasta o purés en cantidad",
+        "Con precaución",
+        "Mezclar con fibra o servilleta",
+        "Solo forman una pasta pegajosa"
+      ],
+      [
+        "Aceite de fritura y grasas líquidas",
+        "No",
+        "Prohibido",
+        "Saturan filtros y no se secan"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Vitamix FoodCycler FC-50",
+      "badge": "Compacta Fiable",
+      "bestFor": "Cocinas pequeñas que procesan restos diarios de frutas, verduras y sobras",
+      "capacity": "2 litros (cubeta cerámica extraíble)",
+      "method": "Calor + molienda automática con detección de atascos",
+      "cycleTime": "4 a 8 horas",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Motor con inversión automática ante obstáculos duros",
+        "Cubeta apta para lavavajillas con tapa independiente de carbón",
+        "Consumo aproximado de 0,8 kWh por ciclo"
+      ],
+      "pros": [
+        "Protección electrónica eficaz si se cuela accidentalmente un hueso pequeño"
+      ],
+      "cons": [
+        "Cubeta de 2 litros pensada para cargas ligeras de 1 a 2 personas"
+      ],
+      "analysis": "El FoodCycler FC-50 gestiona muy bien cargas mixtas diarias gracias a su algoritmo de giro reversible, que retrocede en cuanto detecta resistencia excesiva para proteger la transmisión.",
+      "queryES": "Vitamix FoodCycler FC-50",
+      "queryUS": "Vitamix FoodCycler FC-50"
+    },
+    {
+      "name": "Airthereal Revive R500",
+      "badge": "Buena Capacidad",
+      "bestFor": "Familias que buscan cubeta de 2,5 a 3 litros a precio más contenido",
+      "capacity": "2,5 litros",
+      "method": "Deshidratación térmica + cuchillas de acero",
+      "cycleTime": "3 a 6 horas",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Cuchillas desmontables para limpieza profunda",
+        "Filtro de carbón activado recargable con pellets a granel",
+        "Modo de autolimpieza con agua caliente"
+      ],
+      "pros": [
+        "Fácil mantenimiento si algún alimento azucarado se pega al fondo"
+      ],
+      "cons": [
+        "Requiere equilibrar bien restos húmedos con material seco"
+      ],
+      "analysis": "La Airthereal Revive R500 destaca por permitir desmontar las cuchillas o lanzar un ciclo de remojo rápido cuando un exceso de almidón deja residuos adheridos en la base.",
+      "queryES": "Airthereal Revive R500 compostadora",
+      "queryUS": "Airthereal Revive Electric Kitchen Composter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "alimentos-seguros-y-combinacion-ideal",
+      "heading": "Alimentos seguros que garantizan un polvo seco y sin pegotes",
+      "level": 2,
+      "paragraphs": [
+        "El mejor resultado en cualquier reciclador eléctrico de cocina (un sustrato suelto, fino y sin grumos húmedos) se obtiene combinando restos vegetales variados. Peladuras de patata, zanahoria, manzana, hojas externas de lechuga, posos de café con su filtro de papel, cáscaras de huevo lavadas y sobras de guisos escurridos son el combustible perfecto.",
+        "Un truco muy eficaz consiste en no llenar la cubeta solo con fruta muy acuosa (como sandía, melón o naranjas). Si la carga supera el 80 % de humedad inicial, el ciclo se alarga innecesariamente y el resultado queda pastoso. Añadir un par de servilletas de papel rasgadas o cáscaras secas equilibra la textura."
+      ]
+    },
+    {
+      "id": "huesos-carozos-y-elementos-duros",
+      "heading": "Huesos, carozos de fruta y cáscaras duras: dónde está el límite",
+      "level": 2,
+      "paragraphs": [
+        "Muchas fichas comerciales presumen de triturar huesos, pero conviene matizar. Las aspas de acero de estos equipos giran a bajas revoluciones con un motor eléctrico doméstico: pueden desmenuzar huesos pequeños y finos de pollo cocido, cartílagos y espinas de pescado sin problema.",
+        "Sin embargo, introducir huesos densos de cordero, cerdo o ternera, o huesos grandes de aguacate, mango y melocotón, somete a la caja de engranajes a un par destructivo. Además, los fragmentos afilados rayan el recubrimiento cerámico antiadherente de la cubeta, acortando su vida útil."
+      ],
+      "bullets": [
+        "Sí: huesos pequeños de alitas o muslos de pollo cocido (en poca cantidad)",
+        "No: huesos de chuleta, rodilla o jamón, ni carozos duros de fruta",
+        "Precaución: cáscaras de nuez o almeja solo en pequeñas dosis y bien repartidas"
+      ]
+    },
+    {
+      "id": "peligro-azucares-almidones-y-grasas",
+      "heading": "Por qué el arroz, la pasta y el azúcar puro dañan la cubeta",
+      "level": 2,
+      "paragraphs": [
+        "Al calentar restos ricos en almidón (arroz cocido, espaguetis, puré de patata) o azúcar concentrado (mermeladas, zumos, restos de repostería) a 70-80 °C, se forma una masa gomosa que se carameliza sobre la resistencia inferior. Cuando el brazo giratorio intenta mover esa costra, el motor se bloquea.",
+        "Si necesitas procesar restos de pasta o arroz, mézclalos siempre con abundante verdura fibrosa, posos de café o pan duro troceado para que nunca formen una capa compacta en el fondo."
+      ],
+      "callout": {
+        "label": "Regla de Carga",
+        "text": "Respeta siempre la línea máxima grabada dentro de la cubeta (normalmente a 2-3 cm del borde) y nunca presiones los restos con la mano como si fuera un cubo Bokashi."
+      }
+    },
+    {
+      "id": "fibras-largas-que-se-enrollan",
+      "heading": "Fibras largas (maíz, apio, piña): cómo evitar que bloqueen el eje",
+      "level": 2,
+      "paragraphs": [
+        "Las hojas de mazorca de maíz, las hebras largas de apio, las coronas de piña y los tallos fibrosos de espárrago pueden enrollarse alrededor del eje central de la cuchilla igual que un hilo en un carrete.",
+        "La prevención es tan sencilla como darles dos o tres cortes transversales de 3 a 4 cm con el cuchillo de cocina antes de echarlos a la cubeta."
+      ]
+    },
+    {
+      "id": "bioplasticos-y-servilletas",
+      "heading": "¿Se pueden echar bolsas compostables y bioplásticos?",
+      "level": 2,
+      "paragraphs": [
+        "Aunque algunos fabricantes de gama alta promocionan modos específicos para bioplásticos PLA o bolsas certificadas EN 13432, la mayoría de las compostadoras eléctricas domésticas no alcanzan el tiempo ni la actividad microbiana necesaria para degradarlos por completo en 4 horas: simplemente los derriten o fragmentan en escamas.",
+        "Si vas a usar el producto final en tus macetas o huerto, limita los materiales no alimentarios a servilletas de papel sin tintas, filtros de café y cartón fino sin plástico."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se pueden echar cáscaras de cítricos (naranja, limón)?",
+      "answer": "Sí, en cantidades moderadas (hasta un 20 % de la carga). Si vas a usar el polvo resultante en plantas de jardín, evita llenar toda la cubeta solo con limones para no acidificar en exceso el sustrato."
+    },
+    {
+      "question": "¿Qué hago si se queda pegada una costra dura en el fondo de la cubeta?",
+      "answer": "Nunca rasques con estropajos metálicos ni cuchillos. Llena la cubeta con agua tibia y unas gotas de lavavajillas durante 30 minutos (o usa el modo de limpieza automático) hasta que se reblandezca."
+    },
+    {
+      "question": "¿Puedo echar carne o pescado en una compostadora eléctrica?",
+      "answer": "Sí, en pequeñas proporciones mezcladas con restos vegetales. Al deshidratarse por encima de 70 °C se higienizan, aunque los restos proteicos intensos pueden exigir cambiar el filtro de carbón un poco antes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadoras-electricas-cocina",
+    "pela-lomi-compostadora-electrica-opiniones",
+    "reencle-prime-compostador-microbiano-analisis",
+    "mejores-compostadoras-domesticas-casa-piso-jardin"
+  ]
+}

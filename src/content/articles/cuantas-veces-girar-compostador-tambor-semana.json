@@ -1,0 +1,206 @@
+{
+  "id": 37,
+  "slug": "cuantas-veces-girar-compostador-tambor-semana",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "compostadores-giratorios",
+  "title": "Cuántas Veces Girar un Compostador de Tambor a la Semana",
+  "metaDescription": "Frecuencia exacta según la etapa del compostaje: por qué girar demasiado enfría el núcleo termófilo y girar poco forma bolas húmedas anaeróbicas.",
+  "primaryKeyword": "cuantas veces girar compostador tambor",
+  "secondaryKeywords": [
+    "frecuencia volteo tumbler",
+    "cuando girar compostera rotativa",
+    "aireacion tambor compost"
+  ],
+  "searchIntentSummary": "Guía técnica sobre dinámica de volteo en tambores.",
+  "amazonBrandsModels": [
+    "FCMP Outdoor IM4000",
+    "Maze Two-Stage 245L"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "2 - 3 veces / semana",
+    "methodOrPhase": "5 - 8 vueltas por sesión",
+    "cycleOrTemp": "45 - 60 °C sin enfriamiento"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1360,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La frecuencia óptima para girar un compostador de tambor es de 2 a 3 veces por semana (cada 48-72 horas), dando entre 5 y 8 vueltas lentas en cada sesión. Girar todos los días rompe el núcleo térmico e impide superar los 45 °C, mientras que dejar el tambor quieto más de 7 días agota el oxígeno interno, compacta los restos y favorece fermentaciones anaeróbicas con olor ácido.",
+  "comparisonTable": {
+    "caption": "Frecuencia de volteo recomendada según la fase del lote",
+    "headers": [
+      "Etapa del compostaje",
+      "Frecuencia semanal",
+      "Vueltas por sesión",
+      "Objetivo microbiológico"
+    ],
+    "rows": [
+      [
+        "Fase 1: Llenado inicial (Semanas 1-3)",
+        "Cada vez que añades restos (2-3 veces/sem)",
+        "4 a 6 vueltas",
+        "Mezclar restos frescos con material marrón y evitar moscas"
+      ],
+      [
+        "Fase 2: Pico termófilo (45-60 °C)",
+        "Cada 3 a 4 días (2 veces/sem)",
+        "5 a 6 vueltas lentas",
+        "Reponer O₂ al núcleo caliente sin disipar todo el calor"
+      ],
+      [
+        "Fase 3: Maduración y enfriamiento",
+        "1 vez por semana",
+        "3 a 5 vueltas",
+        "Homogeneizar humedad y facilitar acción de hongos"
+      ],
+      [
+        "Invierno (temperatura ambiente < 5 °C)",
+        "1 vez cada 7 a 10 días",
+        "4 a 5 vueltas",
+        "Minimizar pérdida de calor en tambor sin aislamiento"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "FCMP Outdoor IM4000",
+      "badge": "Giro Directo sin Manivela",
+      "bestFor": "Usuarios que prefieren sentir el peso real de la mezcla al voltear",
+      "capacity": "140 litros (2 cámaras de 70 L)",
+      "method": "Tambor octogonal de giro manual por agarre directo",
+      "cycleTime": "6 a 10 semanas",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Cuerpo octogonal con asideros moldeados en todo el perímetro",
+        "Barras internas que rompen bloques al rotar despacio",
+        "Doble cámara para separar lote en llenado y lote en reposo"
+      ],
+      "pros": [
+        "Los agarres permiten girar con precisión a baja velocidad",
+        "Sin engranajes ni manivelas que puedan romperse con carga pesada",
+        "Excelente ventilación pasiva entre giros"
+      ],
+      "cons": [
+        "Con el tambor al 75 % húmedo requiere cierta fuerza de brazos",
+        "Sin aislamiento térmico en climas muy fríos"
+      ],
+      "analysis": "En el FCMP Outdoor IM4000 la geometría octogonal juega a favor del volteo controlado. Cuando giras demasiado rápido un tambor cilíndrico liso, la masa resbala por la pared en lugar de caer desde arriba, o bien se apelotona por fuerza centrífuga. Al girar el IM4000 lentamente (unas 10-12 segundos por vuelta completa), las caras planas del octógono elevan el sustrato y lo dejan caer sobre las barras internas de aireación. Basta con 5 vueltas cada tres días para renovar el aire intersticial sin deshacer por completo la inercia térmica.",
+      "queryES": "FCMP Outdoor IM4000 compostador",
+      "queryUS": "FCMP Outdoor IM4000 tumbling composter"
+    },
+    {
+      "name": "Maze Two-Stage 245L",
+      "badge": "Volteo con Engranaje Reductor",
+      "bestFor": "Personas que priorizan menor esfuerzo físico al girar cargas grandes",
+      "capacity": "245 litros (2 cámaras de 122 L)",
+      "method": "Tambor de gran capacidad con sistema de manivela y trinquete",
+      "cycleTime": "6 a 12 semanas",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Sistema de engranaje que multiplica la fuerza aplicada en la manivela",
+        "Trinquete de seguridad que bloquea el tambor en la posición deseada",
+        "Gran volumen de 245 L ideal para mantener calor entre giros"
+      ],
+      "pros": [
+        "Muy fácil de girar incluso lleno con más de 90 kg de materia",
+        "El mayor volumen reduce la frecuencia de volteo necesaria en invierno",
+        "Puertas amplias para cargar con pala o cubo"
+      ],
+      "cons": [
+        "Ocupa más superficie en terraza o jardín",
+        "Con manivela se tarda un poco más en dar 6 vueltas"
+      ],
+      "analysis": "El Maze Two-Stage 245L resuelve el gran problema de los tambores grandes: cuando superan los 150 litros, girar a mano se vuelve pesado y muchos usuarios dejan de hacerlo, provocando zonas anaeróbicas en el fondo. Gracias a su manivela con reducción mecánica, puedes voltear 245 litros sin esfuerzo dos veces por semana. Además, al tener cámaras de 122 litros, la relación entre masa térmica y superficie exterior mejora notablemente frente a modelos pequeños, conservando temperaturas de 50-58 °C durante 3 o 4 días seguidos entre volteos.",
+      "queryES": "Maze Two-Stage 245L compostador",
+      "queryUS": "Maze Two-Stage 245L tumbling composter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-girar-todos-los-dias",
+      "heading": "Por qué girar todos los días frena el compostaje caliente",
+      "level": 2,
+      "paragraphs": [
+        "Cuando empiezas con un compostador giratorio, es tentador darle vueltas cada mañana al bajar a tirar las peladuras. Sin embargo, el compostaje termófilo necesita estabilidad física para que las bacterias aeróbicas acumulen calor metabólico en el centro de la masa.",
+        "Cada vez que volteas el tambor, expones el núcleo caliente al aire frío exterior y disipas entre 8 °C y 15 °C en cuestión de segundos. Si haces esto a diario en un tambor de plástico sin aislamiento (de 140 a 160 litros), la pila nunca supera los 35-40 °C, perdiendo la fase termófila que destruye semillas de malas hierbas y acelera la degradación de celulosa."
+      ],
+      "bullets": [
+        "Giro diario: mantiene temperatura tibia (25-35 °C) y alarga el ciclo a 12-16 semanas.",
+        "Giro cada 2-3 días: permite alcanzar 50-60 °C entre volteos y completa el lote en 6-9 semanas.",
+        "Sin giro (> 10 días): agota el oxígeno en el centro, baja el pH por debajo de 5,5 y huele a vinagre o huevo podrido."
+      ]
+    },
+    {
+      "id": "cuantas-vueltas-dar-en-cada-sesion",
+      "heading": "Cuántas vueltas dar y a qué velocidad",
+      "level": 2,
+      "paragraphs": [
+        "No sirve de nada dar 20 vueltas rápidas en 15 segundos: la fuerza centrífuga pega el compost húmedo contra las paredes exteriores del tambor sin mezclarlo. La técnica correcta consiste en dar entre 5 y 8 vueltas lentas y completas.",
+        "Al girar despacio, la gravedad hace que la masa suba hasta unos 110 grados de inclinación y se desmorone en cascada hacia el fondo, atrapando bolsas de aire fresco entre las partículas. Si notas que todo el bloque gira pegado como una sola pieza, abre la compuerta y clava un aireador manual o añade cartón troceado para romper la cohesión."
+      ],
+      "callout": {
+        "label": "Dato Técnico",
+        "text": "Un tambor bien aireado recupera su pico térmico en 18-24 horas tras el volteo; si la temperatura cae y no vuelve a subir en 48 horas, significa que la mezcla ya consumió el nitrógeno fácil o está demasiado seca."
+      }
+    },
+    {
+      "id": "ajustar-frecuencia-segun-clima",
+      "heading": "Cómo adaptar los giros en verano e invierno",
+      "level": 2,
+      "paragraphs": [
+        "En verano, con temperaturas exteriores por encima de 28 °C, la evaporación a través de las rejillas del tambor es alta y la actividad microbiana se dispara. Conviene girar 3 veces por semana y revisar la humedad en cada apertura para evitar que los bordes se sequen como paja.",
+        "En invierno, cuando las noches bajan de 5 °C, un tambor no aislado pierde calor muy rápido. Reduce el volteo a 1 vez por semana (o cada 10 días si está casi frío) y aprovecha las horas centrales de sol para girar. Así preservas la poca inercia térmica del centro sin congelar el lote."
+      ]
+    },
+    {
+      "id": "senales-de-que-falta-o-sobra-volteo",
+      "heading": "Señales visuales y olfativas para corregir tu ritmo",
+      "level": 2,
+      "paragraphs": [
+        "Tu nariz y un termómetro de sonda larga son los mejores indicadores para saber si estás girando demasiado o demasiado poco. Aprende a leer estas tres señales dentro de la cámara:"
+      ],
+      "bullets": [
+        "Olor a amoníaco o lodo en el fondo: faltan giros y sobra humedad/nitrógeno. Gira 8 vueltas y añade 2 paladas de cartón o viruta.",
+        "Material intacto, frío y seco tras 2 semanas: exceso de giros o falta de agua y restos verdes. Añade agua y deja reposar 4 días.",
+        "Vapor suave al abrir y olor a tierra húmeda tibia: ritmo perfecto; mantén la pauta actual."
+      ]
+    },
+    {
+      "id": "cuando-dejar-de-girar-para-curado",
+      "heading": "Cuándo dejar de girar para iniciar el curado final",
+      "level": 2,
+      "paragraphs": [
+        "Durante las últimas 2 semanas del ciclo, cuando ya no distingues restos originales de comida y la temperatura ha bajado por debajo de 30 °C, reduce los giros a una sola vez por semana. En esta fase de maduración toman el relevo los hongos filamentosos (actinomicetos) que prefieren un entorno más tranquilo para formar estructura de micelio.",
+        "Si sigues volteando con intensidad en la recta final, rompes continuamente las hifas fúngicas y retrasas la estabilización final de los ácidos húmicos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Debo girar el tambor cada vez que echo restos de cocina?",
+      "answer": "Sí durante la fase de llenado, siempre que eches restos cada 2 o 3 días. Si añades restos a diario, basta con enterrarlos ligeramente bajo el material marrón o girar solo cada 48-72 horas."
+    },
+    {
+      "question": "¿Qué hago si el tambor pesa demasiado y no puedo girarlo?",
+      "answer": "Nunca lo llenes por encima del 75 % de su capacidad; el exceso de agua también multiplica el peso. Si ya está bloqueado, vacía una tercera parte en un cubo, añade material seco ligero y vuelve a equilibrar la carga."
+    },
+    {
+      "question": "¿Sirve girar el tambor solo media vuelta y dejarlo así?",
+      "answer": "Es preferible dar al menos 5 vueltas lentas completas para que las capas exteriores pasen al centro y viceversa; media vuelta apenas mueve la superficie sin oxigenar el núcleo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadores-giratorios-tambor",
+    "fcmp-outdoor-im4000-compostador-giratorio",
+    "joraform-jora-jk125-compostador-termico-giratorio",
+    "vivosun-compostador-giratorio-160l-analisis"
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "id": 132,
+  "slug": "como-regenerar-tierra-vieja-de-macetas-con-compost",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-aceleradores-compost",
+  "title": "Cómo Regenerar Tierra Agotada de Macetas con Compost y Humus",
+  "metaDescription": "No tires el sustrato de temporadas pasadas: protocolo de cribado, aireación y reactivación biológica para devolverle fertilidad y estructura gratis.",
+  "primaryKeyword": "regenerar tierra vieja macetas compost",
+  "secondaryKeywords": [
+    "reutilizar sustrato viejo",
+    "revivir tierra macetas compactada",
+    "enmendar tierra agotada"
+  ],
+  "searchIntentSummary": "Guía de aprovechamiento y reciclaje de sustratos domésticos.",
+  "amazonBrandsModels": [
+    "Garland Rotary Soil Sieve",
+    "Plastia Urbalive Worm Farm"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "60 % Tierra vieja + 30 % Compost",
+    "methodOrPhase": "Cribado + Aireación + Inoculación",
+    "cycleOrTemp": "Listo en el momento (o 7 días reposo)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-02",
+  "publishedAt": "2027-02-02",
+  "updatedAt": "2027-02-02",
+  "readTime": "6 min de lectura",
+  "wordCount": 1207,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Tirar el sustrato de las macetas al terminar la temporada es un gasto innecesario. La tierra vieja solo ha perdido materia orgánica, estructura porosa y microorganismos. Cribándola para retirar raíces muertas y mezclando un 60 % de sustrato viejo con un 30 % de compost maduro o humus de lombriz y un 10 % de perlita o fibra de coco, recuperas un sustrato fértil y esponjoso gratis.",
+  "comparisonTable": {
+    "caption": "Fórmula recomendada de regeneración según el tipo de cultivo",
+    "headers": [
+      "Cultivo destino",
+      "Sustrato viejo cribado",
+      "Compost maduro o humus",
+      "Aireante (perlita / coco)",
+      "Extra opcional"
+    ],
+    "rows": [
+      [
+        "Hortalizas exigentes (tomate, pimiento)",
+        "55 %",
+        "35 % (20 % compost + 15 % humus)",
+        "10 % perlita",
+        "1 puñado de harina de cáscara de huevo"
+      ],
+      [
+        "Plantas de interior y hojas verdes",
+        "60 %",
+        "25 % humus de lombriz",
+        "15 % perlita o corteza fina",
+        "Té de compost aireado al primer riego"
+      ],
+      [
+        "Aromáticas mediterráneas (romero, tomillo)",
+        "65 %",
+        "15 % compost maduro",
+        "20 % arena gruesa o grava volcánica",
+        "Sin abonos ricos en nitrógeno"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Garland Rotary Soil Sieve",
+      "badge": "Cribado Rápido sin Esfuerzo",
+      "bestFor": "Limpiar tierra vieja de raíces, piedras y grumos compactados en minutos",
+      "capacity": "Tolva rotativa de ~35 cm de diámetro",
+      "method": "Tamizado rotativo manual con manivela",
+      "cycleTime": "10 litros cribados en 2 minutos",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Tambor giratorio con malla metálica intercambiable",
+        "Separa raíces secas y terrones sin castigar las muñecas",
+        "Se apoya directamente sobre un cubo o carretilla estándar"
+      ],
+      "pros": [
+        "Mucho más rápido y ergonómico que agitar un tamiz redondo plano",
+        "Sirve tanto para tierra vieja de macetas como para afinar tu propio compost"
+      ],
+      "cons": [
+        "La tierra debe estar casi seca para no apelmazar la malla"
+      ],
+      "analysis": "El primer paso para reciclar sustrato de temporadas pasadas es separar la maraña de raíces viejas y los terrones duros. Hacerlo a mano resulta tedioso, pero con el tamiz rotativo Garland Rotary Soil Sieve basta con volcar la maceta seca en la tolva y girar la manivela: en un par de minutos obtienes tierra suelta y aireada por un lado, y los restos de raíces listos para ir al compostador por otro.",
+      "queryES": "Garland tamiz rotativo tierra compost",
+      "queryUS": "Garland Rotary Soil Sieve"
+    },
+    {
+      "name": "Plastia Urbalive Worm Farm",
+      "badge": "Fábrica de Humus Regenerador",
+      "bestFor": "Producir en casa el humus biológico necesario para revivir todas tus macetas",
+      "capacity": "2 bandejas activas ampliables",
+      "method": "Vermicompostaje doméstico continuo",
+      "cycleTime": "Cosecha cada 3 meses",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Produce humus rico en ácidos húmicos y microorganismos vivos",
+        "Grifo inferior para extraer té de lombriz líquido",
+        "Ideal para pisos con terraza o galería"
+      ],
+      "pros": [
+        "Aporta flora microbiana que reactiva al instante el sustrato agotado",
+        "Evita comprar sacos de sustrato nuevo cada primavera"
+      ],
+      "cons": [
+        "Requiere constancia semanal con los restos vegetales"
+      ],
+      "analysis": "Una vez que tienes tu propio vermicompostador como el Plastia Urbalive, dejas de comprar tierra nueva. El humus de lombriz aporta justo lo que la tierra vieja de maceta ha perdido tras un año de riegos: carga microbiana beneficiosa, capacidad de intercambio catiónico para retener nutrientes y agregados estables que devuelven la esponjosidad al sustrato.",
+      "queryES": "Plastia Urbalive vermicompostador",
+      "queryUS": "Plastia Urbalive Worm Farm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-si-y-cuando-no-reutilizar-tierra-vieja",
+      "heading": "Cuándo puedes regenerar la tierra vieja y cuándo es mejor descartarla",
+      "level": 2,
+      "paragraphs": [
+        "El 90 % de los sustratos de macetas de balcón y huerto urbano pueden reutilizarse indefinidamente si se enmiendan bien. La única excepción sanitaria clara es cuando la planta anterior murió por una enfermedad vascular grave de raíz (como Fusarium, Verticillium o nematodos agalladores) o sufrió una plaga severa de cochinilla algodonosa radicular.",
+        "Si la planta simplemente terminó su ciclo anual —como tomates, lechugas, petunias o geranios— y el sustrato se ve polvoriento, apelmazado o hidrofóbico (el agua resbala por los bordes sin mojar el centro), es un candidato perfecto para regenerar."
+      ]
+    },
+    {
+      "id": "paso-1-limpieza-y-cribado-de-raices",
+      "heading": "Paso 1: Secado, limpieza de raíces y cribado mecánico",
+      "level": 2,
+      "paragraphs": [
+        "Vuelca el contenido de las macetas sobre una lona o bandeja amplia y deja que se oreé un día si está muy húmedo. Desmenuza los bloques compactos con las manos y pásalos por un tamiz o criba de 6 a 10 mm. Todas las raíces gruesas y restos leñosos que queden retenidos en la malla llévalos directamente al compostador.",
+        "Si sospechas que la tierra vieja tuvo larvas de mosca del mantillo o huevos de insectos leves, extiéndela al sol en capa fina sobre un plástico negro durante 48 horas en verano (solarización rápida) antes de volver a mezclarla."
+      ]
+    },
+    {
+      "id": "paso-2-reconstruir-la-esponjosidad-y-el-drenaje",
+      "heading": "Paso 2: Recuperar la aireación con perlita, fibra de coco o arena",
+      "level": 2,
+      "paragraphs": [
+        "Con el paso de los meses, la turba y la materia orgánica original se descomponen en partículas muy finas que colapsan los poros de aire. Si solo añades abono a una tierra compactada, las raíces de la nueva planta se asfixiarán.",
+        "Por eso es clave incorporar entre un 10 % y un 15 % de un material estructurante mineral o fibroso que no se degrade rápido: perlita expandida, pómice, arlita fina o fibra de coco lavada. Estos materiales devuelven la porosidad para que el agua drene y el oxígeno llegue a las raíces."
+      ]
+    },
+    {
+      "id": "paso-3-inocular-fertilidad-con-compost-y-humus",
+      "heading": "Paso 3: Reactivación biológica con compost maduro y humus de lombriz",
+      "level": 2,
+      "paragraphs": [
+        "Una vez cribada y aireada la base antigua, añade entre un 25 % y un 35 % de compost maduro bien curado o humus de lombriz. El compost aporta materia orgánica estructurada y nutrientes minerales de liberación lenta; el humus de lombriz multiplica la actividad enzimática y bacteriana.",
+        "Para cultivos exigentes de fruto (tomates, pimientos, berenjenas), completa cada 20 litros de mezcla regenerada con un puñado de harina de cáscara de huevo o roca fosfórica y un vaso de té de compost o lixiviado diluido al 1:10 en el primer riego."
+      ],
+      "callout": {
+        "label": "Lavado de Sales",
+        "text": "Si el año anterior abonaste con fertilizantes líquidos químicos y ves costras blancas en el borde de la maceta, riega abundantemente la tierra cribada con agua limpia dejando que drene por abajo antes de añadir el compost nuevo."
+      }
+    },
+    {
+      "id": "paso-4-reposo-y-compostaje-directo-en-maceton",
+      "heading": "Paso 4: El truco del reposo previo o compostaje en macetón",
+      "level": 2,
+      "paragraphs": [
+        "Aunque puedes plantar de inmediato en la mezcla regenerada cuando usas compost 100 % maduro y humus, dejar reposar la mezcla ligeramente húmeda dentro de un saco abierto o macetón durante 7 a 10 días permite que la flora microbiana del compost colonice todo el volumen viejo antes de recibir las raíces nuevas.",
+        "Si además practicas Bokashi en piso, la tierra vieja de macetas es el medio ideal para enterrar el fermentado del cubo: en 3 semanas tendrás un sustrato negro, vivo y mucho más rico que cualquier saco comercial económico."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar solo compost puro en lugar de regenerar la tierra vieja?",
+      "answer": "No conviene plantar en compost 100 % puro en macetas: retiene demasiada agua, puede quemar raíces tiernas por exceso de sales y se hunde mucho de volumen al seguir descomponiéndose. El rango ideal es 25–35 % de compost mezclado con tierra cribada y perlita."
+    },
+    {
+      "question": "¿Cuántas veces seguidas se puede reutilizar el mismo sustrato de maceta?",
+      "answer": "Prácticamente de forma indefinida, siempre que cada temporada retires las raíces viejas, repongas un 30 % de compost/humus y añadas un poco de perlita o fibra de coco para mantener el drenaje."
+    },
+    {
+      "question": "¿Sirve el compost aún caliente o a medio hacer para revivir macetas?",
+      "answer": "No. El compost inmaduro sigue consumiendo oxígeno y nitrógeno, lo que amarilleará tus plantas y puede pudrir raíces. Asegúrate de que huela a tierra de bosque y esté a temperatura ambiente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-aireadores-tamices-aceleradores-compost",
+    "como-hacer-te-de-compost-aireado-aact",
+    "diferencia-te-de-compost-extracto-y-lixiviado",
+    "purin-de-ortigas-casero-receta-y-dilucion"
+  ]
+}

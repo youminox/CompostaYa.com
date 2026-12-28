@@ -1,0 +1,207 @@
+{
+  "id": 268,
+  "slug": "compost-tradicional-vs-humus-de-lombriz-cual-es-mejor",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "vermicompostadoras-lombrices",
+  "title": "Compost vs Humus de Lombriz: Diferencias y Cuál Elegir",
+  "metaDescription": "Comparamos estructura, carga bacteriana, disponibilidad inmediata de nutrientes y cuándo combinar ambos en tu huerto urbano o jardín.",
+  "primaryKeyword": "diferencia entre compost y humus de lombriz",
+  "secondaryKeywords": [
+    "que es mejor compost o humus",
+    "compostaje vs vermicompostaje",
+    "ventajas humus lombriz"
+  ],
+  "searchIntentSummary": "Comparativa conceptual de alto volumen en Google Trends.",
+  "amazonBrandsModels": [
+    "Plastia Urbalive Worm Farm",
+    "Graf Garantia Thermo-King 400L"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "C:N 12-18:1 (compost) vs 10-12:1 (humus)",
+    "methodOrPhase": "Termófilo (bacterias/hongos) vs Mesófilo (lombrices)",
+    "cycleOrTemp": "55-65 °C (compost) vs 15-25 °C (humus)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-11",
+  "publishedAt": "2027-04-11",
+  "updatedAt": "2027-04-11",
+  "readTime": "5 min de lectura",
+  "wordCount": 1010,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El humus de lombriz es superior como fertilizante concentrado de absorción inmediata, ideal para macetas, semilleros y trasplantes porque aporta ácidos húmicos y flora microbiana intacta. El compost tradicional de jardín es mejor y más práctico como enmienda estructural en grandes volúmenes para mejorar suelos arcillosos o arenosos y aprovechar podas leñosas. Lo óptimo en un huerto es combinar ambos.",
+  "comparisonTable": {
+    "caption": "Compost tradicional de jardín frente a humus de lombriz (vermicompost)",
+    "headers": [
+      "Criterio técnico",
+      "Compost tradicional (pila/cajón)",
+      "Humus de lombriz (Eisenia fetida)"
+    ],
+    "rows": [
+      [
+        "Temperatura de proceso",
+        "Caliente (hasta 55-65 °C en núcleo)",
+        "Fría / templada (15-25 °C)"
+      ],
+      [
+        "Textura y estructura",
+        "Más fibrosa y gruesa (aporta porosidad)",
+        "Muy fina, granular y esponjosa (tipo posos de café)"
+      ],
+      [
+        "Disponibilidad de nutrientes",
+        "Liberación lenta y progresiva",
+        "Alta disponibilidad inmediata (nitratos, fosfatos, potasio)"
+      ],
+      [
+        "Eliminación de semillas",
+        "Sí, si supera 58 °C varios días",
+        "No elimina semillas duras (tomate, malas hierbas)"
+      ],
+      [
+        "Residuos que admite",
+        "Restos de cocina + ramas trituradas, hojas, césped",
+        "Solo restos vegetales blandos y cartón húmedo"
+      ],
+      [
+        "Espacio recomendado",
+        "Jardín exterior o parcela",
+        "Piso, balcón, terraza o sótano"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Plastia Urbalive Worm Farm",
+      "badge": "Referente Vermicompostaje",
+      "bestFor": "Producir humus de lombriz de alta calidad en pisos, terrazas o cocinas",
+      "capacity": "2 bandejas de 20 L ampliables + depósito de lixiviado",
+      "method": "Vermicompostaje vertical por migración",
+      "cycleTime": "3 a 4 meses para la primera cosecha",
+      "priceRange": "€€€",
+      "keySpecs": [
+        "Diseño premiado con patas de madera maciza apto para interiores",
+        "Grifo inferior para recoger té de lombriz líquido",
+        "Bandejas perforadas de migración ascendente muy fáciles de limpiar"
+      ],
+      "pros": [
+        "Cero olores cuando se respeta la humedad y el equilibrio de cartón",
+        "Produce un humus negro finísimo sin necesidad de tamizar",
+        "Ocupa apenas 50 x 38 cm en un rincón de casa"
+      ],
+      "cons": [
+        "No admite ramas, hierbas con semilla ni grandes cantidades de césped",
+        "Debes vigilar las olas de calor (> 30 °C) en verano"
+      ],
+      "analysis": "La Plastia Urbalive Worm Farm es la puerta de entrada más limpia al humus de lombriz doméstico. Al trabajar con lombrices rojas californianas en bandejas apilables, transforma peladuras de fruta, restos de verdura, posos de café y cartón troceado en un vermicompost rico en hormonas vegetales de crecimiento y microorganismos beneficiosos. Su estética cuidada permite tenerla dentro de casa todo el año manteniendo a las lombrices entre 18 y 24 °C.",
+      "queryES": "Plastia Urbalive vermicompostador",
+      "queryUS": "Plastia Urbalive Worm Farm"
+    },
+    {
+      "name": "Graf Garantia Thermo-King 400L",
+      "badge": "Referente Compostaje",
+      "bestFor": "Generar grandes volúmenes de compost estructural en jardín con restos de poda",
+      "capacity": "400 litros",
+      "method": "Compostaje termófilo aeróbico",
+      "cycleTime": "4 a 6 meses",
+      "priceRange": "€€€",
+      "keySpecs": [
+        "Paredes de Thermolen aislante para mantener temperaturas termófilas",
+        "Dos trampillas inferiores para extraer compost maduro de la base",
+        "Apto para césped, hojas secas, ramas picadas y restos de cocina"
+      ],
+      "pros": [
+        "Procesa volúmenes grandes que saturarían cualquier vermicompostador",
+        "El calor higieniza semillas de hierbas anuales y patógenos leves",
+        "Muy resistente a la intemperie durante todo el año"
+      ],
+      "cons": [
+        "Requiere espacio exterior sobre tierra",
+        "El compost final suele necesitar un tamizado ligero para semilleros"
+      ],
+      "analysis": "Cuando tienes jardín con césped, setos y árboles, las lombrices de bandeja no dan abasto. El Graf Garantia Thermo-King 400L está diseñado para procesar esa biomasa en grandes lotes. Su fase caliente alcanza los 55-65 °C, descomponiendo tallos fibrosos y esterilizando semillas, algo imposible en una vermicompostadora doméstica. Al cabo de unos meses obtienes un compost oscuro y esponjoso perfecto para acolchar bancales o mejorar la estructura de la tierra.",
+      "queryES": "Graf Garantia Thermo-King 400L",
+      "queryUS": "Graf Thermo-King 400L composter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-biologica-entre-ambos-procesos",
+      "heading": "Diferencia biológica: fuego microbiano frente a digestión animal",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambos productos acaban siendo materia orgánica oscura y estable con olor a tierra de bosque, el camino biológico es opuesto. El compostaje tradicional es un proceso termófilo gobernado por bacterias y hongos que generan su propio calor, elevando la temperatura interna hasta los 55-65 °C.",
+        "El vermicompostaje es un proceso mesófilo frío (15-25 °C) en el que los restos pasan por el tubo digestivo de la lombriz roja californiana (Eisenia fetida). Durante esa digestión, las lombrices trituran físicamente la materia y la recubren con una mucosidad intestinal cargada de bacterias fijadoras de nitrógeno, enzimas y ácidos húmicos y fúlvicos."
+      ]
+    },
+    {
+      "id": "riqueza-nutricional-y-carga-microbiana",
+      "heading": "Nutrientes disponibles, pH y carga microbiana",
+      "level": 2,
+      "paragraphs": [
+        "Por cada kilo de producto terminado, el humus de lombriz suele presentar una concentración mayor de nitratos asimilables, fósforo soluble, potasio, calcio y magnesio que un compost vegetal estándar, además de una relación carbono/nitrógeno más estrecha (10-12:1).",
+        "Al no haber sufrido temperaturas de 60 °C, el humus conserva una diversidad microbiana altísima y fitohormonas naturales (auxinas y citoquininas) que estimulan el enraizamiento rápido de plántulas y esquejes."
+      ],
+      "bullets": [
+        "Humus de lombriz: ideal del 10 % al 20 % mezclado en sustrato de macetas y semilleros.",
+        "Compost tradicional: ideal en capas de 2 a 5 cm sobre bancales para nutrir a largo plazo.",
+        "Ninguno de los dos quema las raíces si está bien maduro."
+      ]
+    },
+    {
+      "id": "capacidad-y-tipo-de-residuos-que-procesan",
+      "heading": "Qué residuos procesa mejor cada sistema",
+      "level": 2,
+      "paragraphs": [
+        "La gran ventaja del compostador de jardín es su apetito por la fibra leñosa y el volumen. Admite grandes cantidades de césped segado, hojas de otoño, ramas trituradas, restos de poda de huerta e incluso malas hierbas con semilla si la pila calienta bien.",
+        "Las lombrices, en cambio, son mucho más selectivas: rechazan ramas duras, cantidades grandes de cítricos, cebollas o ajos crudos, y mueren si la bandeja entra en fase caliente por exceso de césped fresco. Son especialistas en restos blandos de cocina y cartón."
+      ]
+    },
+    {
+      "id": "cuando-elegir-uno-u-otro-o-combinarlos",
+      "heading": "Cuándo elegir compost, cuándo humus y cómo combinarlos",
+      "level": 2,
+      "paragraphs": [
+        "Si vives en un piso o tienes una terraza pequeña y cultivas en macetas o mesas de cultivo, el humus de lombriz es el ganador indiscutible: ocupa poco, no huele y aporta un fertilizante de altísima calidad.",
+        "Si tienes un huerto en tierra o jardín con árboles y césped, necesitas un compostador tradicional. Y si quieres llevar la fertilidad al máximo nivel, puedes usar el compost tradicional ya pasado por su fase caliente (y frío) para alimentar a tus lombrices: obtendrás un vermicompost libre de semillas y con la máxima riqueza biológica."
+      ],
+      "callout": {
+        "label": "Combo Ganador",
+        "text": "Pre-compostar restos de jardín en pila caliente y dárselos luego a las lombrices combina la esterilización térmica del compostaje con la riqueza microbiana del humus."
+      }
+    },
+    {
+      "id": "te-de-compost-vs-lixiviado-de-lombriz",
+      "heading": "Líquidos resultantes: té de compost frente a lixiviado de lombriz",
+      "level": 2,
+      "paragraphs": [
+        "Con ambos materiales sólidos puedes preparar extractos líquidos aireados (té de compost o té de humus) para aplicar por riego o vía foliar. Sin embargo, no confundas ese té oxigenado con el líquido oscuro que gotea por el grifo inferior de la vermicompostadora.",
+        "Ese lixiviado de goteo es útil diluido al 1:10 para riego en macetas, siempre que huela a tierra limpia y no a podrido, mientras que el té oxigenado con bomba de acuario multiplica exponencialmente los microbios beneficiosos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se pueden quemar las plantas si echo demasiado humus de lombriz?",
+      "answer": "El humus de lombriz maduro tiene pH neutro y liberación equilibrada, por lo que no quema las raíces como el estiércol fresco. Aun así, no hace falta plantar en humus al 100 %: mezclarlo al 15-25 % con fibra de coco o sustrato universal da mejores resultados."
+    },
+    {
+      "question": "¿Cuántas lombrices necesito para empezar una vermicompostadora?",
+      "answer": "Para un hogar de 1 a 3 personas lo habitual es arrancar con unos 250 a 500 gramos de lombriz roja californiana (entre 400 y 800 ejemplares), que se reproducirán según la comida disponible."
+    },
+    {
+      "question": "¿El compost de jardín tiene lombrices también?",
+      "answer": "Sí, cuando un compostador de jardín está apoyado directamente sobre la tierra y baja de los 30 °C en la fase de maduración, las lombrices autóctonas suben desde el suelo de forma natural para terminar de afinar el compost."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-vermicompostadoras-domesticas-lombrices",
+    "plastia-urbalive-vermicompostador-analisis",
+    "worm-factory-360-vermicompostadora-bandejas",
+    "urban-worm-bag-version-2-analisis"
+  ]
+}

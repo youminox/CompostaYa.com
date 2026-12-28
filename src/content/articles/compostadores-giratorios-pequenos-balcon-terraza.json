@@ -1,0 +1,255 @@
+{
+  "id": 175,
+  "slug": "compostadores-giratorios-pequenos-balcon-terraza",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "compostadores-giratorios",
+  "title": "Compostadores Giratorios Pequeños (70 a 130L) para Balcón",
+  "metaDescription": "Los mejores tambores giratorios compactos para terrazas y patios reducidos sin manchar el suelo ni atraer plagas urbanas.",
+  "primaryKeyword": "compostador giratorio pequeno balcon",
+  "secondaryKeywords": [
+    "compostador giratorio terraza",
+    "tumbler pequeno 100 litros",
+    "compostera rotativa balcon",
+    "compostador compacto patas"
+  ],
+  "searchIntentSummary": "Selección comercial por tamaño compacto para terraza/balcón.",
+  "amazonBrandsModels": [
+    "Hozelock EasyMix 2-in-1",
+    "Miracle-Gro Dual Chamber",
+    "Envirocycle Mini",
+    "Joraform Jora JK125"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "70 a 130 litros",
+    "methodOrPhase": "Tambor compacto cerrado",
+    "cycleOrTemp": "6 a 10 semanas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-24",
+  "publishedAt": "2027-02-24",
+  "updatedAt": "2027-02-24",
+  "readTime": "8 min de lectura",
+  "wordCount": 1460,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los compostadores giratorios pequeños de 70 a 130 litros permiten producir abono rápido en balcones y terrazas sin ocupar más de 0,5 m² ni depender de contacto con tierra. Modelos con base colectora como el Hozelock EasyMix 2-in-1 o el Envirocycle Mini evitan manchar las baldosas con lixiviados, mientras que opciones aisladas como el Joraform JK125 alcanzan temperaturas termófilas incluso en terrazas frías.",
+  "comparisonTable": {
+    "caption": "Comparativa de compostadores giratorios compactos (70 a 130 L) para balcón o terraza",
+    "headers": [
+      "Modelo",
+      "Capacidad",
+      "Cámaras",
+      "Protección de suelo",
+      "Aislamiento",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Hozelock EasyMix 2-in-1",
+        "100 L",
+        "1 cámara",
+        "Base colectora estanca integrada",
+        "Estándar (HDPE)",
+        "€€€ / $$$"
+      ],
+      [
+        "Miracle-Gro Dual Chamber",
+        "105 L (27,7 gal)",
+        "2 cámaras",
+        "Requiere bandeja bajo patas",
+        "Estándar (PP)",
+        "€€ / $$"
+      ],
+      [
+        "Envirocycle Mini",
+        "65-70 L (17 gal)",
+        "1 cámara",
+        "Base colectora de té integrada",
+        "Estándar (HDPE)",
+        "€€€ / $$$"
+      ],
+      [
+        "Joraform Jora JK125",
+        "125 L",
+        "2 cámaras",
+        "Requiere bandeja bajo patas",
+        "Muy alto (espuma 50 mm)",
+        "€€€€ / $$$$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Hozelock EasyMix 2-in-1",
+      "badge": "Mejor para Baldosas y Terrazas",
+      "bestFor": "Terrazas pavimentadas donde evitar manchas de lixiviado en el suelo es prioritario",
+      "capacity": "100 litros",
+      "method": "Tambor rodante sobre cuna colectora",
+      "cycleTime": "6-8 semanas",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Cuna inferior cerrada que recoge todo el drenaje líquido sin gotear al suelo",
+        "Depósito Click & Spray acoplable a manguera para aplicar abono líquido",
+        "Tambor extraíble que gira suavemente sobre rodillos sin bastidor alto"
+      ],
+      "pros": [
+        "Protección total contra cercos oscuros en gres o tarima de madera",
+        "Altura baja discreta que no asoma por encima de la barandilla del balcón",
+        "Cierre seguro antipájaros y antimosquitas"
+      ],
+      "cons": [
+        "Al tener una sola cámara, requiere pausar aportes o tener dos tambores para curar",
+        "Cuando supera los 40 kg de mezcla húmeda exige algo más de fuerza al rodarlo"
+      ],
+      "analysis": "El Hozelock EasyMix 2-in-1 resuelve el mayor quebradero de cabeza de compostar en un balcón: el goteo de líquido marrón sobre las baldosas. A diferencia de los tambores elevados sobre patas tubulares, su barril de 100 litros descansa sobre una base de rodillos que actúa a la vez como bandeja colectora estanca. Todo el exceso de humedad desciende por gravedad a un depósito frontal con cierre, que luego puedes conectar directamente a la manguera para diluir y regar tus macetas. Su perfil bajo cabe cómodamente bajo ventanas o barandillas opacas, pasando totalmente desapercibido.",
+      "queryES": "Hozelock EasyMix 2-in-1 compostador",
+      "queryUS": "Hozelock EasyMix 2-in-1 Composter"
+    },
+    {
+      "name": "Miracle-Gro Dual Chamber",
+      "badge": "Mejor Calidad-Precio Doble Cámara",
+      "bestFor": "Parejas o pisos pequeños que quieren flujo continuo en dos cámaras sin gastar mucho",
+      "capacity": "105 litros totales (2 x 52 L)",
+      "method": "Tambor giratorio doble sobre bastidor",
+      "cycleTime": "6-8 semanas por cámara",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Doble cámara independiente para llenar un lado mientras madura el otro",
+        "Estructura metálica compacta con recubrimiento anticorrosión",
+        "Puertas correderas fáciles de abrir con guantes"
+      ],
+      "pros": [
+        "Permite compostaje continuo real en apenas 65 cm de ancho",
+        "Precio muy accesible frente a modelos de gama alta",
+        "Gira con suavidad incluso con un solo brazo gracias a sus asas moldeadas"
+      ],
+      "cons": [
+        "Gotea por las rendijas si se humedece de más: pon una bandeja protectora debajo",
+        "El montaje inicial con tornillos lleva unos 30-40 minutos"
+      ],
+      "analysis": "El Miracle-Gro Dual Chamber compacto de 27,7 galones (unos 105 litros) traslada las ventajas de los tambores de doble cámara al tamaño de un balcón urbano. Poder llenar el compartimento izquierdo mientras el derecho madura durante seis semanas evita el clásico problema de los tambores simples (tener que dejar de echar peladuras mientras termina el lote). Sus barras internas rompen los grumos al girar para mantener la mezcla suelta y aireada. Eso sí, al ir elevado sobre patas abiertas, conviene colocar debajo una bandeja plana de plástico para proteger el pavimento de posibles goteos tras regar o girar.",
+      "queryES": "Miracle-Gro Dual Chamber compostador",
+      "queryUS": "Miracle-Gro Dual Chamber Compost Tumbler 27.7 Gallon"
+    },
+    {
+      "name": "Envirocycle Mini",
+      "badge": "Ultracompacto de Diseño",
+      "bestFor": "Balcones muy estrechos o de una sola persona buscando cero montaje y recogida de té",
+      "capacity": "65-70 litros",
+      "method": "Tambor sin montaje sobre base colectora",
+      "cycleTime": "6-10 semanas",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Llega completamente montado de fábrica (listo para usar en 1 minuto)",
+        "Base recolectora de hasta 7 litros de té de compost con tapón de vaciado",
+        "Plástico HDPE 100 % reciclado grado alimentario libre de BPA"
+      ],
+      "pros": [
+        "Tamaño diminuto que cabe en balcones de apenas 80 cm de fondo",
+        "Cero manchas en el suelo gracias a la base cerrada",
+        "Muy fácil de girar gracias a sus hendiduras ergonómicas"
+      ],
+      "cons": [
+        "Capacidad limitada a hogares de 1 o 2 personas",
+        "Una sola cámara de compostaje"
+      ],
+      "analysis": "El Envirocycle Mini es prácticamente la versión norteamericana ultracompacta de la filosofía EasyMix, con un diseño cilíndrico minimalista fabricado en HDPE reciclado sin BPA. Con unos 65-70 litros útiles, cabe en balcones donde un tambor doble de 140 litros bloquearía el paso. Su base recoge el té líquido evitando cualquier mancha en la terraza, y al entregarse montado de una pieza ahorra tiempo y tornillos. Es ideal para una persona sola o una pareja con pocas peladuras diarias que priorice la estética limpia y el cero mantenimiento.",
+      "queryES": "Envirocycle Mini compostador",
+      "queryUS": "Envirocycle Mini Composter"
+    },
+    {
+      "name": "Joraform Jora JK125",
+      "badge": "Mejor Térmico Profesional",
+      "bestFor": "Terrazas frías o de montaña que quieren compostaje caliente de 60 °C todo el año",
+      "capacity": "125 litros (2 cámaras)",
+      "method": "Tambor metálico aislado con espuma",
+      "cycleTime": "4-6 semanas",
+      "priceRange": "€€€€ / $$$$",
+      "keySpecs": [
+        "Paredes aisladas con 50 mm de polietileno celular que retienen hasta 65 °C",
+        "Carcasa exterior de acero galvanizado pintado al horno ultra resistente",
+        "Doble cámara para flujo continuo con puerta inferior de vaciado"
+      ],
+      "pros": [
+        "Alcanza fase termófila real incluso en inviernos bajo cero",
+        "Totalmente a prueba de ratas, cuervos y sol intenso",
+        "Degrada restos cocinados y pequeñas porciones sin olores"
+      ],
+      "cons": [
+        "Precio muy elevado de categoría profesional",
+        "Pesa 33 kg en vacío (unos 85 kg lleno): revisa la carga si tu balcón es antiguo"
+      ],
+      "analysis": "El Joraform Jora JK125 sueco juega en una liga aparte respecto a los tambores plásticos convencionales. En un tambor pequeño de pared fina (70-100 L), la masa orgánica suele ser insuficiente para retener calor en invierno y la descomposición se frena en enero. El JK125 soluciona esa limitación física revistiendo sus 125 litros de doble cámara con 50 mm de aislamiento térmico y acero galvanizado. Gracias a ello, mantiene temperaturas de 50 °C a 65 °C en pleno invierno en una terraza fría, acelerando el ciclo a apenas cuatro o seis semanas. Es una inversión alta, pensada para durar décadas.",
+      "queryES": "Joraform JK125 compostador",
+      "queryUS": "Joraform JK125 Insulated Composter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "limites-fisicos-tambores-pequenos",
+      "heading": "El reto de los tambores pequeños (70-130 L): cómo evitar que se enfríen o apelmazen",
+      "level": 2,
+      "paragraphs": [
+        "Compostar en un tambor compacto de 70 a 125 litros es distinto a hacerlo en un compostador de jardín de 400 litros. Al haber menos volumen de masa térmica, el compost pierde calor más rápido por las paredes plásticas y rara vez supera los 45 °C salvo en modelos aislados como el Joraform JK125.",
+        "Para compensarlo, el secreto en balcones es picar los restos en trozos pequeños (2–3 cm) y mantener un equilibrio estricto entre material verde húmedo y cartón o serrín seco. Si giras el tambor dos o tres vueltas cada dos días, la oxigenación constante mantiene las bacterias mesófilas trabajando a buen ritmo sin malos olores."
+      ],
+      "bullets": [
+        "No llenes el tambor más del 80 % de su capacidad: necesita espacio libre superior para voltear la mezcla.",
+        "Si ves bolas compactas ('pelotas de barro') al girar, añade un puñado de viruta seca o cartón troceado."
+      ]
+    },
+    {
+      "id": "una-camara-vs-dos-camaras-en-balcon",
+      "heading": "Una cámara o doble cámara: qué sistema encaja mejor en tu terraza",
+      "level": 2,
+      "paragraphs": [
+        "Los tambores de una sola cámara (Hozelock EasyMix, Envirocycle Mini) tienen una ventaja enorme en terrazas: suelen integrar base colectora estanca y perfil bajo. Su inconveniente es que cuando el tambor está lleno, si sigues echando peladuras frescas cada día nunca obtienes compost maduro homogéneo.",
+        "La solución práctica con una sola cámara es dejar de alimentar durante 4 semanas para que madure (guardando los restos nuevos en un cubo Bokashi o congelador) o combinarlo con una segunda unidad. Si prefieres flujo continuo sin pausas, un tambor compacto de doble cámara como el Miracle-Gro Dual Chamber o el Joraform JK125 te permite llenar un lado mientras el otro termina de curarse."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Aunque el tambor gire fácil, no lo gires veinte veces seguidas: basta con 3 a 5 vueltas lentas cada 48 horas para oxigenar sin romper los agregados del compost."
+      }
+    },
+    {
+      "id": "ubicacion-sol-y-proteccion-de-baldosas",
+      "heading": "Sol directo, viento y protección de baldosas",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de las lombrices, un tambor giratorio agradece recibir algunas horas de sol suave al día para mantener la actividad microbiana en invierno. Sin embargo, en terrazas orientadas al sur en verano, el plástico negro al sol directo puede superar los 60 °C y resecar el compost: colócalo en semisombra o bajo un toldo en julio y agosto.",
+        "Si eliges un modelo sobre patas abiertas, coloca siempre una bandeja plana de goma o plástico bajo toda la huella del bastidor para recoger cualquier gota de condensación o lixiviado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: qué tambor compacto elegir para tu balcón",
+    "paragraphs": [
+      "Mide primero el hueco real disponible en tu terraza, incluyendo el espacio necesario para abrir la puerta del tambor sin chocar con la barandilla o la pared. Para balcones muy estrechos o suelos delicados de madera donde el cero goteo sea innegociable, el Hozelock EasyMix 2-in-1 (para 2-3 personas) o el Envirocycle Mini (para 1-2 personas) son las opciones más limpias.",
+      "Si tu terraza tiene baldosa resistente donde puedes poner una bandeja protectora y prefieres el confort de tener dos cámaras independientes, el Miracle-Gro Dual Chamber ofrece la mejor relación capacidad-precio. Por último, en climas fríos de montaña o invierno largo donde un tambor plástico estándar se congelaría, el Joraform JK125 es el único formato compacto que garantiza compostaje caliente todo el año."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se pueden echar lombrices dentro de un compostador giratorio pequeño?",
+      "answer": "No es recomendable. Al girar el tambor, los golpes y caídas estresan a las lombrices, y si la mezcla alcanza 45–50 °C en verano mueren por calor. Usa lombrices solo en vermicomposteras estáticas."
+    },
+    {
+      "question": "¿Cuánto pesa lleno un tambor de 100 litros en un balcón?",
+      "answer": "Lleno al 75 % con compost húmedo pesa entre 45 y 60 kg, un peso equivalente al de una maceta grande de naranjo o dos garrafas grandes de agua, totalmente seguro para cualquier balcón moderno."
+    },
+    {
+      "question": "¿Por qué mi compostador giratorio no se calienta?",
+      "answer": "En volúmenes menores de 130 litros hace falta llenar al menos dos tercios de la cámara en pocos días con una mezcla 1:1 de restos verdes ricos en nitrógeno (café, verdura) y material marrón seco, manteniendo la humedad como una esponja escurrida."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadores-giratorios-tambor",
+    "fcmp-outdoor-im4000-compostador-giratorio",
+    "joraform-jora-jk125-compostador-termico-giratorio",
+    "vivosun-compostador-giratorio-160l-analisis"
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "id": 101,
+  "slug": "plastia-urbalive-bokashi-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "bokashi-cubos-cocina",
+  "title": "Plastia Urbalive Bokashi (10,7L): Análisis de Diseño Nórdico",
+  "metaDescription": "Evaluamos el fermentador de cocina Urbalive Bokashi: tapa con junta de silicona, rejilla separadora de lixiviados y por qué brilla en cocinas modernas.",
+  "primaryKeyword": "plastia urbalive bokashi",
+  "secondaryKeywords": [
+    "urbalive bokashi opiniones",
+    "plastia bokashi 10.7l",
+    "bokashi diseno cocina",
+    "urbalive bokashi amazon"
+  ],
+  "searchIntentSummary": "Reseña comercial del modelo Plastia Urbalive Bokashi.",
+  "amazonBrandsModels": [
+    "Plastia Urbalive Bokashi",
+    "Skaza Bokashi Organko 2",
+    "Skaza Bokashi Organko Essential"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "10,7 L útiles",
+    "methodOrPhase": "Fermentación anaeróbica Bokashi",
+    "cycleOrTemp": "14 días de sellado (pH 3,5-4,0)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-18",
+  "publishedAt": "2027-01-18",
+  "updatedAt": "2027-01-18",
+  "readTime": "7 min de lectura",
+  "wordCount": 1929,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Plastia Urbalive Bokashi de 10,7 litros es el fermentador de cocina mejor resuelto para quienes buscan dejar el cubo a la vista sobre la encimera sin sacrificar estética ni hermeticidad. Su junta de silicona perimetral bloquea olores ácidos, aunque su capacidad resulta ajustada para familias de más de tres personas frente al Skaza Bokashi Organko 2 o el Skaza Essential.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Plastia Urbalive Bokashi frente a sus rivales directos de Skaza",
+    "headers": [
+      "Modelo",
+      "Capacidad",
+      "Sistema de drenaje",
+      "Sellado de tapa",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "Plastia Urbalive Bokashi",
+        "10,7 L",
+        "Rejilla interna + fondo colector (sin grifo)",
+        "Junta de silicona + pestañas",
+        "Parejas o 1-3 personas en cocina vista"
+      ],
+      [
+        "Skaza Bokashi Organko 2",
+        "9,6 L",
+        "Grifo inferior integrado",
+        "Tapa interior prensadora + cierre hermético",
+        "Encimeras pequeñas con extracción frecuente"
+      ],
+      [
+        "Skaza Bokashi Organko Essential",
+        "15,3 L",
+        "Grifo inferior integrado",
+        "Tapa a presión hermética",
+        "Familias de 3-5 personas y alto volumen"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Plastia Urbalive Bokashi",
+      "badge": "Ganador en Diseño",
+      "bestFor": "Cocinas modernas de 1 a 3 personas que dejan el cubo sobre la encimera",
+      "capacity": "10,7 litros",
+      "method": "Fermentación láctica anaeróbica con salvado inoculado",
+      "cycleTime": "14 días de fermentación tras llenado",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Volumen de 10,7 L con cuerpo en polipropileno reciclado",
+        "Tapa con junta de silicona de grado alimentario",
+        "Incluye pisón compactador, vaso dosificador y rejilla de drenaje"
+      ],
+      "pros": [
+        "Estética minimalista premiada que no desentona en encimeras vistas",
+        "Sin grifo saliente propenso a fugas o goteos accidentales",
+        "Asa superior ergonómica para transportar el cubo al jardín o balcón"
+      ],
+      "cons": [
+        "Sin grifo: obliga a volcar o usar jeringa para extraer el té de bokashi si se llena el fondo",
+        "10,7 litros se quedan cortos si cocinas a diario para cuatro o más personas"
+      ],
+      "analysis": "El Plastia Urbalive Bokashi rompe con la estética de bidón industrial habitual en los fermentadores de cocina. Diseñado en la República Checa por el estudio Wrkshop, sustituye las aristas rígidas por líneas suaves y tonos mate que encajan junto al fregadero o bajo la isla. Su punto fuerte mecánico reside en la tapa con junta de silicona elástica: al cerrar las dos pestañas laterales, el oxígeno queda excluido y los volátiles de la fermentación láctica no escapan al ambiente. A diferencia del Skaza Organko 2, Plastia prescinde del grifo frontal. Esto evita que el mecanismo de plástico se atasque con pulpa fina o pierda estanqueidad tras decenas de lavados, aunque exige levantar la rejilla interior o inclinar el cubo ligeramente para aprovechar el lixiviado ácido cada cuatro o cinco días. El plástico empleado tiene buen espesor y resiste el prensado vigoroso con el pisón incluido, algo clave para expulsar bolsas de aire entre restos de verduras, café, pan o sobras cocinadas.",
+      "queryES": "Plastia Urbalive Bokashi",
+      "queryUS": "Plastia Urbalive Bokashi composter"
+    },
+    {
+      "name": "Skaza Bokashi Organko 2",
+      "badge": "Mejor con Grifo",
+      "bestFor": "Quienes prefieren extraer lixiviado cada 3 días sin abrir ni inclinar el cubo",
+      "capacity": "9,6 litros",
+      "method": "Fermentación anaeróbica con tapa prensadora interna",
+      "cycleTime": "14 días de reposo",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Capacidad de 9,6 L en plástico reciclado posconsumo",
+        "Grifo inferior con junta tórica para vaciar el líquido",
+        "Tapa interior móvil que mantiene la masa compactada"
+      ],
+      "pros": [
+        "Grifo muy cómodo para recolectar fertilizante líquido diluible al 1:100",
+        "Doble tapa que reduce la cámara de aire superior",
+        "Acabado mate compacto de fácil limpieza en lavavajillas"
+      ],
+      "cons": [
+        "Menor capacidad útil (9,6 L) que el Urbalive",
+        "El grifo requiere limpieza periódica para que no cristalice materia orgánica"
+      ],
+      "analysis": "El Skaza Bokashi Organko 2 es el rival más directo del Urbalive en estética contemporánea. Su gran ventaja operativa frente al modelo de Plastia es el grifo inferior integrado, que permite drenar el lixiviado ácido directamente a una botella o regadera sin mover el cubo de su sitio. Además, incorpora una segunda tapa interior que presiona los residuos hacia abajo cada vez que cierras el recipiente, mejorando la anaerobiosis en los primeros días de llenado. A cambio, pierde algo más de un litro de volumen útil frente al Urbalive (9,6 L frente a 10,7 L) y añade un punto móvil —el grifo— que conviene revisar con agua caliente al terminar cada ciclo para evitar pequeñas filtraciones en la junta.",
+      "queryES": "Skaza Bokashi Organko 2",
+      "queryUS": "Skaza Bokashi Organko 2"
+    },
+    {
+      "name": "Skaza Bokashi Organko Essential",
+      "badge": "Mayor Capacidad",
+      "bestFor": "Hogares familiares que generan más de 1 kg diario de restos orgánicos",
+      "capacity": "15,3 litros",
+      "method": "Fermentación anaeróbica Bokashi de gran volumen",
+      "cycleTime": "14 días de fermentación",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "15,3 L de volumen en formato compacto vertical",
+        "Fabricado con plástico 100 % reciclado",
+        "Incluye grifo, colador inferior, paleta y dosificador"
+      ],
+      "pros": [
+        "Un 43 % más de capacidad que el Urbalive a precio similar o inferior",
+        "Apto para lavavajillas tras finalizar cada tanda",
+        "Muy estable en el suelo de la despensa o bajo el fregadero"
+      ],
+      "cons": [
+        "Diseño más utilitario y menos decorativo para encimera vista",
+        "Cuando se llena por completo supera los 12-14 kg de peso"
+      ],
+      "analysis": "Si el atractivo visual del Plastia Urbalive Bokashi te gusta pero cocinas mucho en casa, el Skaza Bokashi Organko Essential ofrece una alternativa pragmática de 15,3 litros. Aunque su silueta es más alta y sobria, permite espaciar el llenado hasta tres semanas en hogares medianos y aguanta sin problemas restos voluminosos como cáscaras de melón, espinas de pescado o restos de poda fina de hierbas aromáticas. Su tapa a presión sella con firmeza, pero al carecer de junta de silicona independiente exige limpiar bien el labio superior para que no queden granos de salvado atrapados que comprometan el cierre hermético.",
+      "queryES": "Skaza Bokashi Organko Essential",
+      "queryUS": "Skaza Bokashi Organko Essential"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-hermeticidad-plastia-urbalive",
+      "heading": "Diseño nórdico y hermeticidad real de la tapa en el Urbalive Bokashi",
+      "level": 2,
+      "paragraphs": [
+        "El principal miedo al instalar un cubo Bokashi dentro de la cocina es el olor agrio característico de las bacterias ácido-lácticas y las levaduras. Plastia resuelve este punto con una tapa gruesa equipada con una junta de silicona flexible que encaja a presión sobre el borde superior y se bloquea mediante dos pestañas laterales. Durante el llenado diario, al abrir el cubo solo percibes un aroma suave similar al vinagre de sidra o a los encurtidos, siempre que añadas entre 15 y 20 gramos de salvado inoculado por cada capa de tres centímetros de residuos.",
+        "Las dimensiones exteriores (aproximadamente 32 cm de alto por 26 cm de ancho) permiten colocarlo tanto en una esquina de la encimera como dentro de un armario bajo estándar de 60 cm. Al no tener un grifo sobresaliendo por el frontal, aprovecha mejor la profundidad de los muebles y elimina el riesgo de golpear la espita al sacar sartenes o bolsas."
+      ],
+      "bullets": [
+        "Volumen total de 10,7 litros equivalente a unas 2 semanas de restos para 2 personas.",
+        "Junta de silicona desmontable para lavado higiénico con agua jabonosa.",
+        "Plástico de polipropileno rígido libre de BPA que no absorbe olores tras el enjuague."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Presiona cada capa nueva con el pisón plano incluido y coloca una hoja de papel de cocina o un plato viejo encima de la masa si el cubo tarda varios días en llenarse; así minimizas el aire residual."
+      }
+    },
+    {
+      "id": "gestion-lixiviados-sin-grifo",
+      "heading": "Cómo funciona su rejilla separadora sin grifo y cómo extraer el líquido",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de casi todos los cubos Bokashi tradicionales, el Plastia Urbalive Bokashi separa el líquido mediante una rejilla elevada en el fondo que deja un depósito inferior de aproximadamente 800 ml. Este diseño simplifica la construcción y elimina el punto débil habitual de los cubos baratos: la fuga lenta por la junta del grifo.",
+        "En la práctica, la cantidad de lixiviado depende del contenido en agua de tus restos. Si tiras mucha sandía, tomate, lechuga o fruta madura, conviene vaciar el fondo cada cuatro o cinco días inclinando el cubo sobre el fregadero mientras sujetas los residuos con el pisón, o absorbiendo el exceso añadiendo una base de cartón troceado o posos de café secos antes de empezar. El líquido obtenido es ácido (pH cercano a 3,8) y debe diluirse al 1:100 en agua antes de aplicarlo a plantas ornamentales o directamente sin diluir para mantener limpios los desagües."
+      ],
+      "bullets": [
+        "Cámara inferior separada por rejilla perforada que impide que los restos sólidos se pudran en charco.",
+        "Dilución segura para riego de macetas: 10 ml de lixiviado por cada litro de agua.",
+        "Sin juntas tóricas de grifo que reemplazar con el paso de los años."
+      ]
+    },
+    {
+      "id": "que-puedes-fermentar-y-segundo-cubo",
+      "heading": "Qué residuos admite y por qué conviene combinarlo con un segundo cubo",
+      "level": 2,
+      "paragraphs": [
+        "Al trabajar en medio anaeróbico ácido, el Plastia Urbalive Bokashi procesa materiales prohibidos en una vermicompostera o en una pila fría de jardín: restos de carne cocinada, espinas de pescado, quesos, pan, cítricos, cebolla y aceites en pequeña proporción. Los microorganismos eficientes (lactobacilos, levaduras y bacterias fototróficas) preservan los nutrientes mediante fermentación sin liberar metano ni atraer moscas de la fruta.",
+        "El detalle logístico que debes prever antes de comprar una sola unidad es la fase de curado. Una vez lleno el cubo de 10,7 litros, necesita permanecer cerrado durante 14 días para que el pH descienda de forma estable y la materia quede pre-digerida antes de enterrarla en el jardín, mezclarla en un compostador exterior o añadirla por tandas a una vermicompostera. Durante esas dos semanas de reposo seguirás generando residuos en la cocina, motivo por el cual la mayoría de usuarios termina comprando dos unidades o alternando el Urbalive con un cubo hermético de reserva."
+      ],
+      "bullets": [
+        "Admite restos cocinados, lácteos, cítricos y pequeñas cantidades de carne o pescado.",
+        "Requiere 14 días de sellado ininterrumpido tras el último aporte.",
+        "La materia fermentada se descompone en tierra en apenas 3 a 4 semanas tras enterrarla."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo elegir el Plastia Urbalive Bokashi frente a otras opciones",
+    "paragraphs": [
+      "El Plastia Urbalive Bokashi es la compra acertada si vives solo, en pareja o en un hogar de hasta tres personas, valoras la estética de tu cocina y prefieres la fiabilidad mecánica de un cubo sin grifo. Si tu cocina es muy minimalista y no quieres esconder el cubo de orgánicos dentro de un mueble, su acabado mate y sus proporciones equilibradas justifican el ligero sobreprecio frente a cubos industriales de 15 o 20 litros.",
+      "Por el contrario, si buscas recoger té de bokashi cada pocos días sin manipular la rejilla interna o sois cuatro o cinco personas en casa cocinando verduras frescas a diario, te compensará más optar por un set doble de Skaza Bokashi Organko Essential (15,3 L) o por un Skaza Organko 2 si el espacio en encimera es muy reducido. Antes de estrenarlo, asegúrate de contar con al menos 1 kg de salvado Bokashi activo (no siempre incluido en todos los packs de Amazon) y un lugar donde enterrar o compostar la masa fermentada cada dos semanas, ya sea una jardinera profunda de balcón o un compostador exterior."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Plastia Urbalive Bokashi incluye salvado activador en la caja?",
+      "answer": "Depende del vendedor en Amazon: la versión estándar suele incluir únicamente el cubo, la tapa, la rejilla, el pisón y el vaso medidor, mientras que los packs de inicio añaden una bolsa de 1 kg de salvado Bokashi. Revisa siempre el listado de contenido antes de confirmar el pedido."
+    },
+    {
+      "question": "¿Puedo echar directamente el contenido fermentado en mis macetas?",
+      "answer": "No de forma superficial ni en contacto directo con raíces activas. La masa recién salida del Urbalive tiene un pH ácido (alrededor de 3,8-4,0) que puede quemar raíces tiernas. Debes enterrarla bajo al menos 15 cm de tierra húmeda o mezclarla en un compostador durante 3 a 4 semanas para que neutralice su acidez."
+    },
+    {
+      "question": "¿Cada cuánto tiempo hay que vaciar el líquido si no tiene grifo?",
+      "answer": "Conviene revisar el nivel cada 4 o 5 días si tiras mucha fruta o verdura cruda. Si añades restos más secos, café o una lámina de cartón en el fondo de la rejilla, apenas acumulará líquido y podrás vaciarlo al completar el ciclo de llenado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadoras-bokashi-cocina",
+    "mejores-cubos-compost-encimera-filtro-carbon",
+    "skaza-bokashi-organko-2-opiniones",
+    "hozelock-bokashi-kitchen-composter-16l"
+  ]
+}

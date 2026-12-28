@@ -1,0 +1,197 @@
+{
+  "id": 46,
+  "slug": "que-comen-las-lombrices-californianas-y-que-no",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "vermicompostadoras-lombrices",
+  "title": "Qué Comen las Lombrices Californianas y Alimentos Prohibidos",
+  "metaDescription": "Tabla de alimentos favoritos (melón, calabaza, café, plátano) y alimentos tóxicos o irritantes (cebolla, ajo, cítricos en exceso, sal, lácteos y carne).",
+  "primaryKeyword": "que comen las lombrices californianas",
+  "secondaryKeywords": [
+    "dieta eisenia fetida",
+    "alimentos prohibidos vermicompostera",
+    "pueden comer cebolla las lombrices"
+  ],
+  "searchIntentSummary": "Guía de nutrición completa para lombricultura.",
+  "amazonBrandsModels": [
+    "Plastia Urbalive Worm Farm",
+    "VermiHut Plus 5-Tray"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "50 % Verde + 50 % Marrón",
+    "methodOrPhase": "Dieta vegetariana blanda",
+    "cycleOrTemp": "pH 6,5 - 7,5 sin sal ni grasa"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1248,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las lombrices rojas californianas comen restos vegetales blandos crudos o cocidos sin sal ni aceite: frutas dulces (melón, sandía, plátano, manzana), verduras (calabaza, lechuga, zanahoria), posos de café, infusiones, cartón húmedo y cáscara de huevo molida. Están prohibidos la carne, el pescado, lácteos, aceites, sal, heces de mascotas y el exceso de cebolla, ajo o cítricos ácidos.",
+  "comparisonTable": {
+    "caption": "Semáforo nutricional para vermicomposteras con Eisenia fetida",
+    "headers": [
+      "Categoría",
+      "Alimentos concretos",
+      "Frecuencia / Dosis",
+      "Motivo técnico"
+    ],
+    "rows": [
+      [
+        "VERDE (Favoritos)",
+        "Melón, sandía, calabaza, plátano, aguacate, posos de café, lechuga",
+        "Base diaria o semanal (troceados a 2-3 cm)",
+        "Blandos, ricos en azúcares fáciles y microflora rápida"
+      ],
+      [
+        "ÁMBAR (Con moderación)",
+        "Cítricos, piña, tomate en gran cantidad, pan/arroz cocido sin sal, cebolla",
+        "Máximo 10 % del total y bien equilibrado con cartón",
+        "Pueden acidificar el pH (cítricos) o irritar por compuestos azufrados"
+      ],
+      [
+        "ROJO (Prohibidos)",
+        "Carne, pescado, huesos, lácteos, aceites, comidas saladas, heces de perro/gato",
+        "0 % (Nunca introducir)",
+        "Putrefacción maloliente, grasas que asfixian su piel, sal letal y patógenos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Plastia Urbalive Worm Farm",
+      "badge": "Control de Olores en Dieta Mixta",
+      "bestFor": "Cocinas donde se alimenta a las lombrices dos veces por semana",
+      "capacity": "2 bandejas de 20 L + depósito",
+      "method": "Vermicompostaje cerrado ventilado",
+      "cycleTime": "2 a 3 meses por bandeja",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Tapa sellada con ranuras finas antimosquitas",
+        "Bandeja de trabajo amplia para enterrar restos por zonas",
+        "Grifo inferior para evacuar exceso de agua de frutas jugosas"
+      ],
+      "pros": [
+        "Evita la entrada de Drosophila cuando echas melón o plátano",
+        "Permite alimentar por esquinas (pocket feeding) con comodidad",
+        "Drena bien el exceso de líquido de sandía o tomate"
+      ],
+      "cons": [
+        "Con frutas muy húmedas requiere añadir más cartón seco encima",
+        "No admite grandes cargas de golpe sin riesgo de calentamiento"
+      ],
+      "analysis": "Al alimentar lombrices con frutas ricas en agua como melón, sandía o restos de tomate, el mayor riesgo en un piso es atraer moscas de la fruta y encharcar la bandeja. La Plastia Urbalive Worm Farm gestiona bien este tipo de dieta húmeda gracias a su tapa ajustada y al drenaje continuo hacia el depósito inferior con grifo. Si entierras los restos dulces en una esquina distinta cada semana y los cubres con cartón triturado, las lombrices los devorarán en pocos días sin un solo insecto.",
+      "queryES": "Plastia Urbalive vermicompostadora",
+      "queryUS": "Urbalive Worm Farm composter"
+    },
+    {
+      "name": "VermiHut Plus 5-Tray",
+      "badge": "Gran Capacidad de Bandejas",
+      "bestFor": "Hogares con alto consumo de fruta y verdura fresca diaria",
+      "capacity": "5 bandejas apilables",
+      "method": "Torre de 5 pisos con filtro de coco en tapa",
+      "cycleTime": "2 a 4 meses por ciclo",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Cinco bandejas para repartir la alimentación sin saturar un piso",
+        "Incluye almohadilla de fibra de coco superior retenedora de humedad",
+        "Base recolectora de lixiviado con grifo"
+      ],
+      "pros": [
+        "Mayor volumen total absorbe mejor pequeños desajustes de dieta",
+        "El filtro superior ayuda a frenar olores y moscas",
+        "Fácil rotación continua durante todo el año"
+      ],
+      "cons": [
+        "Las 5 bandejas llenas requieren espacio vertical en terraza o lavadero",
+        "Conviene no llenar de golpe bandejas nuevas sin esperar colonización"
+      ],
+      "analysis": "La VermiHut Plus 5-Tray ofrece margen extra para familias vegetarianas o con mucho consumo de hortalizas. Su almohadilla superior de coco mantiene la oscuridad y frena a las moscas de la fruta mientras distribuyes la alimentación en varias bandejas activas si la población de lombrices supera los 1.500-2.000 ejemplares.",
+      "queryES": "VermiHut Plus vermicompostadora 5 bandejas",
+      "queryUS": "VermiHut Plus 5-Tray worm composter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "alimentos-favoritos-eisenia-fetida",
+      "heading": "Los alimentos favoritos que devoran en tiempo récord",
+      "level": 2,
+      "paragraphs": [
+        "Las lombrices rojas no mastican la comida fresca al instante: primero esperan unos días a que las bacterias y hongos ablanden la superficie y luego succionan esa película microbiana blanda junto con la fibra deshecha. Por eso prefieren alimentos blandos, húmedos y ricos en azúcares simples.",
+        "Entre sus favoritos absolutos destacan las cáscaras de melón, sandía y calabaza (en pocos días se llenan de lombrices por debajo), el plátano maduro, la manzana, la lechuga, las hojas de espinaca, los posos de café (muy ricos en nitrógeno) y la cáscara de huevo pulverizada, que buscan activamente para regular su calcio."
+      ]
+    },
+    {
+      "id": "alimentos-prohibidos-y-por-que",
+      "heading": "Alimentos prohibidos y motivos biológicos reales",
+      "level": 2,
+      "paragraphs": [
+        "Echar cualquier resto de comida sin filtro es la causa número uno de malos olores, gusanos de mosca y muerte de lombrices. Evita estrictamente estos cinco grupos:"
+      ],
+      "bullets": [
+        "Carne, pescado, marisco y lácteos: se pudren rápido generando aminas pestilentes, atraen moscas verdes y roedores.",
+        "Aceites, mantequilla y frituras: recubren la piel de las lombrices con una película grasa que bloquea su respiración cutánea y las asfixia.",
+        "Sal y alimentos salados (sobras de guisos, patatas fritas): la sal deshidrata mortalmente el cuerpo de la lombriz por choque osmótico.",
+        "Heces de perro o gato: pueden portar parásitos (Toxoplasma, lombrices intestinales) que no se destruyen en compostaje frío.",
+        "Plantas tóxicas o tratadas con insecticidas recientes: hojas de adelfa, tabaco o césped recién fumigado."
+      ]
+    },
+    {
+      "id": "mito-cebolla-ajo-y-citricos",
+      "heading": "La verdad sobre la cebolla, el ajo y los cítricos",
+      "level": 2,
+      "paragraphs": [
+        "Muchas guías prohíben por completo la cebolla, el ajo y las naranjas. En realidad no son venenos instantáneos en dosis mínimas, pero sí resultan irritantes si se abusa de ellos. El limón, la naranja y el pomelo contienen ácido cítrico y limoneno en la piel: en grandes cantidades bajan el pH del lecho por debajo de 5,5, provocando que las lombrices huyan.",
+        "Por su parte, la cebolla y el ajo liberan compuestos azufrados fuertes que irritan su piel sensible y huelen intenso en interiores. Si echas una piel de cebolla o un gajo de mandarina esporádico bien enterrado en una bandeja grande con cartón y cáscara de huevo, no pasa nada; pero como norma práctica, es mejor dejar los cítricos y ajos para el compostador de jardín."
+      ],
+      "callout": {
+        "label": "Truco de Cocina",
+        "text": "Congela las peladuras duras (brócoli, tallos de col, piel de plátano) en un táper 24 horas y descongélalas antes de echarlas: al romperse las células por el hielo, las lombrices las digieren en la mitad de tiempo."
+      }
+    },
+    {
+      "id": "regla-del-carbono-y-tamano-de-corte",
+      "heading": "Siempre acompaña la comida con material marrón",
+      "level": 2,
+      "paragraphs": [
+        "Un error frecuente es alimentar solo con verduras húmedas pensando que la cama inicial dura para siempre. Cada vez que aportes un puñado de restos frescos de cocina, añade un puñado equivalente en volumen de cartón marrón troceado, papel de cocina sin tintas o hojas secas.",
+        "Este equilibrio 50:50 en volumen mantiene la relación C:N estable, evita el exceso de humedad en el lecho, impide que la comida se compacte en una masa anaeróbica y aporta el refugio que necesitan entre comidas."
+      ]
+    },
+    {
+      "id": "como-saber-si-estas-sobrealimentando",
+      "heading": "Señales de sobrealimentación y técnica de alimentación por zonas",
+      "level": 2,
+      "paragraphs": [
+        "La técnica más limpia para evitar errores se llama «alimentación por bolsillos» (pocket feeding): divide mentalmente la bandeja en cuatro cuadrantes y entierra la ración semanal en un cuadrante distinto cada vez, tapándola con 3 cm de cama.",
+        "Si al volver a la semana siguiente ves la comida anterior intacta, hay olor agrio o notas que la bandeja está tibia (> 28 °C), detén los aportes durante 7 a 10 días hasta que terminen lo acumulado. En lombricultura, quedarse un poco corto de comida nunca mata a las lombrices; pasarse de comida sí puede matarlas en 48 horas por fermentación ácida."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Pueden comer las lombrices cáscaras de huevo enteras?",
+      "answer": "Enteras tardan años en deshacerse. Lávalas, déjalas secar y tritúralas hasta hacerlas polvo en un mortero o molinillo antes de espolvorear una cucharada cada dos semanas."
+    },
+    {
+      "question": "¿Qué pasa si echo posos de café todos los días?",
+      "answer": "Los posos de café les encantan y son ricos en nitrógeno, pero pueden apelmazarse y acidificar ligeramente si son el único alimento. Úsalos hasta un máximo del 20-25 % de la dieta semanal y mézclalos con cartón."
+    },
+    {
+      "question": "¿Pueden comer restos de comida cocinada como arroz o pasta?",
+      "answer": "Solo si están hervidos sin sal, sin aceite y sin salsas, y en cantidades muy pequeñas enterradas en el sustrato; de lo contrario fermentan rápido y atraen plagas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-vermicompostadoras-domesticas-lombrices",
+    "plastia-urbalive-vermicompostador-analisis",
+    "worm-factory-360-vermicompostadora-bandejas",
+    "urban-worm-bag-version-2-analisis"
+  ]
+}

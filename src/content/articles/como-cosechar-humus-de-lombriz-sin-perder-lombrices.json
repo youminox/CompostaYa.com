@@ -1,0 +1,193 @@
+{
+  "id": 92,
+  "slug": "como-cosechar-humus-de-lombriz-sin-perder-lombrices",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "vermicompostadoras-lombrices",
+  "title": "Cómo Cosechar el Humus de Lombriz sin Perder Lombrices ni Huevos",
+  "metaDescription": "Los 4 métodos más efectivos: migración vertical por bandejas, migración horizontal, pirámide con luz solar y tamizado suave respetando los cocones.",
+  "primaryKeyword": "como cosechar humus de lombriz",
+  "secondaryKeywords": [
+    "separar lombrices del humus",
+    "cuando cosechar vermicompost",
+    "metodo luz cosecha humus"
+  ],
+  "searchIntentSummary": "Guía práctica de cosecha limpia de vermicompost.",
+  "amazonBrandsModels": [
+    "Garland Rotary Soil Sieve",
+    "WormBox Modular 4 Bandejas"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Cada 2–4 meses",
+    "methodOrPhase": "Migración / Luz / Tamiz",
+    "cycleOrTemp": "Respetando cocones (3 mm)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-13",
+  "publishedAt": "2027-01-13",
+  "updatedAt": "2027-01-13",
+  "readTime": "5 min de lectura",
+  "wordCount": 985,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para cosechar humus de lombriz sin sacrificar tu población de Eisenia fetida ni desperdiciar sus huevos (cocones), existen cuatro técnicas limpias: migración vertical en torres de bandejas, migración horizontal en cajones únicos, separación por pirámides bajo luz solar directa y cribado suave con malla de 3–6 mm. Combinar la migración previa con una semana de ayuno reduce en más de un 90 % las lombrices atrapadas.",
+  "comparisonTable": {
+    "caption": "Comparativa de los 4 métodos para cosechar vermicompost sin perder lombrices",
+    "headers": [
+      "Método de cosecha",
+      "Tipo de vermicompostador",
+      "Esfuerzo manual",
+      "Protección de huevos (cocones)"
+    ],
+    "rows": [
+      [
+        "Migración vertical por bandejas",
+        "Torres apilables (Urbalive, WormBox)",
+        "Bajo (solo esperar 2–3 semanas)",
+        "Alta si dejas reposar la bandeja"
+      ],
+      [
+        "Migración horizontal (lateral)",
+        "Cajones anchos o camas de madera",
+        "Bajo (alimentar solo un lado)",
+        "Muy alta (crías nacen y migran)"
+      ],
+      [
+        "Pirámide con luz solar",
+        "Cualquier sistema (cosecha rápida)",
+        "Medio (retirar capas cada 15 min)",
+        "Media (los cocones quedan abajo)"
+      ],
+      [
+        "Tamizado suave con malla",
+        "Grandes volúmenes / flujo continuo",
+        "Medio-bajo (con criba rotativa)",
+        "Rescata adultos y parte de cocones"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Garland Rotary Soil Sieve",
+      "badge": "Tamiz Rápido para Grandes Tandas",
+      "bestFor": "Cosechar vermicompost en patios tras separación previa por luz",
+      "capacity": "Tambor de 40 cm con manivela",
+      "method": "Cribado suave de partículas",
+      "cycleTime": "15 L en 1 minuto",
+      "priceRange": "€€",
+      "keySpecs": [
+        "Malla galvanizada que deja caer el humus suelto",
+        "Apoyo estable sobre carretilla o capazo",
+        "Retiene restos grandes sin digerir y lombrices adultas si se gira despacio"
+      ],
+      "pros": [
+        "Ideal para afinar humus húmedo ligeramente oreado antes de usar en macetas",
+        "Ahorra mucho tiempo frente a la separación manual grano a grano"
+      ],
+      "cons": [
+        "Debes retirar la mayor parte de lombrices por luz antes de girar rápido"
+      ],
+      "analysis": "Cuando cosechas un vermicompostador grande o un flujo continuo como Hungry Bin, siempre quedan algunos restos de cáscara de huevo, fibras de coco sin digerir y alguna lombriz rezagada. Si primero aplicas el método de la pirámide de luz para que los adultos bajen al núcleo y luego pasas el resto suavemente por un tamiz como el Garland Rotary Soil Sieve, obtienes un humus homogéneo y suelto listo para semilleros.",
+      "queryES": "Garland Rotary Soil Sieve tamiz",
+      "queryUS": "Garland Rotary Soil Sieve"
+    },
+    {
+      "name": "WormBox Modular 4 Bandejas",
+      "badge": "Sistema de Migración Vertical",
+      "bestFor": "Hogares urbanos que quieren cosechar por bandejas sin complicaciones",
+      "capacity": "4 bandejas de 16 L (64 L totales) con ruedas",
+      "method": "Migración vertical automática entre pisos",
+      "cycleTime": "Cosecha cada 2–3 meses",
+      "priceRange": "€€",
+      "keySpecs": [
+        "Bandejas perforadas que permiten subir a las lombrices al piso superior",
+        "Base con grifo para recoger té de lombriz",
+        "Ampliable añadiendo más bandejas según crezca la población"
+      ],
+      "pros": [
+        "Permite aplicar la migración vertical de forma limpia en balcones o cocinas",
+        "Ruedas integradas para moverlo fácilmente al cosechar"
+      ],
+      "cons": [
+        "Siempre requiere revisar si quedaron cocones antes de vaciar el piso inferior"
+      ],
+      "analysis": "Las torres modulares como la WormBox están diseñadas precisamente para automatizar la cosecha mediante migración vertical. Al llenar la bandeja inferior, colocas encima la segunda bandeja con comida fresca en contacto directo con el humus de abajo: en dos o tres semanas, el hambre impulsa a la mayoría de las lombrices a cruzar los orificios hacia arriba, dejando la bandeja inferior casi vacía de ejemplares.",
+      "queryES": "WormBox vermicompostador 4 bandejas",
+      "queryUS": "WormBox worm composter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-esta-listo-el-vermicompost",
+      "heading": "Señales de que el humus está listo para cosechar",
+      "level": 2,
+      "paragraphs": [
+        "Un buen vermicompost maduro tiene aspecto de posos de café húmedos o tierra negra muy fina, olor limpio a bosque y textura grumosa uniforme. Si todavía distingues trozos grandes de lechuga, pieles de naranja o cartón intacto, espera dos o tres semanas más antes de cosechar.",
+        "Un truco infalible consiste en dejar de alimentar la bandeja que quieres cosechar durante 7 a 10 días previos. Ese breve ayuno obliga a las lombrices a repasar los últimos restos microscópicos y deja el humus mucho más estable y suelto."
+      ]
+    },
+    {
+      "id": "metodo-1-migracion-vertical",
+      "heading": "1. Migración vertical en torres de bandejas (el más cómodo)",
+      "level": 2,
+      "paragraphs": [
+        "Si usas un vermicompostador de pisos apilados, coloca una bandeja nueva directamente sobre la bandeja llena que deseas cosechar, asegurándote de que la base perforada de la bandeja superior toque el humus de la inferior (si hace falta, añade un poco de fibra de coco húmeda para que no haya un hueco de aire).",
+        "Empieza a echar los restos de fruta y verdura exclusivamente en la bandeja superior. En 15 a 25 días, casi todas las lombrices subirán guiadas por el olor a alimento fresco. Antes de retirar la bandeja inferior definitivamente, déjala destapada unos días para que eclosionen los últimos cocones y suban las crías recién nacidas."
+      ]
+    },
+    {
+      "id": "metodo-2-migracion-horizontal",
+      "heading": "2. Migración horizontal para cajones únicos o camas grandes",
+      "level": 2,
+      "paragraphs": [
+        "En vermicompostadores de una sola cámara ancha (cajones de madera, bañeras recicladas o arcones), divide imaginariamente la superficie en dos mitades. Durante 3 semanas, entierra comida fresca únicamente en la mitad derecha y deja la mitad izquierda en ayuno y ligeramente más seca.",
+        "Las lombrices migrarán lateralmente hacia la zona derecha rica en nutrientes. Pasado ese tiempo, retira con una pala el humus maduro del lado izquierdo y vuelve a rellenar ese espacio con cartón húmedo y comida fresca para invertir el ciclo."
+      ]
+    },
+    {
+      "id": "metodo-3-piramide-con-luz-solar",
+      "heading": "3. Técnica de la pirámide con luz solar (cosecha rápida en 30 minutos)",
+      "level": 2,
+      "paragraphs": [
+        "Como las lombrices rojas son fotosensibles (la luz intensa y los rayos UV las estresan y dañan su piel), puedes usar la luz a tu favor para separarlas al instante. Extiende una lona o plástico sobre una mesa al sol suave o bajo una lámpara potente y forma varios montoncitos cónicos (pirámides) con el humus recién sacado.",
+        "Espera 10 minutos mientras las lombrices huyen hacia el interior oscuro y húmedo de cada cono. Con la mano o una paleta, ve retirando la capa exterior limpia de cada pirámide hasta que vuelvas a ver lombrices, espera otros 10 minutos y repite. Al final te quedará un pequeño núcleo compacto repleto de lombrices que devuelves directamente a tu vermicompostador."
+      ],
+      "callout": {
+        "label": "Precaución con los Cocones",
+        "text": "Los cocones (huevos de lombriz) parecen pequeñas semillas amarillentas o ámbar con forma de limón de unos 2–3 mm. Si ves muchos en el humus cosechado, déjalo reposar 2 semanas en un cubo húmedo con un trozo de melón o patata encima para atraer y rescatar a las crías al nacer."
+      }
+    },
+    {
+      "id": "metodo-4-tamizado-respetando-cocones",
+      "heading": "4. Tamizado suave y rescate de huevos",
+      "level": 2,
+      "paragraphs": [
+        "Si necesitas un acabado ultrafino para semilleros, pasa el humus por una malla de 4 a 6 mm sacudiendo con suavidad sin frotar con fuerza contra los alambres. Las lombrices adultas quedan arriba y se devuelven al cajón al momento.",
+        "Ten en cuenta que los cocones miden unos 3 mm, por lo que atraviesan las mallas de 6 mm y acaban en las macetas. Aunque no perjudican en nada a las plantas (de hecho mejoran la tierra de jardineras grandes), si quieres conservar toda tu cría en casa, usa una criba de 2–3 mm o deja madurar el humus cosechado un par de semanas antes de aplicarlo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cada cuánto tiempo se cosecha el humus de lombriz?",
+      "answer": "En una vermicompostadora doméstica estable, cada bandeja suele tardar entre 2 y 4 meses en llenarse y convertirse en humus maduro listo para retirar."
+    },
+    {
+      "question": "¿Qué pasa si quedan algunas lombrices o huevos en el humus que echo a las macetas?",
+      "answer": "No dañan las raíces vivas de tus plantas; en macetas grandes o huertos sobreviven mientras haya materia orgánica y siguen aireando el sustrato."
+    },
+    {
+      "question": "¿Conviene secar el humus al sol fuerte antes de guardarlo?",
+      "answer": "No al sol directo intenso, porque la radiación UV mata las bacterias beneficiosas del vermicompost. Si necesitas orearlo para tamizar, hazlo a la sombra o bajo un porche ventilado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-vermicompostadoras-domesticas-lombrices",
+    "plastia-urbalive-vermicompostador-analisis",
+    "worm-factory-360-vermicompostadora-bandejas",
+    "urban-worm-bag-version-2-analisis"
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "id": 27,
+  "slug": "geobin-246-gallon-compost-bin-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "compostadores-jardin",
+  "title": "Geobin 246 Galones: Análisis del Cilindro Expandible de Malla",
+  "metaDescription": "Todo sobre Geobin: por qué este cilindro ventilado de 930 litros es el favorito en USA y huertas por menos de 50 dólares para compostar hojas y césped.",
+  "primaryKeyword": "geobin compost bin",
+  "secondaryKeywords": [
+    "geobin 246 gal opiniones",
+    "geobin compostador amazon",
+    "cilindro compostaje expandible",
+    "compostador hojas barato"
+  ],
+  "searchIntentSummary": "Análisis comercial del modelo Geobin 246 Gallon.",
+  "amazonBrandsModels": [
+    "Geobin 246 Gal",
+    "Soil Saver Classic",
+    "Keter Mega Composter 650L"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Hasta 930 L (246 Gal)",
+    "methodOrPhase": "Cilindro Malla Expandible",
+    "cycleOrTemp": "3 - 6 meses (hojas y jardín)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1207,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Geobin 246 Galones (aprox. 930 litros) es el compostador con mejor relación volumen-precio del mercado: una lámina perforada de polietileno reciclado con 5 llaves de cierre que ajustas al diámetro que necesites en dos minutos. Es imbatible para compostar montañas de hojas secas, césped y restos de huerto, aunque al no tener tapa ni fondo no protege frente a roedores si echas mucha comida cocinada.",
+  "comparisonTable": {
+    "caption": "Geobin 246 Galones frente a compostadores rígidos de gran capacidad",
+    "headers": [
+      "Modelo",
+      "Capacidad máx.",
+      "Ventilación",
+      "Protección roedores",
+      "Facilidad de volteo"
+    ],
+    "rows": [
+      [
+        "Geobin 246 Gal",
+        "930 litros (ajustable)",
+        "Máxima (malla 360°)",
+        "Baja (abierto arriba)",
+        "Muy fácil (abres y mueves)"
+      ],
+      [
+        "Keter Mega Composter 650L",
+        "650 litros",
+        "Media (ranuras)",
+        "Alta (tapa cerrada)",
+        "Media (por tapa superior)"
+      ],
+      [
+        "Soil Saver Classic",
+        "320 litros",
+        "Media",
+        "Alta (tapa con cierre)",
+        "Media"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Geobin 246 Gal",
+      "badge": "Ganador Volumen / Precio",
+      "bestFor": "Huertas, parcelas con muchos árboles caducifolios y compostaje frío o caliente de hojas",
+      "capacity": "Ajustable hasta 930 litros (1,2 m diámetro x 91 cm alto)",
+      "method": "Compostaje aeróbico en cilindro abierto de alta ventilación",
+      "cycleTime": "3 a 6 meses según volteo",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Lámina gruesa de polietileno reciclado resistente a rayos UV",
+        "Incluye 5 llaves de bloqueo rápido para regular el diámetro entre 60 y 120 cm",
+        "Enrollable para guardar o trasladar sin esfuerzo"
+      ],
+      "pros": [
+        "Casi 1 metro cúbico de capacidad por una fracción del precio de un compostador rígido",
+        "Ventilación 360° que elimina prácticamente el riesgo de malos olores",
+        "Para voltear toda la pila solo sueltas las llaves, desplazas el cilindro al lado y vuelves a llenarlo"
+      ],
+      "cons": [
+        "Sin tapa: entra lluvia directa y pueden acceder pájaros o roedores si tiras restos apetecibles",
+        "Requiere un mínimo de humedad inicial o riego ocasional en veranos muy secos"
+      ],
+      "analysis": "El Geobin 246 Galones demuestra que la simplicidad bien ejecutada supera muchas veces a los diseños complejos. Consiste en una banda continua de plástico perforado grueso que enrollas formando un cilindro y cierras con cinco pasadores en segundos. Al alcanzar casi un metro cúbico de volumen (el umbral ideal para generar calor sostenido en compostaje termófilo), mantiene la pila perfectamente oxigenada gracias a sus cientos de orificios. Cuando toca voltear, sueltas los cinco cierres, pones el aro vacío justo al lado y traspasas el montón con una horca en diez minutos. Además, al carecer de tapa fija, puedes regular el diámetro según la estación del año: más estrecho en verano cuando generas menos poda y expandido al máximo en otoño para absorber toda la hojarasca.",
+      "queryES": "Geobin compostador 246 galones",
+      "queryUS": "Geobin Compost Bin 246 Gallon"
+    },
+    {
+      "name": "Soil Saver Classic",
+      "badge": "Alternativa Cerrada USA",
+      "bestFor": "Jardines urbanos que necesitan tapa cerrada contra mapaches o ratas",
+      "capacity": "320 litros",
+      "method": "Compostaje estático cerrado",
+      "cycleTime": "4 a 6 meses",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Polietileno reciclado de paredes muy gruesas (hasta 6 mm)",
+        "Tapa superior bloqueable y dos puertas inferiores",
+        "Garantía de larga duración en exteriores"
+      ],
+      "pros": [
+        "Excelente aislamiento y protección frente a animales",
+        "Aspecto muy ordenado para jardines residenciales"
+      ],
+      "cons": [
+        "Tres veces menos capacidad que el Geobin",
+        "Precio mucho más alto por litro"
+      ],
+      "analysis": "El Soil Saver Classic es la cara opuesta al Geobin: un cubo cerrado de paredes gruesas pensado para patios urbanos en Norteamérica donde la prioridad es mantener fuera a roedores y mascotas. Si compostas sobre todo restos de cocina en un jardín pequeño, el Soil Saver es más seguro; si compostas hojas, césped y restos de huerto, el Geobin lo multiplica por tres en volumen.",
+      "queryES": "Soil Saver Classic compostador",
+      "queryUS": "Soil Saver Classic Compost Bin"
+    },
+    {
+      "name": "Keter Mega Composter 650L",
+      "badge": "Alternativa Cerrada EU",
+      "bestFor": "Grandes jardines en Europa que buscan tapa cerrada y estética cuidada",
+      "capacity": "650 litros",
+      "method": "Compostaje estático cerrado de gran formato",
+      "cycleTime": "3 a 5 meses",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "650 litros de capacidad en diseño trapezoidal estable",
+        "Tapa superior abatible en dos hojas",
+        "Fácil acceso inferior"
+      ],
+      "pros": [
+        "Buena capacidad cerrada y fácil de encontrar en Amazon.es",
+        "Protege de lluvia excesiva y animales"
+      ],
+      "cons": [
+        "Más caro que dos Geobin juntos",
+        "Más incómodo para voltear por completo con horca"
+      ],
+      "analysis": "El Keter Mega Composter 650L es una gran alternativa europea si buscas gran volumen pero necesitas tapa superior cerrada para ocultar el compost a la vista o evitar que el perro escarbe.",
+      "queryES": "Keter Mega Composter 650L",
+      "queryUS": "Keter Mega Composter 650L"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-usar-geobin-metodo-tres-pilas",
+      "heading": "El truco de la horca: cómo voltear un Geobin en 10 minutos",
+      "level": 2,
+      "paragraphs": [
+        "La mayor ventaja operativa del Geobin frente a cualquier compostador rígido es la facilidad de volteo. En un cajón cerrado, remover el fondo exige sacar todo por arriba o desmontar paneles. Con el Geobin, basta con tirar de las cinco llaves de plástico para abrir el cilindro y retirarlo del montón como si desmoldaras un bizcocho gigante.",
+        "Acto seguido, cierras el Geobin vacío justo al lado y vas pasando el material con una horca de cuatro púas, colocando lo que estaba seco en los bordes hacia el centro húmedo y regando ligeramente si hace falta. En diez minutos has oxigenado 900 litros de compost."
+      ],
+      "bullets": [
+        "Empieza en diámetro pequeño (80 cm) si tienes pocos restos y amplíalo hasta 120 cm en otoño con la caída de hojas.",
+        "Coloca 3 o 4 estacas de madera o varillas por fuera si lo instalas en una zona con viento muy fuerte antes de llenarlo.",
+        "Cubre la parte superior con una lona vieja o capa gruesa de paja en semanas de lluvia torrencial."
+      ]
+    },
+    {
+      "id": "que-compostar-en-cilindro-abierto",
+      "heading": "Qué echar (y qué evitar) en un compostador de malla abierto",
+      "level": 2,
+      "paragraphs": [
+        "Al estar abierto por arriba y perforado por los lados, el Geobin está optimizado para restos vegetales limpios: hojas secas, recortes de césped, malas hierbas sin semillas, paja, restos de poda triturada, posos de café y peladuras de fruta y verdura enterradas en el centro.",
+        "Si vives en una zona con ratas o fauna salvaje, evita echar restos de comida cocinada, pan o fruta muy dulce en la superficie; entiérralos siempre bajo al menos 20 cm de hojas secas o utiliza un compostador cerrado aparte para los restos de cocina."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "En otoño, llena un Geobin exclusivamente con hojas secas ligeramente humedecidas y tendrás un mantillo de hojas (leaf mold) espectacular para semilleros y hortensias al año siguiente."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo elegir un Geobin frente a un compostador tradicional",
+    "paragraphs": [
+      "El Geobin 246 Galones es la compra perfecta para huertos familiares, segundas residencias o jardines con varios árboles que generan decenas de bolsas de hojas cada otoño. Comprar dos unidades cuesta menos que un solo compostador rígido de 400 litros y te permite tener un ciclo activo y otro madurando.",
+      "Por el contrario, si tienes un jardín pequeño muy visible desde el salón, vecinos pegados a la valla o problemas con roedores, un compostador cerrado con tapa como el Graf Thermo-King o el Keter Mega Composter te dará mayor discreción y control."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto dura el plástico del Geobin al sol sin romperse?",
+      "answer": "Está fabricado en polietileno de alta densidad con estabilizador UV y suele durar entre 5 y 10 años a la intemperie sin volverse quebradizo."
+    },
+    {
+      "question": "¿Se pierde demasiada humedad por los agujeros de la malla?",
+      "answer": "En climas muy secos y ventosos puede secarse algo más rápido que un cajón cerrado, pero basta con cubrir la superficie con una capa de paja, cartón o lona permeable para retener la humedad ideal."
+    },
+    {
+      "question": "¿Se puede usar en España y Latinoamérica?",
+      "answer": "Sí, aunque es muy popular en Amazon.com, puede importarse o buscarse como cilindro expandible de compostaje en Amazon.es."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadores-jardin-exterior",
+    "graf-garantia-thermo-king-compostador-termico",
+    "keter-mega-composter-650l-analisis",
+    "prosperplast-compogreen-380l-analisis"
+  ]
+}

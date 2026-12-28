@@ -1,0 +1,200 @@
+{
+  "id": 126,
+  "slug": "bokashi-vs-vermicompostaje-cual-elegir-en-piso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bokashi-cubos-cocina",
+  "title": "Bokashi vs Vermicompostaje en Piso: Comparativa Completa",
+  "metaDescription": "Enfrentamos espacio, coste, velocidad, residuos permitidos, olor y si necesitas tierra posterior para ayudarte a decidir el mejor sistema urbano.",
+  "primaryKeyword": "bokashi vs vermicompostaje",
+  "secondaryKeywords": [
+    "bokashi o lombrices apartamento",
+    "diferencia bokashi y humus",
+    "combinar bokashi y lombrices"
+  ],
+  "searchIntentSummary": "Comparativa conceptual de los dos sistemas urbanos sin electricidad.",
+  "amazonBrandsModels": [
+    "Skaza Bokashi Organko 2",
+    "Plastia Urbalive Worm Farm"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Cubo 10–16 L vs 40–60 L",
+    "methodOrPhase": "Fermentación anaeróbica vs Digestión biológica",
+    "cycleOrTemp": "2 semanas (pre-compost) vs 3–4 meses (humus)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-30",
+  "publishedAt": "2027-01-30",
+  "updatedAt": "2027-01-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 1313,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El método Bokashi es mejor si tienes muy poco espacio, cocinas carne, lácteos o cítricos y cuentas con macetas grandes o jardín donde enterrar el fermentado tras 14 días. El vermicompostaje gana si solo generas restos vegetales crudos, no tienes tierra donde enterrar residuos y quieres obtener humus maduro listo para usar directamente en tus plantas de interior.",
+  "comparisonTable": {
+    "caption": "Bokashi frente a Vermicompostaje en piso: parámetros clave de decisión",
+    "headers": [
+      "Criterio",
+      "Cubo Bokashi",
+      "Vermicompostera de bandejas"
+    ],
+    "rows": [
+      [
+        "Tipo de proceso",
+        "Fermentación anaeróbica ácida (pH ~4,0)",
+        "Digestión aeróbica por Eisenia fetida (pH ~7,0)"
+      ],
+      [
+        "Espacio necesario",
+        "Mínimo (bajo fregadero o encimera, 10–16 L)",
+        "Medio (balcón, galería o cocina, 40 x 50 cm)"
+      ],
+      [
+        "Residuos permitidos",
+        "Todo: vegetales, carne, pescado, lácteos, cítricos",
+        "Solo vegetales crudos, posos de café, cáscara huevo y cartón"
+      ],
+      [
+        "Producto final",
+        "Pre-compost ácido (requiere enterrarse 2–4 semanas) + té ácido",
+        "Humus de lombriz maduro listo para aplicar + lixiviado"
+      ],
+      [
+        "Coste recurrente",
+        "Salvado inoculado Bokashi (EM)",
+        "Cero (solo cartón reciclado como material seco)"
+      ],
+      [
+        "Olor normal",
+        "Agridulce a encurtido/vinagre al abrir",
+        "Tierra húmeda de bosque"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Skaza Bokashi Organko 2",
+      "badge": "Referencia Bokashi Urbano",
+      "bestFor": "Pisos pequeños sin balcón que generan todo tipo de sobras de cocina",
+      "capacity": "9,6 litros",
+      "method": "Fermentación hermética con salvado EM y grifo de líquido",
+      "cycleTime": "14 días de fermentación tras llenado",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Diseño premiado apto para quedar a la vista sobre la encimera",
+        "Tapa hermética con junta de silicona y prensa interior incluida",
+        "Grifo inferior integrado para drenar el té Bokashi cada 3 días"
+      ],
+      "pros": [
+        "Admite restos cocinados, queso, espinas y pieles de naranja sin malos olores",
+        "Ocupa menos que una papelera convencional"
+      ],
+      "cons": [
+        "Necesitas comprar salvado inoculado de forma periódica",
+        "El fermentado sale ácido y exige una fase final en tierra"
+      ],
+      "analysis": "El Skaza Bokashi Organko 2 resuelve la mayor objeción estética del compostaje en apartamentos: no parece un cubo de basura. Su capacidad de 9,6 litros es ideal para una pareja o persona sola que llena un cubo cada dos semanas. Al ser completamente hermético, no atrae mosquitas de la fruta ni permite el paso de olores mientras las bacterias lácticas y levaduras fermentan los restos. Eso sí, recuerda que para completar el ciclo en un piso sin jardín necesitarás una jardinera o contenedor con tierra vieja donde enterrar el contenido fermentado durante tres semanas.",
+      "queryES": "Skaza Bokashi Organko 2",
+      "queryUS": "Skaza Bokashi Organko 2 Composter"
+    },
+    {
+      "name": "Plastia Urbalive Worm Farm",
+      "badge": "Referencia Vermicompostaje",
+      "bestFor": "Pisos con galería o terraza sombreada que buscan humus acabado",
+      "capacity": "2 bandejas activas (ampliable) + depósito de lixiviado",
+      "method": "Lombricultura vertical continua sin olor",
+      "cycleTime": "3 a 4 meses para la primera cosecha",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Patas elevadas de madera y cuerpo plástico fácil de limpiar",
+        "Grifo inferior para recoger té de humus diluible al 1:10",
+        "Ventilación perimetral que evita condensación excesiva"
+      ],
+      "pros": [
+        "Produce directamente el mejor abono sólido para macetas sin pasos intermedios",
+        "Coste de mantenimiento cero tras comprar el núcleo inicial de lombrices"
+      ],
+      "cons": [
+        "Sensible a olas de calor (>30 °C) y heladas si se deja en exterior sin protección",
+        "No admite carnes, aceites ni grandes cantidades de cebolla o cítricos"
+      ],
+      "analysis": "La Plastia Urbalive Worm Farm es la opción más cuidada para integrar una granja de lombrices en un hogar moderno. Su gran ventaja frente al Bokashi es la autosuficiencia: no dependes de comprar salvado inoculado y el humus que retiras de la bandeja inferior está completamente estabilizado, neutro y listo para nutrir tus plantas de interior desde el primer día. Requiere algo más de atención biológica (equilibrar humedad con cartón y evitar temperaturas extremas), pero ofrece una experiencia educativa y un abono superior.",
+      "queryES": "Plastia Urbalive vermicompostador",
+      "queryUS": "Plastia Urbalive Worm Farm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-biologica-fermentacion-vs-digestion",
+      "heading": "Diferencia biológica: fermentación ácida frente a digestión aeróbica",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambos métodos permiten reciclar basura orgánica en un apartamento sin electricidad, funcionan con principios opuestos. El Bokashi es un proceso anaeróbico (sin oxígeno): en un cubo sellado, los microorganismos eficientes (bacterias ácido-lácticas, levaduras y bacterias fototróficas) fermentan los restos igual que se elabora el chucrut o el yogur, bajando el pH hasta 3,8–4,2.",
+        "El vermicompostaje es un proceso aeróbico (con oxígeno) y mesófilo. Las lombrices Eisenia fetida y las bacterias aerobias consumen la materia vegetal fresca a temperatura ambiente (15–25 °C) y la transforman en humus de pH neutro (6,8–7,2), estable y cargado de ácidos húmicos y flora beneficiosa."
+      ]
+    },
+    {
+      "id": "que-puedes-echar-en-cada-sistema",
+      "heading": "Qué residuos puedes echar en cada uno (la prueba de la dieta)",
+      "level": 2,
+      "paragraphs": [
+        "Tu dieta diaria suele decidir el ganador en cinco minutos. Si en tu cocina sobran huesos pequeños, restos de pescado, queso, salsas cocinadas, pan o muchas cáscaras de naranja y limón, una vermicompostera se acidificará y atraerá malos olores y plagas en pocos días. El Bokashi, en cambio, digiere proteínas animales y cítricos sin pestañear gracias a su ambiente ácido sellado.",
+        "Si por el contrario sigues una dieta rica en verduras frescas, ensaladas, fruta, posos de café e infusiones, las lombrices procesarán esos restos con rapidez y sin ningún coste añadido en insumos."
+      ]
+    },
+    {
+      "id": "el-paso-oculto-del-bokashi-en-pisos-sin-jardin",
+      "heading": "El problema de la fase tierra en el Bokashi si vives en un piso",
+      "level": 2,
+      "paragraphs": [
+        "Mucha gente compra un cubo Bokashi pensando que al cabo de 14 días sacará tierra negra lista para sus macetas. La realidad técnica es distinta: el material fermentado mantiene su aspecto original (las cáscaras siguen enteras, aunque blandas) y tiene un pH muy ácido que quemaría las raíces si se aplica directamente.",
+        "Para completar el proceso en un piso sin jardín necesitas crear una 'fábrica de tierra' en un macetón grande o caja plástica en el balcón: mezclas el Bokashi fermentado con tierra vieja agotada (proporción 1:2) y lo dejas reposar 3 o 4 semanas hasta que los microbios del suelo neutralicen el pH y desintegren los restos. En el vermicompostaje ese paso no existe."
+      ],
+      "callout": {
+        "label": "Solución Híbrida",
+        "text": "Si tienes ambos sistemas, puedes usar el Bokashi para pre-fermentar cítricos y sobras cocinadas durante 15 días y luego alimentar con pequeñas dosis de ese fermentado (neutralizado con polvo de cáscara de huevo) a tus lombrices."
+      }
+    },
+    {
+      "id": "espacio-olores-y-coste-a-largo-plazo",
+      "heading": "Espacio disponible, control de olores y gasto anual",
+      "level": 2,
+      "paragraphs": [
+        "En apartamentos muy pequeños sin balcón ni galería ventilada, el Bokashi gana por tamaño: un cubo de 10 litros cabe debajo del fregadero. Solo desprende un ligero olor a sidra o encurtido durante los 10 segundos que tardas en abrirlo para echar restos.",
+        "En cuanto a costes, el vermicompostaje es casi gratuito tras la inversión inicial en la estructura y las lombrices (solo usas cartón troceado de cajas de paquetería). El Bokashi exige reponer el salvado inoculado (unos 15–25 € al año según consumo), salvo que fabriques tu propio salvado en casa."
+      ]
+    },
+    {
+      "id": "veredicto-rapido-segun-tu-vivienda",
+      "heading": "Veredicto rápido según tu tipo de vivienda y plantas",
+      "level": 2,
+      "paragraphs": [
+        "Elige Bokashi si vives en un estudio sin terraza, si cocinas todo tipo de alimentos (incluidos lácteos y carne) o si tienes un huerto comunitario o jardín cercano donde enterrar el contenido del cubo cada dos semanas.",
+        "Elige vermicompostaje si dispones de un rincón sombreado en balcón, lavadero o cocina, generas sobre todo restos vegetales crudos y buscas producir el fertilizante orgánico más completo del mundo sin comprar consumibles recurrentes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál de los dos sistemas produce menos moscas de la fruta?",
+      "answer": "El Bokashi produce cero moscas mientras esté cerrado porque lleva junta hermética. La vermicompostera tiene orificios de respiración y puede atraer mosquitas si dejas fruta expuesta sin cubrirla con una capa de cartón o fibra de coco."
+    },
+    {
+      "question": "¿El líquido del grifo del Bokashi sirve como abono igual que el del vermicompostador?",
+      "answer": "Ambos deben diluirse antes de regar, pero son distintos. El té Bokashi es muy ácido (pH 3,5–4,0) y rico en ácidos orgánicos, por lo que debe diluirse al 1:100 (10 ml por litro de agua). El lixiviado de lombriz es más neutro y se diluye al 1:10."
+    },
+    {
+      "question": "¿Puedo combinar Bokashi y vermicompostaje en el mismo piso?",
+      "answer": "Sí, es la combinación más potente. Fermentas todo en el cubo Bokashi (reduciendo patógenos y ablandando fibras) y luego añades ese material en capas finas a la vermicompostera, donde las lombrices lo convierten en humus en la mitad de tiempo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadoras-bokashi-cocina",
+    "mejores-cubos-compost-encimera-filtro-carbon",
+    "skaza-bokashi-organko-2-opiniones",
+    "hozelock-bokashi-kitchen-composter-16l"
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "id": 86,
+  "slug": "cada-cuanto-cambiar-filtro-carbon-compostadora-electrica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "compostadoras-electricas",
+  "title": "Cuándo Cambiar el Filtro de Carbón en tu Compostadora Eléctrica",
+  "metaDescription": "Señales de saturación, duración real en ciclos y cómo rellenar cartuchos con pellets de carbón activado sin gastar de más ni sufrir malos olores.",
+  "primaryKeyword": "cuando cambiar filtro carbon compostadora",
+  "secondaryKeywords": [
+    "recargar filtro lomi",
+    "duracion carbon activo",
+    "quitar olor compostadora electrica"
+  ],
+  "searchIntentSummary": "Guía de mantenimiento de filtros de carbón activo.",
+  "amazonBrandsModels": [
+    "Pela Lomi Carbon Filters",
+    "Vitamix FoodCycler Carbon Refill"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "45–90 ciclos (3–4 meses)",
+    "methodOrPhase": "Adsorción Carbón Activado",
+    "cycleOrTemp": "Pellets Ø 3–4 mm"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-10",
+  "publishedAt": "2027-01-10",
+  "updatedAt": "2027-01-10",
+  "readTime": "5 min de lectura",
+  "wordCount": 985,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El filtro de carbón activado de una compostadora eléctrica debe sustituirse o rellenarse cada 3 a 4 meses en uso diario (entre 45 y 90 ciclos). La saturación se delata cuando percibes olor a verdura cocida, ajo o humedad agria durante la fase de calentamiento, o cuando el tiempo de secado aumenta por obstrucción parcial de la salida de aire.",
+  "comparisonTable": {
+    "caption": "Vida útil estimada del carbón activado según tipo de compostadora y uso",
+    "headers": [
+      "Frecuencia de uso",
+      "Tipo de residuos habituales",
+      "Duración del filtro",
+      "Formato de recambio"
+    ],
+    "rows": [
+      [
+        "1 ciclo diario (familia)",
+        "Restos variados, cebolla, café",
+        "2,5 – 3 meses (75–90 ciclos)",
+        "Pellets a granel (500 g) o cartucho"
+      ],
+      [
+        "3–4 ciclos/semana (pareja)",
+        "Peladuras vegetales y fruta",
+        "4 – 5 meses (60–80 ciclos)",
+        "Recarga estándar de pellets"
+      ],
+      [
+        "Uso intenso con pescado/carne",
+        "Proteínas, lácteos, ajo",
+        "1,5 – 2 meses (45–60 ciclos)",
+        "Carbón de cáscara de coco virgen"
+      ],
+      [
+        "Compostadores microbianos (Reencle/GEME)",
+        "Biofiltro catalítico + carbón",
+        "6 – 12 meses (o sin reemplazo en GEME)",
+        "Malla catalítica o limpieza periódica"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pela Lomi Carbon Filters",
+      "badge": "Recambio Oficial Lomi",
+      "bestFor": "Usuarios de Lomi Classic y Lomi Bloom que buscan recarga rápida sin polvo",
+      "capacity": "Pack de 2 recargas (aprox. 90 ciclos por carga)",
+      "method": "Carbón activado en pellets de alta porosidad",
+      "cycleTime": "3 meses de duración por carga",
+      "priceRange": "€€",
+      "keySpecs": [
+        "Tamaño de pellet calibrado para no restringir el flujo del ventilador",
+        "Incluye bolsas pre-medidas para rellenar los dos cartuchos de Lomi",
+        "Alta capacidad de adsorción de compuestos orgánicos volátiles (COV)"
+      ],
+      "pros": [
+        "Granulometría exacta que protege el ventilador extractor de sobrepresiones",
+        "Menos polvo fino en la cocina al trasvasar"
+      ],
+      "cons": [
+        "Coste por kilo superior al carbón activado a granel de acuario o cultivo",
+        "Solo incluye carbón para dos rellenos completos"
+      ],
+      "analysis": "El recambio oficial de Pela para la compostadora Lomi está calibrado específicamente para el caudal de su turbina interna. Usar carbón demasiado fino o en polvo compacta el cartucho y obliga al ventilador a trabajar forzado, elevando el ruido y dejando vapor húmedo dentro de la cubeta. Estas recargas ofrecen pellets cilíndricos uniformes de 3–4 mm que retienen con eficacia los compuestos azufrados de coles, cebollas y posos de café durante unos 3 meses de uso regular.",
+      "queryES": "Lomi filtros carbon activado",
+      "queryUS": "Pela Lomi Carbon Filters refill"
+    },
+    {
+      "name": "Vitamix FoodCycler Carbon Refill",
+      "badge": "Cartuchos Sellados para FoodCycler",
+      "bestFor": "Propietarios de Vitamix FoodCycler FC-50 y Eco 5",
+      "capacity": "Juego de 2 filtros cilíndricos desechables",
+      "method": "Cartucho sellado de carbón activado",
+      "cycleTime": "3–4 meses (hasta 90 ciclos)",
+      "priceRange": "€€",
+      "keySpecs": [
+        "Encaje directo en la parte trasera sin manipular carbón suelto",
+        "Sellado perimetral para evitar fugas de vapor sin filtrar",
+        "Compatible con tapas filtrantes de la serie FoodCycler"
+      ],
+      "pros": [
+        "Cambio en 30 segundos sin mancharse las manos",
+        "Flujo de aire optimizado de fábrica"
+      ],
+      "cons": [
+        "Cartucho plástico desechable (aunque algunos usuarios lo abren para rellenar)",
+        "Precio recurrente si ejecutas ciclos diarios"
+      ],
+      "analysis": "Los cartuchos de Vitamix FoodCycler simplifican al máximo el mantenimiento: retiras la rejilla trasera, cambias el cilindro usado por uno nuevo y listo. Cada pareja de filtros aguanta unos 3 meses de uso doméstico medio. Aunque están pensados como repuesto de un solo uso, muchos usuarios conservan la carcasa plástica para recortar la tapa superior y rellenarla con pellets a granel de cáscara de coco, reduciendo el gasto anual a menos de un tercio.",
+      "queryES": "Vitamix FoodCycler filtros carbon",
+      "queryUS": "Vitamix FoodCycler Carbon Filter Refill"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-el-carbon-activado-en-compostadoras",
+      "heading": "Por qué se satura el carbón activado y qué papel juega la humedad",
+      "level": 2,
+      "paragraphs": [
+        "Las compostadoras eléctricas de encimera (como Lomi, FoodCycler o modelos equivalentes de deshidratación térmica) calientan los restos vegetales entre 60 °C y 80 °C mientras los trituran. Durante ese proceso se libera vapor de agua cargado de compuestos orgánicos volátiles responsables del olor a col cocida, ajo o fruta fermentada.",
+        "El ventilador empuja ese aire húmedo a través de un cartucho lleno de carbón activado, un material poroso cuya superficie microscópica atrapa las moléculas olorosas por adsorción física. Sin embargo, el agua condensa dentro de esos microporos y los va taponando ciclo tras ciclo. Por eso, incluso si usas poco la máquina, un filtro expuesto a humedad alta pierde eficacia en 4 o 5 meses."
+      ]
+    },
+    {
+      "id": "cinco-senales-de-saturacion-del-filtro",
+      "heading": "Cinco señales claras de que tu filtro de carbón está agotado",
+      "level": 2,
+      "paragraphs": [
+        "No hace falta esperar a que la cocina huela mal para saber que toca cambio. Las máquinas suelen incluir un contador luminoso programado por horas o ciclos, pero la saturación real depende de lo que eches dentro. Restos de pescado, queso, cebolla cruda o brócoli saturan el carbón el doble de rápido que peladuras de manzana o posos de café.",
+        "Vigila estos síntomas durante el primer tramo de calentamiento de la máquina, que es cuando la emisión de vapores alcanza su pico máximo:"
+      ],
+      "bullets": [
+        "Olor intenso a caldo vegetal, ajo o amoníaco saliendo por la rejilla de escape.",
+        "El resultado final sale ligeramente húmedo o apelmazado al terminar el ciclo habitual.",
+        "Aumento del ruido del ventilador debido a pellets apelmazados por grasa o polvo.",
+        "Aparición de condensación excesiva alrededor de la junta de la tapa.",
+        "Han pasado más de 90 ciclos o 4 meses desde la última recarga."
+      ]
+    },
+    {
+      "id": "como-rellenar-cartuchos-con-pellets-a-granel",
+      "heading": "Cómo rellenar cartuchos con pellets a granel y ahorrar un 70 %",
+      "level": 2,
+      "paragraphs": [
+        "Si tu compostadora utiliza cartuchos recargables (como Lomi) o tapas desmontables, no estás obligado a comprar recambios de marca para siempre. El carbón activado en pellets cilíndricos de 3 a 4 mm (preferiblemente de cáscara de coco, con índice de yodo igual o superior a 1000 mg/g) es exactamente el mismo material filtrante a una fracción del coste.",
+        "Al rellenar, evita dos errores críticos: nunca uses carbón granulado fino de acuario (frena el aire y recalienta el motor) y sacude ligeramente los pellets nuevos dentro de un colador metálico al aire libre para eliminar el polvo negro antes de llenar el cartucho. Llena hasta el borde sin aplastar los gránulos."
+      ],
+      "callout": {
+        "label": "Truco de Mantenimiento",
+        "text": "Si el filtro aún tiene pocas semanas pero cogió humedad tras un ciclo muy acuoso, déjalo secar 24 horas sobre un radiador tibio o al sol para recuperar parte de su capacidad de flujo."
+      }
+    },
+    {
+      "id": "se-puede-reactivar-el-carbon-en-horno",
+      "heading": "¿Sirve hornear o lavar el carbón activado usado?",
+      "level": 2,
+      "paragraphs": [
+        "En internet circula el consejo de lavar el carbón con agua o calentarlo en el horno doméstico para regenerarlo. Aunque secarlo elimina el agua condensada, la reactivación industrial real para liberar las moléculas orgánicas atrapadas en los microporos requiere hornos sin oxígeno a más de 700–850 °C.",
+        "Meter carbón saturado en un horno de cocina a 200 °C solo consigue liberar los malos olores dentro de tu casa y puede dañar las carcasas plásticas. Además, el carbón activado agotado de origen vegetal (cáscara de coco) es inerte y poroso: puedes triturarlo o mezclarlo en pequeñas cantidades dentro de tu compostador exterior de jardín para mejorar la retención de humedad y aireación."
+      ]
+    },
+    {
+      "id": "diferencias-con-modelos-microbianos",
+      "heading": "Por qué los compostadores microbianos (GEME y Reencle) duran más sin recambios",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de los deshidratadores rápidos de 3–5 horas, los compostadores microbianos continuos como Reencle Prime o GEME Bio Composter trabajan a menor temperatura con bacterias aeróbicas vivas. En lugar de depender únicamente de carbón desechable, combinan biofiltros catalíticos permanentes o de larga duración que oxidan los gases olorosos antes de expulsarlos.",
+        "Si el coste recurrente de los filtros te frena, revisa también tus hábitos: reducir la carga de líquidos, envolver restos muy olorosos en una servilleta de papel y evitar pescado crudo alarga la vida de cualquier filtro de carbón un 30 % adicional."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar carbón activado de acuario en mi compostadora eléctrica?",
+      "answer": "Solo si es carbón en pellets cilíndricos de 3–4 mm libre de polvo y sin resinas químicas añadidas. Los gránulos pequeños o en escamas bloquean el paso del aire del ventilador."
+    },
+    {
+      "question": "¿Es peligroso usar la compostadora con el filtro agotado?",
+      "answer": "No es peligroso para la salud ni rompe el motor salvo que esté completamente taponado de humedad, pero notarás olores intensos a verdura cocida en la cocina durante cada ciclo."
+    },
+    {
+      "question": "¿Qué hago con los pellets de carbón activado usados?",
+      "answer": "Si son de cáscara de coco o madera natural sin aditivos químicos, puedes añadirlos en pequeña proporción a la pila de compost exterior o al sustrato de macetas grandes como mejorador de porosidad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadoras-electricas-cocina",
+    "pela-lomi-compostadora-electrica-opiniones",
+    "reencle-prime-compostador-microbiano-analisis",
+    "mejores-compostadoras-domesticas-casa-piso-jardin"
+  ]
+}

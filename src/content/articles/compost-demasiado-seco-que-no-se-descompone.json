@@ -1,0 +1,203 @@
+{
+  "id": 114,
+  "slug": "compost-demasiado-seco-que-no-se-descompone",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termometros-medidores-compost",
+  "title": "Compost Seco que No Avanza: Cómo Rehidratar el Núcleo",
+  "metaDescription": "Por qué regar solo por arriba no moja el centro hidrofóbico de la pila y cómo rehidratar capa a capa con agua tibia o infusión de ortigas.",
+  "primaryKeyword": "compost seco no se descompone",
+  "secondaryKeywords": [
+    "composta seca solucion",
+    "regar compostador verano",
+    "activar hojas secas estancadas"
+  ],
+  "searchIntentSummary": "Guía de rescate para compost detenido por sequedad.",
+  "amazonBrandsModels": [
+    "REOTEMP Garden and Compost Moisture Meter",
+    "Wingdigger Compost Aerator"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Humedad óptima 45 - 60 %",
+    "methodOrPhase": "Rehidratación en profundidad",
+    "cycleOrTemp": "Reactivación en 48-72 horas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-24",
+  "publishedAt": "2027-01-24",
+  "updatedAt": "2027-01-24",
+  "readTime": "6 min de lectura",
+  "wordCount": 1353,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando la humedad de una pila cae por debajo del 35 %, las bacterias entran en latencia y el compostaje se detiene por completo. Regar solo con manguera desde arriba no sirve porque las hojas secas y el polvo forman una costra hidrofóbica que desvía el agua por los bordes; la solución es remover por capas mientras hidratas con agua sin cloro o infusión de ortigas hasta alcanzar el 50 % de humedad.",
+  "comparisonTable": {
+    "caption": "Diagnóstico de humedad en compostadores y acción correctora recomendada",
+    "headers": [
+      "Humedad del núcleo",
+      "Prueba del puño (al apretar)",
+      "Estado biológico",
+      "Acción de rescate"
+    ],
+    "rows": [
+      [
+        "Menos del 30 %",
+        "Se desmorona como polvo, sin humedad en la palma",
+        "Latencia total (sin calor ni descomposición)",
+        "Vaciar/remover por capas + riego profundo"
+      ],
+      [
+        "35 % - 40 %",
+        "Mantiene forma frágil pero no brilla al sol",
+        "Actividad muy lenta (predominio de hongos secos)",
+        "Airear con espiral + añadir restos verdes húmedos"
+      ],
+      [
+        "45 % - 60 % (Óptimo)",
+        "Compacta como esponja escurrida; 1-2 gotas entre dedos",
+        "Fase termófila activa (45-65 °C)",
+        "Mantener tapa cerrada y vigilar en verano"
+      ],
+      [
+        "Más del 70 %",
+        "Chorrea agua al apretar suavemente",
+        "Riesgo anaeróbico y mal olor",
+        "Mezclar cartón seco, paja o serrín"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "REOTEMP Garden and Compost Moisture Meter",
+      "badge": "Sonda Larga 38 cm",
+      "bestFor": "Detectar si el centro real de la pila está seco aunque la superficie parezca húmeda",
+      "capacity": "Varilla de 38 cm (15 pulgadas)",
+      "method": "Medición de humedad en profundidad con dial calibrable",
+      "cycleTime": "Lectura instantánea",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Alcanza el corazón del compostador sin excavar",
+        "Rueda de calibración para ajustar según tipo de materia orgánica",
+        "Construcción robusta para pilas exteriores"
+      ],
+      "pros": [
+        "Evita el error clásico de creer que la pila está hidratada solo porque está mojada arriba",
+        "Permite verificar si la rehidratación llegó de verdad al fondo",
+        "Muy útil en veranos secos y compostadores giratorios"
+      ],
+      "cons": [
+        "Precio más alto que las sondas cortas de maceta",
+        "Requiere pila AAA"
+      ],
+      "analysis": "El REOTEMP Moisture Meter de 38 cm es la herramienta más precisa para diagnosticar un compost estancado por sequedad. Al llegar hasta el núcleo del montón, te muestra en segundos dónde se ha quedado el agua y qué zonas siguen secas.",
+      "queryES": "REOTEMP Moisture Meter compost",
+      "queryUS": "REOTEMP Garden and Compost Moisture Meter"
+    },
+    {
+      "name": "Wingdigger Compost Aerator",
+      "badge": "Aireador de Rescate",
+      "bestFor": "Romper la costra hidrofóbica y mezclar capas secas con restos húmedos sin vaciar el arcón",
+      "capacity": "Longitud de 80-90 cm con alas plegables",
+      "method": "Aireación vertical por tracción con alas articuladas",
+      "cycleTime": "5 minutos de trabajo por pila",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Alas de acero inoxidable que se pliegan al bajar y se abren al tirar",
+        "Mango ergonómico en T que reduce el esfuerzo lumbar",
+        "Crea chimeneas verticales para que penetre el agua y el oxígeno"
+      ],
+      "pros": [
+        "Abre canales internos por donde el agua sí llega al centro seco",
+        "Evita tener que desmontar el compostador para mezclar",
+        "Muy duradero frente a herramientas de plástico"
+      ],
+      "cons": [
+        "No sirve para ramas enteras muy largas sin triturar",
+        "Si el compost está hecho un bloque de cemento seco, requiere remojo previo"
+      ],
+      "analysis": "El Wingdigger Compost Aerator es el complemento ideal cuando necesitas rehidratar una pila estancada. Al abrir túneles verticales desde arriba y tirar de las capas inferiores hacia la superficie, rompe las bolsas hidrofóbicas y permite que el agua penetre de forma uniforme.",
+      "queryES": "Wingdigger aireador compost",
+      "queryUS": "Wingdigger Compost Aerator"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-vuelve-hidrofobica-una-pila-seca",
+      "heading": "Por qué regar desde arriba no funciona: el efecto hidrofóbico",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un montón de hojas secas, paja, césped agostado o compost a medio hacer se seca por completo, sus partículas desarrollan una película superficial que repele el agua (hidrofobia), exactamente igual que ocurre con la turba seca de una maceta olvidada.",
+        "Si en esa situación abres la tapa del compostador y riegas durante dos minutos con la manguera desde arriba, el agua resbala por la superficie impermeable, se escurre por las paredes interiores del plástico hacia el suelo y deja el núcleo central totalmente seco e inactivo. Puedes comprobarlo clavando la mano o una sonda a 30 centímetros: arriba estará encharcado y en el centro seguirá saliendo polvo."
+      ],
+      "bullets": [
+        "Debajo del 35 % de humedad las bacterias detienen su metabolismo.",
+        "Por encima del 45 % recuperan actividad y vuelven a generar calor en 48-72 horas.",
+        "El agua fría del grifo con cloro frena temporalmente la flora superficial."
+      ]
+    },
+    {
+      "id": "metodo-paso-a-paso-para-rehidratar-el-nucleo",
+      "heading": "Método paso a paso para rehidratar el núcleo sin encharcar",
+      "level": 2,
+      "paragraphs": [
+        "Para rescatar una pila seca en una sola sesión, utiliza una regadera con alcachofa fina en lugar de un chorro fuerte de manguera. Si la pila es manejable o el compostador tiene paneles desmontables, saca la mitad superior a una lona o carretilla. Riega la mitad inferior poco a poco mientras la remueves con una horca o aireador, esperando un minuto entre pasadas para que la fibra absorba el agua.",
+        "A continuación, vuelve a cargar el material retirado en capas de 15 centímetros, regando cada capa con lluvia fina e intercalando restos verdes ricos en nitrógeno (posos de café, peladuras de fruta, césped fresco). Si no puedes vaciar el arcón, perfora entre 8 y 10 túneles verticales con un aireador tipo Wingdigger, vierte agua despacio dentro de cada orificio y remueve."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Añade una gota pequeña de jabón potásico o usa agua tibia si las hojas están muy cerosas (como laurel o magnolia); rompe la tensión superficial y acelera la absorción."
+      }
+    },
+    {
+      "id": "infusion-de-ortigas-o-compost-maduro-para-reactivar",
+      "heading": "Cómo usar infusión de ortigas o agua tibia para despertar la pila",
+      "level": 2,
+      "paragraphs": [
+        "Si el compost lleva meses parado y frío, el agua sola a veces tarda días en reactivar la temperatura. Una solución muy eficaz y gratuita es hidratar las capas con una dilución de purín o infusión de ortigas (1 litro de extracto en 10 litros de agua) o agua templada en la que hayas disuelto un puñado de melaza o azúcar moreno junto con dos paladas de tierra de jardín.",
+        "Ese aporte líquido introduce nitrógeno soluble, azúcares rápidos y bacterias activas directamente sobre la fibra humedecida, disparando la fase mesófila en apenas 48 a 72 horas."
+      ]
+    },
+    {
+      "id": "la-prueba-del-puno-para-no-pasarse-de-agua",
+      "heading": "La prueba del puño: cómo saber que has alcanzado la humedad exacta",
+      "level": 2,
+      "paragraphs": [
+        "Antes de cerrar la tapa tras la rehidratación, introduce la mano con guante hasta el centro de la mezcla, coge un puñado y apriétalo con fuerza. Si al abrir la mano el material se deshace en migas secas, aún falta agua. Si chorrea un hilo continuo de líquido entre los dedos, te has pasado y debes mezclar algo de cartón seco.",
+        "El punto óptimo (45-60 % de humedad) se alcanza cuando la bola mantiene su forma compacta al abrir la palma y sientes humedad fresca en el guante, asomando como máximo una o dos gotas entre los nudillos al apretar con fuerza."
+      ]
+    },
+    {
+      "id": "prevencion-en-verano-y-en-compostadores-giratorios",
+      "heading": "Cómo evitar que el compost vuelva a secarse en verano",
+      "level": 2,
+      "paragraphs": [
+        "La evaporación en julio y agosto es la causa número uno de compostaje detenido en España y zonas cálidas de Latinoamérica. Coloca el compostador en semisombra bajo un árbol caducifolio (sol en invierno, sombra en verano) y cubre la parte superior de la pila interior con un cartón húmedo o un saco de yute viejo que actúe como manta de retención de vapor.",
+        "En compostadores giratorios pequeños de plástico negro, cierra parcialmente las rejillas de ventilación si ves que la masa pierde humedad en pocos días, y añade restos acuosos de fruta o verdura de cocina dos veces por semana."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿El agua clorada del grifo estropea el compost al regarlo?",
+      "answer": "En una pila exterior grande, la mayor parte del cloro se disipa rápidamente al contacto con la materia orgánica y apenas afecta al núcleo. Aun así, si usas agua de lluvia o dejas reposar la regadera 24 horas al sol, preservarás mejor la microbiología superficial."
+    },
+    {
+      "question": "¿Por qué aparece un polvillo blanco o ceniza en mi compost seco?",
+      "answer": "Suelen ser actinomicetos o mohos secos que prosperan cuando la humedad baja del 35 % y falta agua para las bacterias. No es peligroso; al rehidratar y mezclar la pila, la flora bacteriana volverá a equilibrarse."
+    },
+    {
+      "question": "¿Cuánto tarda en volver a calentarse una pila tras rehidratarla?",
+      "answer": "Si la mezcla tiene suficiente material verde (nitrógeno) y al menos un metro cúbico o un arcón lleno, la temperatura empieza a subir notablemente entre 48 y 72 horas después de hidratar y airear."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termometros-medidores-humedad-compost",
+    "reotemp-termometro-compost-acero-inoxidable",
+    "por-que-mi-compost-huele-mal-solucion-rapida",
+    "como-eliminar-mosquitas-de-la-fruta-en-el-compost"
+  ]
+}

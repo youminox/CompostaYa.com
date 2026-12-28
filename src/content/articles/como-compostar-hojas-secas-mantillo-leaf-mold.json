@@ -1,0 +1,203 @@
+{
+  "id": 186,
+  "slug": "como-compostar-hojas-secas-mantillo-leaf-mold",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "compostadores-jardin",
+  "title": "Cómo Compostar Hojas Secas y Hacer Mantillo (Leaf Mold)",
+  "metaDescription": "Diferencia entre usar hojas como carbono en la pila caliente o fermentarlas solo con hongos en sacos y jaulas de malla para obtener un sustrato esponjoso.",
+  "primaryKeyword": "compostar hojas secas mantillo",
+  "secondaryKeywords": [
+    "hacer mantillo de hojas",
+    "hojas otono compostaje",
+    "leaf mold casero"
+  ],
+  "searchIntentSummary": "Guía estacional de hojas secas y leaf mold.",
+  "amazonBrandsModels": [
+    "Geobin 246 Gal",
+    "Worx WG430 Leaf Mulcher"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "C:N 50:1 a 80:1",
+    "methodOrPhase": "Descomposición fúngica fría",
+    "cycleOrTemp": "6 a 18 meses"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-01",
+  "publishedAt": "2027-03-01",
+  "updatedAt": "2027-03-01",
+  "readTime": "6 min de lectura",
+  "wordCount": 1035,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las hojas secas de otoño pueden aprovecharse de dos formas distintas: como material marrón rico en carbono (C:N 60:1) dentro de una pila caliente junto a restos de cocina, o fermentadas en solitario por hongos saprófitos para fabricar mantillo de hojas (leaf mold). El mantillo puro tarda entre 6 y 18 meses, pero produce un acondicionador de suelo esponjoso capaz de retener hasta cinco veces su peso en agua.",
+  "comparisonTable": {
+    "caption": "Diferencias entre compost tradicional con hojas y mantillo puro (Leaf Mold)",
+    "headers": [
+      "Parámetro",
+      "Compost caliente con hojas",
+      "Mantillo puro de hojas (Leaf Mold)"
+    ],
+    "rows": [
+      [
+        "Agentes principales",
+        "Bacterias termófilas y actinomicetos",
+        "Hongos descomponedores de lignina"
+      ],
+      [
+        "Temperatura del proceso",
+        "50 °C a 65 °C",
+        "Temperatura ambiente (proceso frío)"
+      ],
+      [
+        "Tiempo de maduración",
+        "2 a 4 meses",
+        "6 a 12 meses (trituradas) / 18 meses (enteras)"
+      ],
+      [
+        "Aporte nutricional (NPK)",
+        "Medio-alto (fertilizante suave)",
+        "Bajo en NPK (acondicionador físico)"
+      ],
+      [
+        "Mejor uso en huerto",
+        "Abonado de fondo y mezcla en bancales",
+        "Sustituto ecológico de la turba y semilleros"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Geobin 246 Gal",
+      "badge": "Jaula de Malla",
+      "bestFor": "Almacenar grandes volúmenes de hojas de otoño para hacer mantillo aireado",
+      "capacity": "Hasta 930 litros (ajustable)",
+      "method": "Jaula cilíndrica ventilada de polietileno",
+      "cycleTime": "6 a 12 meses",
+      "priceRange": "€€",
+      "keySpecs": [
+        "Lámina de polietileno perforado expandible hasta 1,2 m de diámetro",
+        "Incluye 5 llaves de cierre para ajustar el volumen según la cosecha de hojas",
+        "Paredes con cientos de orificios que evitan la pudrición anaeróbica"
+      ],
+      "pros": [
+        "Capacidad enorme por una fracción del precio de un compostador rígido",
+        "Se enrolla y ocupa poquísimo espacio cuando se vacía",
+        "Ventilación perfecta para el crecimiento lento de micelio fúngico"
+      ],
+      "cons": [
+        "Sin tapa superior: conviene cubrir con lona si llueve en exceso",
+        "Estética sencilla de malla negra para zonas discretas del jardín"
+      ],
+      "analysis": "La Geobin es la herramienta más práctica cuando los árboles caducos llenan el jardín de varios metros cúbicos de hojarasca. Al tratarse de una malla ajustable de hasta 930 litros, permite amontonar las hojas húmedas formando un cilindro compacto que mantiene la humedad interior mientras respira por los laterales. Es el entorno ideal para que los hongos degraden la lignina sin olores ni necesidad de volteos constantes.",
+      "queryES": "Geobin compostador malla hojas",
+      "queryUS": "Geobin 246 gal compost bin"
+    },
+    {
+      "name": "Worx WG430 Leaf Mulcher",
+      "badge": "Acelerador de Hojas",
+      "bestFor": "Reducir el volumen de hojas secas en proporción 11:1 antes de compostar",
+      "capacity": "200 litros por minuto (reducción 11:1)",
+      "method": "Trituradora de hilo de nailon sin cuchillas metálicas",
+      "cycleTime": "Instantáneo",
+      "priceRange": "€€€",
+      "keySpecs": [
+        "Motor de 13 amperios con sistema de corte mediante hilo doble de nailon",
+        "Reduce hasta 11 sacos de hojas en 1 solo saco de viruta fina",
+        "Aro acoplador directo para caer dentro de cualquier bolsa o cubo"
+      ],
+      "pros": [
+        "Acorta el tiempo de fabricación del mantillo de 18 meses a unos 6 meses",
+        "Evita que las hojas planas formen capas impermeables en la pila",
+        "Sin atascos metálicos si entra alguna ramita fina o bellota"
+      ],
+      "cons": [
+        "No sirve para ramas leñosas gruesas ni hojas muy mojadas",
+        "El hilo de nailon se desgasta y hay que reponerlo periódicamente"
+      ],
+      "analysis": "Triturar las hojas secas marca la diferencia entre esperar año y medio o tener mantillo oscuro listo la primavera siguiente. La Worx WG430 utiliza hilo de desbrozadora de alta resistencia para pulverizar hojas de roble, plátano o nogal en segundos. Al romper la cutícula cerosa de la hoja, la lluvia y las hifas de los hongos penetran de inmediato y duplican la velocidad de descomposición.",
+      "queryES": "Worx WG430 trituradora hojas",
+      "queryUS": "Worx WG430 electric leaf mulcher"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-hojas-sirven-y-cuales-evitar",
+      "heading": "Qué hojas son mejores para mantillo y cuáles tardan más",
+      "level": 2,
+      "paragraphs": [
+        "Todas las hojas caducas acaban descomponiéndose, pero su contenido en lignina y ceras define el calendario. Las hojas blandas de arce, abedul, tilo, chopo y frutales se deshacen en apenas 6 a 9 meses porque son pobres en ceras protectoras.",
+        "En cambio, las hojas coriáceas y gruesas como el roble, la encina, el laurel, el magnolio o el nogal tienen cutículas resistentes y taninos que frenan a los microorganismos, alargando el proceso a 12-18 meses salvo que las tritures antes. En el caso del nogal negro, conviene dejar madurar el mantillo un año completo para que se degrade la juglona natural."
+      ],
+      "bullets": [
+        "Hojas rápidas (6-9 meses): fresno, abedul, sauce, arce y árboles frutales.",
+        "Hojas lentas (12-18 meses): roble, haya, castaño y plátano de sombra.",
+        "Acículas de pino: acidifican ligeramente (pH 5,0-5,5); ideales para arándanos, hortensias y camelias."
+      ]
+    },
+    {
+      "id": "por-que-triturar-evita-capas-impermeables",
+      "heading": "Por qué conviene triturar antes de apilar o embolsar",
+      "level": 2,
+      "paragraphs": [
+        "Las hojas enteras y anchas, como las del plátano de sombra o el castaño de indias, tienden a pegarse unas sobre otras cuando se mojan formando láminas compactas tipo hojaldre. Esa barrera bloquea la entrada de aire y agua hacia el centro del montón.",
+        "Pasar el cortacésped con cesta recogedora por encima de la hojarasca extendida en el césped o usar una trituradora de hojas reduce su volumen hasta diez veces y rompe esa estructura plana. Con hojas desmenuzadas, el oxígeno circula sin obstáculos y el tiempo de maduración se reduce a la mitad."
+      ]
+    },
+    {
+      "id": "metodo-sacos-negros-vs-jaula-malla",
+      "heading": "Método en sacos de basura perforados frente a jaula de malla",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes un jardín pequeño o pocos sacos de hojas, el sistema más limpio consiste en llenar bolsas negras resistentes con hojas húmedas (nunca empapadas), añadir un par de puñados de tierra de jardín para inocular hongos, hacer entre 15 y 20 agujeros con una horca en los laterales y atar la boca sin apretar del todo.",
+        "Para volúmenes superiores a 300 litros, una jaula cilíndrica de malla metálica o polietileno tipo Geobin resulta mucho más práctica y ecológica, ya que evita gastar plásticos de un solo uso y permite regar la pila desde arriba durante los meses secos de verano."
+      ],
+      "callout": {
+        "label": "Clave de Humedad",
+        "text": "Los hongos que fabrican el mantillo necesitan humedad constante pero sin encharcamiento: las hojas deben brillar ligeramente al tacto, sin gotear al apretarlas."
+      }
+    },
+    {
+      "id": "como-saber-cuando-esta-listo-el-mantillo",
+      "heading": "Cómo saber cuándo el mantillo de hojas está maduro",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia del compost bacteriano, el mantillo de hojas no necesita alcanzar 60 °C para estar listo. Sabrás que ha madurado cuando las hojas pierden su forma original y se transforman en una masa oscura, quebradiza y esponjosa con olor intenso a suelo de bosque húmedo.",
+        "Si tras 8 o 10 meses aún quedan algunos nervios centrales sin deshacer, puedes pasarlo por un tamiz de 10 mm para sacar el mantillo fino de semilleros y devolver los fragmentos gruesos a la siguiente tanda o usarlos como acolchado protector."
+      ]
+    },
+    {
+      "id": "usos-del-leaf-mold-en-huerto-y-macetas",
+      "heading": "Cómo usar el mantillo de hojas como sustituto de la turba",
+      "level": 2,
+      "paragraphs": [
+        "El mantillo de hojas es pobre en nitrógeno y fósforo, por lo que no sustituye a un fertilizante rico ni al humus de lombriz. Su verdadero valor está en su estructura física y su capacidad de retener agua y airear raíces finas.",
+        "Mezclado al 30-50 % con tierra de jardín y un 20 % de compost maduro, crea una mezcla para semilleros y macetas libre de turba comercial. También funciona de maravilla como acolchado invernal de 4 cm sobre bancales de huerto para proteger la vida microbiana de las heladas."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Puedo hacer mantillo de hojas en un piso o balcón?",
+      "answer": "Sí, usando un saco transpirable de 80-120 litros o una bolsa resistente perforada en un rincón sombreado del balcón. Al ser un proceso frío sin restos de cocina, no atrae moscas ni genera malos olores."
+    },
+    {
+      "question": "¿Hace falta añadir acelerador o nitrógeno al mantillo puro?",
+      "answer": "No es obligatorio. Si añades mucho césped o restos de cocina obtendrás compost bacteriano tradicional; si dejas solo hojas húmedas, dominarás el proceso fúngico lento que produce mantillo esponjoso."
+    },
+    {
+      "question": "¿Sirven las hojas recogidas de la calle o acera?",
+      "answer": "Conviene evitar hojas de avenidas con mucho tráfico por acumulación de metales pesados y restos de colillas o heces de perro. Prioriza parques tranquilos, jardines privados o zonas boscosas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadores-jardin-exterior",
+    "graf-garantia-thermo-king-compostador-termico",
+    "keter-mega-composter-650l-analisis",
+    "prosperplast-compogreen-380l-analisis"
+  ]
+}

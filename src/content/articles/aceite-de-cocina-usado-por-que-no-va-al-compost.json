@@ -1,0 +1,175 @@
+{
+  "id": 222,
+  "slug": "aceite-de-cocina-usado-por-que-no-va-al-compost",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bokashi-cubos-cocina",
+  "title": "Por Qué el Aceite Usado Jamás Va al Compost ni al Fregadero",
+  "metaDescription": "Impacto impermeabilizante del aceite en la microbiología del compost, contaminación de litros de agua y cómo recolectarlo para puntos limpios.",
+  "primaryKeyword": "aceite de cocina usado compost reciclaje",
+  "secondaryKeywords": [
+    "reciclar aceite fritura casa",
+    "echar aceite al compostador",
+    "daño grasas compostaje"
+  ],
+  "searchIntentSummary": "Guía ambiental sobre gestión correcta de aceites domésticos.",
+  "amazonBrandsModels": [
+    "Simplehuman Compost Caddy 4L",
+    "Skaza Bokashi Organko 2"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "1 L contamina 1.000 L agua",
+    "methodOrPhase": "Bloqueo anaeróbico de grasas",
+    "cycleOrTemp": "Reciclaje en punto limpio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-19",
+  "publishedAt": "2027-03-19",
+  "updatedAt": "2027-03-19",
+  "readTime": "5 min de lectura",
+  "wordCount": 1126,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El aceite de cocina usado no debe verterse nunca al compostador ni al fregadero porque impermeabiliza los restos vegetales, corta el paso del oxígeno y provoca putrefacción anaeróbica con olores fétidos y plagas de roedores. Además, un solo litro de aceite vertido por el desagüe puede contaminar hasta 1.000 litros de agua y obstruir tuberías. Debe enfriarse, filtrarse y llevarse a un punto limpio.",
+  "comparisonTable": {
+    "caption": "Diferencia de gestión según el tipo y cantidad de grasa alimentaria en el hogar",
+    "headers": [
+      "Residuo graso",
+      "¿Apto para compost clásico?",
+      "¿Apto para Bokashi?",
+      "Destino correcto"
+    ],
+    "rows": [
+      [
+        "Aceite de fritura líquido",
+        "No (impermeabiliza)",
+        "No (inhibe fermentación)",
+        "Botella cerrada a punto limpio"
+      ],
+      [
+        "Aceite de latas de conserva",
+        "No",
+        "Solo restos adheridos mínimos",
+        "Escurrir en botella de reciclaje"
+      ],
+      [
+        "Papel absorbente manchado de aceite",
+        "Sí (muy poca cantidad, troceado)",
+        "Sí, mezclado con salvado",
+        "Compostador o contenedor marrón"
+      ],
+      [
+        "Salsas y mantequilla sobrante",
+        "No (atrae ratas y moscas)",
+        "Sí, en dosis moderadas",
+        "Bokashi bien cubierto con EM"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Skaza Bokashi Organko 2",
+      "badge": "Para restos cocinados",
+      "bestFor": "Hogares que generan restos con trazas de salsas o aceites ligeros sin líquido libre",
+      "capacity": "9,6 litros",
+      "method": "Fermentación anaeróbica con salvado inoculado",
+      "cycleTime": "14 días de fermentación cerrada",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Cierre hermético que bloquea olores y moscas de la fruta",
+        "Grifo inferior para drenar lixiviado rico en nutrientes",
+        "Diseño compacto premiado para encimera o bajo fregadero"
+      ],
+      "pros": [
+        "Permite procesar restos cocinados con algo de aliño sin pudrir la pila exterior",
+        "Evita que roedores detecten grasas en el jardín"
+      ],
+      "cons": [
+        "Tampoco admite aceite líquido de sartén ni frituras",
+        "Requiere comprar salvado Bokashi de forma periódica"
+      ],
+      "analysis": "Aunque ningún compostador doméstico está diseñado para digerir aceite de fritura líquido, el sistema Bokashi de Skaza es el único método seguro para gestionar los restos sólidos de cocina que inevitablemente llevan algo de aliño, salsa o grasa adherida. Al trabajar en ausencia total de oxígeno con bacterias lácticas y levaduras, el Organko 2 acidifica el entorno por debajo de pH 4, evitando que las grasas pequeñas se enrancien y atraigan plagas. Tras dos semanas cerrado, el material pre-fermentado se entierra en el jardín o se mezcla con tierra y se descompone sin bloquear la aireación.",
+      "queryES": "Skaza Bokashi Organko 2 cubo compostaje",
+      "queryUS": "Skaza Bokashi Organko 2 kitchen composter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "efecto-impermeabilizante-en-el-compost",
+      "heading": "Qué ocurre exactamente cuando cae aceite al compostador",
+      "level": 2,
+      "paragraphs": [
+        "El compostaje aerobio depende de una película microscópica de agua y oxígeno que rodea cada partícula de hoja, cáscara o poso de café. Cuando viertes aceite vegetal o grasa animal sobre la pila, el lípido recubre la superficie de los restos orgánicos formando una barrera hidrofóbica que repele la humedad y sella los poros de aire.",
+        "Sin oxígeno disponible, las bacterias termófilas beneficiosas mueren en cuestión de horas y toman el relevo las bacterias anaeróbicas. El resultado es una masa pastosa, fría y maloliente que libera ácido butírico y sulfuro de hidrógeno. En lugar de obtener humus suelto en tres meses, acabas con un bloque grasiento que tarda más de un año en degradarse."
+      ],
+      "bullets": [
+        "Asfixia inmediata de lombrices rojas (Eisenia fetida), que respiran a través de la piel húmeda.",
+        "Aumento drástico de olores rancios perceptibles por ratas, ratones y cucarachas.",
+        "Formación de costras impermeables que desvían el agua de riego hacia los bordes."
+      ]
+    },
+    {
+      "id": "impacto-en-tuberias-y-agua",
+      "heading": "Por qué tirarlo por el fregadero es todavía peor",
+      "level": 2,
+      "paragraphs": [
+        "Verter aceite caliente o templado por el desagüe parece desaparecer el problema, pero al enfriarse en las bajantes del edificio se solidifica y se combina con restos de detergente y jabón. Ese fenómeno de saponificación crea tapones duros conocidos como fatbergs en la red de alcantarillado municipal, responsables de atascos domésticos y desbordamientos en días de lluvia.",
+        "En las estaciones depuradoras de aguas residuales, las grasas emulsionadas dificultan la oxigenación biológica de los tanques y encarecen el tratamiento. La estimación técnica estándar indica que un solo litro de aceite doméstico usado puede contaminar hasta 1.000 litros de agua superficial al formar una película que impide el intercambio gaseoso."
+      ]
+    },
+    {
+      "id": "diferencia-entre-aceite-liquido-y-servilletas",
+      "heading": "El límite seguro: servilletas manchadas frente a aceite libre",
+      "level": 2,
+      "paragraphs": [
+        "No hace falta entrar en pánico si limpias una sartén con un trozo de papel de cocina antes de fregarla. Una servilleta ligeramente impregnada de aceite de oliva o girasol puede ir perfectamente a un compostador de jardín grande o a un cubo Bokashi, siempre que la trocees y la mezcles con abundante material seco.",
+        "La línea roja está en el aceite líquido libre: el aceite de la freidora, el líquido de las latas de atún o sardinas, o los restos de un guiso muy graso. En esos casos, el exceso de lípidos supera la capacidad de absorción de la celulosa y arruina el equilibrio del montón."
+      ],
+      "callout": {
+        "label": "Regla Práctica",
+        "text": "Si al apretar el papel o el resto de comida gotea grasa, no va al compostador. Escúrrelo primero en tu botella de aceite usado y compostarás solo la fibra."
+      }
+    },
+    {
+      "id": "como-recolectar-y-almacenar-aceite-en-casa",
+      "heading": "Cómo almacenar el aceite usado en casa sin olores",
+      "level": 2,
+      "paragraphs": [
+        "El método más limpio y económico consiste en reutilizar una botella de plástico PET de boca ancha o un tarro de vidrio con tapa roscada guardado bajo el fregadero. Deja enfriar siempre el aceite en la sartén antes de trasvasarlo mediante un embudo con rejilla para retener migas y restos de rebozado.",
+        "Si el aceite es de pescado o marisco, cierra la botella herméticamente para evitar olores en el armario. Cuando esté llena, deposítala bien tapada en el contenedor naranja urbano o en el punto limpio de tu municipio, donde se transforma en biodiésel, jabones industriales o biolubricantes."
+      ]
+    },
+    {
+      "id": "que-hacer-si-ya-echaste-aceite-al-compost",
+      "heading": "Cómo rescatar un compostador si ya vertiste aceite por error",
+      "level": 2,
+      "paragraphs": [
+        "Si ya has echado aceite en tu compostador de jardín y notas olor rancio o manchas brillantes, no necesitas tirar todo el contenido. Retira con una pala la capa superficial más impregnada y mézclala en pequeñas porciones con el doble de su volumen en cartón troceado, serrín sin tratar o ceniza vegetal seca.",
+        "Airea bien el montón con un volteador en espiral durante tres días seguidos para reactivar la oxigenación y añade un puñado de tierra de jardín o compost maduro para reintroducir bacterias aerobias capaces de degradar poco a poco la grasa diluida."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo echar aceite de oliva caducado en el compost?",
+      "answer": "No. Aunque sea aceite de oliva virgen extra vegetal y biodegradable, en volumen líquido asfixia los microorganismos aerobios del compostador igual que cualquier aceite usado. Llévalo a un punto limpio."
+    },
+    {
+      "question": "¿Qué pasa con el aceite de las latas de atún o aceitunas?",
+      "answer": "Escúrrelo en tu botella de reciclaje de aceite antes de lavar la lata. Si cae una gota residual en restos de ensalada, no pasa nada, pero nunca vacíes el aceite de la conserva en el cubo orgánico."
+    },
+    {
+      "question": "¿Las compostadoras eléctricas como Lomi admiten aceite?",
+      "answer": "No en estado líquido. Las deshidratadoras eléctricas no evaporan el aceite; lo calientan y dejan un barro pegajoso que apelmaza las cuchillas y satura rápidamente el filtro de carbón activado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadoras-bokashi-cocina",
+    "mejores-cubos-compost-encimera-filtro-carbon",
+    "skaza-bokashi-organko-2-opiniones",
+    "hozelock-bokashi-kitchen-composter-16l"
+  ]
+}

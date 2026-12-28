@@ -1,0 +1,207 @@
+{
+  "id": 57,
+  "slug": "como-hacer-te-de-compost-aireado-aact",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-aceleradores-compost",
+  "title": "Cómo Hacer Té de Compost Aireado (AACT) Paso a Paso",
+  "metaDescription": "Receta profesional en 24–36 horas con bomba oxigenadora, compost maduro o humus en bolsa de 400 micras y melaza ecológica sin azufre para foliar y riego.",
+  "primaryKeyword": "como hacer te de compost aireado",
+  "secondaryKeywords": [
+    "te de compost receta",
+    "abono liquido microbiologico",
+    "aact huerto ecologico"
+  ],
+  "searchIntentSummary": "Guía pilar informativa sobre té de compost (gran tendencia en Google).",
+  "amazonBrandsModels": [
+    "Bomba Aire Acuario 45L/min",
+    "Bolsa Filtro 400 Micras"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "500 g compost + 30 ml melaza / 20 L",
+    "methodOrPhase": "Oxigenación continua (> 6 ppm O2)",
+    "cycleOrTemp": "24 - 36 horas (aplicar en < 4 h)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1110,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer 20 litros de té de compost aireado (AACT), suspende 500 g de compost maduro o humus de lombriz en una bolsa filtro de 400 micras dentro de agua sin cloro. Añade 30 ml de melaza ecológica sin azufre y oxigena sin parar durante 24 a 36 horas con una bomba de aire potente (> 30–45 L/min) y piedras difusoras. Aplícalo en las 4 horas siguientes al apagado.",
+  "comparisonTable": {
+    "caption": "Receta calibrada de Té de Compost Aireado (AACT) para cubo de 20 litros",
+    "headers": [
+      "Componente",
+      "Dosis para 20 L",
+      "Variante fúngica (frutales)",
+      "Función biológica"
+    ],
+    "rows": [
+      [
+        "Agua declorada (18–24 °C)",
+        "18 a 20 litros",
+        "Igual",
+        "Medio líquido libre de cloro o cloramina"
+      ],
+      [
+        "Compost maduro o humus de lombriz",
+        "400 a 500 g (2 puñados grandes)",
+        "Compost rico en hojas/madera",
+        "Inóculo de bacterias, protozoos, hongos y nematodos"
+      ],
+      [
+        "Melaza ecológica sin azufre",
+        "30 ml (2 cucharadas)",
+        "15 ml melaza + 15 ml ácidos húmicos",
+        "Energía para multiplicación bacteriana rápida"
+      ],
+      [
+        "Alga kelp o harina de pescado (opcional)",
+        "10 g / 15 ml",
+        "20 g alga kelp + avena molida",
+        "Oligoelementos y alimento para hifas fúngicas"
+      ],
+      [
+        "Tiempo de aireación continua",
+        "24 horas (verano) a 36 h (primavera)",
+        "24 a 36 horas",
+        "Alcanzar pico de biomasa sin agotar oxígeno"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bomba Aire Acuario 45L/min",
+      "badge": "Oxigenación Real",
+      "bestFor": "Mantener > 6 mg/L de oxígeno disuelto en cubos de 20 a 60 litros",
+      "capacity": "Caudal 45 L/min (aprox. 2.700 L/h)",
+      "method": "Compresor de pistón con distribuidor múltiple",
+      "cycleTime": "Uso continuo 24-36 h",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Caudal de aire de 45 litros por minuto con salida multivía",
+        "Carcasa de aleación de aluminio para disipar calor en uso continuo",
+        "Incluye divisor para conectar 4 a 6 piedras difusoras de fondo"
+      ],
+      "pros": [
+        "Evita que el té se vuelva anaeróbico durante la noche",
+        "Burbujas vigorosas que desprenden los microbios de la bolsa",
+        "Potencia suficiente incluso para bidones de 50–100 litros"
+      ],
+      "cons": [
+        "Nivel de ruido audible (conviene situarla en garaje o terraza)",
+        "Requiere piedras difusoras grandes y manguera limpia"
+      ],
+      "analysis": "El error número uno al preparar té de compost aireado es usar una bombita de pecera pequeña de 2 o 3 litros por minuto. Cuando las bacterias se multiplican con melaza, su consumo de oxígeno se dispara y una bomba débil deja que el oxígeno disuelto caiga por debajo de 6 ppm, arruinando el cultivo hacia bacterias anaeróbicas. Una bomba comercial de 45 L/min genera una turbulencia constante tipo jacuzzi en cubos de 20 litros, manteniendo la saturación de oxígeno al máximo durante las 24–36 horas del ciclo y despegando físicamente los microorganismos del compost contenido en la bolsa.",
+      "queryES": "bomba aire acuario 45 L/min compresor",
+      "queryUS": "air pump 45L/min compost tea"
+    },
+    {
+      "name": "Bolsa Filtro 400 Micras",
+      "badge": "Malla Exacta",
+      "bestFor": "Dejar pasar bacterias y hongos sin atascar boquillas de pulverizador",
+      "capacity": "Malla de nylon 400 micras lavable",
+      "method": "Filtración microbiológica reutilizable",
+      "cycleTime": "Reutilizable decenas de lotes",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Apertura calibrada de 400 micras (0,4 mm)",
+        "Costuras dobles reforzadas con cordón de cierre",
+        "Compatible con riego por goteo y mochila pulverizadora"
+      ],
+      "pros": [
+        "Deja pasar libremente esporas fúngicas y protozoos grandes",
+        "Retiene arena, perlita y restos de fibra que tapan boquillas",
+        "Muy fácil de voltear y lavar con manguera al terminar"
+      ],
+      "cons": [
+        "Si se aprieta demasiado en exceso puede dañar hifas fúngicas",
+        "Hay que limpiarla justo al acabar para que no queden biopelículas"
+      ],
+      "analysis": "La elección del micraje de la bolsa es crítica en el AACT. Las bolsas de tela fina o filtros de café (< 100 micras) retienen por error a los hongos beneficiosos y protozoos depredadores de bacterias, dejándote un té pobre. En cambio, una bolsa de nylon de 400 micras tiene el poro exacto: permite que atraviesen bacterias, hifas de hongos, flagelados, amebas y nematodos benéficos, mientras retiene las partículas gruesas de arena y fibra vegetal que de otro modo obstruirían tu mochila sulfatadora o goteros.",
+      "queryES": "bolsa filtro 400 micras te de compost",
+      "queryUS": "400 micron compost tea brew bag"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-el-aact-y-por-que-no-es-un-abono-quimico",
+      "heading": "Qué es el Té de Compost Aireado (AACT) y qué aporta a tus plantas",
+      "level": 2,
+      "paragraphs": [
+        "El Té de Compost Aireado Activo (AACT, por sus siglas en inglés) no busca aportar grandes cantidades de nitrógeno o potasio mineral, sino multiplicar millones de veces la población de microorganismos beneficiosos presentes en un buen compost maduro o humus de lombriz.",
+        "Al rociarlo sobre hojas (aplicación foliar) o regarlo en la zona radicular, estas bacterias y hongos ocupan los nichos físicos de la superficie vegetal, compiten contra patógenos como el oídio o el mildiu, y activan el ciclo de nutrientes del suelo."
+      ]
+    },
+    {
+      "id": "equipamiento-y-declorado-del-agua",
+      "heading": "Equipamiento mínimo y cómo eliminar el cloro del agua antes de empezar",
+      "level": 2,
+      "paragraphs": [
+        "Necesitas un cubo limpio de 20 litros de grado alimentario, una bomba de aire potente (mínimo 1,5–2 litros de aire por minuto por cada litro de agua), manguera de silicona con piedras difusoras limpias y una bolsa filtro de 400 micras.",
+        "El agua del grifo contiene cloro o cloramina diseñados para matar microbios. Antes de introducir el compost, llena el cubo con agua y pon en marcha la bomba de aire durante 1 a 2 horas para evaporar el cloro libre, o añade una pizca de ácido ascórbico (vitamina C) o 5 ml de ácidos húmicos si tu ciudad usa cloraminas."
+      ]
+    },
+    {
+      "id": "montaje-y-control-de-las-24-a-36-horas",
+      "heading": "Montaje paso a paso y señales de un lote sano durante las 24–36 horas",
+      "level": 2,
+      "paragraphs": [
+        "Introduce 400–500 g de compost maduro de alta calidad (sin restos sin descomponer) dentro de la bolsa de 400 micras, ciérrala holgada y cuélgala sumergida en el cubo con las piedras difusoras burbujeando justo debajo. Añade 30 ml de melaza ecológica sin azufre disuelta previamente en agua tibia.",
+        "Mantén la bomba encendida sin interrupciones durante 24 horas en verano (22–26 °C) o hasta 36 horas en primavera fresca (16–20 °C). Un lote sano desarrolla una espuma suave blanca o crema en la superficie (no espesa ni grisácea) y huele únicamente a tierra fresca de bosque o pan dulce."
+      ],
+      "callout": {
+        "label": "Señal de Alarma",
+        "text": "Si el té huele a alcantarilla, huevo podrido o vinagre fuerte durante la preparación, la oxigenación fue insuficiente y el lote se volvió anaeróbico. Deséchalo en el césped o pila de compost y limpia todo a fondo."
+      }
+    },
+    {
+      "id": "aplicacion-foliar-y-en-riego-sin-esperar",
+      "heading": "Por qué debes aplicarlo en menos de 4 horas y cómo dosificarlo",
+      "level": 2,
+      "paragraphs": [
+        "En cuanto apagas la bomba de aire, los miles de millones de bacterias activas consumen el oxígeno disuelto restante en cuestión de pocas horas. Por eso el AACT no se puede embotellar ni guardar para la semana siguiente: debes aplicarlo dentro de las 4 horas posteriores al apagado.",
+        "Para aplicación foliar contra enfermedades de hoja, úsalo sin diluir o diluido 1:1 con agua sin cloro a última hora de la tarde (cuando no hay radiación UV directa que mate a los microbios), utilizando una mochila de baja presión (< 2 bar) y boquilla ancha para no reventar las hifas. Para riego en suelo o macetas, dilúyelo entre 1:5 y 1:10."
+      ],
+      "bullets": [
+        "Riego en huerto y macetas: 1 parte de té por 5 partes de agua cada 15 días en temporada de crecimiento.",
+        "Pulverización foliar: puro o 1:1 cada 10–14 días al atardecer mojando haz y envés de las hojas."
+      ]
+    },
+    {
+      "id": "limpieza-estricta-del-equipo-tras-cada-lote",
+      "heading": "Limpieza e higiene del cubo, mangueras y piedras difusoras",
+      "level": 2,
+      "paragraphs": [
+        "Las bacterias forman biopelículas viscosas en las paredes del cubo y los poros de la piedra difusora. Si no limpias el equipo nada más vaciarlo, el siguiente lote heredará bacterias anaeróbicas atrapadas en esos restos.",
+        "Lava el cubo, la bolsa y las mangueras con agua caliente y un cepillo suave (sin detergentes agresivos ni lejía residual), y deja secar al aire. Una vez cada varios ciclos, remoja las piedras difusoras en agua oxigenada (peróxido de hidrógeno al 3 %) durante 30 minutos y enjuaga bien."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar humus de lombriz comprado en lugar de compost casero?",
+      "answer": "Sí, un buen humus de lombriz fresco (que no esté reseco en bolsa de plástico hermética) es uno de los mejores inóculos para AACT por su altísima carga bacteriana y enzimática."
+    },
+    {
+      "question": "¿Qué pasa si se va la luz 2 horas durante la oxigenación?",
+      "answer": "Si el corte dura menos de 1 hora suele recuperarse sin problemas al volver la bomba. Si supera las 3–4 horas en pleno pico de melaza, el oxígeno cae a cero y conviene reiniciar el lote."
+    },
+    {
+      "question": "¿Puedo echar azúcar blanco en lugar de melaza ecológica?",
+      "answer": "Es mejor evitar el azúcar refinado: aporta solo sacarosa vacía sin minerales, mientras que la melaza negra sin azufre suministra calcio, potasio, hierro y aminoácidos esenciales para el cultivo microbiano."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-aireadores-tamices-aceleradores-compost",
+    "diferencia-te-de-compost-extracto-y-lixiviado",
+    "purin-de-ortigas-casero-receta-y-dilucion",
+    "como-activar-biochar-biocarbon-con-compost"
+  ]
+}

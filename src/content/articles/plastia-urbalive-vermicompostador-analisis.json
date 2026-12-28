@@ -1,0 +1,239 @@
+{
+  "id": 11,
+  "slug": "plastia-urbalive-vermicompostador-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "vermicompostadoras-lombrices",
+  "title": "Plastia Urbalive Worm Farm: Análisis de Diseño y Uso en Piso",
+  "metaDescription": "Analizamos el vermicompostador Urbalive de Plastia: patas de madera, cierre hermético anti-mosquitas, bandejas apilables y cosecha de humus líquido.",
+  "primaryKeyword": "plastia urbalive vermicompostador",
+  "secondaryKeywords": [
+    "urbalive opiniones",
+    "urbalive worm farm amazon",
+    "vermicompostador diseno piso",
+    "plastia urbalive bandejas"
+  ],
+  "searchIntentSummary": "Análisis comercial del modelo estrella Plastia Urbalive Worm Farm.",
+  "amazonBrandsModels": [
+    "Plastia Urbalive Worm Farm",
+    "WormBox Modular",
+    "Worm Factory 360"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "2 - 4 bandejas (40 - 60 L)",
+    "methodOrPhase": "Vermicompostador de diseño",
+    "cycleOrTemp": "2 - 3 meses (15 - 25 °C)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1440,
+  "requiresImage": true,
+  "image": "/images/articles/plastia-urbalive-vermicompostador-analisis.webp",
+  "imageAlt": "Vermicompostador Plastia Urbalive color terracota y crema sobre patas de madera de haya en el rincón luminoso de una terraza",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "El Plastia Urbalive Worm Farm es el mejor vermicompostador para tener dentro de casa o en balcones visibles gracias a su diseño escandinavo con patas de madera de haya, plásticos gruesos libres de rebabas y un ajuste de tapa muy limpio que reduce al mínimo las mosquitas de la fruta. Su kit básico de 2 bandejas es ideal para 1 o 2 personas, aunque conviene añadir una tercera bandeja si cocinas a diario.",
+  "comparisonTable": {
+    "caption": "Plastia Urbalive Worm Farm frente a WormBox Modular y Worm Factory 360",
+    "headers": [
+      "Modelo",
+      "Bandejas de serie",
+      "Diseño / Estética",
+      "Control anti-mosquitas",
+      "Accesorios incluidos"
+    ],
+    "rows": [
+      [
+        "Plastia Urbalive Worm Farm",
+        "2 bandejas (ampliable)",
+        "Nórdico con patas de madera",
+        "Muy alto (encaje de tapa preciso)",
+        "Pala, manta textil, taza medidora"
+      ],
+      [
+        "WormBox Modular",
+        "3 a 5 bandejas",
+        "Hexagonal con ruedas y macetero",
+        "Alto",
+        "Ruedas y tapa jardinera opcional"
+      ],
+      [
+        "Worm Factory 360",
+        "4 bandejas (ampliable a 6)",
+        "Funcional / clásico cuadrado",
+        "Medio-Alto",
+        "Termómetro, rastrillo, fibra de coco"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Plastia Urbalive Worm Farm",
+      "badge": "Modelo Analizado",
+      "bestFor": "Pisos, cocinas luminosas y balcones urbanos donde importa la estética y cero fugas",
+      "capacity": "2 bandejas de 20 L de serie (ampliable a 4)",
+      "method": "Vermicompostaje vertical con drenaje por grifo",
+      "cycleTime": "2 a 3 meses por bandeja",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Diseñado por Jiří Pelcl (premio Red Dot) y fabricado en Europa en polipropileno virgen/reciclado",
+        "Patas torneadas de madera maciza que elevan el cuerpo 18 cm del suelo",
+        "Depósito inferior con rejilla de seguridad y grifo de vaciado hermético"
+      ],
+      "pros": [
+        "Se integra en interiores modernos sin romper la decoración",
+        "Tapa con ajuste perimetral muy preciso y microorificios pequeños que frenan mosquitas",
+        "Grifo de buena calidad que no gotea si se monta con su arandela de goma"
+      ],
+      "cons": [
+        "El kit estándar trae solo 2 bandejas de trabajo (justo para empezar si hay mucha verdura)",
+        "Las patas de madera requieren secarlas si quedan expuestas a lluvia directa en balcón abierto"
+      ],
+      "analysis": "El Plastia Urbalive Worm Farm nació con un objetivo claro: sacar el vermicompostaje del trastero y llevarlo al interior de los hogares urbanos. En mano se nota la calidad de los moldes europeos: las bandejas encajan sin holguras molestas, los bordes no tienen aristas cortantes y el peso queda bien repartido sobre cuatro patas de haya maciza que además facilitan pasar la escoba o fregona por debajo. Dentro incluye una tela textil transpirable que se coloca encima de los restos frescos para mantener a las lombrices a oscuras y retener la humedad superficial. En uso real en piso, su mayor virtud es la higiene: el depósito inferior recoge el té de lixiviado sin derrames y la tapa sella suficientemente bien como para no llenar la cocina de mosquitos del vinagre.",
+      "queryES": "Plastia Urbalive vermicompostador",
+      "queryUS": "Urbalive Worm Farm"
+    },
+    {
+      "name": "WormBox Modular",
+      "badge": "Alternativa para Balcón",
+      "bestFor": "Terrazas pequeñas donde se quiere aprovechar la parte superior como macetero",
+      "capacity": "3 a 5 bandejas hexagonales",
+      "method": "Vermicompostaje vertical con ruedas",
+      "cycleTime": "2 a 3 meses",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Cuerpo hexagonal con 4 ruedas giratorias en la base",
+        "Bandeja superior con función macetero para hierbas aromáticas",
+        "Disponible en packs de 3, 4 o 5 pisos"
+      ],
+      "pros": [
+        "Incluye más bandejas por el mismo precio aproximado que el Urbalive base",
+        "Las ruedas facilitan desplazarlo para limpiar el suelo de la terraza"
+      ],
+      "cons": [
+        "Estética más plástica menos adecuada para interior de salón o cocina",
+        "Si llenas de tierra húmeda el macetero superior, pesa bastante al levantarlo"
+      ],
+      "analysis": "WormBox Modular compite directamente con Urbalive en el segmento urbano europeo. Gana en capacidad inicial cuando compras el pack de 4 bandejas y en movilidad gracias a sus ruedas, pero pierde en refinamiento estético para interiores y en la comodidad de la tapa plana ligera de Urbalive. Para un balcón abierto al exterior, WormBox funciona genial; dentro de casa, Urbalive luce mucho mejor.",
+      "queryES": "WormBox vermicompostador",
+      "queryUS": "WormBox modular composter"
+    },
+    {
+      "name": "Worm Factory 360",
+      "badge": "Mayor Capacidad",
+      "bestFor": "Familias que priorizan 4 bandejas desde el primer día en garaje o terraza",
+      "capacity": "4 bandejas (ampliable a 6)",
+      "method": "Torre vertical clásica",
+      "cycleTime": "2 a 3 meses",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "4 bandejas de serie con gran superficie de trabajo",
+        "Rampa de rescate interior para lombrices en la base",
+        "Kit con termómetro y sustrato inicial"
+      ],
+      "pros": [
+        "El doble de bandejas de trabajo que el kit básico de Urbalive",
+        "Mayor volumen total si en casa sois 3 o 4 personas"
+      ],
+      "cons": [
+        "Aspecto utilitario de caja de plástico negro/verde",
+        "Las patas cortas no dejan espacio cómodo para limpiar debajo"
+      ],
+      "analysis": "Si comparas el Plastia Urbalive con la Worm Factory 360, la decisión es sencilla: Urbalive gana en diseño, materiales de acabado y facilidad de limpieza inferior gracias a sus patas altas; Worm Factory 360 gana en volumen bruto de serie al traer 4 bandejas en lugar de 2. Si compras una bandeja adicional de Urbalive para completar 3 pisos, obtienes lo mejor de ambos mundos en un piso urbano.",
+      "queryES": "Worm Factory 360",
+      "queryUS": "Worm Factory 360"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-incluye-la-caja-y-por-que-ampliar-a-3-bandejas",
+      "heading": "Qué incluye la caja del Urbalive y cuándo añadir una bandeja extra",
+      "level": 2,
+      "paragraphs": [
+        "El paquete estándar del Plastia Urbalive Worm Farm incluye la base colectora con grifo, las cuatro patas de madera con sus tornillos de fijación, dos bandejas perforadas de trabajo, la tapa superior, una pala de mano, una jarra para recoger el líquido y una manta textil de cobertura. No incluye las lombrices vivas ni el bloque de fibra de coco inicial.",
+        "Con dos bandejas de unos 20 litros cada una puedes arrancar perfectamente durante los primeros tres meses. Sin embargo, cuando la primera bandeja se llena y colocas la segunda encima para que las lombrices migren hacia arriba, una tercera bandeja opcional marca la diferencia en hogares de tres o más personas: te da tiempo suficiente para que el humus de la bandeja inferior termine de madurar y secarse ligeramente antes de cosecharlo."
+      ],
+      "bullets": [
+        "1-2 personas: las 2 bandejas de serie suelen ser suficientes.",
+        "3-4 personas: recomendable comprar 1 o 2 bandejas adicionales desde el inicio o al tercer mes.",
+        "Superficie de trabajo por bandeja: unos 46 x 35 cm efectivos."
+      ],
+      "callout": {
+        "label": "Consejo de Montaje",
+        "text": "Si vas a colocar el Urbalive en una terraza donde pueda mojarse el suelo, aplica una mano de aceite de teca o barniz mate al agua sobre las patas de haya antes de atornillarlas para proteger la madera."
+      }
+    },
+    {
+      "id": "como-arrancar-el-urbalive-paso-a-paso-sin-fugas-ni-olores",
+      "heading": "Cómo arrancar tu Urbalive paso a paso sin fugas ni olores",
+      "level": 2,
+      "paragraphs": [
+        "El éxito de los primeros diez días en un vermicompostador de interior depende de preparar bien el lecho inicial (cama) en la bandeja inferior. Hidrata un ladrillo de fibra de coco o mezcla cartón corrugado troceado y húmedo con un poco de tierra vegetal sin abonos químicos hasta formar una capa esponjosa de unos 8 cm de altura.",
+        "Introduce entre 500 y 1.000 lombrices rojas californianas (Eisenia fetida) y déjalas tranquilas 48 horas con una pequeña cantidad de peladuras troceadas enterradas en una esquina, cubiertas con la manta textil húmeda. Durante la primera semana es normal que caiga algo de agua al depósito inferior y alguna lombriz despistada baje por los agujeros; revisa el depósito a los 5 días y devuelve arriba las que encuentres."
+      ],
+      "table": {
+        "headers": [
+          "Fase del proceso",
+          "Duración aproximada",
+          "Qué debes hacer"
+        ],
+        "rows": [
+          [
+            "Arranque y aclimatación",
+            "Semanas 1 - 2",
+            "Alimentar poco (200-300 g/semana) y cubrir con cartón"
+          ],
+          [
+            "Llenado de bandeja 1",
+            "Meses 1 - 2",
+            "Aumentar carga gradualmente enterrando restos"
+          ],
+          [
+            "Migración a bandeja 2",
+            "Mes 3",
+            "Dejar de alimentar abajo y poner comida solo arriba"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cosecha-de-humus-solido-y-liquido-en-casa",
+      "heading": "Cómo cosechar el humus sólido y el líquido sin manchar",
+      "level": 2,
+      "paragraphs": [
+        "Pasados unos dos meses desde que colocaste la segunda bandeja, prácticamente todas las lombrices habrán subido atravesando la rejilla inferior en busca de comida fresca. La bandeja de abajo quedará llena de humus negro granulado con aspecto de posos de café húmedos.",
+        "Para cosecharlo sin ensuciar la cocina, lleva la bandeja a la terraza o pon una bolsa abierta sobre la mesa, deja que la luz natural dé sobre la superficie durante diez minutos (las pocas lombrices que queden se irán al fondo) y recoge el humus en capas. En cuanto al grifo inferior, ábrelo cada dos semanas sobre la jarra incluida y diluye el líquido 1:10 en tu regadera para nutrir tus macetas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: ¿vale la pena el Plastia Urbalive Worm Farm?",
+    "paragraphs": [
+      "El Plastia Urbalive Worm Farm vale cada euro si quieres practicar vermicompostaje dentro de un piso o en un balcón cuidado sin sacrificar la estética ni sufrir malos olores. La calidad del plástico, el ajuste de la tapa y el grifo bien sellado justifican su reputación como el vermicompostador urbano mejor diseñado de Europa.",
+      "Solo ten en cuenta que su formato compacto de 2 bandejas está optimizado para parejas o familias pequeñas; si generas mucha verdura a diario, incluye una tercera bandeja en tu pedido de Amazon para trabajar con total comodidad durante todo el año."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Plastia Urbalive incluye las lombrices en la caja?",
+      "answer": "No. Por logística de almacén en Amazon, el vermicompostador viene sin animales vivos. Debes adquirir aparte un núcleo de 500 a 1.000 lombrices rojas californianas (Eisenia fetida)."
+    },
+    {
+      "question": "¿Dónde es mejor colocarlo dentro de casa?",
+      "answer": "En un lugar sombreado, ventilado y con temperatura estable entre 15 °C y 25 °C, como la cocina, un lavadero o un balcón protegido del sol directo y las heladas."
+    },
+    {
+      "question": "¿Las patas de madera aguantan en exterior?",
+      "answer": "Aguantan bien bajo un balcón techado o porche, pero si va a recibir lluvia directa con frecuencia es recomendable proteger la madera con barniz o aceite para exteriores."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-vermicompostadoras-domesticas-lombrices",
+    "worm-factory-360-vermicompostadora-bandejas",
+    "urban-worm-bag-version-2-analisis",
+    "guia-lombricultura-casera-lombriz-roja-californiana"
+  ]
+}

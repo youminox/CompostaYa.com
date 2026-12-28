@@ -1,0 +1,201 @@
+{
+  "id": 274,
+  "slug": "como-calibrar-termometro-y-ph-metro-de-compost",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termometros-medidores-compost",
+  "title": "Cómo Calibrar tu Termómetro de Compost y Medidor de pH",
+  "metaDescription": "Test de agua con hielo (0 °C) y ebullición (100 °C) para termómetros analógicos y uso de soluciones tampón pH 4 y 7 para sondas digitales.",
+  "primaryKeyword": "calibrar termometro y medidor ph compost",
+  "secondaryKeywords": [
+    "calibrar reotemp termometro",
+    "calibracion bluelab ph",
+    "mantenimiento sondas huerto"
+  ],
+  "searchIntentSummary": "Guía técnica de calibración de precisión.",
+  "amazonBrandsModels": [
+    "REOTEMP Backyard 20\"",
+    "Bluelab Soil pH Pen"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "0 °C (hielo) / 100 °C (hervor)",
+    "methodOrPhase": "Calibración de sondas analógicas y pH",
+    "cycleOrTemp": "Tampón pH 7,0 y pH 4,0 cada 30-60 días"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-14",
+  "publishedAt": "2027-04-14",
+  "updatedAt": "2027-04-14",
+  "readTime": "5 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un termómetro bimetálico de compost se calibra fácilmente en casa sumergiendo el vástago en un vaso lleno de hielo picado con agua (debe marcar 0 °C / 32 °F) o en agua hirviendo (100 °C / 212 °F al nivel del mar) y girando la tuerca trasera con una llave fija. Un medidor digital de pH se calibra en dos puntos usando líquidos tampón certificados de pH 7,0 y pH 4,0 tras limpiar el bulbo de vidrio.",
+  "comparisonTable": {
+    "caption": "Puntos de referencia y frecuencia de calibración para instrumentos de compostaje",
+    "headers": [
+      "Instrumento",
+      "Referencia de calibración",
+      "Valor objetivo",
+      "Frecuencia recomendada"
+    ],
+    "rows": [
+      [
+        "Termómetro analógico bimetálico",
+        "Baño de hielo picado + agua",
+        "0 °C (32 °F)",
+        "1 vez al año o tras golpe fuerte"
+      ],
+      [
+        "Termómetro analógico bimetálico",
+        "Agua en ebullición (nivel del mar)",
+        "100 °C (212 °F)*",
+        "Comprobación opcional de rango alto"
+      ],
+      [
+        "Medidor digital de pH (sonda)",
+        "Solución tampón neutra y ácida",
+        "pH 7,0 y pH 4,0",
+        "Cada 30-45 días o antes de lote crítico"
+      ],
+      [
+        "Medidor analógico 3 en 1 económico",
+        "No calibrable (limpieza de punta)",
+        "Lectura orientativa",
+        "Lijado suave de electrodo antes de medir"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "REOTEMP Backyard 20\"",
+      "badge": "Calibrable con Llave",
+      "bestFor": "Controlar la fase termófila con precisión real gracias a su tornillo de ajuste trasero",
+      "capacity": "Vástago de 50 cm",
+      "method": "Muelle bimetálico analógico calibrable",
+      "cycleTime": "Lectura en 30 segundos",
+      "priceRange": "€€",
+      "keySpecs": [
+        "Tuerca hexagonal trasera para recalibrar fácilmente la aguja",
+        "Vástago de acero inoxidable 304 resistente a ácidos del compost",
+        "Esfera sellada herméticamente sin pilas"
+      ],
+      "pros": [
+        "A diferencia de sondas baratas selladas, permite ajuste fino real",
+        "Mantiene la calibración durante años si no se dobla el vástago",
+        "Muy fiable para verificar higienización de semillas a 58-65 °C"
+      ],
+      "cons": [
+        "Requiere una llave fija pequeña (o alicate fino) para girar la tuerca trasera",
+        "No debe usarse nunca como palanca para remover el compost"
+      ],
+      "analysis": "Muchos termómetros de cocina o jardinería económicos no tienen tornillo de calibración: si se desajustan tras un golpe, quedan inservibles. El REOTEMP Backyard de 50 cm incluye una tuerca trasera de calibración conectada al eje de la aguja. Haciendo la prueba del vaso con hielo picado una vez por temporada puedes asegurarte de que cuando marca 60 °C en tu compostador, realmente estás en 60 °C.",
+      "queryES": "REOTEMP termometro compost",
+      "queryUS": "REOTEMP Backyard Compost Thermometer 20 Inch"
+    },
+    {
+      "name": "Bluelab Soil pH Pen",
+      "badge": "Precisión Profesional",
+      "bestFor": "Medir con exactitud el pH del compost maduro, humus de lombriz y sustratos",
+      "capacity": "Sonda directa de lanza",
+      "method": "Electrodo de vidrio con doble unión",
+      "cycleTime": "Lectura estabilizada en 15-30 s",
+      "priceRange": "€€€",
+      "keySpecs": [
+        "Calibración digital automática en dos puntos (pH 7,0 y pH 4,0)",
+        "Aviso en pantalla cuando la sonda necesita recalibrarse cada 30 días",
+        "Punta reforzada apta para clavar directamente en compost húmedo"
+      ],
+      "pros": [
+        "Lecturas reales frente a la imprecisión de los medidores analógicos de 12 €",
+        "Compensación automática de temperatura",
+        "Capuchón con esponja para mantener el electrodo siempre hidratado"
+      ],
+      "cons": [
+        "Exige comprar soluciones de calibración y líquido de almacenamiento KCl",
+        "Si dejas secar la punta semanas, el electrodo pierde sensibilidad"
+      ],
+      "analysis": "Los medidores de pH analógicos de doble varilla sin pilas apenas sirven como orientación gruesa en compostaje. Si quieres saber con certeza si tu lote de Bokashi ya ha subido de pH 4 a pH 6,5 tras enterrarlo, o si tu humus de lombriz está en el rango ideal de 6,8-7,2, el Bluelab Soil pH Pen ofrece precisión de laboratorio portátil con calibración guiada en dos botones.",
+      "queryES": "Bluelab Soil pH Pen",
+      "queryUS": "Bluelab Soil pH Pen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "test-del-agua-con-hielo-para-termometros",
+      "heading": "Test del agua con hielo (0 °C) para termómetros de vástago",
+      "level": 2,
+      "paragraphs": [
+        "La prueba más segura y universal para calibrar un termómetro bimetálico de compost es el baño de hielo. Llena un vaso alto con hielo picado o cubitos muy juntos y añade agua fría del grifo justo hasta cubrir el hielo. Remueve 30 segundos para homogeneizar la mezcla.",
+        "Introduce al menos los últimos 10-15 cm de la punta del termómetro en el centro del vaso sin tocar el fondo ni las paredes. Espera un minuto hasta que la aguja se detenga: debe marcar exactamente 0 °C (32 °F). Si marca 2 °C o -3 °C, sujeta la tuerca trasera con una llave fija y gira suavemente la esfera hasta clavar la aguja en 0 °C."
+      ],
+      "bullets": [
+        "Usa más hielo que agua para garantizar exactamente 0 °C en la mezcla.",
+        "No apoyes la punta metálica contra el cristal del vaso.",
+        "Comprueba que el bimetálico responde rápido al sacarlo del agua."
+      ]
+    },
+    {
+      "id": "prueba-de-ebullicion-y-correccion-por-altitud",
+      "heading": "Prueba de agua hirviendo (100 °C) y ajuste por altitud",
+      "level": 2,
+      "paragraphs": [
+        "Si quieres verificar también el tramo caliente (donde trabaja la fase termófila del compost), pon a hervir agua en un cazo profundo e introduce la punta del vástago sin tocar la base caliente de la olla.",
+        "Al nivel del mar el agua hierve a 100 °C (212 °F). Ten en cuenta que por cada 300 metros de altitud sobre el nivel del mar el punto de ebullición baja aproximadamente 1 °C: en ciudades como Madrid (~650 m) hierve a unos 97,8 °C, y en Bogotá (~2.600 m) a unos 91,3 °C. Ajusta solo si hay una desviación clara respecto a tu altitud."
+      ]
+    },
+    {
+      "id": "calibracion-de-ph-metros-digitales-en-dos-puntos",
+      "heading": "Cómo calibrar un medidor digital de pH con tampones 7,0 y 4,0",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de un termómetro mecánico, las sondas digitales de pH sufren deriva química con el uso porque el bulbo de vidrio intercambia iones con el medio. Para calibrar un pH-metro de compost o suelo, enjuaga primero la punta con agua destilada y sécala con papel suave sin frotar el bulbo.",
+        "Sumerge la sonda en solución tampón fresca de pH 7,0, pulsa el botón de calibración hasta que reconozca el valor estable, enjuaga de nuevo con agua destilada y repite el paso en solución tampón de pH 4,0. Nunca sumerjas el medidor directamente dentro de las botellas originales de tampón para no contaminarlas; vierte un poco en vasitos limpios."
+      ],
+      "callout": {
+        "label": "Error Fatal",
+        "text": "Nunca guardes un medidor digital de pH en agua destilada o del grifo: destruye el electrolito interno de referencia. Guárdalo siempre con solución de almacenamiento KCl (cloruro potásico)."
+      }
+    },
+    {
+      "id": "como-preparar-muestra-de-compost-para-medir-ph",
+      "heading": "Cómo medir el pH de un compost sólido sin falsear la lectura",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con un medidor perfectamente calibrado, clavar la sonda en un compost demasiado seco dará lecturas erráticas porque el electrodo necesita película líquida para cerrar el circuito.",
+        "El método más fiable es el extracto 1:2: mezcla una parte de compost tamizado con dos partes de agua destilada en un vaso limpio, remueve bien durante dos minutos, deja reposar 15 minutos y mide el pH en el líquido superior."
+      ]
+    },
+    {
+      "id": "mantenimiento-para-que-duren-anos",
+      "heading": "Limpieza y guardado tras cada medición",
+      "level": 2,
+      "paragraphs": [
+        "Tras medir temperatura en el compostador, limpia el vástago de acero con un paño húmedo para retirar ácidos húmicos pegados y guárdalo en su funda protectora lejos de golpes. Con el medidor de pH, enjuaga siempre la lanza con agua limpia tras cada uso y revisa que la esponja del capuchón siga húmeda con solución KCl."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cada cuánto tiempo hay que calibrar un termómetro analógico de compost?",
+      "answer": "Si no recibe golpes ni se dobla el vástago, basta con comprobarlo una vez al año con la prueba del vaso de hielo a 0 °C."
+    },
+    {
+      "question": "¿Sirven las tiras reactivas de papel para medir el pH del compost?",
+      "answer": "Son baratas y no requieren calibración, aunque el color oscuro del agua de compost puede dificultar ligeramente la lectura en la escala de colores. Para uso ocasional son una alternativa válida."
+    },
+    {
+      "question": "¿Qué pH debe tener un compost maduro bien terminado?",
+      "answer": "Un compost maduro y sano suele situarse entre pH 6,5 y 7,8 (ligeramente ácido a ligeramente alcalino), perfecto para la inmensa mayoría de hortalizas y plantas de jardín."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termometros-medidores-humedad-compost",
+    "reotemp-termometro-compost-acero-inoxidable",
+    "por-que-mi-compost-huele-mal-solucion-rapida",
+    "como-eliminar-mosquitas-de-la-fruta-en-el-compost"
+  ]
+}

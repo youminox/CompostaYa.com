@@ -1,0 +1,202 @@
+{
+  "id": 220,
+  "slug": "dosis-como-aplicar-humus-de-lombriz-macetas-huerto",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "vermicompostadoras-lombrices",
+  "title": "Dosis Exacta de Humus de Lombriz en Macetas, Huerto y Césped",
+  "metaDescription": "Porcentaje ideal en sustratos (10% a 20%), frecuencia de abonado superficial y por qué el humus de lombriz jamás quema las raíces de tus plantas.",
+  "primaryKeyword": "como aplicar humus de lombriz",
+  "secondaryKeywords": [
+    "cuanto humus poner por maceta",
+    "abonar plantas con vermicompost",
+    "humus lombriz semilleros"
+  ],
+  "searchIntentSummary": "Guía práctica de dosificación agronómica.",
+  "amazonBrandsModels": [
+    "Garland Rotary Soil Sieve",
+    "Luster Leaf Rapitest 1601"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "10–20 % en mezcla | 1–2 kg/m²",
+    "methodOrPhase": "Abonado orgánico seguro",
+    "cycleOrTemp": "No quema raíces"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-18",
+  "publishedAt": "2027-03-18",
+  "updatedAt": "2027-03-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El humus de lombriz maduro tiene pH neutro (6,5–7,2) y baja salinidad, por lo que nunca quema las raíces, pero su máxima eficiencia biológica se logra aplicándolo al 10–20 % del volumen en mezclas para macetas y semilleros, o esparciendo de 1 a 2 kg/m² de forma superficial en bancales de huerto y césped al inicio de primavera y principios de otoño.",
+  "comparisonTable": {
+    "caption": "Tabla de dosificación exacta de humus de lombriz según cultivo y aplicación",
+    "headers": [
+      "Uso / Cultivo",
+      "Dosis recomendada",
+      "Modo de aplicación",
+      "Frecuencia"
+    ],
+    "rows": [
+      [
+        "Semilleros y esquejes",
+        "10 – 15 % del volumen",
+        "Mezclado homogéneamente con fibra de coco o turba",
+        "En cada siembra"
+      ],
+      [
+        "Macetas de interior y balcón",
+        "15 – 20 % (o 2–4 cucharadas encima)",
+        "Mezcla al trasplantar o cobertura superficial",
+        "Cada 2–3 meses en crecimiento"
+      ],
+      [
+        "Huerto en bancales (tomate, calabacín)",
+        "1,5 a 2 kg/m² (o 1 puñado por hoyo)",
+        "Incorporado en los primeros 5 cm de suelo",
+        "Inicio de primavera y mitad de verano"
+      ],
+      [
+        "Césped y pradera",
+        "0,5 a 1 kg/m² (tamizado fino)",
+        "Esparcido a voleo tras escarificado o corte",
+        "Primavera y otoño"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Garland Rotary Soil Sieve",
+      "badge": "Tamizado Rápido Sin Terrones",
+      "bestFor": "Separar el humus fino de restos de fibra y rescatar lombrices o capullos",
+      "capacity": "Cubeta giratoria para 3–5 L por tanda",
+      "method": "Tamiz rotativo manual con manivela",
+      "cycleTime": "1 minuto por bandeja cosechada",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Malla intercambiable para obtener textura fina de semillero",
+        "Accionamiento rotativo mucho menos cansado que una criba plana",
+        "Permite recuperar capullos y lombrices jóvenes ilesos"
+      ],
+      "pros": [
+        "Deja el humus suelto y uniforme ideal para dosificar en macetas o césped",
+        "Separa restos de cáscara de huevo o ramitas sin deshacer",
+        "No daña los huevos (capullos) ni las lombrices pequeñas"
+      ],
+      "cons": [
+        "El humus debe orearse 24–48 h antes si está muy húmedo y pegajoso",
+        "Para grandes cantidades de finca es más cómodo un tambor criba grande"
+      ],
+      "analysis": "Cuando cosechas una bandeja de tu vermicompostera, el humus suele salir húmedo, con algunos terrones y restos de cartón o cáscaras sin terminar junto con decenas de capullos amarillos llenos de crías. Pasar la cosecha por el Garland Rotary Soil Sieve tras dejarla orear un día te entrega un abono fino, oscuro y esponjoso listo para dosificar con precisión en semilleros o espolvorear sobre el césped, mientras los restos gruesos y las lombrices vuelven directos a la bandeja activa.",
+      "queryES": "Garland tamiz rotativo tierra compost",
+      "queryUS": "Garland Rotary Soil Sieve"
+    },
+    {
+      "name": "Luster Leaf Rapitest 1601",
+      "badge": "Verificador de Nutrientes",
+      "bestFor": "Comprobar el pH y nivel de N-P-K de tu humus casero antes de abonar",
+      "capacity": "40 pruebas (10 pH + 30 NPK)",
+      "method": "Colorimetría con cápsulas reactivas",
+      "cycleTime": "10 minutos por análisis",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Mide pH, Nitrógeno, Fósforo y Potasio en una sola muestra",
+        "Sin pilas ni electrodos que mantener",
+        "Ideal para evaluar lotes estacionales distintos"
+      ],
+      "pros": [
+        "Confirma la riqueza mineral real de tu vermicompost casero",
+        "Muy económico por análisis para uso doméstico",
+        "Te ayuda a ajustar dosis si tu humus salió más pobre o muy concentrado"
+      ],
+      "cons": [
+        "Lectura visual por comparación de color",
+        "Requiere agua destilada para preparar la muestra"
+      ],
+      "analysis": "La riqueza nutricional del humus de lombriz depende directamente de lo que comieron tus lombrices: un lote hecho con restos variados de cocina y posos de café aporta mucho más nitrógeno y potasio que otro basado casi solo en cartón y hojas secas. Con el Luster Leaf Rapitest 1601 puedes comprobar de forma sencilla el equilibrio de NPK y el pH de cada cosecha anual para ajustar si aplicas el 10 % o el 20 % en tus macetas.",
+      "queryES": "Luster Leaf Rapitest 1601 kit suelo",
+      "queryUS": "Luster Leaf Rapitest 1601 Soil Test Kit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-humus-de-lombriz-nunca-quema-raices",
+      "heading": "Por qué el humus de lombriz jamás quema las raíces (a diferencia del estiércol)",
+      "level": 2,
+      "paragraphs": [
+        "Los abonos químicos solubles y los estiércoles frescos (como la gallinaza sin curar) liberan altas concentraciones de amonio y sales minerales de golpe. Esa sobrecarga eleva la conductividad eléctrica del agua del suelo y provoca quemaduras osmóticas que deshidratan las raicillas.",
+        "En cambio, cuando la materia orgánica pasa por el intestino de la lombriz roja, los microorganismos estabilizan el nitrógeno en formas orgánicas de liberación lenta y recubren los agregados con ácidos húmicos y fúlvicos de pH neutro (alrededor de 7,0). Aunque plantaras una semilla directamente en humus puro, no se quemaría; la razón por la que se recomienda mezclarlo al 10–20 % no es por toxicidad, sino por estructura física y economía."
+      ],
+      "bullets": [
+        "Usar 100 % humus puro en maceta compacta el drenaje y asfixia raíces con el riego.",
+        "Al 15–20 % con fibra de coco/perlita obtienes máxima retención de agua y aireación.",
+        "Contiene fitohormonas naturales (auxinas y giberelinas) que estimulan el enraizamiento."
+      ]
+    },
+    {
+      "id": "dosis-exacta-en-semilleros-y-macetas",
+      "heading": "Dosificación en semilleros, macetas nuevas y plantas ya establecidas",
+      "level": 2,
+      "paragraphs": [
+        "Para preparar sustrato de semilleros o esquejes tiernos, mezcla 1 parte de humus de lombriz tamizado fino con 8 o 9 partes de fibra de coco, turba o sustrato universal ligero (10–12 %). Esa proporción aporta suficientes nutrientes y bacterias beneficiosas para las primeras cuatro semanas sin saturar de humedad.",
+        "En macetas de plantas ornamentales o huerto urbano ya plantadas (donde no vas a trasplantar), aplica un abonado superficial (top-dressing): retira ligeramente la costra dura superior con un tenedor, reparte de 2 a 4 cucharadas soperas en macetas medianas (20–25 cm de diámetro) o un buen puñado en macetones grandes, mezcla suavemente con el primer centímetro de tierra y riega."
+      ],
+      "callout": {
+        "label": "Tip de Riego",
+        "text": "Después de aplicar humus de lombriz en superficie, riega suavemente con agua sin cloro (o agua de lluvia) para arrastrar los ácidos húmicos y microorganismos vivos hacia la zona radicular."
+      }
+    },
+    {
+      "id": "aplicacion-en-huerto-bancales-y-trasplantes",
+      "heading": "Cómo dosificar en el huerto: trasplantes y cultivos exigentes",
+      "level": 2,
+      "paragraphs": [
+        "En bancales de tierra al aire libre, la dosis estándar de mantenimiento es de 1 a 2 kg por metro cuadrado al inicio de la primavera, rastrillado en los primeros 5 cm del suelo (no lo entierres a 30 cm de profundidad porque la vida aerobia del humus trabaja mejor cerca de la superficie).",
+        "En cultivos muy demandantes como tomates, pimientos, berenjenas y calabacines, resulta aún más eficiente la aplicación localizada: echa un puñado generoso (unos 150–200 g) directamente en el fondo de cada hoyo de trasplante mezclado con la tierra suelta antes de colocar el cepellón."
+      ]
+    },
+    {
+      "id": "uso-en-cesped-y-praderas-ornamentales",
+      "heading": "Abonado de césped con humus de lombriz sin manchas ni restos",
+      "level": 2,
+      "paragraphs": [
+        "Para abonar el césped de forma ecológica sin fomentar crecimientos explosivos débiles, tamiza bien el humus para eliminar cualquier terrón y reparte entre 0,5 y 1 kg por metro cuadrado en primavera (tras el primer corte) y a principios de otoño.",
+        "Pasa el reverso de un rastrillo de escoba para que el polvo fino baje entre las briznas hasta tocar el suelo y riega abundantemente. En diez días notarás un verde más profundo y uniforme que resiste mejor la sequía estival."
+      ]
+    },
+    {
+      "id": "como-almacenar-el-humus-sin-perder-vida-microbiana",
+      "heading": "Conservación: cómo guardar el humus sobrante sin matar sus bacterias",
+      "level": 2,
+      "paragraphs": [
+        "El gran valor del humus de lombriz casero frente a un fertilizante químico es su enorme carga de bacterias fijadoras de nitrógeno, hongos micorrícicos y enzimas vivas. Si lo dejas secar al sol como polvo del desierto o lo cierras en una bolsa hermética bajo calor extremo, esa biología muere.",
+        "Guárdalo en sacos transpirables o cubos con tapa sin sellar al 100 % en un lugar fresco y oscuro, manteniendo una humedad suave (en torno al 35–40 %) para que la flora microbiana permanezca activa hasta por 6 a 12 meses."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo abonar con humus de lombriz en pleno verano o pleno invierno?",
+      "answer": "Sí, aunque el mejor momento es primavera y otoño. En verano puedes aplicarlo sin miedo a quemar las plantas, siempre que lo cubras con un poco de acolchado o tierra para que el sol directo no reseque los microorganismos; en invierno la absorción es mínima en plantas en reposo."
+    },
+    {
+      "question": "¿Qué diferencia hay entre aplicar humus sólido y hacer té de humus líquido?",
+      "answer": "El humus sólido mejora la estructura del suelo y libera nutrientes durante meses. El té de humus aireado (remojado y oxigenado 24 h) actúa como un refuerzo foliar o radicular inmediato en plantas estresadas o en floración."
+    },
+    {
+      "question": "¿Cuánto pesa un litro de humus de lombriz tamizado para calcular las dosis?",
+      "answer": "Un litro de humus de lombriz maduro con humedad óptima (40–50 %) pesa aproximadamente entre 0,55 y 0,65 kg. Un cubo de 10 litros equivale a unos 6 kg de humus."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-vermicompostadoras-domesticas-lombrices",
+    "plastia-urbalive-vermicompostador-analisis",
+    "worm-factory-360-vermicompostadora-bandejas",
+    "urban-worm-bag-version-2-analisis"
+  ]
+}

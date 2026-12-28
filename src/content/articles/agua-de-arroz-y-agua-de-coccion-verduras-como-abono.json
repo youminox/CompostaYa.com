@@ -1,0 +1,201 @@
+{
+  "id": 276,
+  "slug": "agua-de-arroz-y-agua-de-coccion-verduras-como-abono",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-aceleradores-compost",
+  "title": "Agua de Arroz y de Cocción de Verduras como Abono: Mitos",
+  "metaDescription": "Qué nutrientes aporta realmente el agua de hervir verduras sin sal, cuándo el almidón del arroz atrae hongos en macetas cerradas y cómo diluirla.",
+  "primaryKeyword": "agua de arroz y coccion verduras abono",
+  "secondaryKeywords": [
+    "regar plantas agua coccion",
+    "agua arroz fertilizante funciona",
+    "aprovechar agua cocina plantas"
+  ],
+  "searchIntentSummary": "Guía práctica de aprovechamiento de cocina en tendencias virales.",
+  "amazonBrandsModels": [
+    "XLUX T10",
+    "OXO Good Grips Easy-Clean"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Dilución 1:3 a 1:5 (agua de arroz)",
+    "methodOrPhase": "Riego orgánico / activación en compostador",
+    "cycleOrTemp": "Siempre fría y 100 % sin sal"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-15",
+  "publishedAt": "2027-04-15",
+  "updatedAt": "2027-04-15",
+  "readTime": "5 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El agua de hervir verduras (siempre fría y sin una pizca de sal ni aceite) aporta potasio y oligoelementos suaves útiles para regar plantas o humedecer el compostador. El agua de lavado de arroz, en cambio, no es un fertilizante NPK potente: contiene almidón que alimenta microbios del suelo, pero si se aplica pura o con demasiada frecuencia en macetas de interior provoca moho blanco, mal olor y mosquitas del sustrato.",
+  "comparisonTable": {
+    "caption": "Valor real y precauciones de las aguas de cocina usadas en plantas y compost",
+    "headers": [
+      "Tipo de agua de cocina",
+      "Aporte real",
+      "Riesgo en macetas cerradas",
+      "Uso más seguro recomendado"
+    ],
+    "rows": [
+      [
+        "Agua de cocción de verduras (sin sal)",
+        "Potasio, fósforo trazas y vitaminas hidrosolubles",
+        "Bajo si se usa fría en 24-48 h",
+        "Riego directo en jardín o para humedecer compostador"
+      ],
+      [
+        "Agua de lavado de arroz crudo",
+        "Almidón (carbohidratos) + trazas de NPK",
+        "Alto: hongos superficiales y fermentación ácida",
+        "Diluida 1:3 cada 15-20 días en plantas con buen drenaje"
+      ],
+      [
+        "Agua de hervir pasta o arroz",
+        "Muy rica en almidón gelatinizado",
+        "Muy alto: costra pegajosa, moho y mosquitas",
+        "Evitar en macetas; echarla fría al compostador exterior"
+      ],
+      [
+        "Agua con sal, aceite o caldo",
+        "Sodio tóxico para raíces y grasas",
+        "Extremo: quema raíces e impermeabiliza sustrato",
+        "Prohibido en plantas y en compostadores domésticos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "XLUX T10",
+      "badge": "Control de Humedad",
+      "bestFor": "Evitar exceso de humedad y pudrición radicular al aprovechar aguas de cocina en macetas",
+      "capacity": "Sonda de 18 cm",
+      "method": "Medición instantánea sin pilas",
+      "cycleTime": "Lectura inmediata",
+      "priceRange": "€",
+      "keySpecs": [
+        "Sonda larga que mide humedad en la zona profunda de las raíces",
+        "Escala clara de 1 a 10 (Dry / Moist / Wet)",
+        "No requiere baterías ni calibración compleja"
+      ],
+      "pros": [
+        "Evita regar con agua de arroz sobre un sustrato ya encharcado",
+        "Muy barato y fácil de usar en macetas de interior",
+        "Previene la aparición de mosquita negra del sustrato (Sciaridae)"
+      ],
+      "cons": [
+        "No debe dejarse clavado permanentemente en la maceta",
+        "No mide conductividad ni salinidad"
+      ],
+      "analysis": "El mayor peligro de seguir trucos virales de riego con agua de arroz o verduras es regar cuando la maceta todavía está húmeda solo por aprovechar la olla de la comida. El medidor XLUX T10 te permite comprobar en dos segundos si la tierra profunda necesita agua realmente antes de verter el líquido, evitando el clásico combo de sustrato encharcado, almidón fermentando y plaga de mosquitas en el salón.",
+      "queryES": "XLUX medidor humedad suelo T10",
+      "queryUS": "XLUX T10 Soil Moisture Meter"
+    },
+    {
+      "name": "OXO Good Grips Easy-Clean",
+      "badge": "Cubo Encimera Práctico",
+      "bestFor": "Recoger peladuras de verduras en la cocina para llevarlas al compostador o Bokashi",
+      "capacity": "6,6 litros (o versión 2,8 L)",
+      "method": "Almacenamiento limpio en encimera",
+      "cycleTime": "Vaciado cada 2-3 días",
+      "priceRange": "€€",
+      "keySpecs": [
+        "Tapa abatible que se queda abierta con una mano al pelar verduras",
+        "Interior liso sin rincones donde se peguen restos húmedos",
+        "Asa metálica abatible para transportarlo cómodamente al jardín"
+      ],
+      "pros": [
+        "Complemento perfecto para aprovechar restos vegetales sin ensuciar la cocina",
+        "Fácil de lavar bajo el grifo en segundos",
+        "Evita que entren moscas mientras acumulas peladuras"
+      ],
+      "cons": [
+        "No fermenta ni composta por sí solo; es un cubo de tránsito",
+        "La versión de 6,6 L ocupa algo más de fondo en encimeras estrechas"
+      ],
+      "analysis": "Si quieres aprovechar de verdad tus restos vegetales, las peladuras de patata, zanahoria o brócoli aportan mucha más nutrición transformadas en compost que el agua donde se hirvieron. El cubo OXO Good Grips Easy-Clean facilita recoger esos restos limpios en la encimera sin olores ni goteos hasta el momento de volcarlos en tu compostador o cubo Bokashi.",
+      "queryES": "OXO Good Grips cubo compost encimera",
+      "queryUS": "OXO Good Grips Easy-Clean Compost Bin"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-tiene-realmente-el-agua-de-arroz",
+      "heading": "Qué contiene realmente el agua de arroz y por qué no es un abono completo",
+      "level": 2,
+      "paragraphs": [
+        "En redes sociales abundan vídeos prometiendo floraciones espectaculares solo con agua de enjuagar arroz. La realidad agronómica es más modesta: el agua blanca del primer lavado contiene principalmente almidón (cadenas de glucosa), trazas mínimas de fósforo, potasio, magnesio y vitaminas del grupo B.",
+        "Las plantas no absorben almidón directamente por sus raíces. Lo que ocurre en un suelo vivo es que ese almidón sirve de alimento rápido para bacterias y hongos beneficiosos de la rizosfera, que a su vez activan el ciclado de nutrientes ya presentes en el sustrato."
+      ],
+      "bullets": [
+        "Aporte NPK real del agua de lavado de arroz: inferior al 0,1 %.",
+        "Funciona como bioestimulante suave en suelo vivo, nunca como fertilizante único.",
+        "En sustratos inertes o macetas muy pequeñas aporta más problemas que beneficios."
+      ]
+    },
+    {
+      "id": "riesgo-de-hongos-y-mosquitas-en-macetas",
+      "heading": "Por qué el almidón puro genera moho blanco y mosquitas en interior",
+      "level": 2,
+      "paragraphs": [
+        "Cuando viertes agua de arroz sin diluir (o peor aún, agua espesa de hervir arroz o pasta) en una maceta de interior con poca ventilación, el exceso de azúcar y almidón se queda en los primeros milímetros de tierra.",
+        "En 48 horas aparece una pelusa de moho blanco o gris en la superficie, se forma una costra que dificulta la entrada de aire y las mosquitas del sustrato acuden en masa a poner huevos. Si quieres usar agua de lavado de arroz en macetas, dilúyela al menos 1:3 o 1:4 en agua limpia y aplícala como máximo cada 15-20 días."
+      ]
+    },
+    {
+      "id": "agua-de-hervir-verduras-reglas-de-oro",
+      "heading": "Agua de cocción de verduras: cuándo funciona bien y regla de cero sal",
+      "level": 2,
+      "paragraphs": [
+        "Al cocer espinacas, acelgas, brócoli, judías o patatas al vapor o hervidas, parte del potasio y los micronutrientes solubles pasan al agua. Si no has añadido ni un gramo de sal, ni pastillas de caldo ni aceite, esa agua enfriada a temperatura ambiente es un riego muy aprovechable para plantas de exterior y huerto.",
+        "La presencia de sal (cloruro sódico) es el límite absoluto: incluso una cucharadita pequeña en la olla acumula sodio en el sustrato de las macetas, bloqueando la absorción de agua por ósmosis y quemando las puntas de las hojas."
+      ],
+      "callout": {
+        "label": "Mejor Uso Posible",
+        "text": "Si tu agua de cocción tiene mucho almidón (pasta, arroz hervido, patatas) pero no tiene sal, no la eches en macetas pequeñas: viértela fría sobre el compostador de jardín para acelerar la actividad bacteriana."
+      }
+    },
+    {
+      "id": "agua-de-arroz-fermentada-y-compostador",
+      "heading": "El truco del compostador: usar agua de cocina para humedecer la pila seca",
+      "level": 2,
+      "paragraphs": [
+        "Donde el agua de verduras y el agua de arroz sí brillan sin ningún riesgo estético es en el compostador exterior de jardín. Durante el verano, muchas pilas se secan y se detienen por falta de agua y nitrógeno disponible.",
+        "Regar las capas secas de hojas y cartón con el agua fría de hervir verduras o legumbres (sin sal) hidrata la pila y aporta azúcares y minerales que disparan la multiplicación de bacterias descomponedoras en menos de 24 horas."
+      ]
+    },
+    {
+      "id": "resumen-practico-que-aprovechar-y-que-tirar",
+      "heading": "Guía rápida en la cocina: qué guardar y qué mandar al fregadero",
+      "level": 2,
+      "paragraphs": [
+        "Guarda en una jarra el agua fría de cocer verduras sin sal y el agua muy diluida del primer enjuague de arroz si tienes plantas en terraza con buen drenaje. Descarta siempre por el desagüe cualquier agua salada, con ajo y aceite frito, agua de cocer mariscos o aguas que lleven más de 48 horas fermentando a temperatura ambiente con mal olor."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve el agua de cocer huevos (cáscaras) como aporte de calcio?",
+      "answer": "Aporta una cantidad muy pequeña de calcio disuelto, mucho menor de lo que se cree popularmente, aunque es totalmente inofensiva fría y sin sal. Para aportar calcio real es mejor triturar las cáscaras secas hasta hacerlas polvo y echarlas al compostador."
+    },
+    {
+      "question": "¿Puedo regar orquídeas con agua de arroz?",
+      "answer": "Es muy arriesgado en corteza de pino porque el almidón fermenta rápido entre las raíces aéreas y puede provocar pudrición radicular. Mejor usa agua limpia de lluvia o mineralización débil."
+    },
+    {
+      "question": "¿Cuánto tiempo se puede guardar el agua de cocer verduras antes de regar?",
+      "answer": "Úsala en cuanto se enfríe o, como máximo, dentro de las primeras 24 a 48 horas. Si la dejas varios días al sol o en cocina cálida empezará a oler mal por fermentación bacteriana."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-aireadores-tamices-aceleradores-compost",
+    "como-hacer-te-de-compost-aireado-aact",
+    "diferencia-te-de-compost-extracto-y-lixiviado",
+    "purin-de-ortigas-casero-receta-y-dilucion"
+  ]
+}

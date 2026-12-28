@@ -1,0 +1,197 @@
+{
+  "id": 72,
+  "slug": "cuanto-tarda-compost-en-compostador-giratorio",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "compostadores-giratorios",
+  "title": "¿Cuánto Tarda en Hacerse el Compost en un Tambor Giratorio?",
+  "metaDescription": "Tiempos reales (6 a 12 semanas frente a los falsos 14 días de marketing): qué factores aceleran el proceso y cómo alternar las dos cámaras.",
+  "primaryKeyword": "cuanto tarda compostador giratorio",
+  "secondaryKeywords": [
+    "tiempo compost tumbler",
+    "compost rapido en tambor",
+    "cuanto demora compostera rotativa"
+  ],
+  "searchIntentSummary": "Guía realista de tiempos de maduración en tambores.",
+  "amazonBrandsModels": [
+    "Joraform Jora JK125",
+    "FCMP Outdoor IM4000"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "C:N 25:1 a 30:1",
+    "methodOrPhase": "Tambor Aireado",
+    "cycleOrTemp": "6 - 12 semanas reales"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-03",
+  "publishedAt": "2027-01-03",
+  "updatedAt": "2027-01-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En condiciones reales de hogar, obtener compost maduro en un tambor giratorio tarda entre 6 y 12 semanas desde que cierras la cámara y dejas de añadir restos frescos. Los famosos '14 días' de la publicidad solo son posibles si llenas el tambor entero de una sola vez con restos triturados finos, relación C:N exacta de 30:1 y temperatura ambiente cálida o tambor aislado.",
+  "comparisonTable": {
+    "caption": "Tiempos reales de compostaje en tambor giratorio según clima y manejo",
+    "headers": [
+      "Escenario de uso",
+      "Tiempo hasta cosecha",
+      "Temperatura típica",
+      "Necesita curado posterior"
+    ],
+    "rows": [
+      [
+        "Tambor aislado (Joraform) en carga única",
+        "4 a 6 semanas",
+        "55 - 65 °C",
+        "1 - 2 semanas opcional"
+      ],
+      [
+        "Tambor HDPE doble cámara en verano",
+        "6 a 8 semanas",
+        "35 - 50 °C",
+        "2 semanas recomendado"
+      ],
+      [
+        "Tambor HDPE pared simple en invierno",
+        "10 a 16 semanas",
+        "10 - 25 °C",
+        "3 - 4 semanas recomendado"
+      ],
+      [
+        "Aporte diario continuo en 1 sola cámara",
+        "Indefinido (nunca madura parejo)",
+        "Variable",
+        "Sí, obligatorio"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Joraform Jora JK125",
+      "badge": "Más Rápido",
+      "bestFor": "Conseguir ciclos de 5 a 6 semanas todo el año gracias a su aislamiento",
+      "capacity": "125 litros (2 cámaras de 62,5 L)",
+      "method": "Tambor térmico aislado con espuma PE",
+      "cycleTime": "4 a 6 semanas por cámara cerrada",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Retiene calor termófilo por encima de 55 °C incluso con noches frías",
+        "Doble cámara independiente para alternar llenado y maduración",
+        "Acero galvanizado pintado resistente a la intemperie"
+      ],
+      "pros": [
+        "Es de los pocos tambores domésticos que realmente cumple ciclos de 4-6 semanas"
+      ],
+      "cons": [
+        "Precio muy superior al de los modelos de plástico"
+      ],
+      "analysis": "La física térmica manda: el Jora JK125 acorta los plazos frente a cualquier tambor de plástico porque su revestimiento aislante impide que el viento enfríe la masa microbiana entre giros.",
+      "queryES": "Joraform Jora JK125 compostador",
+      "queryUS": "Joraform JK125 compost tumbler"
+    },
+    {
+      "name": "FCMP Outdoor IM4000",
+      "badge": "Mejor Doble Cámara HDPE",
+      "bestFor": "Climas templados buscando buena velocidad a precio accesible",
+      "capacity": "140 litros (2 cámaras de 70 L)",
+      "method": "Tambor giratorio de polipropileno reciclado",
+      "cycleTime": "6 a 10 semanas por cámara",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Aletas internas profundas que rompen grumos al girar",
+        "Dos cámaras con compuertas correderas independientes",
+        "Orificios de ventilación regulables en los laterales"
+      ],
+      "pros": [
+        "Muy fácil de alternar lotes sin contaminar el compost maduro"
+      ],
+      "cons": [
+        "En invierno por debajo de 5 °C el proceso se ralentiza notablemente"
+      ],
+      "analysis": "El FCMP Outdoor IM4000 demuestra la importancia de las dos cámaras: permite cerrar el primer lado a las 4 semanas y dejarlo madurar 6-8 semanas mientras usas el segundo.",
+      "queryES": "FCMP Outdoor IM4000 compostador",
+      "queryUS": "FCMP Outdoor IM4000 dual chamber tumbler"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mito-14-dias-vs-realidad",
+      "heading": "El mito de los 14 días frente al cronograma doméstico real",
+      "level": 2,
+      "paragraphs": [
+        "Muchas cajas de compostadores giratorios prometen 'compost listo en 2 semanas'. Técnicamente es posible lograr una descomposición avanzada en 14-18 días, pero solo bajo condiciones de laboratorio doméstico: llenar el tambor de golpe en un solo día con césped recién cortado y serrín fino previamente triturados, regar con precisión y girar dos veces al día.",
+        "En una casa normal nadie acumula 100 litros de restos en una tarde. Lo habitual es tardar entre 3 y 5 semanas en llenar una cámara poco a poco con lo que sale de la cocina. El reloj real de maduración empieza a contar el día que cierras esa cámara y dejas de echar materia cruda."
+      ]
+    },
+    {
+      "id": "importancia-doble-camara",
+      "heading": "Por qué un tambor de una sola cámara siempre tarda más",
+      "level": 2,
+      "paragraphs": [
+        "Si utilizas un tambor monocámara y echas peladuras de patata todos los días, nunca tendrás un lote limpio: cuando el fondo está oscuro, lo que echaste ayer sigue intacto mezclándose en cada giro. Al final te ves obligado a dejar de usarlo durante dos meses o a vaciar material a medio hacer.",
+        "Con dos cámaras el flujo se vuelve continuo: llenas el lado A durante 4 semanas, lo cierras para que madure de 6 a 8 semanas sin aportes nuevos, y pasas a llenar el lado B. Al vaciar el A tienes compost utilizable y vuelves a rotar."
+      ]
+    },
+    {
+      "id": "factores-que-aceleran-o-frenan",
+      "heading": "Los 4 factores que determinan si tardas 6 semanas o 4 meses",
+      "level": 2,
+      "paragraphs": [
+        "El tamaño de partícula es el acelerador número uno: una cáscara de plátano entera tarda tres veces más en desaparecer que si la cortas en trozos de 3 cm. Lo mismo ocurre con ramitas y hojas secas: si pasan por una biotrituradora antes de entrar al tambor, ahorras semanas enteras.",
+        "El segundo factor es la humedad y la aireación. Si el tambor está demasiado húmedo forma bolas compactas del tamaño de pelotas de tenis que no dejan entrar oxígeno al centro; si está seco, las bacterias entran en letargo. Girar 3 vueltas cada 2-3 días mantiene la porosidad sin enfriar en exceso."
+      ],
+      "bullets": [
+        "Pica los restos de cocina por debajo de 3-4 cm antes de echarlos",
+        "Equilibra 1 parte verde por 1,5-2 partes de cartón picado, hojas secas o pellets",
+        "Añade un puñado de tierra de jardín o compost maduro al iniciar para inocular bacterias",
+        "Ubica el tambor al sol en invierno y en semisombra en veranos extremos"
+      ]
+    },
+    {
+      "id": "fase-curado-tras-vaciar",
+      "heading": "Por qué conviene un curado de 2 semanas tras vaciar el tambor",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el material salga oscuro, suelto y sin olor a basura tras 6 u 8 semanas en el tambor, suele estar aún 'caliente' o biológicamente inmaduro en comparación con una pila de suelo con lombrices.",
+        "Si vas a usarlo en semilleros o macetas delicadas, vacíalo en un saco de arpillera o cubo abierto con un poco de tierra y déjalo reposar 15 días. En ese tiempo los hongos terminan de estabilizar los ácidos orgánicos."
+      ],
+      "callout": {
+        "label": "Señal de Compost Listo",
+        "text": "El compost de tambor está listo para cosechar cuando la temperatura vuelve a igualarse con el ambiente, su olor es a tierra húmeda de bosque y no reconoces restos originales salvo cáscaras de huevo o ramas duras."
+      }
+    },
+    {
+      "id": "error-girar-demasiado",
+      "heading": "El error de girar el tambor todos los días sin necesidad",
+      "level": 2,
+      "paragraphs": [
+        "Girar el tambor cinco veces al día por entusiasmo tiene un efecto contrario al buscado: disipa el calor acumulado en el núcleo e impide que las bacterias termófilas alcancen los 50 °C.",
+        "Una vez cerrada la cámara de maduración, basta con dar 3 a 5 rotaciones suaves cada 3 o 4 días para reponer oxígeno y redistribuir la humedad."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué se forman bolitas húmedas dentro del compostador giratorio?",
+      "answer": "Ocurre cuando hay exceso de humedad y falta material seco fibroso. Al girar, los restos pastosos se enrollan como bolas de nieve. Añade cartón rasgado seco, viruta o fibra de coco y rompe las bolas con una paleta."
+    },
+    {
+      "question": "¿Se detiene por completo el tambor en invierno?",
+      "answer": "En tambores de plástico sin aislamiento, por debajo de 5 °C la actividad cae casi a cero y el contenido puede congelarse, retomando el proceso en primavera. Los tambores aislados como Joraform siguen activos."
+    },
+    {
+      "question": "¿Puedo acelerar el tambor añadiendo lombrices?",
+      "answer": "No es recomendable en un tambor que se gira con frecuencia ni si alcanza más de 35 °C: el calor y los golpes del volteo matan a las lombrices. Si quieres usar lombrices, hazlo en la fase final de curado en una caja aparte."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadores-giratorios-tambor",
+    "fcmp-outdoor-im4000-compostador-giratorio",
+    "joraform-jora-jk125-compostador-termico-giratorio",
+    "vivosun-compostador-giratorio-160l-analisis"
+  ]
+}

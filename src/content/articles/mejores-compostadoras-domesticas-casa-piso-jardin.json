@@ -1,0 +1,277 @@
+{
+  "id": 21,
+  "slug": "mejores-compostadoras-domesticas-casa-piso-jardin",
+  "type": "transactional",
+  "transactionalSubtype": "top-ranking",
+  "cluster": "compostadoras-electricas",
+  "title": "Mejores Compostadoras Domésticas para Piso y Jardín",
+  "metaDescription": "Ranking maestro de las mejores compostadoras domésticas en Amazon según tu vivienda: eléctricas, Bokashi, vermicompostadoras, giratorias y térmicas.",
+  "primaryKeyword": "mejores compostadoras domesticas",
+  "secondaryKeywords": [
+    "mejor compostador domestico",
+    "compostera para casa amazon",
+    "comparativa compostadores hogar",
+    "que compostadora comprar"
+  ],
+  "searchIntentSummary": "Ranking transversal de alta autoridad para compradores comparando todos los sistemas domésticos.",
+  "amazonBrandsModels": [
+    "Pela Lomi Classic",
+    "Skaza Bokashi Organko 2",
+    "Plastia Urbalive Worm Farm",
+    "FCMP Outdoor IM4000",
+    "Graf Thermo-King 400L"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "3 L a 400 L",
+    "methodOrPhase": "Eléctrica / Bokashi / Lombriz / Jardín",
+    "cycleOrTemp": "4 h a 4 meses"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "9 min de lectura",
+  "wordCount": 1800,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "No existe una única compostadora doméstica universal: la mejor elección depende de si vives en un piso o tienes jardín. Para cocina sin espacio exterior, la Pela Lomi Classic reduce los restos en horas y el cubo Skaza Bokashi Organko 2 fermenta incluso carne y lácteos sin olores. En terraza o balcón destaca la vermicompostadora Plastia Urbalive, mientras que en jardín mandan el tambor giratorio FCMP Outdoor IM4000 y el térmico Graf Thermo-King 400L.",
+  "comparisonTable": {
+    "caption": "Comparativa de las 5 mejores compostadoras domésticas según tipo de vivienda",
+    "headers": [
+      "Modelo",
+      "Sistema",
+      "Ubicación ideal",
+      "Capacidad",
+      "Tiempo de proceso"
+    ],
+    "rows": [
+      [
+        "Pela Lomi Classic",
+        "Eléctrica deshidratadora",
+        "Encimera de cocina",
+        "3 litros",
+        "4 - 20 horas"
+      ],
+      [
+        "Skaza Bokashi Organko 2",
+        "Fermentación anaeróbica",
+        "Bajo fregadero / despensa",
+        "9,6 litros",
+        "14 días fermentación"
+      ],
+      [
+        "Plastia Urbalive Worm Farm",
+        "Vermicompostaje (lombrices)",
+        "Balcón, terraza o lavadero",
+        "40 - 60 L (bandejas)",
+        "8 - 12 semanas"
+      ],
+      [
+        "FCMP Outdoor IM4000",
+        "Tambor giratorio doble",
+        "Patio o jardín mediano",
+        "140 litros (2 cámaras)",
+        "4 - 8 semanas"
+      ],
+      [
+        "Graf Thermo-King 400L",
+        "Estática térmica (Thermolen)",
+        "Jardín sobre tierra",
+        "400 litros",
+        "3 - 5 meses"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pela Lomi Classic",
+      "badge": "Mejor Eléctrica de Cocina",
+      "bestFor": "Pisos urbanos que buscan eliminar el cubo de basura orgánica al instante",
+      "capacity": "3 litros por ciclo",
+      "method": "Deshidratación térmica, trituración y aireación",
+      "cycleTime": "Eco-Express (4 h), Lomi Approved (6-8 h), Grow (16-20 h)",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Doble filtro de carbón activado recargable a granel",
+        "Cubeta interior de aluminio con recubrimiento antiadherente apta para lavavajillas",
+        "Tres modos de funcionamiento según si buscas reducir basura o enriquecer tierra"
+      ],
+      "pros": [
+        "Reduce hasta un 80 % el volumen de restos en una sola noche sin olores",
+        "Cero insectos, cero bichos y estética cuidada de electrodoméstico",
+        "Filtros rellenables más económicos que los cartuchos propietarios cerrados"
+      ],
+      "cons": [
+        "Precio de compra elevado y consumo eléctrico recurrente",
+        "Lo que produce en modo rápido es pre-compost seco que conviene mezclar con tierra"
+      ],
+      "analysis": "La Pela Lomi Classic ha popularizado el compostaje de encimera en pisos donde es inviable tener lombrices o un tambor exterior. Su gran acierto frente a otros recicladores es incorporar un modo lento (Grow) pensado para dejar un material más suave para macetas, además de filtros de carbón recargables que abaratan el mantenimiento. Aunque técnicamente realiza una deshidratación y molienda mecánica (no un compostaje microbiano completo salvo que inocules después en tierra), para millones de hogares en apartamentos resuelve de raíz el problema de las bolsas que gotean y las moscas de la fruta.",
+      "queryES": "Pela Lomi compostadora electrica",
+      "queryUS": "Pela Lomi Composter"
+    },
+    {
+      "name": "Skaza Bokashi Organko 2",
+      "badge": "Mejor Piso Sin Electricidad",
+      "bestFor": "Cocinas pequeñas que generan todo tipo de restos, incluidos cocinados",
+      "capacity": "9,6 litros (ideal comprar pack de 2 unidades)",
+      "method": "Fermentación anaeróbica con salvado inoculado (EM)",
+      "cycleTime": "Llenado + 14 días de reposo sellado",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Fabricado en plástico reciclado con tapa hermética y prensa compactadora",
+        "Grifo inferior integrado para extraer té de Bokashi cada 3–4 días",
+        "Premiado por diseño compacto apto para encimera o armario"
+      ],
+      "pros": [
+        "Admite carne, pescado, lácteos, cítricos y comida cocinada",
+        "No gasta electricidad ni atrae moscas al ir sellado al vacío",
+        "El líquido drenado diluido 1:100 es un biofertilizante excelente para plantas"
+      ],
+      "cons": [
+        "Requiere comprar salvado activador Bokashi periódicamente",
+        "La masa fermentada final debe enterrarse en una maceta grande o jardín durante 2 semanas"
+      ],
+      "analysis": "El Skaza Bokashi Organko 2 demuestra que compostar en un piso no requiere enchufes. Al trabajar mediante fermentación anaeróbica con microorganismos eficientes (EM), puedes echar restos de ensalada aliñada, huesos pequeños, queso o peladuras de naranja sin que se pudran ni huelan mal. Al compactar cada capa y espolvorear una cucharada de salvado Bokashi, el cubo queda sellado hasta llenarse; después reposa dos semanas mientras llenas un segundo cubo y obtienes un pre-compost ácido riquísimo para enterrar en jardineras o llevar al huerto urbano.",
+      "queryES": "Skaza Bokashi Organko 2",
+      "queryUS": "Skaza Bokashi Organko 2"
+    },
+    {
+      "name": "Plastia Urbalive Worm Farm",
+      "badge": "Mejor Vermicompostadora",
+      "bestFor": "Terrazas, balcones y lavaderos que quieren humus de lombriz puro",
+      "capacity": "3 o 4 bandejas apilables (~40–60 litros útiles)",
+      "method": "Vermicompostaje continuo con lombriz roja californiana (Eisenia fetida)",
+      "cycleTime": "Primera cosecha a los 2–3 meses",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Patas elevadas de madera de fresno con base colectora y grifo de lixiviados",
+        "Diseño europeo elegante con excelente ventilación superior",
+        "Bandejas perforadas de flujo vertical que facilitan la migración de lombrices"
+      ],
+      "pros": [
+        "Produce humus de lombriz de altísima calidad biológica sin gastar electricidad",
+        "Sin olor cuando se mantiene la humedad y la proporción de cartón",
+        "Muy limpia y decorativa para tener en un balcón o cocina amplia"
+      ],
+      "cons": [
+        "Las lombrices no toleran carne, lácteos, cítricos en exceso ni calor por encima de 30 °C",
+        "Debes comprar el núcleo inicial de lombrices rojas aparte"
+      ],
+      "analysis": "La Plastia Urbalive Worm Farm es la vermicompostadora más cuidada para entornos domésticos visibles. Su arquitectura en bandejas apilables aprovecha el instinto natural de las lombrices Eisenia fetida a subir hacia la comida fresca, dejando abajo un humus negro, esponjoso y libre de ejemplares listo para cosechar. Además, su depósito inferior con grifo recoge el exceso de líquido filtrado (lixiviado) para que las bandejas nunca se encharquen.",
+      "queryES": "Plastia Urbalive vermicompostador",
+      "queryUS": "Urbalive Worm Farm"
+    },
+    {
+      "name": "FCMP Outdoor IM4000",
+      "badge": "Mejor Tambor Giratorio",
+      "bestFor": "Patios pavimentados o jardines que buscan compost rápido en lotes",
+      "capacity": "140 litros (37 galones) divididos en 2 cámaras",
+      "method": "Compostaje aeróbico rotatorio por lotes alternos",
+      "cycleTime": "4 a 8 semanas por cámara en temporada cálida",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Doble compartimento con compuertas deslizantes independientes",
+        "Aletas internas que rompen terrones al girar cada 2–3 días",
+        "Estructura elevada de acero galvanizado a prueba de roedores"
+      ],
+      "pros": [
+        "Llenas una cámara mientras la otra madura sin mezclar restos frescos",
+        "Cero esfuerzo con horca: girar 5 vueltas toma 15 segundos",
+        "Elevado del suelo, ideal para patios de baldosas y zonas con ratones"
+      ],
+      "cons": [
+        "El montaje inicial lleva unos 45–60 minutos por la cantidad de tornillos",
+        "En invierno muy frío tarda más en calentarse al no tener contacto con el suelo"
+      ],
+      "analysis": "El FCMP Outdoor IM4000 es el estándar en compostadores giratorios domésticos. Su diseño de doble cámara resuelve la frustración clásica de los tambores de un solo cuerpo, donde siempre tienes restos recién echados mezclados con compost casi listo. Cada 2 o 3 días das cinco vueltas al tambor, oxigenando toda la masa de forma homogénea para alcanzar compost maduro en apenas un mes y medio durante la primavera o el verano.",
+      "queryES": "FCMP Outdoor IM4000 compostador",
+      "queryUS": "FCMP Outdoor IM4000 Tumbling Composter"
+    },
+    {
+      "name": "Graf Thermo-King 400L",
+      "badge": "Mejor Compostador de Jardín",
+      "bestFor": "Jardines familiares con césped, poda triturada y contacto directo con tierra",
+      "capacity": "400 litros (disponible también en 600 L y 900 L)",
+      "method": "Compostaje térmico estático en contacto con el suelo",
+      "cycleTime": "3 a 5 meses según aportes y aireación",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Paredes gruesas de Thermolen espumado que aíslan térmicamente la pila",
+        "Sistema de montaje Easy-Lock sin herramientas en 10 minutos",
+        "Doble compuerta inferior para extraer compost maduro y cierre anti-viento en tapa"
+      ],
+      "pros": [
+        "Excelente retención de calor para alcanzar fase termófila incluso en otoño",
+        "Plástico reciclado muy resistente a rayos UV y heladas",
+        "El contacto directo con la tierra permite la entrada natural de lombrices y microfauna"
+      ],
+      "cons": [
+        "Requiere un aireador manual o volteo ocasional para evitar zonas apelmazadas",
+        "Conviene añadir rejilla metálica en la base si hay topos o roedores en la zona"
+      ],
+      "analysis": "Si dispones de un rincón de tierra o césped en el jardín, el Graf Thermo-King 400L ofrece la mayor capacidad útil y durabilidad por metro cuadrado. Sus paneles de Thermolen de gran espesor conservan el calor generado por las bacterias mucho mejor que los plásticos finos baratos, acelerando la descomposición sin gastar un solo vatio. Dos puertas inferiores permiten ir sacando compost oscuro de la base mientras sigues alimentando el compostador por arriba.",
+      "queryES": "Graf Thermo-King 400L compostador",
+      "queryUS": "Graf Thermo King 400L Composter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-elegir-segun-tu-vivienda",
+      "heading": "Cómo elegir tu compostadora según vivas en piso, terraza o jardín",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente al comprar una compostadora es elegir el sistema por moda en lugar de adaptarlo al espacio real disponible. En un piso sin balcón amplio, un compostador tradicional es inviable; ahí las opciones ganadoras son una eléctrica de encimera (si priorizas comodidad absoluta y rapidez) o un par de cubos Bokashi bajo el fregadero (si buscas cero gasto eléctrico y tienes dónde enterrar el fermentado).",
+        "Si cuentas con un balcón sombreado o terraza protegida del sol directo, una vermicompostadora de bandejas te dará el abono de mayor calidad biológica del mercado. En cambio, en cuanto tienes un patio pavimentado o jardín de tierra, los tambores giratorios y los compostadores térmicos estáticos multiplican la capacidad por diez."
+      ],
+      "bullets": [
+        "Piso sin terraza: Eléctrica (Lomi / FoodCycler) o Bokashi (Skaza Organko 2).",
+        "Balcón o terraza sombreada: Vermicompostadora (Plastia Urbalive).",
+        "Patio con baldosas: Tambor giratorio de doble cámara (FCMP IM4000).",
+        "Jardín con tierra y césped: Compostador térmico de 400 L+ (Graf Thermo-King)."
+      ],
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "Para una familia de 3 a 4 personas en casa con jardín, 300–400 litros es la capacidad mínima recomendable para mantener la fase caliente sin desbordarse en primavera."
+      }
+    },
+    {
+      "id": "comparativa-costes-mantenimiento",
+      "heading": "Coste real de mantenimiento: filtros, salvado, luz o cero gastos",
+      "level": 2,
+      "paragraphs": [
+        "Más allá del precio de compra inicial, cada tecnología tiene un coste operativo distinto a lo largo del año. Las compostadoras eléctricas consumen entre 0,5 y 1 kWh por ciclo y exigen reponer carbón activado cada 3 meses; el sistema Bokashi requiere bolsas de salvado inoculado (unos 15–25 € al año).",
+        "Por el contrario, tanto la vermicompostadora como los tambores giratorios y los compostadores térmicos de jardín tienen coste operativo cero una vez instalados: solo necesitas equilibrar tus restos húmedos de cocina con cartón, hojas secas o poda triturada."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida de compra: 4 preguntas antes de pulsar comprar",
+    "paragraphs": [
+      "Primero: ¿qué tipo de residuos generas? Si tiras mucha carne, pescado, lácteos o comida cocinada, solo el sistema Bokashi o una eléctrica los procesan sin problemas; las lombrices y los compostadores abiertos deben centrarse en restos vegetales crudos, posos de café y cáscaras de huevo.",
+      "Segundo: ¿qué buscas obtener al final? Si tu objetivo es reducir la bolsa de basura en un apartamento sin plantas, una eléctrica cumple de sobra. Si tienes huerto urbano o macetas y quieres un sustrato vivo cargado de microorganismos, apuesta por lombrices, Bokashi o compostaje térmico exterior."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la mejor compostadora para un piso pequeño sin balcón?",
+      "answer": "La Pela Lomi Classic si prefieres comodidad eléctrica en encimera y reducción inmediata de volumen, o el cubo Skaza Bokashi Organko 2 si quieres gastar menos, no usar electricidad y poder fermentar todo tipo de restos de comida."
+    },
+    {
+      "question": "¿Huelen mal las compostadoras domésticas dentro de casa?",
+      "answer": "No si se usan correctamente. Las eléctricas neutralizan olores con filtros de carbón activado, el Bokashi permanece sellado herméticamente y las vermicompostadoras no huelen a basura cuando se mantiene la humedad equilibrada con cartón seco."
+    },
+    {
+      "question": "¿Qué tamaño de compostador de jardín necesito para 4 personas?",
+      "answer": "Para un hogar de 3 a 4 personas con un jardín pequeño o mediano, el estándar recomendado es entre 380 y 450 litros (como el Graf Thermo-King 400L) o un tambor giratorio doble de al menos 140–160 litros."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadoras-electricas-cocina",
+    "pela-lomi-compostadora-electrica-opiniones",
+    "reencle-prime-compostador-microbiano-analisis",
+    "vitamix-foodcycler-fc-50-analisis"
+  ]
+}

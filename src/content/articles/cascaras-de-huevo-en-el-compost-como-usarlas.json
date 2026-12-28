@@ -1,0 +1,191 @@
+{
+  "id": 122,
+  "slug": "cascaras-de-huevo-en-el-compost-como-usarlas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "compostadores-jardin",
+  "title": "Cáscaras de Huevo en el Compost: Cómo Triturarlas y Beneficios",
+  "metaDescription": "Por qué las cáscaras enteras tardan años en deshacerse, cómo secarlas y molerlas en polvo de carbonato cálcico para equilibrar pH y nutrir tomates.",
+  "primaryKeyword": "cascaras de huevo en el compost",
+  "secondaryKeywords": [
+    "calcio cascaras huevo plantas",
+    "poner cascara huevo compostera",
+    "harina cascara huevo"
+  ],
+  "searchIntentSummary": "Guía específica sobre cáscaras de huevo en compostaje.",
+  "amazonBrandsModels": [
+    "Worm Factory 360",
+    "OXO Good Grips Easy-Clean"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "94 % Carbonato cálcico",
+    "methodOrPhase": "Secado + Molienda fina (<1 mm)",
+    "cycleOrTemp": "Disponibilidad en 4–8 semanas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-28",
+  "publishedAt": "2027-01-28",
+  "updatedAt": "2027-01-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1404,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las cáscaras de huevo contienen un 94 % de carbonato cálcico (CaCO3), pero si las tiras enteras o en trozos grandes tardan entre 2 y 5 años en descomponerse. Para aprovecharlas, lávalas o sécalas al aire, hornéalas 10 minutos si buscas higienizarlas y muélelas hasta obtener un polvo fino. Así regulan el pH y liberan calcio asimilable en pocas semanas.",
+  "comparisonTable": {
+    "caption": "Velocidad de descomposición y efecto según el tamaño de partícula de la cáscara",
+    "headers": [
+      "Formato añadido al compost",
+      "Tiempo de integración",
+      "Efecto regulador de pH",
+      "Beneficio en vermicompostera"
+    ],
+    "rows": [
+      [
+        "Cáscara entera o en mitades",
+        "2 a 5 años",
+        "Nulo a corto plazo",
+        "Riesgo de retener agua estancada y olores"
+      ],
+      [
+        "Triturada a mano (5–10 mm)",
+        "6 a 12 meses",
+        "Muy lento",
+        "Aporta algo de arena gruesa (grit), pero sigue visible en el humus"
+      ],
+      [
+        "Polvo fino (<1 mm en molinillo)",
+        "3 a 8 semanas",
+        "Alto (tampón suave de acidez)",
+        "Ideal para la molleja de las lombrices y evita fugas por acidez"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "OXO Good Grips Easy-Clean",
+      "badge": "Acopio Limpio en Cocina",
+      "bestFor": "Guardar restos orgánicos y cáscaras secas sin olores en la encimera",
+      "capacity": "2,8 litros (0,75 galones)",
+      "method": "Cubo ventilado con tapa abatible y asa",
+      "cycleTime": "Vaciado cada 2–4 días",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Interior liso sin rincones donde se pegue la membrana de la clara",
+        "Tapa desmontable que queda abierta mientras cocinas",
+        "Apto para lavavajillas"
+      ],
+      "pros": [
+        "Plástico de alta densidad que no absorbe olores de huevo",
+        "Tamaño compacto ideal junto al fregadero"
+      ],
+      "cons": [
+        "No incluye filtro de carbón activo (requiere vaciado frecuente)"
+      ],
+      "analysis": "Cuando acumulas cáscaras de huevo junto con posos de café y restos de verdura antes de llevarlos al compostador, la higiene del cubo de cocina marca la diferencia. El OXO Good Grips Easy-Clean destaca por su interior completamente liso y su asa metálica abatible: no tiene rejillas ni recovecos donde queden adheridos restos de clara cruda, que son los responsables del olor sulfuroso en 24 horas. Su tapa encaja con precisión para impedir la entrada de mosquitas de la fruta mientras preparas el lote para secar y moler.",
+      "queryES": "OXO Good Grips cubo compost cocina",
+      "queryUS": "OXO Good Grips Easy-Clean Compost Bin"
+    },
+    {
+      "name": "Worm Factory 360",
+      "badge": "Ideal para Polvo de Cáscara",
+      "bestFor": "Transformar restos de cocina y harina de cáscara en humus rico en calcio",
+      "capacity": "4 a 8 bandejas apilables",
+      "method": "Vermicompostaje vertical con flujo de aire",
+      "cycleTime": "3 a 4 meses por bandeja",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Sistema modular de bandejas perforadas con grifo de lixiviado",
+        "Termómetro y rastrillo incluidos en el kit estándar",
+        "Base robusta estable en terrazas o cocinas"
+      ],
+      "pros": [
+        "El polvo de cáscara mantiene el pH entre 6,5 y 7,2 de forma constante",
+        "Las lombrices digieren mejor la celulosa al contar con calcio mineral"
+      ],
+      "cons": [
+        "Requiere moler bien la cáscara para no atascar los poros de las bandejas"
+      ],
+      "analysis": "En una vermicompostera de bandejas como la Worm Factory 360, añadir una cucharada sopera de harina de cáscara de huevo cada vez que incorporas fruta ácida o posos de café es una práctica preventiva excelente. Las lombrices carecen de dientes y utilizan su molleja muscular para triturar el alimento con ayuda de partículas minerales finas. La cáscara pulverizada cumple esa doble función: aporta el abrasivo mineral que acelera su digestión y neutraliza los ácidos orgánicos que provocarían la huida de los ejemplares hacia la tapa.",
+      "queryES": "Worm Factory 360 vermicompostador",
+      "queryUS": "Worm Factory 360 Worm Composter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-tardan-anos-en-descomponerse",
+      "heading": "Por qué las cáscaras enteras no desaparecen en el compostador",
+      "level": 2,
+      "paragraphs": [
+        "Es una de las escenas más habituales al vaciar un compostador por primera vez: el resto de la materia orgánica se ha convertido en tierra oscura y esponjosa, pero las mitades de cáscara de huevo siguen intactas. Esto ocurre porque la cáscara no es materia vegetal celulósica; es una estructura mineral cristalina formada en un 94 % por carbonato cálcico, un 1 % de carbonato magnésico, un 1 % de fosfato cálcico y apenas un 4 % de matriz proteica orgánica.",
+        "Las bacterias y los hongos del compost atacan con rapidez los azúcares, el almidón y la celulosa, pero no pueden disolver la calcita sólida en un entorno neutro (pH 6,8–7,5) a menos que aumentemos de forma drástica la superficie de contacto mediante molienda mecánica."
+      ],
+      "bullets": [
+        "Una cáscara entera pesa entre 5 y 6 gramos y aporta unos 2 gramos de calcio elemental.",
+        "En suelos muy alcalinos (pH > 7,8), el carbonato cálcico apenas se disuelve; funciona mucho mejor en compost con fase ligeramente ácida o en suelos neutros y ácidos."
+      ]
+    },
+    {
+      "id": "protocolo-paso-a-paso-secado-higienizacion-y-molienda",
+      "heading": "Protocolo paso a paso: secado, higienización y molienda fina",
+      "level": 2,
+      "paragraphs": [
+        "Para transformar las cáscaras en un recurso útil y sin olores, no hace falta gastar electricidad extra si planificas el secado. Tras romper los huevos, enjuaga brevemente las mitades si quedan restos abundantes de clara —que atraen hormigas y roedores en compostadores abiertos— y déjalas secar en un cuenco junto a una ventana durante 48 horas.",
+        "Si te preocupa la presencia de Salmonella o quieres volverlas quebradizas al instante, aprovecha el calor residual del horno tras cocinar un plato (10 minutos a 150–180 °C) o déjalas secar al sol directo de verano. Una vez completamente secas, pierden la elasticidad de la membrana interior y se pulverizan en 15 segundos dentro de un molinillo de café antiguo, una batidora de vaso o un mortero pesado."
+      ],
+      "callout": {
+        "label": "Precaución Respiratoria",
+        "text": "Al abrir el molinillo de café tras pulverizar cáscaras de huevo, espera 30 segundos antes de destaparlo. El polvo fino de carbonato cálcico en suspensión irrita las vías respiratorias si se inhala directamente."
+      }
+    },
+    {
+      "id": "beneficios-en-huerto-prevencion-podredumbre-apical",
+      "heading": "Beneficios reales en el compost y prevención de la podredumbre apical",
+      "level": 2,
+      "paragraphs": [
+        "Incorporar harina de cáscara de huevo al compostador aporta dos ventajas inmediatas. En primer lugar, actúa como tampón suave de pH: cuando añades muchos restos de fruta, cítricos o posos de café, la fase inicial produce ácidos orgánicos; el carbonato cálcico reacciona lentamente con esa acidez evitando bajadas bruscas por debajo de pH 5,5.",
+        "En segundo lugar, enriquece el compost final con calcio de liberación gradual, fundamental para cultivos exigentes como tomates, pimientos y calabacines. Aunque la podredumbre apical (ese fondo negro y hundido en los tomates) suele deberse a riegos irregulares que impiden el transporte de calcio por la savia, contar con un compost equilibrado y rico en calcio disponible reduce drásticamente la incidencia cuando el riego es constante."
+      ]
+    },
+    {
+      "id": "uso-en-vermicomposteras-el-grit-de-las-lombrices",
+      "heading": "El papel clave en vermicomposteras: el grit de las lombrices",
+      "level": 2,
+      "paragraphs": [
+        "Si practicas lombricultura en casa con Eisenia fetida, el polvo de cáscara de huevo es casi obligatorio. Las lombrices ingieren la materia orgánica en descomposición y necesitan partículas minerales diminutas en su molleja para triturar las fibras vegetales por fricción mecánica.",
+        "Espolvorea una cucharada rasa (unos 10–15 gramos) de harina de cáscara por cada kilo de restos frescos de cocina que añadas a la bandeja activa. Además de facilitar su digestión, el calcio favorece la formación de cocones (huevos) y evita que la bandeja se acidifique en exceso."
+      ]
+    },
+    {
+      "id": "errores-comunes-y-dosis-recomendada",
+      "heading": "Dosis recomendada y errores que conviene evitar",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el calcio es beneficioso, excederse con la harina de cáscara en un compostador pequeño puede volver el sustrato demasiado alcalino (por encima de pH 8,0), bloqueando la absorción de hierro y fósforo en plantas acidófilas como hortensias, fresas o arándanos.",
+        "Como regla práctica, no superes las 12–15 cáscaras molidas por cada 100 litros de volumen de compost, o limita su aplicación si ya utilizas ceniza de madera o cal dolomítica en la misma pila. Si quieres un aporte rápido de calcio líquido sin esperar al ciclo del compost, puedes disolver el polvo de 5 cáscaras en 250 ml de vinagre de manzana durante 48 horas (acetato cálcico) y diluirlo al 1 % en agua de riego."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es obligatorio lavar y hornear las cáscaras de huevo antes de compostarlas?",
+      "answer": "No es obligatorio en un compostador térmico de jardín que supere los 55 °C, pero en vermicomposteras de interior o cubos urbanos sí conviene enjuagarlas y secarlas bien para evitar malos olores de la clara y la aparición de plagas."
+    },
+    {
+      "question": "¿Puedo usar cáscaras trituradas con la mano contra los caracoles y babosas?",
+      "answer": "Es un remedio popular poco eficaz. Cuando llueve o la tierra está húmeda, los caracoles deslizan su mucosidad sobre los bordes de las cáscaras sin sufrir daños. Es mucho más útil molerlas en polvo e integrarlas en el compost."
+    },
+    {
+      "question": "¿Sirven igual las cáscaras de huevo blanco y las de huevo marrón?",
+      "answer": "Sí, su composición mineral es prácticamente idéntica (alrededor del 94 % de carbonato cálcico). El color marrón solo depende de pigmentos de protoporfirina depositados en la capa más externa según la raza de la gallina."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadores-jardin-exterior",
+    "graf-garantia-thermo-king-compostador-termico",
+    "keter-mega-composter-650l-analisis",
+    "prosperplast-compogreen-380l-analisis"
+  ]
+}

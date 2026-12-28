@@ -1,0 +1,220 @@
+{
+  "id": 50,
+  "slug": "como-hacer-abono-bocashi-agricola-latinoamericano",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bokashi-cubos-cocina",
+  "title": "Cómo Hacer Abono Bocashi Agrícola Casero (Receta Tradicional)",
+  "metaDescription": "Diferencia con el cubo de cocina y receta paso a paso del Bocashi fermentado con tierra, cascarilla de arroz, carbón molido, melaza y levadura.",
+  "primaryKeyword": "como hacer abono bocashi receta",
+  "secondaryKeywords": [
+    "bocashi receta ingredientes",
+    "abono fermentado bocashi",
+    "bocashi mexico colombia"
+  ],
+  "searchIntentSummary": "Guía esencial para la enorme tendencia de 'Bocashi' en México y Colombia.",
+  "amazonBrandsModels": [
+    "REOTEMP Backyard 20\"",
+    "Melaza Ecologica sin Azufre"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "50-60% humedad (prueba del puño)",
+    "methodOrPhase": "Fermentación aeróbica en pila con volteos",
+    "cycleOrTemp": "15 días (pico térmico 50 - 55 °C)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1125,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El abono Bocashi agrícola es un biofertilizante orgánico semifermentado de rápida preparación (15 días) muy popular en México, Colombia y Centroamérica. A diferencia del cubo Bokashi de cocina que es anaeróbico, el Bocashi agrícola se prepara en pila aeróbica mezclando tierra negra, estiércol seco, cascarilla de arroz, carbón molido, ceniza, melaza y levadura, controlando la temperatura con volteos diarios para no superar los 55 °C.",
+  "comparisonTable": {
+    "caption": "Fórmula base tradicional escalada para 100 kg de abono Bocashi agrícola",
+    "headers": [
+      "Ingrediente",
+      "Proporción aproximada",
+      "Equivalente casero (cubetas 20 L)",
+      "Aporte agronómico"
+    ],
+    "rows": [
+      [
+        "Tierra de monte o tierra negra",
+        "25 a 30 kg",
+        "2 cubetas",
+        "Microorganismos nativos y base mineral arcillosa"
+      ],
+      [
+        "Estiércol seco (gallinaza, vaca o conejo)",
+        "25 kg",
+        "2 cubetas",
+        "Nitrógeno, fósforo y carga bacteriana"
+      ],
+      [
+        "Cascarilla de arroz o paja picada",
+        "25 kg",
+        "3 cubetas (muy liviana)",
+        "Carbono estructural, sílice y aireación"
+      ],
+      [
+        "Carbón vegetal triturado (< 1 cm)",
+        "10 kg",
+        "1 cubeta",
+        "Retención de humedad y hábitat microbiano"
+      ],
+      [
+        "Salvado de trigo o pulidura de arroz",
+        "5 kg",
+        "1/2 cubeta",
+        "Vitaminas y energía inicial"
+      ],
+      [
+        "Ceniza de madera o roca fosfórica",
+        "2 a 3 kg",
+        "2 paladas",
+        "Potasio, calcio y regulación del pH (6,5–7,5)"
+      ],
+      [
+        "Melaza + levadura de pan",
+        "1 L melaza + 100 g levadura",
+        "Disueltos en 15–20 L agua",
+        "Arranque fermentativo en primeras 24 h"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "REOTEMP Backyard 20\"",
+      "badge": "Control Térmico",
+      "bestFor": "Vigilar que la pila de Bocashi no supere los 55 °C críticos",
+      "capacity": "Vástago de 50 cm (20 pulgadas)",
+      "method": "Termómetro analógico bimetálico",
+      "cycleTime": "Lectura en 30-45 segundos",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Acero inoxidable 304 resistente a la humedad y ácidos",
+        "Esfera sellada hermética con zonas de temperatura marcadas",
+        "Longitud de 50 cm ideal para pilas de Bocashi de 40–50 cm de alto"
+      ],
+      "pros": [
+        "Evita que el Bocashi se queme por exceso de calor (> 60 °C)",
+        "No requiere pilas ni calibración frecuente",
+        "Punta robusta para penetrar mezclas densas con carbón y tierra"
+      ],
+      "cons": [
+        "Requiere limpiar el vástago tras medir estiércoles húmedos",
+        "Precio superior a termómetros genéricos cortos"
+      ],
+      "analysis": "En la elaboración del Bocashi agrícola, el termómetro es la herramienta que separa un abono vivo de uno calcinado. Como la mezcla lleva melaza, levadura y gallinaza, la temperatura se dispara en menos de 24 horas y puede rebasar fácilmente los 60 °C, momento en el que mueren las bacterias beneficiosas y se volatiliza el nitrógeno en forma de amoníaco. El REOTEMP Backyard de 50 cm alcanza exactamente el núcleo de una pila casera de Bocashi sin que tengas que abrirla con pala para comprobar el calor con la mano. Su esfera marcada te avisa al instante cuándo toca voltear la mezcla y rebajar su altura.",
+      "queryES": "REOTEMP termometro compost 50 cm",
+      "queryUS": "REOTEMP Backyard 20 inch Compost Thermometer"
+    },
+    {
+      "name": "Melaza Ecologica sin Azufre",
+      "badge": "Insumo Base",
+      "bestFor": "Preparar el caldo energético con levadura para arrancar la pila",
+      "capacity": "1 L / 1,3 kg",
+      "method": "Fuente de sacarosa y minerales",
+      "cycleTime": "Activa la fermentación en 12 horas",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Melaza pura de caña libre de azufre",
+        "Compatible con levadura fresca o seca de panadería",
+        "Aporta potasio y micronutrientes al abono final"
+      ],
+      "pros": [
+        "Garantiza una curva térmica rápida desde el primer día",
+        "Fácil dosificación en regadera con agua tibia",
+        "Aroma dulce agradable durante la mezcla inicial"
+      ],
+      "cons": [
+        "En climas cálidos hay que vigilar más los volteos si se dosifica de más",
+        "Requiere agua sin cloro para no inhibir la levadura"
+      ],
+      "analysis": "La melaza de caña es el combustible que enciende la actividad microbiana en el Bocashi latinoamericano. Al disolverla en agua tibia junto con levadura de panificación, proporcionas azúcares de asimilación inmediata para que las poblaciones de bacterias y hongos de la tierra de monte se multipliquen exponencialmente en las primeras 24 horas. Usar una versión ecológica sin sulfitos asegura que ningún conservante químico frene el arranque biológico de la pila, manteniendo el proceso limpio y uniforme en todo el volumen.",
+      "queryES": "Melaza Ecologica sin Azufre",
+      "queryUS": "Unsulphured Blackstrap Molasses"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-entre-bokashi-cocina-y-bocashi-agricola",
+      "heading": "Diferencia clave entre el Bokashi japonés de cocina y el Bocashi agrícola",
+      "level": 2,
+      "paragraphs": [
+        "Aunque comparten nombre y raíz japonesa, en México, Colombia y gran parte de Latinoamérica la palabra «Bocashi» designa un abono sólido preparado en pilas al aire libre bajo techo, heredero de las técnicas de agricultura orgánica promovidas por agrónomos como Jairo Restrepo.",
+        "Mientras el cubo de cocina es anaeróbico, frío (18–28 °C) y muy ácido (pH 3,8), el Bocashi agrícola de huerto es aeróbico, alcanza temperaturas cálidas de 45 a 55 °C gracias al volteo diario y termina en apenas 15 días con un pH neutro (6,5–7,5) listo para aplicar directamente alrededor de los cultivos."
+      ]
+    },
+    {
+      "id": "funcion-de-cada-ingrediente-en-la-mezcla",
+      "heading": "Qué aporta cada ingrediente de la receta tradicional",
+      "level": 2,
+      "paragraphs": [
+        "Cada componente de la fórmula cumple un papel físico, químico o biológico específico. La tierra negra o de bosque aporta la microflora autóctona adaptada a tu clima y minerales arcillosos; el estiércol seco (gallinaza, bovino u ovino) suministra nitrógeno y fósforo; y la cascarilla de arroz o paja picada evita que la pila se apelmace y deja circular el oxígeno.",
+        "El carbón vegetal molido en trozos menores de 1 cm actúa como esponja porosa: retiene agua, fija nutrientes para que no los lave la lluvia y ofrece refugio permanente a hongos y bacterias. Por último, la ceniza de madera sin químicos equilibra el pH y aporta potasio y calcio disponibles."
+      ],
+      "bullets": [
+        "Si no consigues cascarilla de arroz, sustitúyela por paja picada fina, bagazo de caña seco u hojas secas trituradas.",
+        "Nunca uses carbón de barbacoa con acelerantes químicos de encendido; utiliza carbón vegetal puro de leña.",
+        "El estiércol debe estar seco y sin olor fuerte a amoníaco antes de incorporarlo."
+      ]
+    },
+    {
+      "id": "preparacion-por-capas-y-control-de-humedad",
+      "heading": "Montaje en capas bajo techo y control de humedad al 50 %",
+      "level": 2,
+      "paragraphs": [
+        "Elige un piso firme de cemento o tierra compactada bajo techo o cubierto con una lona, protegido de la lluvia directa y del sol intenso. Disuelve la melaza y la levadura en unos 15 litros de agua sin cloro y déjalos reposar 15 minutos hasta ver espuma superficial.",
+        "Extiende los materiales secos en capas alternas (cascarilla, tierra, estiércol, carbón, salvado, ceniza) mientras rocías con regadera el agua con melaza y levadura. Mezcla con pala de un lado a otro hasta lograr un color homogéneo y realiza la prueba del puño: al apretar la mezcla debe formarse un terrón firme sin que gotee agua entre los dedos."
+      ],
+      "callout": {
+        "label": "Regla de Altura",
+        "text": "Forma un montón de máximo 45 a 50 cm de altura en el día 1. Si haces una pila de más de 80 cm, el calor interno superará los 60 °C en pocas horas y arruinará la calidad biológica del abono."
+      }
+    },
+    {
+      "id": "calendario-de-volteos-y-control-termico",
+      "heading": "Calendario de volteos de 15 días para no superar los 55 °C",
+      "level": 2,
+      "paragraphs": [
+        "Durante los primeros 4 días la actividad microbiana es máxima y la pila se calienta con rapidez. Debes voltearla con pala dos veces al día (mañana y tarde), extendiéndola ligeramente para disipar el exceso de calor y evitando que el núcleo pase de 55 °C.",
+        "Del día 5 al día 10 basta con un volteo diario, reduciendo gradualmente la altura del montón a unos 25–30 cm. Entre los días 11 y 15 la temperatura descenderá de forma natural hasta igualarse con la del ambiente, la humedad bajará al 25–30 % y el Bocashi adquirirá un tono grisáceo uniforme con olor a tierra húmeda y levadura suave."
+      ]
+    },
+    {
+      "id": "dosis-de-aplicacion-en-huerto-y-macetas",
+      "heading": "Cómo y en qué dosis aplicar el Bocashi en huerto y frutales",
+      "level": 2,
+      "paragraphs": [
+        "Una vez frío y seco, el Bocashi puede aplicarse de inmediato o almacenarse en sacos transpirables a la sombra durante varios meses. Al ser un abono muy concentrado en actividad biológica y sales minerales suaves, conviene mezclarlo con la tierra y nunca enterrar la semilla directamente sobre Bocashi puro.",
+        "En hortalizas de ciclo corto aplica de 100 a 200 gramos por planta alrededor del tallo o mezclados en los primeros 10 cm de suelo unos días antes del trasplante. En macetas urbanas mezcla máximo un 10 a 15 % de Bocashi con el sustrato base, y en árboles frutales adultos distribuye de 1 a 3 kg en la zona de goteo de la copa."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo hacer Bocashi agrícola si no tengo estiércol cerca?",
+      "answer": "Sí. Puedes sustituir el estiércol por compost maduro tamizado, humus de lombriz o harina de alfalfa/soja en menor proporción (10–15 %), ajustando el nitrógeno para que la pila alcance al menos 45 °C."
+    },
+    {
+      "question": "¿Por qué mi pila de Bocashi no se calentó en los primeros 3 días?",
+      "answer": "Las dos causas habituales son falta de humedad (por debajo del 40 %) o exceso de agua que asfixia las bacterias. Revisa con la prueba del puño y añade un poco más de agua con melaza o material seco según corresponda."
+    },
+    {
+      "question": "¿Cuánto tiempo se conserva el abono Bocashi una vez terminado?",
+      "answer": "Si lo secas bien a la sombra hasta bajar al 20–25 % de humedad y lo guardas en sacos de rafia en un lugar seco y ventilado, mantiene sus propiedades entre 4 y 6 meses."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadoras-bokashi-cocina",
+    "mejores-cubos-compost-encimera-filtro-carbon",
+    "skaza-bokashi-organko-2-opiniones",
+    "hozelock-bokashi-kitchen-composter-16l"
+  ]
+}

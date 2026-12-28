@@ -1,0 +1,201 @@
+{
+  "id": 180,
+  "slug": "aceleradores-naturales-caseros-para-compost",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-aceleradores-compost",
+  "title": "Aceleradores Naturales Caseros para tu Compost (Sin Comprar)",
+  "metaDescription": "Desde ortiga fresca y consuelda hasta levadura de panadero con melaza, posos de café o un cubo de compost maduro: qué funciona de verdad.",
+  "primaryKeyword": "aceleradores naturales caseros compost",
+  "secondaryKeywords": [
+    "activar compost casero rapido",
+    "levadura melaza compost",
+    "acelerador ecologico casero"
+  ],
+  "searchIntentSummary": "Guía práctica de activadores domésticos naturales.",
+  "amazonBrandsModels": [
+    "Jobe's Organics Compost Starter",
+    "Massó Acelerador de Compost"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Relación C:N < 20:1",
+    "methodOrPhase": "Inóculo + N rápido",
+    "cycleOrTemp": "Arranque en 48-72 h"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-26",
+  "publishedAt": "2027-02-26",
+  "updatedAt": "2027-02-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 1000,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "No necesitas comprar sobres activadores para acelerar una pila fría: los mejores aceleradores naturales caseros combinan un inóculo microbiano vivo (un par de paladas de compost maduro o mantillo de bosque) con nitrógeno de asimilación rápida como hojas de ortiga o consuelda picadas, posos de café, purín diluido o una mezcla tibia de levadura de panadero con melaza y agua sin cloro.",
+  "comparisonTable": {
+    "caption": "Eficacia real de los aceleradores naturales caseros según qué le falta a tu pila",
+    "headers": [
+      "Acelerador casero",
+      "Qué aporta realmente",
+      "Dosis orientativa (por 200 L)",
+      "Velocidad de respuesta"
+    ],
+    "rows": [
+      [
+        "Compost maduro o tierra vegetal",
+        "Millones de bacterias y hongos vivos",
+        "2 a 4 paladas entre capas",
+        "Inmediata (24-48 h)"
+      ],
+      [
+        "Ortiga fresca o consuelda picada",
+        "Nitrógeno rápido + minerales traza",
+        "1 a 2 kg troceados",
+        "Rápida (48-72 h)"
+      ],
+      [
+        "Levadura + melaza (o azúcar moreno)",
+        "Azúcares simples para multiplicar microbios",
+        "1 sobre (7 g) + 2 cdas en 3 L agua",
+        "Rápida (24-48 h en pilas húmedas)"
+      ],
+      [
+        "Posos de café frescos",
+        "Nitrógeno moderado (C:N ~20:1)",
+        "500 g a 1 kg mezclados",
+        "Progresiva (3-5 días)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Jobe's Organics Compost Starter",
+      "badge": "Inóculo Comercial Bio",
+      "bestFor": "Compostadores nuevos en terrazas o casas sin acceso a compost previo ni tierra fértil",
+      "capacity": "Envase 1,8 kg (4 lb)",
+      "method": "Bacterias beneficiosas + nutrientes",
+      "cycleTime": "Arranque en 3-5 días",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Formulación orgánica certificada OMRI rica en microorganismos activos",
+        "Aporta nitrógeno de liberación rápida para equilibrar hojas secas",
+        "Formato granulado fácil de espolvorear entre capas"
+      ],
+      "pros": [
+        "Útil cuando estrenas un tambor giratorio en terraza sin tierra de jardín",
+        "Dura muchos meses guardado en lugar seco",
+        "Seguro para huertos ecológicos"
+      ],
+      "cons": [
+        "Innecesario si ya tienes acceso a compost maduro, ortigas o tierra de bosque",
+        "No compensa una pila demasiado seca o sin aire"
+      ],
+      "analysis": "Si vives en un piso con terraza y estrenas un tambor giratorio desde cero sin acceso a tierra de jardín ni malas hierbas frescas, un iniciador orgánico como Jobe's Organics Compost Starter aporta la primera carga de bacterias y nitrógeno para evitar que las primeras peladuras fermenten lentas. Sin embargo, en cuanto termines tu primer lote, guardar un cubo de ese compost maduro sustituye al producto comercial para siempre.",
+      "queryES": "Jobes Organics Compost Starter",
+      "queryUS": "Jobes Organics Compost Starter 4 lb"
+    },
+    {
+      "name": "Massó Acelerador de Compost",
+      "badge": "Activador Rápido para Hojas",
+      "bestFor": "Pilas otoñales con exceso de hojas secas y podas que tardan en arrancar",
+      "capacity": "Envase 1 kg",
+      "method": "Activador rico en nitrógeno y enzimas",
+      "cycleTime": "Acorta ciclo 4-6 semanas",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Espolvoreado en capas cada 20 cm durante el llenado de otoño",
+        "Incluye nitrógeno orgánico para corregir relaciones C:N muy altas",
+        "Fácil dosificación con cuchara medidora"
+      ],
+      "pros": [
+        "Ayuda a desbloquear pilas llenas de hojas secas pobres en nitrógeno",
+        "Muy económico y fácil de encontrar en España",
+        "No quema la pila ni daña lombrices en la dosis indicada"
+      ],
+      "cons": [
+        "Sigue requiriendo agua y volteo para funcionar",
+        "El purín de ortiga o la gallinaza cumplen el mismo papel gratis"
+      ],
+      "analysis": "El acelerador de Massó funciona bien como apoyo puntual cuando en otoño recoges diez sacos de hojas secas y no tienes suficiente césped verde ni restos de cocina para equilibrar el nitrógeno. Aporta el empujón inicial para que los hongos y bacterias colonicen la hojarasca antes de que lleguen las heladas.",
+      "queryES": "Masso acelerador compost 1 kg",
+      "queryUS": "Compost Accelerator Powder Organic"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-necesita-una-pila-para-acelerarse",
+      "heading": "Por qué un acelerador solo funciona si hay humedad y oxígeno",
+      "level": 2,
+      "paragraphs": [
+        "Ningún activador —ni casero ni comprado— hace magia sobre una pila reseca o compactada. Para acelerar el compostaje necesitas entender qué le falta a tu montón: o bien faltan microorganismos iniciales (inóculo), o bien falta nitrógeno rápido para compensar un exceso de hojas secas y cartón.",
+        "Antes de añadir cualquier activador casero, comprueba que al apretar un puñado del centro de la pila notes humedad fresca y voltea la mezcla para inyectar aire."
+      ],
+      "bullets": [
+        "Sin al menos un 45-55 % de humedad, las bacterias permanecen inactivas en forma de esporas.",
+        "En pilas muy pequeñas (< 150 L), el calor se disipa rápido aunque añadas aceleradores."
+      ]
+    },
+    {
+      "id": "ortiga-consuelda-y-posos-de-cafe",
+      "heading": "Activadores verdes gratuitos: ortiga, consuelda rusa y posos de café",
+      "level": 2,
+      "paragraphs": [
+        "Las hojas frescas de ortiga (Urtica dioica) y de consuelda rusa (Symphytum × uplandicum) son los aceleradores vegetales más potentes del huerto. Tienen una relación carbono-nitrógeno muy baja (entre 10:1 y 15:1) y una altísima concentración de nitrógeno, potasio y calcio que dispara la actividad bacteriana en 48 horas.",
+        "Si no tienes ortigas a mano, pide posos de café usados en tu cafetería habitual. Aportan un 2 % de nitrógeno y textura granulada aireada; mezclados al 15–20 % con hojas secas, elevan la temperatura de la pila de forma constante."
+      ],
+      "callout": {
+        "label": "Receta Exprés",
+        "text": "Disuelve un sobre de levadura seca de panadero (7 g) y dos cucharadas de melaza o azúcar moreno en 3 litros de agua tibia sin cloro, espera 15 minutos y riégalo sobre el centro de la pila tras voltearla."
+      }
+    },
+    {
+      "id": "compost-maduro-y-mantillo-como-inoculo-vivo",
+      "heading": "El mejor acelerador del mundo: dos paladas de compost maduro",
+      "level": 2,
+      "paragraphs": [
+        "Los sobres comerciales intentan empaquetar en polvo liofilizado algo que ya tienes gratis en tu propio jardín: bacterias termófilas, actinomicetos y hongos adaptados a tu clima local. Añadir dos o tres paladas de compost maduro del lote anterior —o mantillo superficial de debajo de un seto o árbol— inocula instantáneamente miles de millones de microorganismos activos.",
+        "Espolvorea una capa fina cada 20 centímetros de altura mientras vas llenando el compostador para repartir la siembra biológica por todo el volumen."
+      ]
+    },
+    {
+      "id": "levadura-cerveza-y-orina-diluida-mitos-y-realidad",
+      "heading": "Levadura con melaza, cerveza caducada y orina diluida: qué dice la ciencia",
+      "level": 2,
+      "paragraphs": [
+        "La mezcla de levadura de panadero con melaza o azúcar aporta azúcares simples que despiertan a las bacterias presentes en pilas llenas de carbono lento; funciona bien como chispa de arranque, pero recuerda que no aporta nitrógeno extra.",
+        "En cambio, la orina humana diluida al 1:10 en agua (de personas sanas sin medicación fuerte) es un fertilizante nitrogenado líquido estéril rico en urea que acelera drásticamente pilas de paja u hojarasca seca, aunque por comodidad e higiene mucha gente prefiere el purín de ortigas o la harina de sangre."
+      ]
+    },
+    {
+      "id": "lo-que-nunca-debes-usar-para-acelerar",
+      "heading": "Qué evitar: fertilizantes químicos NPK y exceso de cal",
+      "level": 2,
+      "paragraphs": [
+        "Aunque algunos manuales antiguos recomendaban añadir abono químico nitrogenado (sulfato amónico) o cal viva para acelerar el compost, en compostaje doméstico ecológico conviene evitarlos. Las sales minerales concentradas queman a las lombrices de tierra que suben al compostador y desequilibran el pH natural.",
+        "Si mantienes el equilibrio entre restos verdes y marrones, troceas a 2–4 cm y usas compost previo u ortigas como activador, tendrás abono maduro en dos meses sin gastar un euro."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El azúcar blanco solo sirve como acelerador de compost?",
+      "answer": "El azúcar aporta carbono rápido que dispara las bacterias momentáneamente, pero sin nitrógeno suficiente solo provoca un pico breve. Es mucho mejor usar melaza sin azufre o combinarlo con restos verdes."
+    },
+    {
+      "question": "¿Puedo echar purín de ortigas directamente dentro del compostador?",
+      "answer": "Sí, regar una pila seca con 2 o 3 litros de purín de ortigas diluido 1:5 aporta simultáneamente humedad, bacterias fermentadoras y nitrógeno líquido de absorción inmediata."
+    },
+    {
+      "question": "¿Los posos de café acidifican demasiado el compost?",
+      "answer": "No. Aunque el café recién hecho es ligeramente ácido, los posos usados tienen un pH casi neutro (6,5-6,8) y son seguros incluso para vermicomposteras en cantidades moderadas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-aireadores-tamices-aceleradores-compost",
+    "como-hacer-te-de-compost-aireado-aact",
+    "diferencia-te-de-compost-extracto-y-lixiviado",
+    "purin-de-ortigas-casero-receta-y-dilucion"
+  ]
+}

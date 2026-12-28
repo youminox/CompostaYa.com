@@ -1,0 +1,195 @@
+{
+  "id": 80,
+  "slug": "que-ramas-no-debes-triturar-en-biotrituradora-electrica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "biotrituradoras-trituradoras",
+  "title": "Qué Ramas NO Triturar (Palmera, Bambú, Resinosas y Coníferas)",
+  "metaDescription": "Por qué las hojas fibrosas de palmera enrollan el eje, cómo gestionar podas resinosas de ciprés y qué maderas tóxicas mantener fuera del huerto.",
+  "primaryKeyword": "que ramas no triturar biotrituradora",
+  "secondaryKeywords": [
+    "triturar hojas palmera problema",
+    "ramas cipres tuya compost",
+    "podas venenosas adelfa"
+  ],
+  "searchIntentSummary": "Guía preventiva de seguridad mecánica y toxicidad botánica.",
+  "amazonBrandsModels": [
+    "Bosch AXT 25 TC",
+    "Einhell GC-RS 2540"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Máx. 40 - 45 mm Ø",
+    "methodOrPhase": "Seguridad Mecánica y Botánica",
+    "cycleOrTemp": "Prohibido fibra larga / tóxicas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-07",
+  "publishedAt": "2027-01-07",
+  "updatedAt": "2027-01-07",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En una biotrituradora eléctrica doméstica nunca debes triturar hojas de palmera, yuca ni bambú seco —sus fibras largas se enrollan en el eje y pueden quemar el motor—, ni ramas con tierra, piedras o clavos. En cuanto al destino en compost, evita o limita mucho las coníferas resinosas frescas (ciprés, tuya, pino) en más de un 15 % por sus terpenos inhibidores, y mantén fuera del huerto plantas muy tóxicas como la adelfa o el tejo.",
+  "comparisonTable": {
+    "caption": "Riesgo mecánico en la máquina y riesgo agronómico en el compost según especie",
+    "headers": [
+      "Tipo de poda / especie",
+      "Riesgo en la máquina",
+      "Riesgo en compost / huerto",
+      "Alternativa segura"
+    ],
+    "rows": [
+      [
+        "Palmera, yuca, dragos",
+        "Muy alto (enrolla el eje)",
+        "Bajo (tarda años en pudrir)",
+        "Llevar a punto limpio / trocear a mano"
+      ],
+      [
+        "Bambú seco y cañas",
+        "Alto (astillas duras bloquean)",
+        "Bajo (muy alto en sílice)",
+        "Usar como tutores en el huerto"
+      ],
+      [
+        "Ciprés, tuya y pino fresco",
+        "Medio (resina pega cuchillas)",
+        "Alto en >15 % (acidifica y frena raíces)",
+        "Compostar aparte 12+ meses o acolchar"
+      ],
+      [
+        "Adelfa (Nerium oleander) y tejo",
+        "Medio (savia verde atasca)",
+        "Toxicidad alta si se usa en hortalizas",
+        "Desechar fuera del compost comestible"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch AXT 25 TC",
+      "badge": "Máxima Polivalencia",
+      "bestFor": "Triturar con seguridad podas mixtas verdes y leñosas de hasta 45 mm",
+      "capacity": "Caja de 53 litros",
+      "method": "Sistema Turbine-Cut de 2500 W",
+      "cycleTime": "230 kg/h de caudal",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Turbina cónica que reduce drasticamente los atascos en brotes verdes",
+        "Protección térmica automática ante sobrecargas",
+        "Desmontaje compacto en el cajón"
+      ],
+      "pros": [
+        "Tolera mucho mejor restos fibrosos moderados que los rodillos clásicos"
+      ],
+      "cons": [
+        "Tampoco debe usarse con hojas de palmera ni raíces con tierra"
+      ],
+      "analysis": "Aunque la Bosch AXT 25 TC es la máquina doméstica más resistente frente a poda verde blanda, respetar los límites de fibras largas como palmera y bambú seco es clave para que su turbina dure muchos años.",
+      "queryES": "Bosch AXT 25 TC biotrituradora",
+      "queryUS": "Bosch AXT 25 TC shredder"
+    },
+    {
+      "name": "Einhell GC-RS 2540",
+      "badge": "Rodillo Económico",
+      "bestFor": "Ramas leñosas limpias de árboles y arbustos hasta 40 mm",
+      "capacity": "Saco colector de 50 litros",
+      "method": "Rodillo fresador silencioso de 2500 W",
+      "cycleTime": "Hasta 40 mm de grosor",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Interruptor de inversión de giro integrado",
+        "Chasis tubular con ruedas para mover por el jardín",
+        "Protección contra sobrecarga del motor"
+      ],
+      "pros": [
+        "Muy económica para procesar poda limpia de frutales y rosales"
+      ],
+      "cons": [
+        "Sensible a resinas pegajosas y hojas húmedas sin mezclar con madera seca"
+      ],
+      "analysis": "La Einhell GC-RS 2540 ofrece un rendimiento muy honesto en madera seca de jardín, pero exige evitar estrictamente ramas resinosas frescas, enredaderas y restos con barro para no mellar el rodillo.",
+      "queryES": "Einhell GC-RS 2540 biotrituradora",
+      "queryUS": "Einhell silent shredder"
+    }
+  ],
+  "sections": [
+    {
+      "id": "palmera-yuca-y-bambu-enemigos-del-eje",
+      "heading": "1. Palmera, yuca y bambú: por qué destruyen rodillos y cuchillas",
+      "level": 2,
+      "paragraphs": [
+        "Las hojas de palmera (Phoenix, Washingtonia) no tienen madera verdadera sino haces vasculares fibrosos extremadamente resistentes a la tracción. Cuando entran en una biotrituradora eléctrica, las cuchillas o el rodillo no logran seccionar esos hilos; en su lugar, los estiran y los enrollan alrededor del eje central hasta frenar el motor y dañar los retenes del rodamiento.",
+        "Algo parecido ocurre con las cañas de bambú secas o la caña común (Arundo donax): su altísimo contenido en sílice desafila las cuchillas en minutos y sus astillas longitudinales se clavan entre el rodillo y la carcasa provocando bloqueos severos."
+      ]
+    },
+    {
+      "id": "coniferas-resinosas-cipres-y-tuya",
+      "heading": "2. Coníferas resinosas (ciprés, tuya, pino): doble problema",
+      "level": 2,
+      "paragraphs": [
+        "Desde el punto de vista mecánico, triturar ramas muy resinosas recién cortadas de pino o ciprés recubre la cámara de corte de una película pegajosa que atrapa serrín y frena la salida. Si quieres triturarlas, déjalas secar al sol durante varias semanas para que la resina cristalice.",
+        "Desde el punto de vista del compostaje, las acículas y ramas de tuya, ciprés y eucalipto contienen aceites esenciales y terpenos alelopáticos que frenan la actividad bacteriana y acidifican el sustrato. Puedes incorporarlas en un máximo del 10-15 % del volumen total bien mezcladas con restos de cocina, o bien usarlas como acolchado ornamental alrededor de arbustos acidófilos."
+      ],
+      "bullets": [
+        "Nunca hagas un compost solo con seto de ciprés o leylandii",
+        "Deja secar las ramas resinosas 3-4 semanas antes de pasarlas por la máquina",
+        "El acolchado de pino triturado funciona muy bien en senderos para frenar hierbas"
+      ]
+    },
+    {
+      "id": "plantas-toxicas-adelfa-ricino-tejo",
+      "heading": "3. Plantas ornamentales tóxicas (adelfa, tejo, ricino)",
+      "level": 2,
+      "paragraphs": [
+        "Si bien los microorganismos del compostaje termófilo degradan con el tiempo la mayoría de los alcaloides vegetales, plantas extremadamente tóxicas como la adelfa (Nerium oleander), el tejo (Taxus baccata) o el ricino no deben triturarse para ir al huerto de hortalizas comestibles. Además, al triturar adelfa fresca se proyecta savia irritante en forma de aerosol fino.",
+        "Lo más prudente con estas podas es llevarlas al punto limpio municipal o destinarlas exclusivamente a un compost aparte para zonas ornamentales."
+      ],
+      "callout": {
+        "label": "Seguridad Personal",
+        "text": "Usa siempre gafas de protección cerrada y guantes cuando tritures rosales, zarzas, piracanta o arbustos con savia irritante."
+      }
+    },
+    {
+      "id": "raices-con-tierra-y-maderas-tratadas",
+      "heading": "4. Raíces con tierra, piedras y madera tratada o barnizada",
+      "level": 2,
+      "paragraphs": [
+        "Arrancar un arbusto viejo y meter el cepellón directamente en la tolva es la forma más rápida de arruinar una biotrituradora. La arena, la gravilla y los restos de barro actúan como lija sobre la contraplaca de aluminio y mellan los dientes de acero.",
+        "Igualmente prohibido está introducir restos de palets pintados, tableros aglomerados o maderas barnizadas: además de dañar el corte con grapas o clavos ocultos, contaminan tu compost con metales pesados y resinas sintéticas."
+      ]
+    },
+    {
+      "id": "ramas-enfermas-y-semillas",
+      "heading": "5. Podas con plagas severas u hongos persistentes",
+      "level": 2,
+      "paragraphs": [
+        "Si tu pila de compost doméstica trabaja en frío (por debajo de 45 °C), evita triturar e incorporar ramas afectadas por chancros, verticilosis, oídio severo o malas hierbas cargadas de semillas maduras. Sin alcanzar fase termófila sostenida (> 55 °C durante varios días), estarías multiplicando el problema al repartir el compost por el huerto."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo triturar ramas de nogal negro o eucalipto para el compost?",
+      "answer": "Con moderación. La juglona del nogal y los aceites del eucalipto inhiben la germinación si se aplican frescos, pero tras 6 a 12 meses de compostaje activo mezclado con otros restos pierden su efecto alelopático."
+    },
+    {
+      "question": "¿Qué diámetro máximo debo respetar aunque la máquina anuncie 45 mm?",
+      "answer": "El dato de 40-45 mm suele medirse en madera verde blanda (sauce, chopo). En maderas muy duras y secas (encina, olivo, almendro), mantente por debajo de 30-35 mm para no disparar la protección térmica."
+    },
+    {
+      "question": "¿Se pueden triturar hojas secas de otoño sueltas?",
+      "answer": "En biotrituradoras de rodillo o turbina las hojas sueltas pasan casi enteras sin picarse porque no tienen grosor para chocar contra la contraplaca. Para hojas sueltas es mejor pasarles el cortacésped con cesta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-biotrituradoras-jardin-ramas-compost",
+    "bosch-axt-25-tc-biotrituradora-turbina",
+    "makita-ud2500-biotrituradora-electrica-analisis",
+    "einhell-gc-rs-2540-rodillo-silenciosa"
+  ]
+}

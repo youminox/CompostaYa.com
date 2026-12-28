@@ -1,0 +1,189 @@
+{
+  "id": 174,
+  "slug": "como-separar-residuos-organicos-cocina-sin-olores",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bokashi-cubos-cocina",
+  "title": "Cómo Separar Residuos Orgánicos en Cocinas Pequeñas sin Olores",
+  "metaDescription": "Rutina higiénica con cubos aireados o sellados, bicarbonato en la base, papel absorbente y frecuencia de vaciado en verano sin atraer moscas.",
+  "primaryKeyword": "separar residuos organicos cocina sin olor",
+  "secondaryKeywords": [
+    "quitar olor cubo organico",
+    "reciclar organica cocina pequena",
+    "trucos cubo restos comida"
+  ],
+  "searchIntentSummary": "Guía práctica cotidiana de separación doméstica.",
+  "amazonBrandsModels": [
+    "Joseph Joseph Compo 4",
+    "Brabantia Sort & Go 6L"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "4 a 6 L en cocina",
+    "methodOrPhase": "Aireado vs sellado",
+    "cycleOrTemp": "Vaciado cada 48-72 h"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-23",
+  "publishedAt": "2027-02-23",
+  "updatedAt": "2027-02-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Separar residuos orgánicos en una cocina pequeña sin malos olores ni mosquitas exige evitar que los restos húmedos fermenten en agua estancada. Utiliza un cubo compacto de 4 a 6 litros con tapa ventilada por filtro de carbón o junta hermética, coloca papel de cocina o bicarbonato en el fondo para absorber líquidos, y vacía cada 48 a 72 horas (o congela restos de pescado hasta el día de salida).",
+  "comparisonTable": {
+    "caption": "Dos estrategias de cubo orgánico para cocinas pequeñas según tu destino final",
+    "headers": [
+      "Tipo de cubo",
+      "Cómo controla el olor",
+      "Ventaja principal",
+      "Frecuencia de vaciado"
+    ],
+    "rows": [
+      [
+        "Cubo aireado con filtro de carbón",
+        "Ventila humedad + atrapa gases en carbón",
+        "Evita condensación y olor agrio en bolsas compostables",
+        "Cada 2 a 4 días"
+      ],
+      [
+        "Cubo hermético o acoplable en puerta",
+        "Sello físico de tapa sin flujo de aire",
+        "Bloquea al 100 % mosquitas de la fruta",
+        "Cada 2 a 3 días"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Joseph Joseph Compo 4",
+      "badge": "Diseño Ultracompacto para Puerta",
+      "bestFor": "Cocinas con cero espacio en encimera que quieren fijar el cubo bajo el fregadero",
+      "capacity": "4 litros",
+      "method": "Aireación regulable con filtro",
+      "cycleTime": "Vaciado cada 2-3 días",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Formato estrecho (12 cm de fondo) con soporte para puerta de armario",
+        "Respiradero ajustable en la tapa con filtro de carbón activo reemplazable",
+        "Tapa abatible abisagrada que se sujeta abierta al pelar verdura"
+      ],
+      "pros": [
+        "Cabe en huecos imposibles junto a las tuberías del fregadero",
+        "Regulador de ventilación para reducir humedad en verano",
+        "Muy fácil de descolgar y lavar bajo el grifo"
+      ],
+      "cons": [
+        "4 litros pueden quedarse cortos en familias de 4 o más personas",
+        "Exige recambios de filtro de carbón específicos de la marca"
+      ],
+      "analysis": "El Joseph Joseph Compo 4 está pensado específicamente para cocinas urbanas pequeñas donde cada centímetro de encimera cuenta. Gracias a su perfil delgado de apenas 12 centímetros de fondo, se atornilla o pega en el interior de la puerta bajo el fregadero sin chocar con el sifón. Su respiradero superior con filtro de carbón permite regular la entrada de aire: abierto para reducir la humedad de peladuras frescas y cerrado en días calurosos para contener olores intensos.",
+      "queryES": "Joseph Joseph Compo 4 cubo organico",
+      "queryUS": "Joseph Joseph Compo 4 Food Waste Caddy"
+    },
+    {
+      "name": "Brabantia Sort & Go 6L",
+      "badge": "Mejor Capacidad Económica",
+      "bestFor": "Hogares de 2 a 4 personas que buscan un cubo ligero lavable en lavavajillas",
+      "capacity": "6 litros",
+      "method": "Cubo cerrado multi-instalación",
+      "cycleTime": "Vaciado cada 2-4 días",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Capacidad de 6 litros con soporte mural o para puerta incluido",
+        "Aro superior que oculta la bolsa compostable por completo",
+        "Asa grande ergonómica para transportarlo cómodamente"
+      ],
+      "pros": [
+        "50 % más volumen útil que los modelos de 4 L a precio muy contenido",
+        "Apto íntegramente para lavavajillas sin filtros que comprar",
+        "Tapa que queda abierta sola mientras cocinas"
+      ],
+      "cons": [
+        "Sin filtro de carbón: conviene vaciarlo cada 48-72 h en verano",
+        "Estética de plástico sencillo"
+      ],
+      "analysis": "Si prefieres olvidarte de comprar filtros de carbón de repuesto y priorizas un cubo de 6 litros que puedas meter entero en el lavavajillas cada semana, el Brabantia Sort & Go 6L es una compra redonda. Incluye un soporte discreto para colgarlo dentro de un armario o en la pared lateral, y su boca ancha permite raspar la tabla de cortar directamente dentro sin derramar peladuras por el borde.",
+      "queryES": "Brabantia Sort Go 6L",
+      "queryUS": "Brabantia Sort & Go Waste Bin 6L"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-huele-el-cubo-organico-en-la-cocina",
+      "heading": "Por qué aparece el mal olor antes de las 48 horas",
+      "level": 2,
+      "paragraphs": [
+        "Los restos de fruta, verdura y posos de café frescos casi no huelen cuando están aireados. El olor agrio y avinagrado surge cuando las peladuras sueltan líquido en el fondo de una bolsa cerrada sin oxígeno, creando un charco donde las bacterias anaerobias producen ácidos volátiles.",
+        "Además, ese ambiente húmedo y tibio atrae en cuestión de horas a las moscas de la fruta (Drosophila), que depositan huevos diminutos alrededor del borde de la tapa o sobre la cáscara de plátano que dejaste sobre la tabla."
+      ],
+      "bullets": [
+        "El agua estancada en el fondo es la causa número uno de olor y rotura de bolsas compostables.",
+        "Las bolsas biodegradables de almidón de maíz transpiran vapor; si el cubo no ventila, sudan por fuera."
+      ]
+    },
+    {
+      "id": "truco-papel-absorbente-y-bicarbonato-en-la-base",
+      "heading": "El truco del fondo seco: papel absorbente, cartón de huevera y bicarbonato",
+      "level": 2,
+      "paragraphs": [
+        "Antes de empezar a llenar el cubo orgánico cada semana, coloca en el fondo una servilleta de papel usada, un trozo de cartón de huevera o un par de hojas de papel de periódico dobladas. Esta base absorbe el jugo de tomates, melón o naranja y evita que la bolsa compostable se reblandezca y se rompa al sacarla.",
+        "Si vas a guardar restos muy aromáticos (cebolla, ajo, brócoli), espolvorea una cucharadita de bicarbonato sódico o posos de café secos sobre la capa del fondo: el bicarbonato neutraliza los ácidos volátiles sin afectar en absoluto al compostaje posterior en el jardín ni a las lombrices en dosis pequeñas."
+      ],
+      "callout": {
+        "label": "Tip de Verano",
+        "text": "En julio y agosto, guarda las pieles de gamba, espinas o restos de carne en un táper viejo dentro del congelador y sácalos solo el día que bajes la basura o alimentes el Bokashi."
+      }
+    },
+    {
+      "id": "aireado-vs-hermetico-que-cubo-elegir",
+      "heading": "Cubo ventilado con rejillas o cubo hermético: cuál te conviene",
+      "level": 2,
+      "paragraphs": [
+        "Si utilizas bolsas compostables certificadas EN 13432, un cubo ventilado (con rejillas laterales o tapa con filtro de carbón) permite que el vapor escape a través de la bolsa, manteniendo los restos mucho más secos y sin olor durante tres o cuatro días.",
+        "En cambio, si recoges los restos sin bolsa para llevarlos cada dos días a un compostador de jardín o vermicompostera, un cubo hermético de plástico liso o acero inoxidable con cubeta extraíble bloquea cualquier olor y evita que entren mosquitas."
+      ]
+    },
+    {
+      "id": "donde-colocar-el-cubo-en-una-cocina-pequena",
+      "heading": "Dónde ubicar el cubo orgánico sin perder espacio de encimera",
+      "level": 2,
+      "paragraphs": [
+        "En cocinas de menos de seis metros cuadrados, dejar un cubo permanente junto al fregadero estorba al lavar ollas. La mejor alternativa es instalar un cubo estrecho de 4 a 6 litros colgado en el interior de la puerta del armario bajo el fregadero o en un riel lateral.",
+        "También existen cubos con soporte magnético o de gancho que se cuelgan temporalmente del borde de un cajón abierto mientras pelas verduras y vuelven a guardarse dentro al terminar."
+      ]
+    },
+    {
+      "id": "rutina-de-limpieza-rapida-sin-quimicos",
+      "heading": "Limpieza semanal en dos minutos para evitar olores incrustados",
+      "level": 2,
+      "paragraphs": [
+        "Aunque uses bolsa, los vapores ácidos acaban dejando película en el plástico interior. Enjuaga el cubo con agua caliente y una gota de jabón lavavajillas cada dos vaciados, y sécalo completamente con un paño antes de poner la bolsa nueva.",
+        "Si el plástico absorbió olor a cebolla o pescado, llénalo con agua tibia y dos cucharadas de bicarbonato o vinagre blanco durante 30 minutos y aclara bien."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué se rompen las bolsas compostables en 3 días?",
+      "answer": "Porque están diseñadas para degradarse con humedad y temperatura. Si echas líquidos calientes (como posos de té recién hecho) o restos muy acuosos sin papel absorbente en la base, la bolsa empieza a deshacerse dentro del cubo."
+    },
+    {
+      "question": "¿Puedo echar el bicarbonato del cubo al compostador o a las lombrices?",
+      "answer": "Sí, en cantidades pequeñas (una cucharadita por cubo) no altera el equilibrio de un compostador de jardín ni perjudica a las lombrices; incluso ayuda a tamponar ligeramente la acidez de los cítricos."
+    },
+    {
+      "question": "¿Cada cuánto hay que cambiar el filtro de carbón del cubo de cocina?",
+      "answer": "En condiciones normales dura entre 3 y 4 meses. Si se moja directamente con vapor caliente o salpicaduras de comida, pierde eficacia y conviene sustituirlo antes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadoras-bokashi-cocina",
+    "mejores-cubos-compost-encimera-filtro-carbon",
+    "skaza-bokashi-organko-2-opiniones",
+    "hozelock-bokashi-kitchen-composter-16l"
+  ]
+}

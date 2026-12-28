@@ -1,0 +1,239 @@
+{
+  "id": 12,
+  "slug": "worm-factory-360-vermicompostadora-bandejas",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "vermicompostadoras-lombrices",
+  "title": "Worm Factory 360: Análisis del Sistema Expandible de Bandejas",
+  "metaDescription": "Evaluamos Worm Factory 360 (4 a 6 bandejas): ventilación termo-sifón, accesorios incluidos, producción real de humus y comparativa con VermiHut.",
+  "primaryKeyword": "worm factory 360",
+  "secondaryKeywords": [
+    "worm factory 360 opiniones",
+    "worm factory 360 amazon",
+    "vermicompostadora 4 bandejas",
+    "worm factory expandible"
+  ],
+  "searchIntentSummary": "Análisis comercial del modelo Worm Factory 360.",
+  "amazonBrandsModels": [
+    "Worm Factory 360",
+    "VermiHut Plus 5-Tray",
+    "Plastia Urbalive Worm Farm"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "4 - 6 bandejas (55 - 80 L)",
+    "methodOrPhase": "Torre vertical termo-sifón",
+    "cycleOrTemp": "2 - 3 meses (15 - 25 °C)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1450,
+  "requiresImage": true,
+  "image": "/images/articles/worm-factory-360-vermicompostadora-bandejas.webp",
+  "imageAlt": "Torre vermicompostadora negra de cuatro bandejas Worm Factory 360 con la bandeja superior abierta mostrando cartón húmedo y restos de fruta",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "La Worm Factory 360 es la vermicompostadora de bandejas más completa y versátil para hogares de 2 a 5 personas que buscan capacidad ampliable y un kit inicial listo para arrancar. Sus 4 bandejas de serie (ampliables hasta 6), la ventilación termo-sifón y la escalerilla de rescate para lombrices la hacen más fiable que copias económicas como VermiHut, aunque su estética cuadrada funcional encaja mejor en terrazas o garajes.",
+  "comparisonTable": {
+    "caption": "Worm Factory 360 frente a VermiHut Plus 5-Tray y Plastia Urbalive",
+    "headers": [
+      "Modelo",
+      "Bandejas de serie",
+      "Ampliable hasta",
+      "Ventilación y drenaje",
+      "Kit de inicio incluido"
+    ],
+    "rows": [
+      [
+        "Worm Factory 360",
+        "4 bandejas",
+        "6 bandejas (~80 L)",
+        "Termo-sifón + rampa de rescate",
+        "Muy completo (coco, pómez, termómetro)"
+      ],
+      [
+        "VermiHut Plus 5-Tray",
+        "5 bandejas",
+        "No oficial (5 fijas)",
+        "Malla anti-moscas en tapa",
+        "Básico (manta de coco y guantes)"
+      ],
+      [
+        "Plastia Urbalive Worm Farm",
+        "2 bandejas",
+        "4 bandejas (~60 L)",
+        "Tapa sellada microventilada",
+        "Medio (manta textil, pala y jarra)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Worm Factory 360",
+      "badge": "Modelo Analizado",
+      "bestFor": "Familias y aficionados serios a la lombricultura que priorizan volumen y durabilidad",
+      "capacity": "4 bandejas de serie (ampliable a 6)",
+      "method": "Vermicompostaje vertical por migración ascendente",
+      "cycleTime": "2 a 3 meses por bandeja",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Diseño de tapa térmica con flujo termo-sifón que oxigena todas las bandejas",
+        "Escalerilla texturizada en la base colectora para que las lombrices suban del depósito líquido",
+        "Incluye termómetro de suelo, rastrillo de mano, fibra de coco, papel triturado y piedra pómez"
+      ],
+      "pros": [
+        "Trae 4 bandejas desde el primer día, suficiente para completar ciclos sin pausas",
+        "Plástico rígido reciclado que no se dobla bajo 40 kg de humus húmedo",
+        "Accesorios de arranque pensados para evitar errores de novato"
+      ],
+      "cons": [
+        "Estética puramente utilitaria poco pensada para salones o cocinas de diseño",
+        "Cuando llenas 5 o 6 pisos, levantar la torre superior requiere algo de fuerza"
+      ],
+      "analysis": "La Worm Factory 360 es el modelo que consolidó el vermicompostaje doméstico en torre cuadrada. Su gran acierto técnico está en la combinación de rigidez estructural y circulación de aire. Muchas torres baratas se deforman por las esquinas cuando la bandeja se llena de humus húmedo, dejando huecos por donde entran mosquitas. En la Worm Factory 360 las paredes encajan con pestañas gruesas y el flujo termo-sifón hace circular el aire desde las rendijas de la base hasta la tapa sin resecar el lecho. Otro detalle muy práctico es la rampa texturizada dentro de la bandeja colectora de líquidos: si alguna lombriz desciende explorando, puede trepar de vuelta en lugar de ahogarse en el lixiviado. Para quien tiene un rincón en el porche, patio, garaje o cocina amplia, es una máquina de producir humus negro de altísima calidad.",
+      "queryES": "Worm Factory 360",
+      "queryUS": "Worm Factory 360 worm composter"
+    },
+    {
+      "name": "VermiHut Plus 5-Tray",
+      "badge": "Alternativa Económica",
+      "bestFor": "Presupuestos ajustados que buscan cinco bandejas al menor precio",
+      "capacity": "5 bandejas (~65 litros)",
+      "method": "Torre vertical de bandejas apilables",
+      "cycleTime": "2 a 3 meses",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "5 bandejas incluidas en el paquete base",
+        "Tapa con inserto de malla fina anti-insectos",
+        "Grifo inferior con base corta"
+      ],
+      "pros": [
+        "Precio habitualmente un 25-30 % inferior al de la Worm Factory 360",
+        "Cinco niveles de trabajo permiten cosechas muy limpias"
+      ],
+      "cons": [
+        "Plástico más blando y menos preciso en el encaje de bandejas",
+        "Sin rampa interior de rescate tan efectiva en el depósito de lixiviado"
+      ],
+      "analysis": "El VermiHut Plus 5-Tray es el rival directo de bajo coste de la Worm Factory 360. Sobre el papel gana por traer cinco bandejas de serie por menos dinero, pero al tacto el plástico es más fino y el grifo suele requerir un poco de teflón para asegurar estanqueidad total. Si el presupuesto manda, cumple; si buscas una torre más sólida y con mejores accesorios iniciales, la Worm Factory 360 envejece mejor.",
+      "queryES": "VermiHut Plus 5-Tray",
+      "queryUS": "VermiHut Plus 5-Tray"
+    },
+    {
+      "name": "Plastia Urbalive Worm Farm",
+      "badge": "Mejor Estética Interior",
+      "bestFor": "Pisos pequeños donde el compostador queda a la vista en cocina o balcón",
+      "capacity": "2 bandejas de serie (ampliable a 4)",
+      "method": "Vermicompostaje vertical de diseño",
+      "cycleTime": "2 a 3 meses",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Patas altas de madera de haya y líneas redondeadas",
+        "Tapa con ajuste hermético anti-mosquitas",
+        "Jarra colectora y pala incluidas"
+      ],
+      "pros": [
+        "Mucho más bonita e higiénica visualmente para interiores",
+        "Muy fácil limpiar debajo gracias a sus patas de 18 cm"
+      ],
+      "cons": [
+        "Solo incluye 2 bandejas en el kit base",
+        "Menor capacidad máxima que la Worm Factory 360 ampliada a 6 pisos"
+      ],
+      "analysis": "Mientras que la Worm Factory 360 prioriza el volumen de trabajo y la ampliación hasta 6 bandejas, la Plastia Urbalive prioriza la integración doméstica. Si tu vermicompostadora va a estar en el pasillo o en la cocina de un piso, Urbalive es imbatible; si va a un garaje, terraza o huerto urbano y quieres máxima producción de humus, la Worm Factory 360 te dará más litros desde el primer día.",
+      "queryES": "Plastia Urbalive Worm Farm",
+      "queryUS": "Urbalive Worm Farm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ventilacion-termo-sifon-y-rampa-de-rescate-en-worm-factory-360",
+      "heading": "Cómo funciona la ventilación termo-sifón y la rampa de rescate",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los problemas ocultos de las torres apilables económicas es la falta de oxígeno en la bandeja inferior cuando las bandejas superiores ganan peso y aplastan el sustrato. La Worm Factory 360 incorpora canales laterales y un techo ligeramente abovedado que aprovechan la convección natural del aire: el aire fresco entra por la parte baja de la base y asciende por los laterales hasta salir por la tapa.",
+        "Además, en la bandeja inferior donde cae el lixiviado, las esquinas tienen una rampa rugosa inclinada. Si alguna lombriz cae por los agujeros de drenaje buscando humedad, no queda atrapada en el plástico liso ni se ahoga cuando sube el nivel del líquido, sino que trepa por la rampa de vuelta a la primera bandeja de trabajo."
+      ],
+      "bullets": [
+        "Flujo de aire continuo sin resecar el lecho si mantienes la tapa puesta.",
+        "Grifo inferior que conviene dejar abierto con un bote debajo o vaciar cada 7 días.",
+        "Capacidad ampliable de 4 hasta 6 bandejas añadiendo módulos sueltos."
+      ],
+      "callout": {
+        "label": "Tip de Puesta en Marcha",
+        "text": "Usa la piedra pómez incluida en el kit únicamente mezclada con el lecho inicial para mejorar la aireación y aportar minerales; no hace falta comprar recambios de pómez cada ciclo."
+      }
+    },
+    {
+      "id": "cuanto-humus-produce-al-mes-y-como-rotar-las-4-bandejas",
+      "heading": "Producción real de humus y rotación paso a paso de las 4 bandejas",
+      "level": 2,
+      "paragraphs": [
+        "Con una población inicial de 1.000 lombrices rojas (Eisenia fetida), la Worm Factory 360 tarda entre 8 y 10 semanas en llenar y digerir la primera bandeja. Una vez que el nivel de materia llega a unos 2 cm del borde superior, colocas encima la segunda bandeja con una capa fresca de fibra de coco húmeda y restos de verdura troceados.",
+        "Las lombrices atraviesan la rejilla del fondo de la bandeja superior en busca de comida nueva. Cuando hayas completado el ciclo hasta la cuarta bandeja (alrededor de los 5-6 meses de uso continuo), la bandeja inferior contendrá entre 8 y 10 kilos de humus negro maduro prácticamente libre de lombrices, listo para abonar macetas y bancales."
+      ],
+      "table": {
+        "headers": [
+          "Configuración de bandejas",
+          "Población recomendada",
+          "Capacidad semanal de restos"
+        ],
+        "rows": [
+          [
+            "4 bandejas (de serie)",
+            "1.000 - 1.500 lombrices",
+            "1,5 - 2,5 kg/semana"
+          ],
+          [
+            "5 bandejas (+1 extra)",
+            "1.500 - 2.000 lombrices",
+            "2,5 - 3,5 kg/semana"
+          ],
+          [
+            "6 bandejas (máximo)",
+            "2.000 - 2.500 lombrices",
+            "3,5 - 4,5 kg/semana"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "errores-tipicos-al-alimentar-la-worm-factory-360",
+      "heading": "Errores típicos en los primeros meses y cómo evitarlos",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más habitual al estrenar una Worm Factory 360 es echar demasiada comida durante el primer mes cuando la colonia todavía se está adaptando. Si añades un kilo de peladuras de golpe para 500 lombrices, los restos fermentan antes de que puedan comérselos, sube la temperatura y aparece olor ácido.",
+        "Empieza alimentando en una sola esquina de la bandeja con puñados pequeños cada tres o cuatro días y espera a ver que desaparecen antes de echar más. Cubre siempre cada aporte con papel o cartón triturado húmedo y revisa que la torre nunca reciba sol directo en verano."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Conclusión: ¿merece la pena la Worm Factory 360?",
+    "paragraphs": [
+      "La Worm Factory 360 es una de las inversiones más seguras si quieres producir tu propio humus de lombriz de forma seria y constante. Frente a modelos más económicos, su plástico grueso, la rampa de rescate para lombrices y el completo kit inicial justifican el precio desde la primera semana.",
+      "Es la elección perfecta para hogares de 2 a 5 personas con espacio en terraza cubierta, garaje o patio. Si en cambio buscas un mueble bonito para tener a la vista dentro de un piso pequeño, te encajará mejor la Plastia Urbalive Worm Farm."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántas bandejas puedo apilar como máximo en la Worm Factory 360?",
+      "answer": "El fabricante recomienda un máximo de 6 bandejas de trabajo apiladas sobre la base para garantizar la estabilidad estructural y evitar que el peso excesivo compacte el humus de la bandeja inferior."
+    },
+    {
+      "question": "¿Puedo usarla en exterior todo el año?",
+      "answer": "Sí en climas templados si la colocas bajo techo y a la sombra en verano. En zonas con heladas por debajo de 0 °C o veranos por encima de 35 °C conviene meterla en un garaje, trastero o galería protegida."
+    },
+    {
+      "question": "¿Qué hago si veo bichitos blancos o ácaros pequeños en las bandejas?",
+      "answer": "Los colémbolos blancos y los ácaros marrones descomponedores son inofensivos y ayudan a ablandar la fibra. Si proliferan mucho, suele indicar exceso de humedad o acidez: añade cartón seco triturado y reduce el riego."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-vermicompostadoras-domesticas-lombrices",
+    "plastia-urbalive-vermicompostador-analisis",
+    "urban-worm-bag-version-2-analisis",
+    "guia-lombricultura-casera-lombriz-roja-californiana"
+  ]
+}

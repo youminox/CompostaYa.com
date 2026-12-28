@@ -1,0 +1,203 @@
+{
+  "id": 104,
+  "slug": "compostador-giratorio-vs-compostador-estatico-jardin",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "compostadores-giratorios",
+  "title": "Compostador Giratorio vs Compostador Estático de Jardín",
+  "metaDescription": "Comparamos esfuerzo físico, velocidad, control de roedores, contacto con lombrices del suelo y capacidad máxima para elegir el sistema ideal.",
+  "primaryKeyword": "compostador giratorio vs estatico",
+  "secondaryKeywords": [
+    "tumbler o compostador de suelo",
+    "diferencias compostador tambor y fijo",
+    "cual compostador es mas rapido"
+  ],
+  "searchIntentSummary": "Comparativa técnica conceptual entre ambos sistemas exteriores.",
+  "amazonBrandsModels": [
+    "FCMP Outdoor IM4000",
+    "Graf Garantia Thermo-King 400L"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "140-160 L vs 350-900 L",
+    "methodOrPhase": "Tambor elevado vs Pila en suelo",
+    "cycleOrTemp": "4-8 semanas vs 3-6 meses"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-19",
+  "publishedAt": "2027-01-19",
+  "updatedAt": "2027-01-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1211,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El compostador giratorio (tumbler) produce compost en 4 a 8 semanas con menos esfuerzo de volteo y total protección frente a roedores, ideal para patios pavimentados y hogares urbanos. El compostador estático de jardín ofrece de 350 a 900 litros de capacidad, contacto directo con lombrices del suelo y mejor retención térmica para parcelas con césped y podas abundantes.",
+  "comparisonTable": {
+    "caption": "Compostador giratorio frente a compostador estático de suelo",
+    "headers": [
+      "Criterio",
+      "Compostador giratorio (Tumbler)",
+      "Compostador estático de suelo"
+    ],
+    "rows": [
+      [
+        "Capacidad habitual",
+        "100 L a 185 L (doble cámara)",
+        "350 L a 900 L"
+      ],
+      [
+        "Tiempo de ciclo",
+        "4 a 8 semanas (en lotes cerrados)",
+        "3 a 6 meses (aporte continuo)"
+      ],
+      [
+        "Esfuerzo de aireación",
+        "Muy bajo (5 giros cada 2-3 días)",
+        "Medio-alto (horca o aireador helicoidal)"
+      ],
+      [
+        "Protección frente a roedores",
+        "Muy alta (elevado sobre patas)",
+        "Media (requiere malla metálica inferior)"
+      ],
+      [
+        "Superficie de instalación",
+        "Terraza, patio de cemento o tierra",
+        "Solo sobre tierra o césped directo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "FCMP Outdoor IM4000",
+      "badge": "Referencia Giratoria",
+      "bestFor": "Patios, terrazas grandes y casas sin mucho césped que buscan compost rápido",
+      "capacity": "140 litros (2 cámaras de 70 L)",
+      "method": "Compostaje aeróbico en tambor rotatorio con aletas internas",
+      "cycleTime": "4 a 8 semanas por cámara",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Doble cámara independiente para llenar una mientras madura la otra",
+        "Estructura de acero galvanizado elevada del suelo",
+        "Rejillas de ventilación ajustables y puertas correderas"
+      ],
+      "pros": [
+        "Aireación uniforme sin esfuerzo de espalda",
+        "Inaccesible para ratas, ratones y mascotas",
+        "Funciona perfectamente sobre baldosas o suelo pavimentado"
+      ],
+      "cons": [
+        "Menor volumen útil que un arcón de jardín",
+        "Tiende a formar bolas húmedas si no se añade cartón o serrín seco"
+      ],
+      "analysis": "El FCMP Outdoor IM4000 es uno de los tambores giratorios mejor contrastados en el mercado. Su diseño de doble cámara resuelve el fallo clásico de los tumblers de un solo cuerpo: puedes seguir echando restos frescos en el lado izquierdo mientras el derecho completa su curado sin contaminarse con materia cruda.",
+      "queryES": "FCMP Outdoor IM4000",
+      "queryUS": "FCMP Outdoor IM4000"
+    },
+    {
+      "name": "Graf Garantia Thermo-King 400L",
+      "badge": "Referencia Estática",
+      "bestFor": "Jardines con siega de césped, hojas de otoño y restos de huerta",
+      "capacity": "400 litros",
+      "method": "Compostaje estático térmico abierto al suelo",
+      "cycleTime": "3 a 5 meses",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Paredes aislantes de Thermolen",
+        "Base abierta para acceso de microfauna y drenaje natural",
+        "Dos compuertas inferiores de extracción"
+      ],
+      "pros": [
+        "Gran capacidad para absorber picos estacionales de poda",
+        "Mantiene mejor la humedad y el calor en inviernos fríos",
+        "Colonización natural por lombrices de tierra"
+      ],
+      "cons": [
+        "Exige voltear manualmente con aireador o sacar capas",
+        "No se puede colocar sobre terraza de hormigón sin bandeja"
+      ],
+      "analysis": "El Graf Garantia Thermo-King 400L demuestra la solidez del sistema estático en contacto directo con la tierra. Su volumen permite alcanzar masas críticas de compostaje caliente con facilidad y su aislamiento térmico evita que el proceso se congele durante las heladas nocturnas.",
+      "queryES": "Graf Garantia Thermo King 400L",
+      "queryUS": "Graf Thermo King 400L"
+    }
+  ],
+  "sections": [
+    {
+      "id": "velocidad-de-compostaje-y-esfuerzo-fisico",
+      "heading": "Velocidad real y esfuerzo físico de aireación",
+      "level": 2,
+      "paragraphs": [
+        "El compostador giratorio acelera la fase inicial porque introduce oxígeno en todo el volumen cada vez que rotas el tambor. Cinco o seis vueltas cada dos o tres días bastan para evitar bolsas anaeróbicas, sin tener que clavar una horca ni cargar peso. Si trabajas por lotes cerrados en un modelo de doble cámara, puedes obtener compost utilizable en cuatro a ocho semanas en primavera y verano.",
+        "En un compostador estático de suelo, la aireación depende de tu intervención manual con un aireador helicoidal o del vaciado y remezclado ocasional. Si no lo volteas nunca, las capas inferiores se compactan y el ciclo se alarga a seis o nueve meses, aunque con mínimo trabajo físico si mantienes una buena mezcla de ramas finas estructurantes."
+      ],
+      "bullets": [
+        "Tumbler: aireación rápida en 30 segundos sin mancharse las manos.",
+        "Estático: requiere aireación mecánica cada 2-3 semanas para acelerar el proceso.",
+        "En invierno, el tambor elevado se enfría mucho más rápido que una pila grande en suelo."
+      ]
+    },
+    {
+      "id": "capacidad-maxima-y-gestion-de-podas",
+      "heading": "Capacidad máxima según el tamaño de tu parcela",
+      "level": 2,
+      "paragraphs": [
+        "La capacidad es el límite más infravalorado al comprar un compostador giratorio. Aunque un tambor anuncie 160 litros totales, nunca debe llenarse por encima del 75 % para que los materiales tengan espacio libre al caer y mezclarse al girar. Esto deja un volumen real de unos 60 litros por cámara, suficiente para restos de cocina de una familia, pero insuficiente si siegas 200 m² de césped o recoges hojas en otoño.",
+        "Un compostador estático estándar parte de 350-400 litros y llega hasta módulos de 800-1.200 litros. Además, la masa húmeda se asienta por su propio peso a medida que se descompone, permitiendo añadir material nuevo cada semana durante meses."
+      ]
+    },
+    {
+      "id": "control-de-roedores-y-plagas",
+      "heading": "Control de roedores, mascotas e insectos",
+      "level": 2,
+      "paragraphs": [
+        "Si vives cerca de campos abiertos o ya has visto ratones en el jardín, el compostador giratorio ofrece una ventaja decisiva: al estar suspendido sobre un bastidor metálico a 30-40 cm del suelo y cerrado por plástico grueso, resulta prácticamente impenetrable para roedores y perros curiosos.",
+        "El compostador estático tiene la base abierta para conectar con la tierra. Si tiras restos atractivos sin enterrarlos ni instalar una rejilla metálica galvanizada de luz inferior a 12 mm bajo la base, las ratas pueden excavar galerías buscando comida y refugio cálido en invierno."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "En cualquier compostador estático de suelo, instala siempre una malla antiroedores de acero galvanizado debajo antes de echar el primer cubo de residuos."
+      }
+    },
+    {
+      "id": "contacto-con-lombrices-y-microbiologia",
+      "heading": "Contacto con lombrices del suelo e inoculación natural",
+      "level": 2,
+      "paragraphs": [
+        "Al apoyar directamente sobre la tierra, el compostador estático recibe de forma espontánea bacterias del suelo, hongos micorrícicos, cochinillas, tijeretas y lombrices epigeas cuando la temperatura del núcleo desciende por debajo de 30 °C. No necesitas comprar ningún activador biológico para que la descomposición arranque.",
+        "El tambor giratorio está aislado del suelo. Para arrancar rápido conviene añadir un puñado de tierra de jardín o compost maduro en cada lote nuevo, aportando así la carga microbiana inicial. Además, no conviene meter lombrices dentro de un tumbler, ya que los giros frecuentes y los picos de calor en verano pueden matarlas."
+      ]
+    },
+    {
+      "id": "cual-elegir-segun-tu-espacio",
+      "heading": "Cómo decidir entre giratorio o estático según tu caso",
+      "level": 2,
+      "paragraphs": [
+        "Elige un compostador giratorio de doble cámara si tienes un patio pavimentado, terraza grande o jardín pequeño, tu prioridad es procesar los restos orgánicos de la cocina sin malos olores ni ratones, y prefieres girar una manivela antes que remover con pala.",
+        "Elige un compostador estático de jardín si cuentas con césped, setos o árboles, generas volumen alto de podas y restos vegetales, y buscas obtener grandes cantidades de humus maduro y vivo con cero mantenimiento mecánico."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Por qué se forman bolas de barro húmedo en un compostador giratorio?",
+      "answer": "Ocurre cuando hay exceso de restos de cocina húmedos y falta material marrón seco (hojas secas, cartón troceado o serrín). Al girar el tambor, la masa pastosa se aglomera en esferas compactas que impiden el paso del aire al centro."
+    },
+    {
+      "question": "¿Se puede colocar un compostador estático sobre baldosas o cemento?",
+      "answer": "No es recomendable sin una base drenante, porque el exceso de líquido manchará el pavimento y faltará acceso de descomponedores del suelo. Para suelos duros, el sistema giratorio o una vermicompostera con bandeja colectora funcionan mucho mejor."
+    },
+    {
+      "question": "¿Cuál produce compost de mejor calidad para el huerto?",
+      "answer": "Ambos producen excelente abono si se respeta la proporción carbono-nitrógeno, pero el estático suele ofrecer un compost más maduro y diverso biológicamente porque permanece más tiempo en fase de curado lento junto a la tierra."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadores-giratorios-tambor",
+    "fcmp-outdoor-im4000-compostador-giratorio",
+    "joraform-jora-jk125-compostador-termico-giratorio",
+    "vivosun-compostador-giratorio-160l-analisis"
+  ]
+}

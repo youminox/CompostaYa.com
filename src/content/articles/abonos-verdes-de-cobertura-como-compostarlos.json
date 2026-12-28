@@ -1,0 +1,198 @@
+{
+  "id": 260,
+  "slug": "abonos-verdes-de-cobertura-como-compostarlos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-aceleradores-compost",
+  "title": "Abonos Verdes (Veza, Trébol, Mostaza): Cómo Incorporarlos",
+  "metaDescription": "Cuándo segar los cultivos de cobertura antes de que semillen para fijar nitrógeno atmosférico o añadirlos como material verde premium al compostador.",
+  "primaryKeyword": "abonos verdes cobertura compostaje",
+  "secondaryKeywords": [
+    "fijar nitrogeno leguminosas",
+    "segar abono verde huerta",
+    "cultivos cobertura suelo"
+  ],
+  "searchIntentSummary": "Guía de fertilidad natural para huertos familiares.",
+  "amazonBrandsModels": [
+    "Fiskars Xact Horca",
+    "Graf Garantia Thermo-King 400L"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Relación C:N 12:1–18:1",
+    "methodOrPhase": "Siega pre-semillado + aporte N",
+    "cycleOrTemp": "Espera 2–3 semanas en suelo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-07",
+  "publishedAt": "2027-04-07",
+  "updatedAt": "2027-04-07",
+  "readTime": "5 min de lectura",
+  "wordCount": 990,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los abonos verdes (veza, trébol, habas, mostaza blanca o facelia) deben segarse al inicio de la floración —nunca después de formar semillas— para aprovechar su máximo contenido de nitrógeno y evitar que se conviertan en malas hierbas. Puedes dejarlos como acolchado superficial, incorporarlos ligeramente en los primeros 10 cm del bancal (esperando 2–3 semanas antes de plantar) o usarlos como material verde premium (C:N 12:1–18:1) en tu compostador.",
+  "comparisonTable": {
+    "caption": "Características agronómicas de los principales abonos verdes para huerto y compost",
+    "headers": [
+      "Cultivo de cobertura",
+      "Familia / Función principal",
+      "Relación C:N al segar",
+      "Momento exacto de siega"
+    ],
+    "rows": [
+      [
+        "Veza común o vellosa",
+        "Leguminosa (fija nitrógeno atmosférico)",
+        "12:1 – 15:1",
+        "Inicio de floración (flores violetas)"
+      ],
+      [
+        "Trébol encarnado / blanco",
+        "Leguminosa (fija N y protege suelo)",
+        "14:1 – 18:1",
+        "Cuando abren los primeros cabezales"
+      ],
+      [
+        "Mostaza blanca",
+        "Brasicácea (biofumigante, captura N)",
+        "15:1 – 22:1",
+        "Antes de abrir flor amarilla (muy rápido)"
+      ],
+      [
+        "Avena / Centeno de invierno",
+        "Gramínea (aporta biomasa y estructura)",
+        "25:1 – 40:1",
+        "Fase de espigado tierno antes de grano"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Fiskars Xact Horca",
+      "badge": "Herramienta de bancal",
+      "bestFor": "Airear bancales e incorporar abonos verdes segados sin voltear ni dañar la estructura del suelo",
+      "capacity": "4 púas de acero al boro templado",
+      "method": "Laboreo vertical superficial y volteo de pila",
+      "cycleTime": "Uso continuo en huerto y compostador",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Púas forjadas resistentes a suelos pesados y raíces densas de leguminosas",
+        "Mango ergonómico con ángulo diseñado para reducir fatiga lumbar",
+        "Sirve tanto para remover el bancal tras segar como para voltear pilas de compost"
+      ],
+      "pros": [
+        "Mucho más ligera y resistente que las horcas de chapa doblada baratas",
+        "Permite levantar la masa vegetal segada para mezclarla con hojas secas en el compostador"
+      ],
+      "cons": [
+        "Precio superior a una laya básica de ferretería"
+      ],
+      "analysis": "Cuando siegas un bancal denso de veza y avena en primavera, mover esa biomasa húmeda y entrelazada con una pala plana es incómodo porque resbala. La horca Fiskars Xact atraviesa la masa vegetal segada con facilidad tanto para incorporarla en los primeros 10 cm del huerto como para cargarla en capas dentro del compostador junto a hojas secas.",
+      "queryES": "Fiskars Xact horca jardin",
+      "queryUS": "Fiskars Xact Digging Fork"
+    },
+    {
+      "name": "Graf Garantia Thermo-King 400L",
+      "badge": "Compostaje rápido de biomasa",
+      "bestFor": "Transformar la siega de abonos verdes en compost térmico caliente en pocas semanas",
+      "capacity": "400 litros",
+      "method": "Compostador térmico de pared aislante",
+      "cycleTime": "6–10 semanas con aporte verde rico en nitrógeno",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Retiene el pico térmico (> 55 °C) que dispara la veza o el trébol recién segados",
+        "Ventilación regulable para evitar anaerobiosis al meter biomasa húmeda",
+        "Doble puerta inferior para cosechar el compost maduro"
+      ],
+      "pros": [
+        "Aprovecha al máximo la explosión térmica de las leguminosas segadas",
+        "Inactiva cualquier semilla tardía si segaste un poco tarde"
+      ],
+      "cons": [
+        "Exige mezclar el abono verde con abundante material marrón seco para no apelmazar"
+      ],
+      "analysis": "Si tienes un huerto pequeño y no quieres esperar 3 semanas a que el abono verde se descomponga enterrado en el bancal porque ya necesitas plantar los tomates, segar la cobertura y meterla en un compostador térmico como el Graf Thermo-King 400L mezclada con cartón u hojas secas dispara la temperatura por encima de 55 °C en 48 horas, produciendo un compost riquísimo en nitrógeno.",
+      "queryES": "Graf Garantia Thermo-King 400L",
+      "queryUS": "Graf Thermo King 400L composter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-cultivar-abonos-verdes-en-invierno",
+      "heading": "Por qué sembrar abonos verdes en lugar de dejar el bancal vacío",
+      "level": 2,
+      "paragraphs": [
+        "Dejar la tierra del huerto desnuda desde octubre hasta abril provoca que las lluvias de invierno laven los nitratos disponibles hacia capas profundas y compacten la superficie. Sembrar un abono verde de otoño-invierno (como una mezcla clásica de veza y avena, o trébol encarnado) mantiene el suelo cubierto por raíces vivas.",
+        "Las leguminosas como la veza, el trébol o las habas forman simbiosis con bacterias Rhizobium en sus nódulos radiculares, capturando nitrógeno gratuito del aire atmosférico. Mientras tanto, la mostaza blanca y la facelia exploran el subsuelo, retienen minerales móviles y atraen abejas y sírfidos en primavera."
+      ],
+      "bullets": [
+        "Veza y trébol: máxima fijación de nitrógeno (C:N muy bajo, 12:1–15:1).",
+        "Mostaza blanca: raíz pivotante profunda que descompacta suelos arcillosos."
+      ]
+    },
+    {
+      "id": "momento-exacto-de-siega-antes-de-semillar",
+      "heading": "Cuándo segar el abono verde: la regla de la floración temprana",
+      "level": 2,
+      "paragraphs": [
+        "El momento crítico de la siega es cuando aproximadamente el 10–25 % de las plantas empiezan a abrir sus primeras flores. En ese punto, la planta ha acumulado el máximo nitrógeno en sus hojas y tallos tiernos (todavía con poca lignina dura) y aún no ha formado semillas viables.",
+        "Si te retrasas dos semanas y dejas que la mostaza o la veza formen vainas con semillas maduras, al segarlas e incorporarlas convertirás tu bancal en un vivero infinito de rebrotes que competirán con tus hortalizas de verano."
+      ],
+      "callout": {
+        "label": "Cortar, no arrancar",
+        "text": "Siega los tallos a ras de suelo con tijera de setos, hoz o desbrozadora y deja las raíces enterradas: al morir, los nódulos radiculares de las leguminosas liberan nitrógeno justo donde crecerán las próximas raíces."
+      }
+    },
+    {
+      "id": "incorporar-en-el-bancal-vs-llevar-al-compostador",
+      "heading": "¿Incorporar directamente en el bancal o llevar al compostador?",
+      "level": 2,
+      "paragraphs": [
+        "Tienes dos caminos excelentes según tu calendario de plantación. Si puedes esperar 2 a 3 semanas antes de trasplantar tomates o calabacines, pica la masa verde segada sobre el bancal, déjala marchitar un día al sol para perder exceso de agua y entiérrarla superficialmente en los primeros 8–10 cm con una horca (o cúbrela con 5 cm de paja/compost viejo como acolchado sin remover).",
+        "En cambio, si necesitas plantar esa misma semana o segaste tarde con algunas flores ya avanzadas, recoge toda la parte aérea segada y llévala al compostador. Allí actuará como un activador de nitrógeno de primera calidad capaz de calentar cualquier pila fría llena de hojas de otoño."
+      ]
+    },
+    {
+      "id": "como-compostar-abonos-verdes-sin-olores",
+      "heading": "Cómo mezclar abonos verdes en el compostador (proporción C:N)",
+      "level": 2,
+      "paragraphs": [
+        "La veza y el trébol tiernos tienen tanta humedad y nitrógeno como el césped recién cortado (C:N en torno a 14:1). Si llenas medio compostador solo con abono verde aplastado, se formará una masa viscosa sin aire que olerá a amoníaco en tres días.",
+        "Para aprovechar su potencia térmica sin malos olores, alterna cada capa de 10 cm de abono verde segado con 15 a 20 cm de material marrón seco (hojas secas guardadas del otoño, paja o cartón picado). En 48 horas verás la pila superar los 55–60 °C."
+      ]
+    },
+    {
+      "id": "rotacion-y-precauciones-con-alelopatia",
+      "heading": "Precauciones antes de sembrar semillas pequeñas tras la siega",
+      "level": 2,
+      "paragraphs": [
+        "Mientras los restos verdes de mostaza, centeno o veza se descomponen en los primeros 15 días bajo tierra, liberan compuestos bioquímicos temporales (especialmente la mostaza, con efecto biofumigante natural) que pueden inhibir la germinación de semillas muy pequeñas como zanahorias o lechugas.",
+        "Respeta siempre un margen de 15 a 21 días tras incorporar abono verde fresco en el suelo antes de hacer siembra directa de semilla fina; en cambio, los trasplantes con cepellón desarrollado (tomate, pimiento, berenjena) toleran mucho mejor la transición tras esperar apenas dos semanas."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Puedo usar abonos verdes en macetones o mesas de cultivo?",
+      "answer": "Sí, funcionan muy bien en mesas de cultivo de al menos 25 cm de profundidad durante el invierno. Al llegar la primavera, córtalos a ras, déjalos secar dos días sobre la mesa y entiérralos ligeramente o llévalos a tu vermicompostador."
+    },
+    {
+      "question": "¿Las lombrices comen restos de veza o trébol segado?",
+      "answer": "Les encantan, siempre que los añadas en capas finas mezclados con cartón húmedo para que no generen un pico térmico dentro del vermicompostador."
+    },
+    {
+      "question": "¿Qué hago si la mostaza o la veza ya tienen semillas formadas?",
+      "answer": "No las incorpores directamente en el bancal. Llévalas a un compostador térmico que supere los 55 °C durante al menos 3 días para inactivar las semillas antes de devolverlas al huerto."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-aireadores-tamices-aceleradores-compost",
+    "como-hacer-te-de-compost-aireado-aact",
+    "diferencia-te-de-compost-extracto-y-lixiviado",
+    "purin-de-ortigas-casero-receta-y-dilucion"
+  ]
+}

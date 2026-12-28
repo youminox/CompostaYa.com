@@ -1,0 +1,202 @@
+{
+  "id": 218,
+  "slug": "ceniza-de-madera-en-el-compost-dosis-peligros",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "compostadores-jardin",
+  "title": "Ceniza de Madera en el Compost: Dosis Exacta y Precauciones",
+  "metaDescription": "Rica en potasio y calcio pero muy alcalina (pH 10–12): cuántas cucharadas por capa añadir sin frenar a las bacterias ni quemar raíces de acidófilas.",
+  "primaryKeyword": "ceniza de madera en el compost",
+  "secondaryKeywords": [
+    "ceniza chimenea abono",
+    "ceniza barbacoa compost",
+    "ph ceniza madera"
+  ],
+  "searchIntentSummary": "Guía técnica sobre ceniza natural de leña.",
+  "amazonBrandsModels": [
+    "Bluelab Soil pH Pen",
+    "Graf Garantia Thermo-King 400L"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Máx. 2–3 % en volumen (pH 10–12)",
+    "methodOrPhase": "Aporte mineral potásico",
+    "cycleOrTemp": "Solo ceniza fría de leña pura"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-17",
+  "publishedAt": "2027-03-17",
+  "updatedAt": "2027-03-17",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La ceniza de madera natural aporta entre un 5 % y un 8 % de potasio y hasta un 30 % de calcio, pero su pH extremo (10 a 12) puede frenar la actividad bacteriana si te pasas de dosis. Añade como máximo 2 a 3 cucharadas soperas espolvoreadas por cada capa de 15 cm (o menos de 500 g por cada 100 L de compost), siempre completamente fría y procedente de leña sin barnices ni carbón mineral.",
+  "comparisonTable": {
+    "caption": "Guía de seguridad para distintos tipos de ceniza en el compostador doméstico",
+    "headers": [
+      "Origen de la ceniza",
+      "¿Apta para compost?",
+      "Contenido mineral / Riesgo",
+      "Dosis máxima recomendada"
+    ],
+    "rows": [
+      [
+        "Leña pura de chimenea (encina, roble, olivo)",
+        "Sí, con moderación",
+        "Potasio, calcio, fósforo / Muy alcalina",
+        "2–3 cucharadas por cubo de restos"
+      ],
+      [
+        "Pellets de madera 100 % natural (ENplus A1)",
+        "Sí, con moderación",
+        "Similar a madera virgen",
+        "Máx. 2 % del volumen total"
+      ],
+      [
+        "Carbón mineral o briquetas con acelerantes",
+        "No (prohibida)",
+        "Metales pesados, azufre y químicos",
+        "0 g (desechar en resto)"
+      ],
+      [
+        "Madera pintada, barnizada o aglomerado",
+        "No (prohibida)",
+        "Plomo, cobre, cromo y resinas tóxicas",
+        "0 g (peligrosa para huerto)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bluelab Soil pH Pen",
+      "badge": "Control de Alcalinidad",
+      "bestFor": "Verificar que la ceniza no ha disparado el pH por encima de 8,0",
+      "capacity": "0,0 a 14,0 pH",
+      "method": "Electrodo de vidrio de penetración directa",
+      "cycleTime": "Lectura en 15–25 s",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Precisión de ±0,1 pH con compensación automática de temperatura",
+        "Sumergible IP68 para trabajar en exterior sin miedo",
+        "Capuchón hidratante KCl incluido"
+      ],
+      "pros": [
+        "Mide directamente en el compost húmedo sin preparar suspensiones",
+        "Te avisa antes de aplicar compost alcalino a frutales o fresas",
+        "Muy útil también para ajustar el agua de riego del huerto"
+      ],
+      "cons": [
+        "Requiere calibración mensual con tampones pH 4 y 7",
+        "Inversión alta si solo compostas esporádicamente"
+      ],
+      "analysis": "Cuando incorporas ceniza de chimenea en invierno sin medir el efecto acumulado, es muy fácil llevar el compost hacia pH 8,4–8,8 sin notarlo en el olor ni en el color. El Bluelab Soil pH Pen te permite pinchar directamente en distintos niveles del compostador tras la fase de maduración y confirmar que el lote se mantiene dentro del rango seguro de 6,8 a 7,8 antes de repartirlo por el huerto.",
+      "queryES": "Bluelab Soil pH Pen medidor ph",
+      "queryUS": "Bluelab Soil pH Pen"
+    },
+    {
+      "name": "Graf Garantia Thermo-King 400L",
+      "badge": "Compostador Resistente",
+      "bestFor": "Compostar restos de jardín y cocina en invierno añadiendo trazas de ceniza fría",
+      "capacity": "400 litros",
+      "method": "Compostaje térmico aislado en Thermolen",
+      "cycleTime": "2 a 4 meses",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Paredes gruesas aislantes de Thermolen estabilizado UV",
+        "Trampillas inferiores amplias para extracción homogénea",
+        "Ventilación regulable verano/invierno"
+      ],
+      "pros": [
+        "Mantiene actividad térmica incluso en los meses de chimenea",
+        "Material inerte que no se corroe ni reacciona con cenizas alcalinas",
+        "Fácil de mezclar con aireador para dispersar bien la ceniza"
+      ],
+      "cons": [
+        "Nunca eches ceniza con brasas ocultas o fundirás el plástico",
+        "Requiere aireación regular si añades material muy fino"
+      ],
+      "analysis": "La temporada en que más ceniza se genera en casa coincide precisamente con el invierno, cuando los compostadores estándar pierden temperatura. El Graf Garantia Thermo-King 400L conserva mejor el calor interno en los meses fríos, pero exige una precaución absoluta con las chimeneas: guarda la ceniza en un cubo metálico cerrado al menos 4 o 5 días antes de espolvorear una pequeña parte sobre la pila húmeda, ya que una sola brasa latente puede derretir el polipropileno en minutos.",
+      "queryES": "Graf Garantia Thermo-King 400L",
+      "queryUS": "Graf Thermo-King 400L composter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-la-ceniza-tiene-doble-filo-en-el-compost",
+      "heading": "Por qué la ceniza de leña aporta minerales pero frena la biología si te pasas",
+      "level": 2,
+      "paragraphs": [
+        "La madera quemada pierde todo su nitrógeno y su carbono orgánico en forma de gases, dejando concentrados los minerales no volátiles: calcio (20–35 %), potasio (5–8 %), magnesio y fósforo (1–2 %). En pequeñas dosis es un excelente suplemento mineral para tomates, pimientos y frutales.",
+        "El problema reside en que el óxido y el carbonato potásico presentes en la ceniza forman lejía alcalina al mojarse, disparando el pH entre 10 y 12. Tanto las bacterias compostadoras como las lombrices prefieren un pH neutro (6,5–7,5); además, un exceso de alcalinidad transforma el amonio útil en gas amoníaco volátil que se escapa al aire reduciendo el nitrógeno de tu abono."
+      ],
+      "bullets": [
+        "Dosis segura máxima: 200 a 500 g por cada 100 litros de materia orgánica.",
+        "Espolvoréala en capa finísima como si fuera sal, nunca volcada de golpe en un rincón.",
+        "Si notas olor picante a amoníaco tras echar ceniza, has añadido demasiada sobre restos frescos."
+      ]
+    },
+    {
+      "id": "que-cenizas-estan-terminantemente-prohibidas",
+      "heading": "Cenizas prohibidas: carbón mineral, briquetas y maderas tratadas",
+      "level": 2,
+      "paragraphs": [
+        "Solo es segura la ceniza procedente de madera natural sin tratar (encina, roble, haya, olivo, frutales, sarmientos) o de pellets certificados sin aditivos. Nunca vacíes en el compostador las cenizas de una barbacoa donde hayas usado carbón mineral, briquetas con aglutinantes o pastillas químicas de encendido.",
+        "Igualmente peligroso es quemar restos de palets pintados, muebles de aglomerado, madera barnizada o cartones con tintas brillantes en la estufa: los metales pesados (cromo, cobre, arsénico, plomo) no desaparecen con el fuego, sino que se concentran en la ceniza y contaminarán tu huerto durante años."
+      ]
+    },
+    {
+      "id": "regla-de-seguridad-contra-incendios",
+      "heading": "Peligro de incendio: espera 5 días en cubo metálico antes de compostar",
+      "level": 2,
+      "paragraphs": [
+        "Cada invierno se producen incendios en compostadores de plástico y madera por vaciar cenizas aparentemente frías de la chimenea. La ceniza actúa como un aislante térmico extraordinario y puede ocultar rescoldos vivos a más de 300 °C en su interior durante 48 a 72 horas.",
+        "Recoge siempre la ceniza en un cubo metálico con tapa, déjala enfriar a la intemperie durante al menos cuatro o cinco días y remuévela con una pala metálica para verificar que no queda calor antes de acercarla a tu compostador."
+      ],
+      "callout": {
+        "label": "Alternativa de Uso",
+        "text": "Si tienes mucha ceniza de leña en invierno y no quieres saturar el compostador, guarda el sobrante en sacos secos y aplícalo directamente en otoño sobre suelos ácidos o alrededor de vides, olivos y cebollas."
+      }
+    },
+    {
+      "id": "plantas-acidofilas-y-suelos-calizos-donde-evitarla",
+      "heading": "Dónde NO usar compost con ceniza: suelos calizos y plantas acidófilas",
+      "level": 2,
+      "paragraphs": [
+        "Si vives en una zona de suelo muy calizo (pH del terreno por encima de 7,8, frecuente en gran parte del Mediterráneo español y zonas áridas), tu tierra ya tiene exceso de calcio y pH alto; añadir ceniza al compost empeorará la clorosis férrica de tus plantas.",
+        "Tampoco apliques compost enriquecido con ceniza a plantas acidófilas como arándanos, hortensias, camelias, azaleas, fresas, frambuesos o castaños, que sufren bloqueos nutricionales graves en cuanto el sustrato supera pH 6,5."
+      ]
+    },
+    {
+      "id": "ceniza-en-vermicompostera-de-lombrices",
+      "heading": "¿Se puede echar ceniza en una vermicompostera de lombrices?",
+      "level": 2,
+      "paragraphs": [
+        "En general, es mejor evitar la ceniza en vermicomposteras domésticas de bandejas. Las lombrices Eisenia fetida tienen una piel muy permeable y sensible a los cambios bruscos de pH y salinidad.",
+        "Aunque una pizca mínima mezclada con cartón podría neutralizar acidez, resulta mucho más seguro y estable usar harina de concha de ostras o cáscara de huevo pulverizada, que tamponan el pH hacia 7,0 sin riesgo de quemar a la colonia."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánta ceniza puedo echar en un compostador de 400 litros?",
+      "answer": "Como referencia segura, no superes 1,5 a 2 kg de ceniza repartidos a lo largo de todo el llenado del contenedor de 400 litros (unas 2–3 cucharadas soperas por cada cubo de restos de cocina o jardín)."
+    },
+    {
+      "question": "¿La ceniza de barbacoa con carbón vegetal natural sirve para el compost?",
+      "answer": "Si es 100 % carbón vegetal de madera pura encendido con piñas o astillas (sin pastillas parafínicas ni líquidos acelerantes), pequeñas cantidades frías son seguras, e incluso los trocitos de carbonilla sin quemar ayudan a retener nutrientes como biochar."
+    },
+    {
+      "question": "¿Cómo corrijo el compost si ya le eché demasiada ceniza?",
+      "answer": "Mezcla inmediatamente material ácido rico en carbono o nitrógeno suave: posos de café, pinocha seca, hojas de roble, turba rubia o restos abundantes de fruta, riega ligeramente para lavar el exceso de sales alcalinas y comprueba el pH tras dos semanas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadores-jardin-exterior",
+    "graf-garantia-thermo-king-compostador-termico",
+    "keter-mega-composter-650l-analisis",
+    "prosperplast-compogreen-380l-analisis"
+  ]
+}

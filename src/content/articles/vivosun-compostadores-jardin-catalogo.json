@@ -1,0 +1,247 @@
+{
+  "id": 255,
+  "slug": "vivosun-compostadores-jardin-catalogo",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "compostadores-giratorios",
+  "title": "VIVOSUN Compostaje: Tambores, Eléctricos y Sacos de Jardín",
+  "metaDescription": "Evaluamos el catálogo de compostaje de VIVOSUN en Amazon: tambores de 43 galones, compostador eléctrico de cocina y bolsas aireadoras de PE.",
+  "primaryKeyword": "vivosun compostadores",
+  "secondaryKeywords": [
+    "marca vivosun compost",
+    "vivosun jardin amazon",
+    "vivosun tumbler vs electrico",
+    "sacos compost vivosun"
+  ],
+  "searchIntentSummary": "Guía comercial de marca VIVOSUN.",
+  "amazonBrandsModels": [
+    "VIVOSUN Dual Rotating 43 Gal",
+    "VIVOSUN Electric Kitchen Composter 4L",
+    "VIVOSUN Compost Bag"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "160 L tambor / 4 L eléctrico",
+    "methodOrPhase": "Doble cámara y deshidratación",
+    "cycleOrTemp": "4–8 semanas / 4–6 horas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-05",
+  "publishedAt": "2027-04-05",
+  "updatedAt": "2027-04-05",
+  "readTime": "7 min de lectura",
+  "wordCount": 1340,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "VIVOSUN ofrece tres soluciones de compostaje con buena relación calidad-precio en Amazon según tu espacio: el tambor giratorio doble de 43 galones (~160 L) es su producto estrella para terrazas y jardines medianos que buscan compost continuo por tandas; su compostador eléctrico de 4 L compite con los deshidratadores de cocina a menor coste; y sus bolsas de compostaje de PE con cremallera son la alternativa económica para acumular hojas de otoño.",
+  "comparisonTable": {
+    "caption": "Comparativa del catálogo de compostaje VIVOSUN en Amazon",
+    "headers": [
+      "Modelo VIVOSUN",
+      "Tipo",
+      "Capacidad",
+      "Ubicación recomendada",
+      "Velocidad de proceso"
+    ],
+    "rows": [
+      [
+        "VIVOSUN Dual Rotating 43 Gal",
+        "Tambor giratorio doble cámara",
+        "160 litros (2 x 80 L)",
+        "Jardín, patio o terraza amplia",
+        "4–8 semanas por cámara"
+      ],
+      [
+        "VIVOSUN Electric Kitchen Composter 4L",
+        "Deshidratador-triturador de encimera",
+        "4 litros por ciclo",
+        "Interior (encimera de cocina)",
+        "3–6 horas por lote"
+      ],
+      [
+        "VIVOSUN Compost Bag",
+        "Saco de PE transpirable con ventana",
+        "~130–300 L según pack",
+        "Jardín o rincón de huerto",
+        "3–6 meses (compostaje lento)"
+      ],
+      [
+        "FCMP Outdoor IM4000 (referencia rival)",
+        "Tambor giratorio doble cámara",
+        "140 litros",
+        "Patio o jardín",
+        "4–8 semanas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "VIVOSUN Dual Rotating 43 Gal",
+      "badge": "Best-seller de la marca",
+      "bestFor": "Hogares de 2 a 4 personas con patio o jardín que quieren compostar sin roedores",
+      "capacity": "43 galones (~160 litros) en 2 cámaras independientes",
+      "method": "Compostaje aeróbico giratorio sobre eje metálico",
+      "cycleTime": "4 a 8 semanas por cámara bien equilibrada",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Doble compartimento: llenas un lado mientras el otro madura",
+        "Puertas correderas amplias y ventilación regulable en los laterales",
+        "Aletas internas mezcladoras que rompen grumos al girar"
+      ],
+      "pros": [
+        "Completamente elevado del suelo: inaccesible para ratas, topos y perros",
+        "Volteo sin esfuerzo físico ni horca: solo das 5–6 vueltas cada dos días",
+        "Precio muy competitivo frente a marcas europeas similares"
+      ],
+      "cons": [
+        "Montaje con múltiples tornillos que lleva 40–60 minutos",
+        "Las puertas correderas pueden trabarse un poco si quedan restos en la guía"
+      ],
+      "analysis": "El tambor doble de 43 galones de VIVOSUN es uno de los compostadores giratorios más vendidos en Amazon por su equilibrio entre capacidad y precio. Dividir los 160 litros en dos cámaras resuelve el clásico dilema del compostador único: nunca mezclas restos crudos de hoy con el compost que ya está madurando para el huerto. Su estructura de acero pintado eleva el tambor lo suficiente como para meter una carretilla o bandeja debajo al vaciarlo, mientras que las aletas internas evitan que la masa gire en bloque sin oxigenarse. Para sacar el máximo partido, recuerda no sobrepasar el 70 % de llenado en cada lado y añadir siempre cartón picado u hojas secas junto a los restos de cocina para que no se formen bolas húmedas.",
+      "queryES": "VIVOSUN compostador giratorio 160L",
+      "queryUS": "VIVOSUN Dual Rotating Compost Bin 43 Gal"
+    },
+    {
+      "name": "VIVOSUN Electric Kitchen Composter 4L",
+      "badge": "Alternativa económica en cocina",
+      "bestFor": "Pisos sin terraza que quieren reducir basura orgánica a un precio más bajo que Lomi",
+      "capacity": "Cubeta de 4 litros (mayor que Lomi Classic)",
+      "method": "Deshidratación térmica + cuchillas trituradoras",
+      "cycleTime": "3 a 6 horas según modo",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Cubeta antiadherente de 4 litros con modo de autolimpieza",
+        "Filtro de carbón activo reemplazable de gran tamaño",
+        "Panel táctil superior con indicador de ciclo y cambio de filtro"
+      ],
+      "pros": [
+        "Capacidad de 4 L superior a la media de deshidratadores compactos de 2,5–3 L",
+        "Cuesta notablemente menos que marcas premium como Pela Lomi",
+        "Modo de autolimpieza con agua que facilita despegar restos azucarados"
+      ],
+      "cons": [
+        "Produce precompost seco (no compost microbiano vivo)",
+        "Filtro propio que conviene tener en stock para reponer cada 3 meses"
+      ],
+      "analysis": "VIVOSUN trasladó su experiencia en equipamiento de cultivo interior al segmento de deshidratadores de cocina con este modelo de 4 litros. Frente a competidores que ofrecen cubetas de apenas 2,5 o 3 litros, ese litro extra se agradece en días de mucha cocina para no tener que dividir los restos en dos tandas. Su funcionamiento sigue el patrón probado de calentamiento, molienda y secado en pocas horas, reduciendo el volumen en torno al 80–90 % sin olores si el filtro de carbón está al día. Es una opción pragmática si buscas funcionalidad pura a menor precio sin pagar el sobrecoste de marketing de marcas de diseño.",
+      "queryES": "VIVOSUN compostadora electrica cocina",
+      "queryUS": "VIVOSUN Electric Kitchen Composter 4L"
+    },
+    {
+      "name": "VIVOSUN Compost Bag",
+      "badge": "Solución low-cost hojas",
+      "bestFor": "Compostar hojas de otoño, césped seco o guardar mantillo en huertos temporales",
+      "capacity": "Packs de 34 galones (~130 L) o 80 galones (~300 L)",
+      "method": "Bolsa de polietileno (PE) con aireación y ventana inferior",
+      "cycleTime": "3 a 6 meses en pila estática",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Material de polietileno tejido resistente a roturas con asas superiores",
+        "Ventana inferior con velcro para extraer compost maduro del fondo",
+        "Plegable completamente plano cuando no se utiliza"
+      ],
+      "pros": [
+        "Precio mínimo por litro de capacidad",
+        "Se guarda en cualquier cajón al terminar la temporada",
+        "Útil como compostador auxiliar en otoño cuando el principal se llena de hojas"
+      ],
+      "cons": [
+        "No protege frente a ratas si echas restos de comida atractivos",
+        "Al ser blando, pierde forma si lo dejas medio vacío y sin material rígido"
+      ],
+      "analysis": "Las bolsas de compostaje VIVOSUN no pretenden sustituir a un compostador térmico rígido para restos de cocina, pero cumplen un papel muy práctico como refuerzo estacional. Cuando llega noviembre y tu jardín se cubre de hojas secas, llenar dos o tres sacos de PE con hojas humedecidas y algo de césped o acelerador te permite producir mantillo de hojas durante el invierno sin saturar tu tambor giratorio. Su cremallera superior frena la lluvia excesiva y la solapa inferior permite ir sacando el material ya oscuro de la base.",
+      "queryES": "VIVOSUN bolsa compostaje jardin",
+      "queryUS": "VIVOSUN Compost Bag PE"
+    },
+    {
+      "name": "FCMP Outdoor IM4000 (referencia rival)",
+      "badge": "Rival directo en tambor",
+      "bestFor": "Comparativa directa de tambores de doble cámara alrededor de 140–160 L",
+      "capacity": "140 litros (37 galones)",
+      "method": "Tambor giratorio octagonal de polipropileno reciclado",
+      "cycleTime": "4 a 8 semanas",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Cuerpo octagonal que facilita el volteo manual y la mezcla interna",
+        "Fabricado en plástico 100 % reciclado resistente a UV",
+        "Doble cámara con puertas deslizantes grandes"
+      ],
+      "pros": [
+        "Plástico ligeramente más grueso y muy probado en climas fríos",
+        "Fácil de agarrar por las aristas octagonales al girar"
+      ],
+      "cons": [
+        "Capacidad algo menor (140 L frente a 160 L de VIVOSUN)"
+      ],
+      "analysis": "Al comparar el VIVOSUN Dual Rotating 43 Gal con el clásico FCMP Outdoor IM4000, VIVOSUN ofrece 20 litros extra de capacidad útil a un precio normalmente igual o algo inferior, mientras que FCMP destaca por sus aristas octagonales cómodas de girar y su trayectoria de durabilidad en exteriores.",
+      "queryES": "FCMP Outdoor IM4000",
+      "queryUS": "FCMP Outdoor IM4000 Tumbling Composter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-sacar-partido-al-tambor-vivosun-43-gal",
+      "heading": "Cómo usar el tambor doble VIVOSUN 43 Gal sin apelmazar el compost",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común en cualquier compostador giratorio de doble cámara es girar el tambor todos los días echando solo restos de verdura húmedos. Sin material seco fibroso, el movimiento circular actúa como una hormigonera y convierte las peladuras en bolas compactas pegajosas que huelen mal por dentro.",
+        "Para lograr compost suelto en 5 o 6 semanas con el VIVOSUN 43 Gal, añade un puñado de cartón picado, hojas secas o virutas de madera cada vez que metas restos de cocina, y da solo 4 o 5 vueltas suaves cada dos o tres días. Cuando la cámara 1 alcance el 75 % de su capacidad, ciérrala para que madure sin añadir nada nuevo y empieza a llenar la cámara 2."
+      ],
+      "bullets": [
+        "No llenes cada cámara al 100 %: deja un 25 % de aire libre para que el material caiga al girar.",
+        "Incluye un par de puñados de compost viejo o tierra de jardín al arrancar cada lote para inocular bacterias."
+      ]
+    },
+    {
+      "id": "calidad-constructiva-y-proteccion-solar",
+      "heading": "Materiales, tornillería y ubicación en exterior",
+      "level": 2,
+      "paragraphs": [
+        "VIVOSUN fabrica sus tambores en polipropileno tratado contra rayos UV y soportes de acero con recubrimiento en polvo. Para alargar la vida útil de los tornillos y evitar holguras en el eje tras varias temporadas al sol y la lluvia, aplica una gota de fijador de roscas o revisa el apriete de las tuercas al cabo del primer año.",
+        "Coloca el tambor en una zona que reciba sol moderado de mañana (ayuda a calentar la cámara en invierno) pero evita el sol abrasador continuo de verano si vives en climas muy cálidos donde el plástico negro podría resecar en exceso la mezcla."
+      ],
+      "callout": {
+        "label": "Truco de montaje",
+        "text": "Al montar el VIVOSUN Dual Rotating 43 Gal, no aprietes del todo ningún tornillo hasta tener ensamblado todo el poliedro del tambor; así las piezas encajarán sin forzar las roscas."
+      }
+    },
+    {
+      "id": "diferencia-entre-tambor-electrico-y-bolsas-vivosun",
+      "heading": "Combinar sistemas: cuándo usar bolsas, tambor o eléctrico",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios combinan dos formatos de la propia marca según el tipo de residuo. Si tienes huerto pequeño, el tambor de 43 galones procesa tus restos de cocina todo el año, mientras que una o dos VIVOSUN Compost Bags de 300 L recogen el exceso de hojas y podas verdes de otoño e invierno sin colapsar el tambor.",
+        "Por su parte, el modelo eléctrico de 4 L tiene sentido en pisos sin espacio exterior o en cocinas donde quieres reducir volumen antes de llevar el precompost seco a una parcela de fin de semana."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué producto VIVOSUN elegir según tu vivienda",
+    "paragraphs": [
+      "Si cuentas con patio, terraza amplia o jardín, el VIVOSUN Dual Rotating 43 Gal es con diferencia la compra más rentable y equilibrada de todo su catálogo. Sus 160 litros en doble cámara permiten compostar durante todo el año sin malos olores, sin ratas y sin el esfuerzo físico de voltear una pila en el suelo con horca.",
+      "Reserva la VIVOSUN Compost Bag únicamente para restos vegetales secos, hojas de otoño o césped en una esquina del jardín (nunca para restos de cocina atractivos para roedores). Y si vives en un piso sin balcón amplio, el VIVOSUN Electric Kitchen Composter 4L ofrece una cubeta más generosa y un precio más contenido que otras marcas de encimera, siempre teniendo claro que entrega precompost deshidratado que debes mezclar con tierra antes de usarlo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El tambor VIVOSUN de 43 galones sirve para lombrices californianas?",
+      "answer": "No es recomendable para lombrices. Al ser un tambor aéreo elevado que alcanza temperaturas altas al sol y gira periódicamente, las lombrices sufren golpes y estrés térmico. Para lombrices usa un vermicompostador de bandejas."
+    },
+    {
+      "question": "¿Cuánto peso soporta la estructura metálica del VIVOSUN 43 Gal?",
+      "answer": "Soporta sin problemas las dos cámaras llenas hasta el 75 % con materia húmeda (unos 80–100 kg repartidos), siempre que esté apoyado sobre una superficie firme y nivelada."
+    },
+    {
+      "question": "¿Las bolsas VIVOSUN Compost Bag son impermeables?",
+      "answer": "El tejido de PE resiste la lluvia ligera y retiene la humedad interior mejor que una malla abierta, pero no es hermético al 100 %, lo cual es positivo para evitar encharcamientos anaeróbicos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadores-giratorios-tambor",
+    "fcmp-outdoor-im4000-compostador-giratorio",
+    "joraform-jora-jk125-compostador-termico-giratorio",
+    "vivosun-compostador-giratorio-160l-analisis"
+  ]
+}

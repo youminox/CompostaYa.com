@@ -1,0 +1,218 @@
+{
+  "id": 125,
+  "slug": "airthereal-revive-r500-compostador-electrico",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "compostadoras-electricas",
+  "title": "Airthereal Revive R500: Análisis de la Alternativa Económica",
+  "metaDescription": "Evaluamos Airthereal Revive R500 (2,5L): cuchillas tipo tiburón desmontables, tapa transparente, consumo eléctrico real y pros frente a Lomi.",
+  "primaryKeyword": "airthereal revive r500",
+  "secondaryKeywords": [
+    "airthereal revive opiniones",
+    "airthereal r500 amazon",
+    "compostador electrico barato",
+    "airthereal compostera"
+  ],
+  "searchIntentSummary": "Análisis comercial del modelo económico Airthereal Revive R500.",
+  "amazonBrandsModels": [
+    "Airthereal Revive R500",
+    "VIVOSUN Electric Kitchen Composter",
+    "Pela Lomi Classic"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Cubeta 2,5 litros (reduce 90 %)",
+    "methodOrPhase": "Deshidratado + Triturado SHARK",
+    "cycleOrTemp": "Ciclo 2 a 5 horas (500 W)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-30",
+  "publishedAt": "2027-01-30",
+  "updatedAt": "2027-01-30",
+  "readTime": "7 min de lectura",
+  "wordCount": 1570,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Airthereal Revive R500 es una de las opciones económicas más equilibradas entre los deshidratadores eléctricos de encimera. Con cubeta de 2,5 litros, tapa superior transparente para vigilar el proceso y cuchillas desmontables que facilitan la limpieza, ofrece resultados casi idénticos a modelos que cuestan el doble como Pela Lomi, aunque produce pre-compost seco y no humus vivo.",
+  "comparisonTable": {
+    "caption": "Comparativa de Airthereal Revive R500 frente a VIVOSUN y Pela Lomi Classic",
+    "headers": [
+      "Modelo",
+      "Capacidad cubeta",
+      "Potencia / Consumo",
+      "Tiempo de ciclo",
+      "Cuchillas desmontables",
+      "Filtro de olor"
+    ],
+    "rows": [
+      [
+        "Airthereal Revive R500",
+        "2,5 litros",
+        "500 W (~0,65 kWh/ciclo)",
+        "2 a 5 horas",
+        "Sí (fácil desatasco)",
+        "Cartucho carbón activo superior"
+      ],
+      [
+        "VIVOSUN Electric Kitchen Composter",
+        "2,5 litros",
+        "500 W (~0,7 kWh/ciclo)",
+        "3 a 6 horas",
+        "Fijas en cubeta",
+        "Doble cartucho de carbón"
+      ],
+      [
+        "Pela Lomi Classic",
+        "3,0 litros",
+        "500 W (~0,8 kWh/ciclo)",
+        "4 a 20 horas (según modo)",
+        "Fijas en cubeta",
+        "Dos depósitos rellenables de carbón"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Airthereal Revive R500",
+      "badge": "Mejor Relación Precio",
+      "bestFor": "Hogares de 1 a 3 personas que buscan reducir volumen de basura orgánica sin gastar 400 €",
+      "capacity": "2,5 litros útiles",
+      "method": "Calentamiento térmico, trituración por cuchillas y ventilación filtrada",
+      "cycleTime": "2 a 5 horas según humedad de los restos",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Cuchillas tipo aleta de tiburón extraíbles para limpiar o desatascar sin herramientas",
+        "Tapa de cristal templado transparente que permite ver la fase del triturado",
+        "Nivel sonoro contenido por debajo de 45–50 dB en fase normal"
+      ],
+      "pros": [
+        "Precio muy inferior al de marcas pioneras como Lomi o FoodCycler",
+        "Poder desmontar las cuchillas evita atascos irreversibles y facilita el lavado en lavavajillas",
+        "Ocupa poco espacio en la encimera (aprox. 26 x 26 x 32 cm)"
+      ],
+      "cons": [
+        "La cubeta de 2,5 L se queda justa para familias de 4 o más personas que cocinan a diario",
+        "Los filtros de carbón activo requieren reemplazo cada 3–6 meses"
+      ],
+      "analysis": "El Airthereal Revive R500 destaca en un detalle de ingeniería que muchos competidores más caros pasan por alto: sus cuchillas inferiores se pueden extraer girando una rosca superior tras terminar el ciclo. Cualquiera que haya usado un compostador eléctrico sabe que los restos fibrosos de apio, cáscaras de maíz o huesos blandos tienden a enrollarse en el eje. Poder sacar las cuchillas en cinco segundos para limpiar el revestimiento antiadherente prolonga la vida útil del motor y evita olores residuales. Su tapa transparente también aporta valor práctico, pues ves de inmediato si los restos están demasiado húmedos o si ya se han pulverizado en serrín seco. A nivel eléctrico, un ciclo completo de 3,5 horas consume alrededor de 0,65 kWh, un gasto muy moderado para convertir casi dos kilos de restos húmedos en un puñado seco e inodoro.",
+      "queryES": "Airthereal Revive R500 compostador electrico",
+      "queryUS": "Airthereal Revive R500 Electric Kitchen Composter"
+    },
+    {
+      "name": "VIVOSUN Electric Kitchen Composter",
+      "badge": "Rival Directo Económico",
+      "bestFor": "Usuarios que priorizan doble filtro de carbón en cocinas cerradas",
+      "capacity": "2,5 litros",
+      "method": "Secado y molienda automática con modo autolimpieza",
+      "cycleTime": "3 a 6 horas",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Doble cámara de carbón activado para minimizar olores de pescado o col",
+        "Función de autolimpieza con agua tibia",
+        "Sensor automático de humedad que ajusta la duración"
+      ],
+      "pros": [
+        "Control de olores muy sólido gracias al doble cartucho filtrante",
+        "Diseño cilíndrico compacto y botón único intuitivo"
+      ],
+      "cons": [
+        "Las cuchillas fijas complican la limpieza manual si se caramelizan azúcares en el fondo",
+        "Tapa opaca sin visor del estado interior"
+      ],
+      "analysis": "El VIVOSUN Electric Kitchen Composter comparte prácticamente la misma capacidad y rango de precios que el Airthereal Revive R500. Su ventaja frente al Airthereal reside en el sistema de doble filtro de carbón activo, útil si cocinas a menudo restos olorosos como brócoli o restos de marisco en un piso pequeño sin terraza. Sin embargo, al no permitir desmontar el bloque de cuchillas con la misma facilidad y carecer de tapa transparente, resulta algo menos cómodo en el mantenimiento semanal.",
+      "queryES": "VIVOSUN compostador electrico cocina",
+      "queryUS": "VIVOSUN Electric Kitchen Composter 2.5L"
+    },
+    {
+      "name": "Pela Lomi Classic",
+      "badge": "Referencia Premium",
+      "bestFor": "Quienes necesitan 3 litros de capacidad y modos largos con bioplásticos",
+      "capacity": "3,0 litros",
+      "method": "Deshidratación, triturado y modo Grow con pastillas microbianas",
+      "cycleTime": "4 horas (Express) a 20 horas (Grow)",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Tres programas diferenciados (Eco-Express, Bioplásticos y Grow)",
+        "Cubeta de 3 litros en aluminio fundido con recubrimiento cerámico",
+        "Filtros recargables con carbón a granel (sin cartuchos propietarios)"
+      ],
+      "pros": [
+        "Permite rellenar los filtros con carbón activado económico a granel",
+        "Un 20 % más de capacidad por tanda que el Airthereal R500"
+      ],
+      "cons": [
+        "Precio casi el doble que el Airthereal Revive R500",
+        "El modo Grow de 20 horas dispara el consumo eléctrico anual"
+      ],
+      "analysis": "Pela Lomi Classic es el referente mediático de esta categoría, pero frente al Airthereal Revive R500 cuesta justificar la diferencia de precio si solo buscas reducir tus residuos orgánicos diarios. Lomi ofrece medio litro extra de cubeta y el programa largo Grow, además de filtros recargables con carbón suelto. No obstante, en el modo rápido de 4 horas, la textura del material seco que entrega Lomi es virtualmente indistinguible de la que genera el Airthereal Revive R500 por la mitad de inversión.",
+      "queryES": "Lomi compostador electrico Pela",
+      "queryUS": "Lomi Classic Electric Composter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-sale-realmente-del-airthereal-r500",
+      "heading": "Qué sale realmente del Airthereal Revive R500: ¿compost o pre-compost?",
+      "level": 2,
+      "paragraphs": [
+        "Conviene aclarar este punto técnico antes de comprar cualquier compostador eléctrico de sobremesa. El Airthereal Revive R500 alcanza temperaturas de secado superiores a los 70–85 °C mientras tritura los residuos, lo que elimina el agua libre y esteriliza casi por completo la mezcla. El resultado es un polvo o granulado seco, inodoro y estable que ocupa un 85–90 % menos de volumen que la basura original.",
+        "Ese material no es humus maduro cargado de vida microbiana, sino biomasa orgánica deshidratada (pre-compost). Si lo mezclas directamente en gran proporción con la tierra de una maceta y riegas, puede rehidratarse, generar moho blanco superficial y competir temporalmente por el nitrógeno del sustrato. La forma correcta de aprovecharlo es mezclarlo en proporción máxima 1:10 con tierra de jardín, añadirlo como aporte marrón/verde equilibrado a un compostador exterior o enterrarlo en arriates 3 semanas antes de plantar."
+      ],
+      "bullets": [
+        "Proporción segura en macetas: máximo 1 parte de polvo seco por cada 10 partes de sustrato.",
+        "Tiempo de reposo recomendado tras mezclarlo con tierra húmeda: 2 a 3 semanas antes de trasplantar."
+      ]
+    },
+    {
+      "id": "consumo-electrico-y-ruido-en-cocina",
+      "heading": "Consumo eléctrico real, ruido y mantenimiento de filtros",
+      "level": 2,
+      "paragraphs": [
+        "Con una resistencia calefactora y motor de 500 W modulados por termostato, el Airthereal Revive R500 no consume 500 W de forma continua durante las 3–4 horas del ciclo. El pico de potencia se produce en la primera hora de evaporación; después trabaja de forma intermitente, situando el gasto real entre 0,55 y 0,75 kWh por tanda.",
+        "En cuanto al ruido, funciona con un zumbido suave de ventilador (alrededor de 42–48 dB) interrumpido por breves impulsos del motor cuando las cuchillas rompen fibras secas. Es más silencioso que un lavavajillas o una campana extractora, aunque si duermes en un estudio de un solo ambiente notarás los giros de triturado."
+      ],
+      "callout": {
+        "label": "Ahorro en Filtros",
+        "text": "Para no depender siempre de cartuchos originales caros, muchos usuarios abren la carcasa del filtro de carbón cuando se satura, vacían el carbón agotado y lo rellenan con carbón activado granulado para acuarios."
+      }
+    },
+    {
+      "id": "que-puedes-meter-y-que-debes-evitar",
+      "heading": "Qué residuos admite el R500 y qué puede dañar la cubeta",
+      "level": 2,
+      "paragraphs": [
+        "El Airthereal Revive R500 tritura sin problemas pieles de fruta, restos de verdura, posos de café con filtro de papel, cáscaras de huevo, pan duro y pequeñas sobras cocinadas sin exceso de aceite. Su límite mecánico está en los huesos duros de vaca o cerdo, los huesos grandes de aguacate o melocotón enteros y las mazorcas de maíz enteras, que pueden bloquear las cuchillas.",
+        "También conviene evitar grandes cantidades de azúcar líquido, mermelada o salsas muy grasas: al calentarse, los azúcares se caramelizan en el fondo de la cubeta y forman una costra dura difícil de despegar sin rayar el recubrimiento antiadherente."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: ¿para quién es ideal el Airthereal Revive R500?",
+    "paragraphs": [
+      "El Airthereal Revive R500 es la compra más sensata si vives en un piso urbano de 1 a 3 personas, te molesta el olor del cubo orgánico tradicional y quieres reducir tus bolsas de basura en un 90 % sin pagar el sobreprecio de marcas como Lomi o Vitamix FoodCycler. Sus cuchillas desmontables y su tapa transparente resuelven dos de las quejas más repetidas en esta categoría.",
+      "Sin embargo, si buscas producir abono biológico vivo al instante sin gastar electricidad, te conviene más una vermicompostera de interior o un sistema Bokashi. Y si sois 4 o más en casa y cocináis mucha verdura fresca a diario, necesitarás hacer dos ciclos al día con 2,5 litros o dar el salto a un modelo de 4 a 5 litros de capacidad."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Airthereal Revive R500 hace ruido o huele mal mientras funciona?",
+      "answer": "Su nivel de ruido ronda los 45 dB, similar a una nevera moderna con breves chasquidos al triturar. El filtro de carbón activo retiene prácticamente todos los olores, siempre que lo cambies cada 3–6 meses cuando notes un leve aroma a verdura cocida."
+    },
+    {
+      "question": "¿Puedo echar el polvo que produce directamente en las macetas de interior?",
+      "answer": "No puro ni en capas gruesas sobre la superficie, porque al regar fermentará y creará moho blanco. Mézclalo bien dentro de la tierra en una proporción máxima del 10 % y espera dos semanas antes de plantar."
+    },
+    {
+      "question": "¿Consume mucha electricidad si lo pongo todos los días?",
+      "answer": "Un ciclo medio consume alrededor de 0,65 kWh. Usándolo 4 veces por semana supone unos 11 kWh al mes, lo que equivale a un coste eléctrico muy bajo en la factura doméstica."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadoras-electricas-cocina",
+    "pela-lomi-compostadora-electrica-opiniones",
+    "reencle-prime-compostador-microbiano-analisis",
+    "mejores-compostadoras-domesticas-casa-piso-jardin"
+  ]
+}

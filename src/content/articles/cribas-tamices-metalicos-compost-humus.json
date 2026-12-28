@@ -1,0 +1,212 @@
+{
+  "id": 155,
+  "slug": "cribas-tamices-metalicos-compost-humus",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "accesorios-aceleradores-compost",
+  "title": "Cribas y Tamices Metálicos para Cernir Compost y Humus",
+  "metaDescription": "Desde tamices redondos con mallas intercambiables (3 a 12 mm) hasta cribas rotativas de manivela: cuál elegir para semilleros y recebo de césped.",
+  "primaryKeyword": "criba tamiz para compost y humus",
+  "secondaryKeywords": [
+    "tamizador tierra compost",
+    "malla cernir humus",
+    "tamiz acero inoxidable jardin",
+    "criba redonda compost"
+  ],
+  "searchIntentSummary": "Guía comercial de cribas y tamices para compost maduro.",
+  "amazonBrandsModels": [
+    "Garland Rotary Soil Sieve",
+    "Tamiz Acero Mallas Intercambiables",
+    "Criba Madera Artesanal"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Mallas de 3, 6, 9 y 12 mm",
+    "methodOrPhase": "Cribado manual o rotatorio",
+    "cycleOrTemp": "Para compost < 45 % humedad"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-14",
+  "publishedAt": "2027-02-14",
+  "updatedAt": "2027-02-14",
+  "readTime": "7 min de lectura",
+  "wordCount": 1370,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para cernir compost y humus sin esfuerzo excesivo, elige el formato según tu volumen: un tamiz redondo de acero con mallas intercambiables (3 a 12 mm) es ideal para macetas y semilleros, mientras que una criba rotativa de manivela como la Garland Rotary Soil Sieve multiplica por tres la velocidad al preparar grandes lotes para huerto o recebo de césped.",
+  "comparisonTable": {
+    "caption": "Comparativa de tipos de cribas y tamices para compost maduro y humus",
+    "headers": [
+      "Modelo / Tipo",
+      "Formato y mecanismo",
+      "Luz de malla disponible",
+      "Volumen recomendado",
+      "Ergonomía",
+      "Precio"
+    ],
+    "rows": [
+      [
+        "Garland Rotary Soil Sieve",
+        "Tambor rotativo con manivela",
+        "6 mm y 12 mm (intercambiables)",
+        "Medio-alto (50 a 300+ litros)",
+        "Muy alta (apoyado en carretilla)",
+        "€€"
+      ],
+      [
+        "Tamiz Acero Mallas Intercambiables",
+        "Aro redondo de 30-40 cm",
+        "3, 6, 9 y 12 mm",
+        "Pequeño-medio (macetas, humus)",
+        "Media (requiere agitar con brazos)",
+        "€"
+      ],
+      [
+        "Criba Madera Artesanal / Rectangular",
+        "Marco cuadrado o rectangular",
+        "Fija (habitualmente 8-12 mm)",
+        "Medio (encaja sobre carretilla)",
+        "Buena si desliza sobre carriles",
+        "€€"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Garland Rotary Soil Sieve",
+      "badge": "Ganador en Volumen / Menor Esfuerzo",
+      "bestFor": "Jardines con compostador de 300-600 L que tamizan lotes grandes para huerto o césped",
+      "capacity": "Tambor de 40 cm de diámetro",
+      "method": "Cribado rotatorio continuo con manivela",
+      "cycleTime": "Hasta 100 litros cada 10 minutos",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Estructura metálica galvanizada con rodillos suaves",
+        "Incluye dos mallas intercambiables de 6 mm y 12 mm",
+        "Brazos extensibles para apoyar firmemente sobre carretillas o cubos"
+      ],
+      "pros": [
+        "Cero sacudidas de espalda y muñecas: solo giras la manivela",
+        "El material grueso sale por un extremo sin tener que vaciar el tamiz a mano",
+        "Malla de 6 mm perfecta para recebo de césped y 12 mm para bancales"
+      ],
+      "cons": [
+        "Ocupa más volumen al guardarlo que un tamiz plano",
+        "Si el compost está muy embarrado, las palas internas no lo disgregan solas"
+      ],
+      "analysis": "La criba rotativa Garland Rotary Soil Sieve cambia por completo la tarea de tamizar compost cuando pasas de unas pocas macetas a cosechar 100 o 200 litros de un compostador de jardín. Con una criba plana tradicional acabas con los antebrazos cargados a los diez minutos de zarandear tierra húmeda. Con la Garland, apoyas las patas sobre una carretilla, echas dos paladas dentro del tambor y giras la manivela con una mano: las púas interiores rompen los terrones blandos, el compost fino cae directo a la carretilla y los palos, piedras y huesos quedan retenidos para devolverlos al compostador. Sus dos mallas incluidas (6 mm para césped o semilleros y 12 mm para acolchado de huerta) cubren casi todos los usos domésticos.",
+      "queryES": "Garland Rotary Soil Sieve tamiz compost",
+      "queryUS": "Garland Rotary Soil Sieve"
+    },
+    {
+      "name": "Tamiz Acero Mallas Intercambiables",
+      "badge": "Mejor Calidad-Precio / Semilleros",
+      "bestFor": "Balcones, mesas de cultivo, vermicompostadores y preparación de sustrato fino para semilleros",
+      "capacity": "30 a 40 cm de diámetro",
+      "method": "Cernido manual por vibración",
+      "cycleTime": "Ideal para cubos de 10 a 30 litros",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Cuerpo de acero inoxidable resistente al óxido tras lavar con agua",
+        "Pack habitual con 3 o 4 mallas intercambiables (3, 6, 9 y 12 mm)",
+        "Borde enrollado para sujetar cómodamente sin cortes"
+      ],
+      "pros": [
+        "Muy económico y ocupa mínimo espacio colgado en un gancho",
+        "La malla ultrafina de 3 mm deja el humus de lombriz como terciopelo para semilleros",
+        "Acero inoxidable que no se oxida ni se pudre aunque quede húmedo"
+      ],
+      "cons": [
+        "Lento si quieres cribar una carretilla entera",
+        "Exige vaciar manualmente los rechazos tras cada palada"
+      ],
+      "analysis": "Los tamices redondos de acero inoxidable con discos intercambiables (muy populares en Amazon entre 18 y 30 euros) son la herramienta básica perfecta si tienes un vermicompostador o un tambor pequeño de terraza. Su mayor ventaja frente a las cribas rotativas es que suelen incluir una malla fina de 3 mm, indispensable cuando quieres separar cápsulas (cocoon) de lombriz o preparar una mezcla ultraligera para sembrar semillas pequeñas de lechuga, albahaca o tomate. Al estar fabricados en acero inoxidable, puedes enjuagarlos bajo el grifo al terminar sin miedo a la corrosión.",
+      "queryES": "tamiz jardin acero inoxidable mallas intercambiables compost",
+      "queryUS": "Stainless Steel Garden Sieve Interchangeable Mesh"
+    },
+    {
+      "name": "Criba Madera Artesanal",
+      "badge": "Clásica Sobre Carretilla",
+      "bestFor": "Huertos tradicionales que prefieren una criba amplia para trabajar con pala directamente",
+      "capacity": "60 x 40 cm aproximados",
+      "method": "Fricción y deslizamiento sobre marco rígido",
+      "cycleTime": "Rápida para cargas de carretilla",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Marco amplio de madera tratada con listones de apoyo",
+        "Malla galvanizada de acero rígida (habitualmente 10 o 12 mm)",
+        "Superficie grande que permite frotar el compost con guantes o pala"
+      ],
+      "pros": [
+        "Permite echar paladas enteras de compost sin que se desborde",
+        "Al frotar los terrones contra la malla rígida rinde bien incluso con compost algo húmedo",
+        "Muy estable apoyada sobre los bordes de una carretilla"
+      ],
+      "cons": [
+        "Malla fija no intercambiable en la mayoría de modelos",
+        "La madera requiere guardarse bajo techo para no pudrirse"
+      ],
+      "analysis": "La criba rectangular de madera con malla metálica clavada es la opción clásica de toda la vida en el huerto. Aunque carece de la comodidad de giro de la Garland o de la finura de 3 mm del tamiz inoxidable redondo, tiene un punto fuerte claro: su gran superficie permite apoyar los brazos y frotar el compost semi-húmedo contra la rejilla con un listón o con las manos enguantadas, deshaciendo grumos que en otros tamices solo rebotarían.",
+      "queryES": "criba madera tamizar tierra compost",
+      "queryUS": "Wooden Garden Soil Sifter Screen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-tamano-de-malla-elegir-segun-el-uso",
+      "heading": "Qué luz de malla necesitas: 3 mm, 6 mm o 12 mm",
+      "level": 2,
+      "paragraphs": [
+        "Elegir mal el tamaño de los agujeros de la criba es el motivo principal de frustración al cernir compost. Una malla demasiado fina aplicada a un compost de jardín todavía algo húmedo se tapona a los treinta segundos; una demasiado gruesa deja pasar trozos duros que estorban en macetas pequeñas.",
+        "La regla práctica es adaptar la malla al destino final del abono:"
+      ],
+      "bullets": [
+        "Malla de 3 a 4 mm: exclusiva para humus de lombriz seco y sustratos de semillero muy finos.",
+        "Malla de 6 mm: el estándar más versátil. Ideal para recebo (topdressing) de césped y macetas de balcón.",
+        "Malla de 10 a 12 mm: perfecta para compost de huerta y bancales exteriores donde unas pequeñas astillas ayudan a airear la tierra."
+      ]
+    },
+    {
+      "id": "la-humedad-del-compost-antes-de-cribar",
+      "heading": "El secreto para que el compost caiga suelto: la humedad previa",
+      "level": 2,
+      "paragraphs": [
+        "Ninguna criba —ni siquiera la rotativa de manivela— funciona bien si el compost está empapado. Cuando el material supera el 55 % de humedad, las partículas finas forman bolas pegajosas que obstruyen los alambres de acero.",
+        "Antes de tamizar, extiende el lote cosechado sobre una lona al aire libre durante 24 o 48 horas a la sombra o bajo un sol suave. Cuando adquiera textura terrosa y suelta (alrededor del 35-45 % de humedad), pasará por el tamiz en una fracción del tiempo."
+      ],
+      "callout": {
+        "label": "Qué hacer con el rechazo",
+        "text": "Nunca tires a la basura los trozos gruesos (ramitas, cáscaras de huevo enteras, huesos de fruta) que quedan encima de la criba. Devuélvelos al compostador vacío: están recubiertos de microorganismos activos y acelerarán tu próximo lote."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: qué criba metálica comprar según tu espacio",
+    "paragraphs": [
+      "Para elegir con acierto, mide primero cuántos litros de compost o humus tamizas al año. Si trabajas con una vermicompostera de balcón o un tambor pequeño de 60-100 litros y tu objetivo es nutrir macetas y semilleros, un tamiz redondo de acero inoxidable con mallas intercambiables (3, 6 y 12 mm) por unos 20-25 euros te durará toda la vida y apenas ocupa espacio.",
+      "En cambio, si gestionas un compostador de jardín de 300 a 600 litros, preparas bancales en primavera o haces recebo anual en el césped, invertir en una criba rotativa de manivela como la Garland Rotary Soil Sieve te ahorrará horas de trabajo físico y protegerá tu espalda y muñecas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es mejor tamiz de acero inoxidable o galvanizado?",
+      "answer": "El acero inoxidable resiste mejor la humedad y el lavado frecuente con agua en tamices de mano. En cribas rotativas grandes, el acero galvanizado ofrece suficiente rigidez estructural a un coste razonable si se guarda seco."
+    },
+    {
+      "question": "¿Se puede tamizar humus de lombriz recién cosechado?",
+      "answer": "Solo si lo dejas orear un par de días extendido en una bandeja para que baje su humedad superficial. Recién sacado suele estar demasiado pastoso para mallas de 3 o 6 mm."
+    },
+    {
+      "question": "¿Qué hago si el compost se queda pegado en la malla durante el cribado?",
+      "answer": "No uses objetos metálicos afilados que deformen la rejilla; pasa un cepillo de cerdas duras por el reverso y deja secar el lote unas horas más."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-aireadores-tamices-aceleradores-compost",
+    "como-hacer-te-de-compost-aireado-aact",
+    "diferencia-te-de-compost-extracto-y-lixiviado",
+    "purin-de-ortigas-casero-receta-y-dilucion"
+  ]
+}

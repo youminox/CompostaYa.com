@@ -1,0 +1,202 @@
+{
+  "id": 206,
+  "slug": "envases-carton-manchados-grasa-pizza-donde-van",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bokashi-cubos-cocina",
+  "title": "Cajas de Pizza con Grasa y Servilletas: ¿Papel o Compost?",
+  "metaDescription": "Por qué el cartón con aceite no se recicla en el contenedor azul y cómo aprovechar los trozos limpios y sucios en compostaje doméstico o contenedor marrón.",
+  "primaryKeyword": "caja pizza manchada grasa reciclaje compost",
+  "secondaryKeywords": [
+    "donde tirar caja pizza",
+    "servilletas usadas contenedor marron",
+    "papel cocina en compost"
+  ],
+  "searchIntentSummary": "Guía de reciclaje orgánico de altísima consulta en España y Latam.",
+  "amazonBrandsModels": [
+    "BioBag Bolsas Compostables 10L",
+    "Brabantia Sort & Go 6L"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "C:N 350:1 (cartón limpio)",
+    "methodOrPhase": "Separación y compostaje",
+    "cycleOrTemp": "Degradación en 4–8 semanas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-11",
+  "publishedAt": "2027-03-11",
+  "updatedAt": "2027-03-11",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las cajas de pizza manchadas de aceite, queso o salsa nunca deben ir al contenedor azul de papel porque la grasa impide repulpar la fibra y estropea lotes enteros de reciclaje. La tapa limpia se recicla en el azul (o se pica como material marrón para el compost), mientras que la base grasienta y las servilletas usadas van al contenedor marrón de orgánica o, en trozos pequeños, a un compostador térmico exterior o cubo Bokashi.",
+  "comparisonTable": {
+    "caption": "Guía rápida de destino para papel, cartón y servilletas con restos de comida",
+    "headers": [
+      "Residuo doméstico",
+      "Contenedor municipal",
+      "¿Apto para compostador de jardín?",
+      "¿Apto para vermicompostera?"
+    ],
+    "rows": [
+      [
+        "Tapa de caja de pizza sin grasa",
+        "Contenedor azul (papel)",
+        "Sí (picado en tiras como marrón)",
+        "Sí (humedecido como cama)"
+      ],
+      [
+        "Base de cartón con aceite y queso",
+        "Contenedor marrón (orgánica)",
+        "Sí, en trozos pequeños bien mezclados",
+        "Evitar si tiene mucha grasa o sal"
+      ],
+      [
+        "Servilletas de papel con comida",
+        "Contenedor marrón (orgánica)",
+        "Sí, absorben exceso de humedad",
+        "Solo pocas y sin aceites pesados"
+      ],
+      [
+        "Papel con lejía, limpiacristales o barniz",
+        "Contenedor gris (resto)",
+        "No (químicos y recubrimientos)",
+        "No (tóxico para lombrices)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "BioBag Bolsas Compostables 10L",
+      "badge": "Norma EN 13432",
+      "bestFor": "Recoger servilletas usadas, restos de cocina y cartón sucio para el contenedor marrón",
+      "capacity": "10 litros por bolsa",
+      "method": "Bioplástico vegetal compostable certificado",
+      "cycleTime": "Descomposición industrial en 6–12 semanas",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Certificación europea EN 13432 y OK Compost",
+        "Material transpirable que reduce la condensación en el cubo",
+        "Resistencia adecuada para cubos de encimera de 5 a 10 L"
+      ],
+      "pros": [
+        "Evitan que el cubo bajo fregadero se manche con aceites o salsas",
+        "Cumplen los requisitos de las plantas municipales de biogás y compost",
+        "Transpiran humedad y retrasan el mal olor respecto al plástico normal"
+      ],
+      "cons": [
+        "En compostadores domésticos fríos tardan varios meses en desaparecer",
+        "Si se dejan más de 4 días con restos muy líquidos pueden reblandecerse"
+      ],
+      "analysis": "Cuando separas servilletas con aceite y restos de cartón sucio para llevarlos al contenedor marrón municipal, usar bolsas de plástico convencional contamina todo el proceso. Las BioBag de 10 litros están fabricadas con almidón vegetal transpirable certificado bajo la norma EN 13432, lo que permite depositar la bolsa cerrada directamente en el contenedor de orgánica sin ensuciarte las manos. Su transpirabilidad reduce la humedad acumulada dentro del cubo doméstico y frena la fermentación anaeróbica durante 3 o 4 días.",
+      "queryES": "BioBag bolsas compostables 10L",
+      "queryUS": "BioBag compostable food scrap bags"
+    },
+    {
+      "name": "Brabantia Sort & Go 6L",
+      "badge": "Cubo Higiénico de Cocina",
+      "bestFor": "Guardar en encimera o puerta de armario restos orgánicos y servilletas",
+      "capacity": "6 litros",
+      "method": "Cubo compacto lavable con asa y soporte mural",
+      "cycleTime": "Vaciado cada 2–3 días",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Tapa abatible que se queda abierta mientras cocinas",
+        "Soporte incluido para colgar en pared o interior de puerta",
+        "Borde superior que oculta el doblez de la bolsa compostable"
+      ],
+      "pros": [
+        "Tamaño ideal para vaciar antes de que aparezcan mosquitas",
+        "Fácil de limpiar en lavavajillas o bajo el grifo",
+        "Acabado liso sin recovecos donde quede grasa incrustada"
+      ],
+      "cons": [
+        "No incluye filtro de carbón activo integrado",
+        "Capacidad justa si cocinas para más de cuatro personas al día"
+      ],
+      "analysis": "El Brabantia Sort & Go de 6 litros encaja a la perfección en el flujo diario de separar restos vegetales, servilletas manchadas y bolsas de té sin ocupar media encimera. Puedes apoyarlo junto a la tabla de cortar mientras preparas la cena con la tapa abierta en posición fija y luego colgarlo en el soporte interior de la puerta bajo el fregadero. Al ser de 6 litros, te obliga de forma natural a vaciarlo cada dos o tres días hacia el compostador exterior o el contenedor marrón, evitando la acumulación de olores.",
+      "queryES": "Brabantia Sort Go 6L cubo organico",
+      "queryUS": "Brabantia Sort & Go 6L waste bin"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-carton-con-grasa-estropea-el-reciclaje",
+      "heading": "Por qué una caja de pizza grasienta arruina el contenedor azul",
+      "level": 2,
+      "paragraphs": [
+        "En las plantas papeleras, el cartón recogido en el contenedor azul se mezcla con agua y se bate en enormes pulpers para separar las fibras de celulosa. El aceite de oliva, la grasa del queso fundido y las salsas no se disuelven en agua: flotan formando manchas oleosas que se impregnan en la pulpa nueva.",
+        "Cuando entra demasiado cartón manchado en un lote, las láminas recicladas salen debilitadas, con manchas oscuras y defectos de impresión, obligando a descartar toneladas enteras de fibra hacia vertedero. Por eso la regla técnica de reciclaje es estricta: separa la mitad limpia de la caja para el contenedor azul y destina únicamente la parte manchada a valorización orgánica."
+      ],
+      "bullets": [
+        "Tapa limpia sin manchas ni restos de queso: contenedor azul (o compostador).",
+        "Base con círculos de aceite o restos adheridos: contenedor marrón o compostaje.",
+        "Papel aluminio o lámina antigrasa suelta del interior: contenedor amarillo si es metalizado limpio, o gris si está muy sucio."
+      ]
+    },
+    {
+      "id": "como-compostar-carton-con-grasa-en-casa",
+      "heading": "Cómo compostar cajas de pizza y servilletas en casa sin atraer plagas",
+      "level": 2,
+      "paragraphs": [
+        "El cartón corrugado aporta celulosa pura (carbono marrón con relación C:N cercana a 350:1), ideal para equilibrar restos verdes húmedos. El problema de meter una base de pizza entera con grasa en un compostador doméstico frío es doble: crea una lámina impermeable que corta el oxígeno y su olor a aceite cocinado atrae a hormigas y roedores.",
+        "Para aprovecharlo con seguridad en un compostador de jardín cerrado o giratorio, retira primero cualquier trozo grande de queso o embutido, rasga el cartón en tiras o cuadrados de 3 a 5 cm, humedécelo ligeramente y entiérralo en el centro caliente de la pila rodeado de compost activo. En un sistema termófilo por encima de 50 °C, los microorganismos degradan tanto la celulosa como las trazas de aceite vegetal en 4 a 6 semanas."
+      ],
+      "callout": {
+        "label": "Alternativa Bokashi",
+        "text": "Si compostas en piso con cubo Bokashi, puedes introducir trozos pequeños de servilletas manchadas y cartón con grasa rociados con salvado fermentado; la fermentación ácida anaeróbica procesa aceites y restos cocinados sin malos olores."
+      }
+    },
+    {
+      "id": "cuidado-con-tintas-plastificados-y-pfas",
+      "heading": "Tintas, plastificados y químicos antigrasa: qué debes descartar",
+      "level": 2,
+      "paragraphs": [
+        "No todo papel o envase de comida rápida es apto para tu huerto. Muchas cajas de reparto modernas incorporan tintas brillantes de colores intensos, barnices UV o láminas plásticas finas en la cara exterior para resistir la humedad del vapor. Haz la prueba de la uña o del agua: si la superficie tiene brillo plástico y repele las gotas, lleva un film sintético que dejará microplásticos en tu compost.",
+        "Asimismo, algunos envases de comida rápida de papel blanco tratado con recubrimiento antigrasa pueden contener compuestos fluorados (PFAS). Por precaución agronómica, utiliza en el compostador doméstico únicamente cartón kraft marrón sin plastificar, papel de cocina blanco sin blanqueadores clorados y servilletas usadas solo con alimentos (nunca las usadas para limpiar productos químicos, maquillaje o aceites de motor)."
+      ]
+    },
+    {
+      "id": "servilletas-y-papel-de-cocina-en-la-compostera",
+      "heading": "Servilletas usadas y papel de cocina: el aliado anti-humedad",
+      "level": 2,
+      "paragraphs": [
+        "Las servilletas de papel y el papel absorbente de cocina manchados de tomate, caldo o fruta son uno de los mejores materiales marrones rápidos que existen en un hogar. A diferencia del cartón grueso, su fibra fina se deshace en pocos días al entrar en contacto con la humedad de las peladuras.",
+        "Arrugar un par de servilletas usadas en el fondo de tu cubo de encimera antes de tirar restos de sandía o posos de café absorbe los líquidos sobrantes y facilita el vaciado limpio en el compostador exterior. Solo evita excederte con papel empapado en aceite de fritura abundante, que ralentiza la oxigenación si se amontona."
+      ]
+    },
+    {
+      "id": "que-hacer-si-no-hay-contenedor-marron",
+      "heading": "Qué hacer si en tu municipio todavía no hay contenedor marrón",
+      "level": 2,
+      "paragraphs": [
+        "En localidades donde aún no se ha implantado el quinto contenedor para fracción orgánica, la caja de pizza limpia (tapa) debe seguir yendo al contenedor azul para recuperar su fibra.",
+        "La base manchada de grasa, si no tienes compostador doméstico ni cubo Bokashi, debe depositarse en el contenedor de fracción resto (gris). Es preferible perder ese pequeño trozo de cartón que contaminar toda una saca de papel y cartón limpio del contenedor azul."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo echar cajas de pizza con grasa a mis lombrices rojas?",
+      "answer": "En vermicomposteras de interior es mejor usar únicamente la tapa limpia y sin tintas brillantes como cama húmeda. La base con grasa de queso o aceite en cantidad puede enranciarse, atraer ácaros y dificultar la respiración cutánea de las lombrices."
+    },
+    {
+      "question": "¿El papel de horno o papel vegetal usado va al compost?",
+      "answer": "El papel de horno convencional suele estar recubierto de silicona antiadherente para soportar 220 °C, por lo que no se degrada en un compostador doméstico y debe ir al contenedor gris, salvo que indique expresamente en su caja que es papel compostable sin silicona."
+    },
+    {
+      "question": "¿La tinta negra de las cajas de pizza es tóxica para el huerto?",
+      "answer": "La mayoría de cajas de cartón alimentario actuales emplean tintas vegetales o al agua libres de metales pesados. Aun así, conviene priorizar los laterales y tapas de cartón kraft natural y evitar zonas con impresiones muy saturadas o plastificadas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadoras-bokashi-cocina",
+    "mejores-cubos-compost-encimera-filtro-carbon",
+    "skaza-bokashi-organko-2-opiniones",
+    "hozelock-bokashi-kitchen-composter-16l"
+  ]
+}

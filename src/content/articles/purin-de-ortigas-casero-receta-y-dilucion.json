@@ -1,0 +1,200 @@
+{
+  "id": 59,
+  "slug": "purin-de-ortigas-casero-receta-y-dilucion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-aceleradores-compost",
+  "title": "Purín de Ortigas Casero: Receta, Fermentación y Dilución",
+  "metaDescription": "El fertilizante natural líquido más rico en nitrógeno y hierro: proporción 1 kg por 10L de agua de lluvia, tiempo de macerado y dilución 1:10 en riego.",
+  "primaryKeyword": "como hacer purin de ortigas",
+  "secondaryKeywords": [
+    "abono liquido ortiga",
+    "purin ortiga contra pulgon",
+    "fermentado ortigas huerto"
+  ],
+  "searchIntentSummary": "Guía de fertilizante natural de altísima búsqueda en España y Latam.",
+  "amazonBrandsModels": [
+    "VIVOSUN Bolsas Compostaje PE",
+    "Garland Rotary Soil Sieve"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "1 kg ortiga fresca : 10 L agua sin cloro",
+    "methodOrPhase": "Maceración 10-15 días (remover diario)",
+    "cycleOrTemp": "Dilución 1:10 riego / 1:20 foliar"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1100,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer purín de ortigas casero, mezcla 1 kg de ortigas frescas sin semillas en 10 litros de agua de lluvia o agua sin cloro dentro de un bidón plástico. Remueve cada día durante 10 a 15 días a la sombra hasta que deje de burbujear, cuélalo y guárdalo en garrafas oscuras. Aplícalo siempre diluido: 1:10 en riego como abono rico en nitrógeno y hierro, o 1:20 foliar contra pulgones.",
+  "comparisonTable": {
+    "caption": "Usos, dosis y momentos de aplicación del extracto y purín de ortigas",
+    "headers": [
+      "Preparación",
+      "Tiempo de macerado",
+      "Dilución exacta",
+      "Uso principal en el huerto"
+    ],
+    "rows": [
+      [
+        "Extracto corto (insecticida suave)",
+        "12 a 24 horas (sin fermentar)",
+        "Puro (1:1 máximo) en pulverización",
+        "Repelente inmediato frente a pulgón y araña roja"
+      ],
+      [
+        "Purín fermentado (riego suelo)",
+        "10 a 15 días (20–25 °C)",
+        "1:10 (100 ml por litro de agua)",
+        "Bioestimulante rico en N y Fe para hortalizas de hoja y fruto"
+      ],
+      [
+        "Purín fermentado (aplicación foliar)",
+        "10 a 15 días + filtrado fino",
+        "1:20 (50 ml por litro de agua)",
+        "Corrector suave de clorosis y refuerzo frente a hongos"
+      ],
+      [
+        "Activador de pila de compost",
+        "10 a 15 días (sin filtrar)",
+        "1:5 o puro sobre capas secas",
+        "Acelera el calentamiento de pilas ricas en hojas o paja"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "VIVOSUN Bolsas Compostaje PE",
+      "badge": "Fermentado Limpio",
+      "bestFor": "Preparar lotes de compost rápido o almacenar restos verdes antes de macerar",
+      "capacity": "Pack de bolsas gruesas de polietileno (130 L)",
+      "method": "Contenedor flexible resistente con ventana",
+      "cycleTime": "Reutilizables varias temporadas",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Polietileno PE grueso impermeable y resistente al sol",
+        "Asas reforzadas y cremallera superior para aislar olores",
+        "Ideales para reunir restos de poda de ortigas o consuelda"
+      ],
+      "pros": [
+        "Ocupan cero espacio plegadas cuando no fermentas",
+        "Permiten aislar el resto sólido filtrado para compostar",
+        "Muy económicas frente a bidones rígidos grandes"
+      ],
+      "cons": [
+        "Para líquidos fermentados conviene usar cubo rígido dentro o aparte",
+        "Las cremalleras requieren limpieza si se manchan de tierra"
+      ],
+      "analysis": "Cuando recolectas ortigas silvestres para preparar purín o quieres aprovechar los restos fibrosos que quedan tras colar el líquido, contar con bolsas de compostaje resistentes como las VIVOSUN de polietileno te permite transportar las plantas sin pincharte y compostar aparte la pulpa filtrada junto con material marrón. Además, la pulpa de ortiga escurrida tras los 15 días de fermentación es un activador excelente para acelerar pilas de hojas secas de otoño.",
+      "queryES": "VIVOSUN bolsas compostaje jardin",
+      "queryUS": "VIVOSUN PE Compost Bin Bag"
+    },
+    {
+      "name": "Garland Rotary Soil Sieve",
+      "badge": "Tamiz Complementario",
+      "bestFor": "Tamizar el compost enriquecido con restos de ortiga antes de macetas",
+      "capacity": "Diámetro 40 cm / Malla fina",
+      "method": "Tamiz rotativo manual con manivela",
+      "cycleTime": "Tamizado rápido en minutos",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Estructura metálica galvanizada con manivela de giro suave",
+        "Malla de paso fino ideal para sustratos de semillero",
+        "Separa tallos fibrosos no descompuestos en segundos"
+      ],
+      "pros": [
+        "Mucho más cómodo y rápido que las cribas planas manuales",
+        "Deja un compost suelto perfecto para mezclar tras regar con purín",
+        "Muy duradero frente a la humedad"
+      ],
+      "cons": [
+        "No sirve para colar líquidos (para eso usa malla de tela)",
+        "Requiere un cubo ancho debajo para recoger el compost tamizado"
+      ],
+      "analysis": "El purín de ortigas funciona mucho mejor cuando se aplica sobre un suelo o sustrato bien estructurado con compost maduro. El tamiz rotativo Garland permite cribar rápidamente el compost que has acelerado con los restos sólidos de ortiga, separando los tallos más leñosos que vuelven a la pila y obteniendo un mantillo fino y esponjoso listo para macetas y semilleros antes de iniciar los riegos nutritivos.",
+      "queryES": "Garland tamiz rotativo compost",
+      "queryUS": "Garland Rotary Soil Sieve"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-purin-de-ortigas-es-tan-efectivo",
+      "heading": "Por qué el purín de ortigas es el fertilizante líquido estrella del huerto",
+      "level": 2,
+      "paragraphs": [
+        "La ortiga mayor (Urtica dioica) es una planta acumuladora dinámica: sus raíces extraen del subsuelo nitrógeno, hierro, calcio, magnesio y sílice en formas altamente biodisponibles. Al fermentar sus hojas en agua, las bacterias descomponen las paredes celulares y liberan esos nutrientes en solución líquida junto con auxinas y aminoácidos naturales.",
+        "Por su alto contenido en nitrógeno asimilable y hierro quelatado naturalmente, revierte en pocos días el amarilleamiento de hojas jóvenes (clorosis) y da un impulso vigoroso a tomates, pimientos, coles, lechugas y calabacines."
+      ]
+    },
+    {
+      "id": "recoleccion-y-proporcion-exacta-1-a-10",
+      "heading": "Cuándo recolectar la ortiga y proporción exacta 1 kg por 10 litros",
+      "level": 2,
+      "paragraphs": [
+        "Recoge las ortigas con guantes gruesos justo antes de que florezcan o formen semillas (primavera y principio de verano), momento en que concentran la máxima cantidad de nutrientes en hojas y tallos tiernos. Si usas plantas con semillas maduras, correrás el riesgo de sembrar ortigas por todo el huerto al regar.",
+        "La proporción clásica es 1 kg de ortiga fresca troceada (o 150–200 g si es ortiga seca) por cada 10 litros de agua de lluvia o agua del grifo reposada 24 horas para eliminar el cloro. Utiliza siempre un recipiente de plástico, madera o barro; nunca uses bidones metálicos galvanizados porque el líquido ácido reacciona con el metal."
+      ]
+    },
+    {
+      "id": "proceso-de-fermentacion-y-como-reducir-el-olor",
+      "heading": "Fermentación paso a paso (10–15 días) y truco para reducir el mal olor",
+      "level": 2,
+      "paragraphs": [
+        "Coloca el bidón a la sombra (18–25 °C) cubierto con una tapa suelta o una tela mosquitera que deje salir los gases pero impida la entrada de moscas. Remueve enérgicamente con un palo todos los días durante un minuto para introducir oxígeno y evitar que las plantas floten formando una costra pútrida.",
+        "A los 3 días aparecerán burbujas blancas de fermentación y un olor intenso a establo. Entre los días 10 y 15 (más rápido con calor, hasta 20 días si hace fresco), la espuma y el burbujeo cesarán por completo y el líquido tomará un tono verde oscuro casi negro: la fermentación ha terminado."
+      ],
+      "callout": {
+        "label": "Truco Anti-Olor",
+        "text": "Añade un puñado de polvo de roca basáltica, arcilla bentonita o unas hojas de valeriana seca al bidón durante la fermentación: absorben parte del ácido sulfhídrico y reducen notablemente el olor fuerte al remover."
+      }
+    },
+    {
+      "id": "filtrado-y-conservacion-en-garrafas",
+      "heading": "Filtrado correcto y cómo conservar el purín varios meses",
+      "level": 2,
+      "paragraphs": [
+        "Filtra el líquido a través de un colador fino y después por una tela o media vieja si vas a usarlo en mochila pulverizadora, para que ningún resto de fibra obstruya la boquilla. Los restos sólidos escurridos échalos directamente al compostador: actúan como un acelerador biológico magnífico.",
+        "Guarda el purín ya filtrado en garrafas opacas llenas hasta el tope (con poco aire) en un lugar fresco y oscuro. Conserva sus propiedades entre 4 y 6 meses."
+      ],
+      "bullets": [
+        "No cierres herméticamente el bidón durante la fermentación activa: la presión del gas puede deformarlo o hacerlo estallar."
+      ]
+    },
+    {
+      "id": "dilucion-segura-en-riego-y-foliar",
+      "heading": "Dilución segura (1:10 y 1:20) y en qué plantas evitarlo",
+      "level": 2,
+      "paragraphs": [
+        "Aplicar purín de ortigas puro sobre raíces jóvenes quema las plantas por exceso de sales amoniacales y acidez. En riego al suelo diluye siempre 1 litro de purín en 10 litros de agua (1:10) cada 15 días en cultivos exigentes como tomates, maíz, acelgas o frutales en brotación.",
+        "Para pulverización foliar como fortalecedor o frente a pulgones, diluye al 1:20 (50 ml por litro de agua) al atardecer. Evita aplicarlo en exceso sobre judías, guisantes, habas, ajos y cebollas: las leguminosas ya fijan su propio nitrógeno y las liliáceas prefieren suelos más pobres en nitrógeno."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El purín de ortigas sirve también para activar el compostador?",
+      "answer": "Sí, es uno de los mejores activadores naturales. Regar capas secas de hojas o paja con purín diluido 1:5 aporta nitrógeno líquido y bacterias que disparan la temperatura del compost en 48 horas."
+    },
+    {
+      "question": "¿Qué hago si aparecen larvas o gusanos dentro del bidón de purín?",
+      "answer": "Suelen ser larvas de mosca zángano (Eristalis) que entran si el bidón quedó destapado. Al filtrar el líquido con tela quedan retenidas y puedes echarlas al compostador, aunque cubrir con mosquitera desde el día 1 lo evita."
+    },
+    {
+      "question": "¿Puedo usar ortigas compradas secas de herbolario?",
+      "answer": "Sí, perfectamente. Usa unos 150 a 200 gramos de ortiga seca por cada 10 litros de agua y sigue exactamente el mismo proceso de maceración."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-aireadores-tamices-aceleradores-compost",
+    "como-hacer-te-de-compost-aireado-aact",
+    "diferencia-te-de-compost-extracto-y-lixiviado",
+    "como-activar-biochar-biocarbon-con-compost"
+  ]
+}

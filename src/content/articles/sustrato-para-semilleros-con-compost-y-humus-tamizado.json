@@ -1,0 +1,203 @@
+{
+  "id": 196,
+  "slug": "sustrato-para-semilleros-con-compost-y-humus-tamizado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-aceleradores-compost",
+  "title": "Sustrato Casero para Semilleros con Humus y Compost Cribado",
+  "metaDescription": "Receta ligera de baja conductividad eléctrica (tamizado a 3 mm) para que germinen semillas delicadas sin hongos damping-off ni exceso de sales.",
+  "primaryKeyword": "sustrato semilleros con compost humus",
+  "secondaryKeywords": [
+    "tierra para germinar semillas",
+    "compost fino semilleros",
+    "evitar hongos semilleros"
+  ],
+  "searchIntentSummary": "Guía práctica de propagación de plantas con abono casero.",
+  "amazonBrandsModels": [
+    "Garland Rotary Soil Sieve",
+    "Hanna Instruments HI98331"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Tamiz de 2 a 4 mm",
+    "methodOrPhase": "EC < 1,2 mS/cm",
+    "cycleOrTemp": "Cero turba / aireado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-06",
+  "publishedAt": "2027-03-06",
+  "updatedAt": "2027-03-06",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las semillas recién germinadas no necesitan un sustrato muy abonado, sino una mezcla fina, esponjosa y de baja conductividad eléctrica (EC inferior a 1,2 mS/cm). Usar compost o humus puro en el semillero suele quemar las raíces finas por exceso de sales o favorecer el hongo del cuello (damping-off). La receta equilibrada combina 50 % fibra de coco tamizada, 25-30 % compost o humus cribado a 3 mm y 20-25 % perlita o vermiculita.",
+  "comparisonTable": {
+    "caption": "Fórmula equilibrada para sustrato casero de semilleros (en volumen)",
+    "headers": [
+      "Ingrediente",
+      "Proporción",
+      "Función principal",
+      "Requisito técnico"
+    ],
+    "rows": [
+      [
+        "Fibra de coco lavada",
+        "50 %",
+        "Base ligera y retención de agua",
+        "EC < 0,5 mS/cm (sin sales marinas)"
+      ],
+      [
+        "Compost maduro o humus",
+        "25 % - 30 %",
+        "Microbiota beneficiosa y arranque suave",
+        "Tamizado a 3 mm y curado (>6 meses)"
+      ],
+      [
+        "Perlita fina o vermiculita",
+        "20 % - 25 %",
+        "Aireación y drenaje rápido",
+        "Granulometría 1 a 3 mm"
+      ],
+      [
+        "Compost puro (sin diluir)",
+        "0 % (No usar solo)",
+        "Riesgo de salinidad y compactación",
+        "Reservar para trasplante a maceta"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Garland Rotary Soil Sieve",
+      "badge": "Cribado Fino",
+      "bestFor": "Obtener un compost o humus ultraligero libre de palitos y terrones para bandejas de alveolos",
+      "capacity": "Tambor rotativo compacto de malla intercambiable",
+      "method": "Tamiz rotativo manual con manivela",
+      "cycleTime": "Varios litros por minuto",
+      "priceRange": "€€",
+      "keySpecs": [
+        "Malla fina metálica resistente para separar restos sin descomponer",
+        "Mecanismo giratorio con manivela que evita sacudir peso a pulso",
+        "Se apoya directamente sobre cualquier cubo o carretilla estándar"
+      ],
+      "pros": [
+        "Mucho más rápido y descansado para las muñecas que los tamices planos",
+        "Deja una textura uniforme ideal para semillas diminutas como lechuga o albahaca",
+        "Permite devolver la fracción gruesa al compostador en segundos"
+      ],
+      "cons": [
+        "Si el compost está muy mojado puede adherirse a la malla",
+        "Ocupa algo más de espacio en el cobertizo que una criba plana"
+      ],
+      "analysis": "Para llenar bandejas de semilleros de 2 o 3 centímetros de diámetro, un simple terrón o trozo de cáscara impide que la raíz pivotante baje recta. El Garland Rotary Soil Sieve convierte el trabajo pesado de cribar a mano en un giro suave de manivela sobre el cubo, separando en minutos el polvo negro de calidad vivero de las fibras gruesas.",
+      "queryES": "Garland tamiz rotativo compost",
+      "queryUS": "Garland rotary soil sieve"
+    },
+    {
+      "name": "Hanna Instruments HI98331",
+      "badge": "Control Salinidad",
+      "bestFor": "Medir la conductividad eléctrica (EC) real del compost antes de germinar cultivos sensibles",
+      "capacity": "Medición directa en sustrato (0,00 a 4,00 mS/cm)",
+      "method": "Sonda penetrométrica digital de acero inoxidable",
+      "cycleTime": "Lectura instantánea",
+      "priceRange": "€€€",
+      "keySpecs": [
+        "Sonda directa Soil Test para clavar en sustrato húmedo sin preparar disoluciones",
+        "Compensación automática de temperatura",
+        "Pantalla digital precisa en mS/cm"
+      ],
+      "pros": [
+        "Evita quemar plántulas delicadas cuando tu compost lleva restos ricos en sales",
+        "Calibración sencilla y respuesta en segundos",
+        "Útil también para ajustar riegos con té de compost o humus líquido"
+      ],
+      "cons": [
+        "Herramienta técnica de precio medio-alto para aficionados avanzados",
+        "Requiere solución de calibración periódica"
+      ],
+      "analysis": "Cuando fabricas compost con abundante estiércol, restos de cocina o Bokashi, la concentración de sales minerales disueltas (EC) puede superar fácilmente los 3,0 mS/cm, un nivel tóxico para semillas recién nacidas. El medidor directo Hanna HI98331 te permite verificar en segundos si tu mezcla diluida ha bajado al rango seguro de 0,6 a 1,2 mS/cm antes de sembrar.",
+      "queryES": "Hanna HI98331 medidor conductividad suelo",
+      "queryUS": "Hanna Instruments HI98331 soil EC tester"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-usar-compost-puro-en-semilleros",
+      "heading": "Por qué el compost puro falla en la germinación de semillas",
+      "level": 2,
+      "paragraphs": [
+        "Existe la falsa creencia de que cuanto más rico sea el sustrato del semillero, más fuerte nacerá la planta. En realidad, la semilla ya contiene en su endospermo toda la energía necesaria para abrir los cotiledones y sacar la primera raíz.",
+        "Un compost casero puro suele tener demasiada densidad (se apelmaza tras tres riegos y asfixia la raíz), exceso de sales minerales (alta conductividad eléctrica que deshidrata el embrión por ósmosis) y partículas gruesas que bloquean los brotes finos."
+      ],
+      "bullets": [
+        "EC ideal para germinación: 0,5 a 1,2 mS/cm.",
+        "pH óptimo del sustrato de semillero: entre 6,0 y 6,8.",
+        "Porosidad de aire deseada: mínimo 20 % para evitar pudrición radicular."
+      ]
+    },
+    {
+      "id": "el-papel-del-tamizado-fino-y-la-madurez",
+      "heading": "Tamizado a 3 mm y prueba de madurez antes de mezclar",
+      "level": 2,
+      "paragraphs": [
+        "Para semilleros necesitas compost completamente curado (de al menos 6 meses, frío, con olor a tierra de bosque) o humus de lombriz bien maduro. Si el compost aún desprende algo de amoniaco o calor, quemará las raicillas al instante.",
+        "Pasa el compost seco al aire por una malla de 3 a 4 mm. Si está demasiado húmedo, extiéndelo sobre una lona a la sombra durante 24 horas para que pierda el exceso de agua y corra con fluidez por el tamiz."
+      ],
+      "callout": {
+        "label": "Test del Berro",
+        "text": "Si dudas de si tu compost está maduro para semilleros, siembra 20 semillas de berro o rabanito en un vasito con la mezcla: si germinan >90 % en 4 días con raíces blancas sanas, es seguro."
+      }
+    },
+    {
+      "id": "como-evitar-el-hongo-damping-off",
+      "heading": "Cómo prevenir la caída de plántulas (damping-off) de forma natural",
+      "level": 2,
+      "paragraphs": [
+        "El damping-off (marchitez fúngica que estrangula el tallo al nivel del sustrato) es causado por hongos como Pythium o Rhizoctonia cuando hay exceso de agua estancada y falta de ventilación. Curiosamente, un compost o humus vivo de buena calidad ayuda a combatirlo porque aporta hongos y bacterias antagonistas como Trichoderma y Bacillus.",
+        "Para reforzar esa protección natural, mezcla siempre un 20-25 % de perlita fina o arena de río lavada (nunca de playa) y espolvorea una capa muy fina de vermiculita o canela molida sobre la superficie tras sembrar."
+      ]
+    },
+    {
+      "id": "diferencia-entre-usar-compost-o-humus-de-lombriz",
+      "heading": "Humus de lombriz frente a compost vegetal en la receta",
+      "level": 2,
+      "paragraphs": [
+        "Si puedes elegir, el humus de lombriz tamizado es superior al compost tradicional para semilleros porque tiene menor salinidad, una textura granulada más fina de forma natural y fitoestimuladores suaves generados en el intestino de la lombriz.",
+        "Si utilizas compost de jardín o de tambor giratorio (especialmente si llevó restos de cocina o estiércol), reduce su proporción en la mezcla al 20 % y compensa subiendo la fibra de coco lavada al 55-60 % para diluir las sales."
+      ]
+    },
+    {
+      "id": "cuando-subir-la-dosis-de-abono-en-el-repicado",
+      "heading": "Cuándo aumentar el compost tras el primer repicado",
+      "level": 2,
+      "paragraphs": [
+        "Una vez que la plántula desarrolla dos pares de hojas verdaderas y la trasplantas de la bandeja de alveolos a una maceta de 9 o 11 cm antes de llevarla al huerto definitivo, sus necesidades nutricionales cambian.",
+        "En ese segundo sustrato de crecimiento puedes subir la proporción de compost o humus tamizado hasta el 35-40 %, manteniendo un 40 % de fibra de coco o mantillo de hojas y un 20 % de perlita."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Debo esterilizar el compost casero en el horno antes de usarlo en semilleros?",
+      "answer": "No es recomendable hornearlo: matarías los microorganismos beneficiosos que protegen contra el damping-off y liberarías amonio tóxico. Si tu compost alcanzó 55-60 °C en la pila caliente, ya está libre de semillas de malas hierbas."
+    },
+    {
+      "question": "¿Puedo usar arena de construcción en lugar de perlita?",
+      "answer": "Sí, siempre que sea arena de río silícea lavada de grano medio (1-3 mm). Evita la arena de playa por su salinidad y las arenas calcáreas muy finas que forman cemento al secarse."
+    },
+    {
+      "question": "¿Sirve el precompost seco de Lomi o FoodCycler para semilleros?",
+      "answer": "No directamente: ese material aún no está estabilizado y al mojarse en la bandeja genera moho blanco rápido que compite con la semilla. Compóstalo antes en tierra o en una pila durante 4-6 semanas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-aireadores-tamices-aceleradores-compost",
+    "como-hacer-te-de-compost-aireado-aact",
+    "diferencia-te-de-compost-extracto-y-lixiviado",
+    "purin-de-ortigas-casero-receta-y-dilucion"
+  ]
+}

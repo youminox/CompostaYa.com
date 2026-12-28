@@ -1,0 +1,236 @@
+{
+  "id": 73,
+  "slug": "reotemp-medidor-humedad-compost-sonda-larga",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "termometros-medidores-compost",
+  "title": "REOTEMP Garden & Compost Moisture Meter: Análisis Calibrable",
+  "metaDescription": "Evaluamos la sonda larga calibrable de 15 pulgadas de REOTEMP: diseñada para medir humedad real en el núcleo del compost sin falsas lecturas.",
+  "primaryKeyword": "reotemp medidor humedad compost",
+  "secondaryKeywords": [
+    "reotemp moisture meter opiniones",
+    "medidor humedad sonda larga",
+    "higrometro compost calibrable",
+    "reotemp 15 inch"
+  ],
+  "searchIntentSummary": "Reseña comercial del modelo REOTEMP Compost Moisture Meter.",
+  "amazonBrandsModels": [
+    "REOTEMP Garden and Compost Moisture Meter",
+    "XLUX T10",
+    "Sonkir 3-in-1"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Sonda de 38 cm (15\")",
+    "methodOrPhase": "Conductividad calibrable",
+    "cycleOrTemp": "Escala 0 - 10 (pila 40-60 %)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-04",
+  "publishedAt": "2027-01-04",
+  "updatedAt": "2027-01-04",
+  "readTime": "7 min de lectura",
+  "wordCount": 1345,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El REOTEMP Garden & Compost Moisture Meter (15 pulgadas / 38 cm) es el único higrómetro de suelo doméstico calibrable pensado específicamente para la profundidad y heterogeneidad de una pila de compost. A diferencia de los medidores baratos de 18 cm pensados para macetas, su vástago largo alcanza el núcleo del compostador y permite ajustar el cero según la salinidad real de tu mezcla.",
+  "comparisonTable": {
+    "caption": "REOTEMP Moisture Meter frente a XLUX T10 y Sonkir 3-in-1",
+    "headers": [
+      "Modelo",
+      "Longitud sonda",
+      "Calibrable",
+      "Uso en compost",
+      "Alimentación"
+    ],
+    "rows": [
+      [
+        "REOTEMP Moisture Meter",
+        "38 cm (15\")",
+        "Sí (ruedecilla trasera)",
+        "Excelente (núcleo real)",
+        "1 pila AAA"
+      ],
+      [
+        "XLUX T10",
+        "18 cm",
+        "No",
+        "Solo capa superficial / macetas",
+        "Sin pilas"
+      ],
+      [
+        "Sonkir 3-in-1",
+        "17 cm",
+        "No",
+        "Solo macetas (poco fiable en pila)",
+        "Sin pilas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "REOTEMP Garden and Compost Moisture Meter (15\")",
+      "badge": "Modelo Analizado",
+      "bestFor": "Compostadores de jardín, tambores grandes y pilas calientes que requieren control preciso",
+      "capacity": "Vástago metálico de 38 cm de largo",
+      "method": "Medición eléctrica por conductividad con botón de lectura y dial calibrable",
+      "cycleTime": "Lectura instantánea al pulsar",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Escala analógica clara de 0 a 10 con zonas Dry / Ideal / Wet",
+        "Dial de calibración trasero para compensar sales minerales o estiércol",
+        "Sonda rígida de acero inoxidable resistente a la corrosión ácida del compost"
+      ],
+      "pros": [
+        "Llega al centro real de compostadores de 400-600L donde la superficie engaña",
+        "La calibración elimina lecturas falsamente altas en mezclas ricas en sales",
+        "Construcción robusta muy superior a los medidores plásticos de 10 euros"
+      ],
+      "cons": [
+        "Precio elevado frente a higrómetros básicos de maceta",
+        "No mide temperatura ni pH (es un instrumento dedicado solo a humedad)"
+      ],
+      "analysis": "Quien ha intentado medir la humedad de un compostador con un medidor barato de jardinería sabe que casi siempre marca 'Wet' o se rompe al chocar con una rama. Eso ocurre porque esos sensores cortos no tienen calibración y confunden la alta conductividad eléctrica de las sales del compost (potasio, nitratos, estiércol) con exceso de agua. El REOTEMP Moisture Meter resuelve ese defecto de raíz: incorpora una ruedecilla de ajuste que te permite calibrar la aguja en el punto 5 usando un puñado de tu propio compost en humedad óptima (prueba de la esponja escurrida). Una vez calibrado para tu mezcla, sus 38 cm de sonda te permiten pinchar en cuatro puntos del compostador en diez segundos y saber con certeza si el núcleo necesita riego o material seco, sin tener que abrir la pila con horca.",
+      "queryES": "REOTEMP medidor humedad compost 15 pulgadas",
+      "queryUS": "REOTEMP Garden and Compost Moisture Meter 15 inch"
+    },
+    {
+      "name": "XLUX T10",
+      "badge": "Opción Macetas",
+      "bestFor": "Controlar la humedad en macetones urbanos y vermicomposteras pequeñas",
+      "capacity": "Sonda de 18 cm",
+      "method": "Sensor galvánico sin pilas",
+      "cycleTime": "Instantáneo",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "No requiere pilas para funcionar",
+        "Sonda única que daña menos las raíces en macetas",
+        "Esfera grande fácil de leer"
+      ],
+      "pros": [
+        "Muy económico y práctico para vermicomposteras de bandejas poco profundas"
+      ],
+      "cons": [
+        "Demasiado corto y sin calibración para compostadores de jardín de 400L+"
+      ],
+      "analysis": "El XLUX T10 es fiable en macetas y en torres de lombrices donde solo necesitas bajar 15 cm, pero en un compostador exterior grande se queda en la superficie seca y no refleja la humedad del núcleo.",
+      "queryES": "XLUX medidor humedad suelo T10",
+      "queryUS": "XLUX Soil Moisture Meter T10"
+    },
+    {
+      "name": "Sonkir 3-in-1",
+      "badge": "Básico Multiuso",
+      "bestFor": "Jardinería básica ocasional en tierra vegetal",
+      "capacity": "Doble sonda de 17 cm",
+      "method": "Medidor pasivo de humedad, luz y pH",
+      "cycleTime": "1 minuto",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Mide humedad, pH aproximado y nivel de luz",
+        "Funciona sin baterías",
+        "Precio muy bajo"
+      ],
+      "pros": [
+        "Muy barato para uso básico en macetas"
+      ],
+      "cons": [
+        "Doble sonda fina propensa a doblarse en compost con ramas",
+        "Lecturas de pH y humedad poco precisas en materia orgánica sin tierra"
+      ],
+      "analysis": "El Sonkir 3-in-1 es un clásico económico para macetas de interior, pero sus dos varillas delgadas sufren en cuanto encuentran una astilla de madera o un hueso de fruta en el compost.",
+      "queryES": "Sonkir medidor humedad pH suelo",
+      "queryUS": "Sonkir Soil pH Meter 3-in-1"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-calibrar-el-medidor",
+      "heading": "Por qué un medidor sin calibrar falla en el compost",
+      "level": 2,
+      "paragraphs": [
+        "Todos los medidores electrónicos de aguja miden en realidad la facilidad con la que pasa una pequeña corriente eléctrica entre la punta de la sonda y el cuerpo metálico. El agua pura conduce poco, pero el agua cargada de iones minerales (nitrógeno, potasio, calcio) conduce muchísimo.",
+        "Como una pila de compost maduro o rica en estiércol tiene mucha más concentración de sales que una maceta con turba, un medidor estándar de jardinería interpreta esa conductividad como 'encharcamiento' aunque el compost esté seco. El dial de calibración del REOTEMP corrige esa desviación adaptando la escala a tu receta real."
+      ],
+      "bullets": [
+        "Permite calibración en 30 segundos antes de medir pilas nuevas",
+        "Funciona pulsando un botón lateral solo en el momento de la lectura, ahorrando batería",
+        "Escala numerada del 0 al 10 fácil de registrar en bitácoras de compostaje caliente"
+      ],
+      "callout": {
+        "label": "Calibración Perfecta",
+        "text": "Coge un puñado de tu compost en el punto ideal (al apretar fuerte no gotea, solo humedece la palma), clava la punta y gira el dial trasero hasta que la aguja marque exactamente el 5."
+      }
+    },
+    {
+      "id": "uso-conjunto-con-termometro-reotemp",
+      "heading": "El dúo definitivo: humedad (38 cm) + temperatura (50 cm)",
+      "level": 2,
+      "paragraphs": [
+        "La temperatura y la humedad en el compostaje son variables gemelas. Si ves en tu termómetro de compost que la pila cae de 55 °C a 35 °C en dos días, no sabes si se ha enfriado por falta de agua o por exceso de agua que ha expulsado el oxígeno.",
+        "Pinchando con el Moisture Meter de REOTEMP sales de dudas al instante: si marca por debajo de 3, toca regar durante el volteo; si marca por encima de 7 u 8, toca añadir material marrón seco."
+      ],
+      "table": {
+        "headers": [
+          "Lectura REOTEMP",
+          "Estado de la pila",
+          "Acción recomendada"
+        ],
+        "rows": [
+          [
+            "1 - 3 (Dry)",
+            "Demasiado seco (< 35 % agua)",
+            "Regar por capas mientras se voltea"
+          ],
+          [
+            "4 - 6 (Ideal)",
+            "Humedad óptima (45 - 60 %)",
+            "Mantener sin añadir agua"
+          ],
+          [
+            "7 - 10 (Wet)",
+            "Exceso de agua / riesgo anaeróbico",
+            "Mezclar hojas secas, cartón o serrín"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuidados-de-la-sonda",
+      "heading": "Cuidados para que la sonda dure años sin oxidarse",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el vástago es de acero inoxidable, nunca debes dejar el medidor clavado de forma permanente dentro de la pila de compost. Los ácidos orgánicos y el vapor caliente continuo acabarían filtrándose en la carcasa del dial y desgastando la punta sensora.",
+        "Tras realizar la medición, retira la sonda, límpiala con un paño seco o papel y guárdala bajo techo en un lugar seco."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: ¿necesitas el REOTEMP Moisture Meter?",
+    "paragraphs": [
+      "Si solo tienes una pequeña vermicompostera de bandejas o un cubo Bokashi en la cocina, no necesitas gastar en este medidor: en un espacio tan accesible basta la prueba manual del puño. En cambio, si gestionas compostadores exteriores de 400-800 litros o pilas calientes tipo Berkeley, el REOTEMP de 15 pulgadas te ahorra desmontar medio compostador cada semana para comprobar cómo está el fondo.",
+      "Es el complemento natural del termómetro bimetálico REOTEMP de 20 pulgadas para llevar un control técnico sin conjeturas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Mide también la temperatura del compost?",
+      "answer": "No. Este modelo mide exclusivamente humedad por conductividad. Para temperatura necesitas un termómetro bimetálico de sonda larga como el REOTEMP Backyard de 20 pulgadas."
+    },
+    {
+      "question": "¿Se puede usar en tierra de huerto y macetas además de compost?",
+      "answer": "Sí, recalibrando el dial trasero para suelo mineral funciona perfectamente en bancales, césped y macetas profundas."
+    },
+    {
+      "question": "¿Qué pila lleva y cuánto dura?",
+      "answer": "Utiliza una pila estándar AAA. Como el circuito solo consume corriente mientras mantienes pulsado el botón lateral de lectura, una pila suele durar más de un año."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termometros-medidores-humedad-compost",
+    "reotemp-termometro-compost-acero-inoxidable",
+    "por-que-mi-compost-huele-mal-solucion-rapida",
+    "como-eliminar-mosquitas-de-la-fruta-en-el-compost"
+  ]
+}

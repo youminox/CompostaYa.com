@@ -1,0 +1,200 @@
+{
+  "id": 290,
+  "slug": "compostaje-escolar-con-ninos-guia-practica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-aceleradores-compost",
+  "title": "Compostaje Escolar con Niños: Actividades y Puesta en Marcha",
+  "metaDescription": "Cómo organizar un proyecto educativo de compostaje o vermicompostera en colegios, tablas de observación de temperatura y reparto de tareas por edad.",
+  "primaryKeyword": "compostaje escolar con ninos",
+  "secondaryKeywords": [
+    "proyecto composta colegio",
+    "educacion ambiental residuos organicos",
+    "huerto escolar compost"
+  ],
+  "searchIntentSummary": "Guía educativa de tendencia recurrente en ciclos escolares.",
+  "amazonBrandsModels": [
+    "Worm Factory 360",
+    "REOTEMP Backyard 20\""
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Aula o patio escolar",
+    "methodOrPhase": "Vermicompost / Termófilo",
+    "cycleOrTemp": "Curso escolar 9 meses"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-22",
+  "publishedAt": "2027-04-22",
+  "updatedAt": "2027-04-22",
+  "readTime": "6 min de lectura",
+  "wordCount": 1298,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un proyecto de compostaje escolar funciona todo el curso si se adapta a la escala del centro: una vermicompostera de bandejas dentro del aula para observar lombrices y restos del almuerzo (infantil y primaria), o un compostador de jardín con termómetro de varilla en el huerto para medir curvas de calor y microbiología (primaria alta y secundaria).",
+  "comparisonTable": {
+    "caption": "Planificación didáctica del compostaje escolar por etapa educativa",
+    "headers": [
+      "Etapa escolar",
+      "Sistema recomendado",
+      "Tareas semanales del alumnado",
+      "Conceptos curriculares"
+    ],
+    "rows": [
+      [
+        "Infantil (3–5 años)",
+        "Vermicompostera de aula",
+        "Separar piel de plátano/manzana y pulverizar agua",
+        "Seres vivos, colores marrón vs verde"
+      ],
+      [
+        "Primaria inicial (6–9 años)",
+        "Vermicompostera + lupa",
+        "Pesar restos, rasgar cartón y contar cocones",
+        "Ciclo de la materia y descomponedores"
+      ],
+      [
+        "Primaria alta (10–12 años)",
+        "Compostador patio 400–600 L",
+        "Anotar temperatura, airear y equilibrar C:N",
+        "Ecosistemas, transferencia térmica y gráficas"
+      ],
+      [
+        "Secundaria (12–16 años)",
+        "Compostador térmico + pH",
+        "Medir C:N, pH, humedad y probar germinación",
+        "Microbiología, química ácido-base y sostenibilidad"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Worm Factory 360",
+      "badge": "Ideal para Aula",
+      "bestFor": "Clases de infantil y primaria que quieren observar de cerca las lombrices sin olor",
+      "capacity": "4 bandejas apilables",
+      "method": "Vermicompostaje doméstico limpio",
+      "cycleTime": "3 a 4 meses por bandeja",
+      "priceRange": "€€",
+      "keySpecs": [
+        "Bandejas modulares ligeras manejables por niños con supervisión",
+        "Tapa ventilada y grifo inferior para recoger humus líquido",
+        "Incluye accesorios básicos de manejo y guía de inicio"
+      ],
+      "pros": [
+        "Permite abrir la tapa en 2 segundos para sesiones de observación con lupa",
+        "Sin olores desagradables dentro del aula si se cubre con papel picado"
+      ],
+      "cons": [
+        "Durante las vacaciones largas de verano requiere traslado a casa de un docente",
+        "Debe evitarse que el alumnado alimente en exceso el lunes tras el recreo"
+      ],
+      "analysis": "La Worm Factory 360 encaja como anillo al dedo en proyectos escolares de aula porque convierte un residuo cotidiano —las peladuras de fruta del almuerzo— en un laboratorio vivo de fácil acceso. Sus bandejas cuadradas se levantan sin esfuerzo, permitiendo que los grupos de alumnos observen en pocos segundos cómo las lombrices Eisenia transforman la manzana y el cartón húmedo en humus oscuro. Además, la recogida del lixiviado por el grifo inferior da pie a experimentos sencillos de dilución 1:10 para regar las macetas de la ventana del colegio.",
+      "queryES": "Worm Factory 360 vermicompostador",
+      "queryUS": "Worm Factory 360 worm composter"
+    },
+    {
+      "name": "REOTEMP Backyard 20\"",
+      "badge": "Instrumento Científico Escolar",
+      "bestFor": "Medir la curva de temperatura del compostador de patio en clases de ciencias",
+      "capacity": "Varilla de 50 cm",
+      "method": "Termómetro bimetálico analógico",
+      "cycleTime": "Lectura diaria/semanal",
+      "priceRange": "€€",
+      "keySpecs": [
+        "Esfera hermética con zonas de color (Estable, Activo, Caliente)",
+        "Vástago largo de acero inoxidable resistente a dobleces",
+        "No necesita pilas ni calibración compleja"
+      ],
+      "pros": [
+        "Visualmente perfecto para que los niños lean la temperatura sin ayuda",
+        "Permite construir gráficas reales de temperatura frente a días"
+      ],
+      "cons": [
+        "La punta es metálica larga: requiere supervisión adulta en niños pequeños",
+        "Solo útil en compostadores de jardín de al menos 300–400 litros"
+      ],
+      "analysis": "El termómetro REOTEMP Backyard de 20 pulgadas (50 cm) convierte el compostador del huerto escolar en un experimento cuantitativo fascinante. Cuando los alumnos ven subir la aguja desde los 18 °C ambientales hasta los 55 °C en apenas cuatro días tras mezclar césped fresco con hojas secas, comprenden de inmediato que los microorganismos respiran y liberan calor metabólico. Su esfera dividida por colores facilita que cualquier alumno de primaria registre los datos en la pizarra semanal del huerto.",
+      "queryES": "REOTEMP termometro compost 50 cm",
+      "queryUS": "REOTEMP Backyard Compost Thermometer 20 inch"
+    }
+  ],
+  "sections": [
+    {
+      "id": "elegir-sistema-segun-espacio-del-colegio",
+      "heading": "Vermicompostera de aula o compostador de patio: qué conviene más",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar material, decide dónde vivirá el proyecto. Si el colegio no tiene huerto exterior o el patio es de cemento, una vermicompostera de bandejas colocada en un pasillo fresco o dentro del aula es la opción ganadora: funciona todo el invierno a 20 °C y permite observar lombrices, ácaros y cochinillas sin salir de clase.",
+        "Si el centro dispone de huerto escolar y zona arbolada con hojas secas en otoño, un compostador de jardín de 400 a 600 litros situado a la sombra permite absorber restos del comedor (fruta y verdura cruda) y podas del recinto. Lo ideal en centros grandes es combinar ambos: vermicompostera para los almuerzos de infantil y compostador grande en el huerto para primaria y secundaria."
+      ]
+    },
+    {
+      "id": "reglas-seguridad-higiene-y-que-echar",
+      "heading": "Normas claras de higiene y lista visual de qué se puede tirar",
+      "level": 2,
+      "paragraphs": [
+        "El éxito de un proyecto escolar depende de evitar errores los primeros diez días. Coloca junto al cubo de recogida un cartel ilustrado con pictogramas claros: sí a pieles de plátano, corazones de manzana, restos de pera, servilletas de papel sin aceite y cartón de hueveras; no rotundo a restos de bocadillo con embutido, queso, bollería, zumos en brik ni plásticos.",
+        "Instaura también una norma de peso máximo semanal. En una vermicompostera escolar nueva es mejor recoger solo los restos de fruta de una clase dos días a la semana (por ejemplo, martes y viernes) que volcar veinte kilos de golpe y provocar fermentación maloliente."
+      ],
+      "bullets": [
+        "Siempre acompañar cada cubo de fruta con el doble de volumen en papel o cartón rasgado.",
+        "Lavado de manos obligatorio con agua y jabón tras manipular sustrato o lombrices.",
+        "Designar una patrulla verde rotativa de 2 alumnos por semana."
+      ]
+    },
+    {
+      "id": "actividades-observacion-y-tabla-registro",
+      "heading": "Tres actividades prácticas para trabajar ciencias y matemáticas",
+      "level": 2,
+      "paragraphs": [
+        "La primera actividad estrella consiste en llevar un diario semanal de temperatura y altura de la pila. Con un termómetro de varilla larga en el compostador exterior, los alumnos miden la temperatura del núcleo y del aire cada lunes y jueves, dibujando una gráfica lineal que muestra las fases mesófila, termófila y de enfriamiento.",
+        "La segunda actividad, ideal para vermicompostaje, es el experimento de descomposición comparada: enterrar en bolsitas de malla plástica un trozo de manzana, una hoja seca, una servilleta y un trozo de bolsa bioplástica, desenterrándolos cada 15 días para pesar y fotografiar el avance. La tercera consiste en hacer un ensayo de germinación con semillas de rábano comparando tierra sola frente a tierra mezclada con un 20 % de humus escolar."
+      ],
+      "callout": {
+        "label": "Vacaciones Escolares",
+        "text": "Planifica las vacaciones de Navidad, Semana Santa y verano: antes de cerrar el colegio, deja una buena carga de alimento enterrado en cartón húmedo (aguanta 2–3 semanas) o asigna una familia voluntaria para llevarse la vermicompostera en julio y agosto."
+      }
+    },
+    {
+      "id": "como-cosechar-y-cerrar-el-ciclo-en-junio",
+      "heading": "Cierre del ciclo en primavera: tamizado y siembra en el huerto",
+      "level": 2,
+      "paragraphs": [
+        "Hacia abril o mayo llega la recompensa educativa más esperada: cosechar el compost o humus fabricado por los propios alumnos desde octubre. Organiza una jornada de tamizado con cribas pequeñas de mano sobre lonas en el patio para que separen los restos gruesos sin descomponer.",
+        "Cada clase puede llevarse un cubo de abono maduro para trasplantar tomates cherry, fresas o girasoles en el huerto escolar o en botellas recicladas. Así los niños cierran visualmente el círculo completo: de la cáscara de su desayuno a la planta que vuelven a ver crecer."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-en-colegios",
+      "heading": "Errores habituales en proyectos escolares y cómo prevenirlos",
+      "level": 2,
+      "paragraphs": [
+        "El motivo número uno por el que se abandona una compostera escolar es dejarla sin responsable claro cuando cambia el profesorado o llegan semanas de exámenes. Conviene vincular la patrulla de compostaje al calendario fijo del centro o al equipo de ecoescuela.",
+        "El segundo fallo es colocar el compostador de jardín en un rincón soleado de cemento donde se cocina en mayo, o en un pasillo cerrado sin ventilación junto a un radiador. Busca siempre sombra estable y recuerda que el compostaje escolar es un proyecto vivo que necesita supervisión mínima constante."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Huele mal una vermicompostera dentro de una clase con 25 niños?",
+      "answer": "No si se mantiene la regla básica de cubrir siempre la fruta con cartón o papel troceado seco y no echar lácteos, carne ni exceso de agua. Su olor normal es a tierra húmeda de bosque."
+    },
+    {
+      "question": "¿Qué pasa con las lombrices durante los dos meses de vacaciones de verano?",
+      "answer": "En verano el aula cerrada suele calentarse demasiado. Lo mejor es que un docente o una familia del colegio se lleve la vermicompostera a casa en sombra fresca durante julio y agosto."
+    },
+    {
+      "question": "¿A partir de qué edad pueden participar los niños en el compostaje?",
+      "answer": "Desde los 3 años pueden separar sus restos de fruta y rasgar papel de periódico o cartón. Las tareas de volteo con herramientas y medición de temperatura o pH son ideales a partir de los 8–10 años."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-aireadores-tamices-aceleradores-compost",
+    "como-hacer-te-de-compost-aireado-aact",
+    "diferencia-te-de-compost-extracto-y-lixiviado",
+    "purin-de-ortigas-casero-receta-y-dilucion"
+  ]
+}

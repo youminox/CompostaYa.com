@@ -1,0 +1,290 @@
+{
+  "id": 201,
+  "slug": "medidores-ph-conductividad-ec-humus-compost",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "termometros-medidores-compost",
+  "title": "Medidores de pH y Conductividad (EC) para Compost y Humus",
+  "metaDescription": "Evita quemar raíces por exceso de sales o acidez: comparativa de pH-metros digitales, sondas EC Hanna y kits NPK para evaluar compost maduro.",
+  "primaryKeyword": "medidor ph conductividad ec compost",
+  "secondaryKeywords": [
+    "medir salinidad compost ec",
+    "ph metro humus lombriz",
+    "hanna hi98331",
+    "test madurez compost"
+  ],
+  "searchIntentSummary": "Guía comercial de instrumentación de pH y salinidad EC.",
+  "amazonBrandsModels": [
+    "Bluelab Soil pH Pen",
+    "Hanna Instruments HI98331",
+    "Luster Leaf Rapitest 1601"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "pH 6,5–7,8 | EC < 2,5 mS/cm",
+    "methodOrPhase": "Maduración y control químico",
+    "cycleOrTemp": "Lectura en 10–30 s"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-09",
+  "publishedAt": "2027-03-09",
+  "updatedAt": "2027-03-09",
+  "readTime": "8 min de lectura",
+  "wordCount": 1420,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para evaluar con precisión la madurez química del compost y del humus de lombriz sin quemar raíces, necesitas medir pH (rango óptimo 6,5 a 7,8) y conductividad eléctrica (EC por debajo de 2,5 mS/cm en mezcla 1:5). El Bluelab Soil pH Pen lidera en lectura directa de pH en sustrato húmedo, mientras que el Hanna Instruments HI98331 es la referencia profesional para controlar salinidad y temperatura directamente en la pila.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de medidores de pH, EC y kits de análisis para compost y humus",
+    "headers": [
+      "Modelo",
+      "Parámetros",
+      "Rango y precisión",
+      "Tipo de sonda",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "Bluelab Soil pH Pen",
+        "pH y Temperatura",
+        "0,0–14,0 pH (±0,1)",
+        "Electrodo vidrio directo",
+        "Humus, compost y sustrato húmedo"
+      ],
+      [
+        "Hanna Instruments HI98331",
+        "EC y Temperatura",
+        "0,00–4,00 mS/cm (±0,05)",
+        "Acero inoxidable penetración",
+        "Control de salinidad en pila y maceta"
+      ],
+      [
+        "Luster Leaf Rapitest 1601",
+        "pH, N, P y K",
+        "4,5–9,0 pH + escala color",
+        "Cápsulas reactivas líquidas",
+        "Evaluación química puntual sin calibrar"
+      ],
+      [
+        "Apera Instruments PH60S-Z",
+        "pH y Temperatura",
+        "-2,00–16,00 pH (±0,01)",
+        "Punta lanza suiza reemplazable",
+        "Medición directa en compost semiduro"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bluelab Soil pH Pen",
+      "badge": "Ganador en pH Directo",
+      "bestFor": "Medir pH directo en humus de lombriz y pilas húmedas sin preparar lodos",
+      "capacity": "Rango 0,0 a 14,0 pH",
+      "method": "Electrodo de unión doble con compensación térmica",
+      "cycleTime": "Estabilización en 15–25 segundos",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Resolución de 0,1 pH con precisión de ±0,1 pH",
+        "Cuerpo estanco IP68 totalmente sumergible",
+        "Capuchón con solución de almacenamiento KCl integrada"
+      ],
+      "pros": [
+        "Pincha directamente en compost húmedo o humus tamizado",
+        "Calibración automática sencilla en dos puntos (pH 4,0 y 7,0)",
+        "Pantalla retroiluminada legible en invernaderos y sótanos"
+      ],
+      "cons": [
+        "No mide conductividad eléctrica ni sales disueltas",
+        "El bulbo de vidrio exige mantener la esponja húmeda con KCl"
+      ],
+      "analysis": "El Bluelab Soil pH Pen resuelve el mayor fallo de los pH-metros baratos de jardín: las sondas metálicas de dos varillas sin electrodo de vidrio suelen dar lecturas erráticas cuando el compost cambia de humedad. Este instrumento incorpora un electrodo de vidrio con unión doble diseñado para penetrar directamente en sustratos blandos, humus de lombriz o turba humedecida sin tener que filtrar una suspensión 1:5 en agua destilada, aunque también admite medición en líquido. Su carcasa estanca soporta salpicaduras constantes y el lavado bajo el grifo tras cada muestreo en la compostera. La compensación automática de temperatura (ATC) resulta clave en pilas que aún conservan calor residual entre 25 °C y 40 °C, evitando derivas térmicas en la lectura. Requiere calibración mensual con tampones de pH 7,0 y 4,0 y conservar el capuchón con solución de cloruro potásico para que el diafragma no se seque. Si produces humus en vermicompostera y añades restos cítricos o posos de café con frecuencia, te permite detectar acidificación por debajo de pH 6,0 antes de que las lombrices intenten huir.",
+      "queryES": "Bluelab Soil pH Pen medidor ph suelo",
+      "queryUS": "Bluelab Soil pH Pen"
+    },
+    {
+      "name": "Hanna Instruments HI98331",
+      "badge": "Referencia en Salinidad EC",
+      "bestFor": "Detectar exceso de sales en compost de estiércol, cocina o ceniza",
+      "capacity": "0,00 a 4,00 mS/cm (4000 µS/cm)",
+      "method": "Sonda amperométrica de penetración directa en acero",
+      "cycleTime": "Lectura instantánea en 5–10 segundos",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Sonda de acero inoxidable de 114 mm resistente a la abrasión",
+        "Medición simultánea de temperatura de 0,0 a 50,0 °C",
+        "Calibración automática en un solo punto con solución 1413 µS/cm"
+      ],
+      "pros": [
+        "Mide directamente en el lecho sin diluciones previas",
+        "Sonda metálica robusta que no se rompe con partículas de fibra",
+        "Permite evaluar si el compost maduro necesita lavado previo"
+      ],
+      "cons": [
+        "No mide pH; se complementa con un pH-metro aparte",
+        "En compost muy seco (<35 % humedad) subestima la EC real"
+      ],
+      "analysis": "El Hanna Instruments HI98331 (Soil Test) es la herramienta específica para evitar el error más habitual al abonar semilleros con compost casero: la fitotoxicidad por alta conductividad eléctrica. Cuando compostas restos de cocina salados, estiércol fresco o añades ceniza de madera, la concentración de sales solubles puede superar los 4,0 mS/cm, deshidratando las raíces jóvenes por presión osmótica. La varilla de acero inoxidable de 114 mm permite clavar el medidor a distintas profundidades de la pila húmeda o en el saco de humus recién cosechado, mostrando la conductividad en mS/cm y la temperatura real del sustrato. A diferencia de los medidores de EC de bolsillo pensados solo para agua hidropónica, su geometría cónica evita bolsas de aire alrededor del sensor y tolera el contacto con perlita, fibra de coco o gravilla fina. Para obtener una lectura comparable entre lotes, conviene humedecer una muestra de compost hasta capacidad de campo (cuando al apretar con el puño suelta una gota) o contrastarla en suspensión 1:5 con agua destilada. Su calibración en un punto con sobre de 1413 µS/cm tarda menos de un minuto.",
+      "queryES": "Hanna Instruments HI98331 medidor conductividad suelo",
+      "queryUS": "Hanna Instruments HI98331 Soil Test EC"
+    },
+    {
+      "name": "Luster Leaf Rapitest 1601",
+      "badge": "Mejor Kit NPK Económico",
+      "bestFor": "Evaluar nitrógeno, fósforo, potasio y pH de cada lote terminado",
+      "capacity": "40 pruebas (10 por cada parámetro)",
+      "method": "Colorimetría con cápsulas reactivas en cámara comparadora",
+      "cycleTime": "10 minutos por ensayo completo",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Incluye 40 cápsulas para N, P, K y pH con cámaras ópticas",
+        "No requiere pilas, calibración electrónica ni soluciones KCl",
+        "Escala cromática diferenciada para suelos ácidos, neutros y alcalinos"
+      ],
+      "pros": [
+        "Coste muy bajo por análisis para productores domésticos",
+        "Único del grupo que cuantifica Nitrógeno, Fósforo y Potasio",
+        "No se descalibra ni sufre roturas de electrodo por almacenamiento"
+      ],
+      "cons": [
+        "Lectura visual subjetiva frente a una pantalla digital",
+        "Exige decantar la muestra con agua destilada durante 30 minutos"
+      ],
+      "analysis": "El Luster Leaf Rapitest 1601 no compite en inmediatez con una sonda digital, pero aporta información agronómica que ningún pH-metro ni conductímetro ofrece: la proporción relativa de nitrógeno (N), fósforo (P) y potasio (K) disponibles en el compost terminado. Esto resulta muy práctico cuando combinas materiales muy dispares, por ejemplo un lote otoñal rico en hojas secas frente a otro primaveral cargado de césped y restos de cocina. El procedimiento consiste en mezclar una parte de compost tamizado con cinco partes de agua destilada, dejar sedimentar hasta que el sobrenadante quede claro y verter el líquido en las cuatro cámaras de plástico junto con su cápsula de reactivo. En diez minutos obtienes una lectura cromática fiable de pH y niveles bajos, medios o altos de macronutrientes. Al carecer de electrónica y electrodos perecederos, puedes guardarlo en el cobertizo durante años sin preocuparte por baterías sulfatadas ni bulbos secos. Es la opción más sensata si solo analizas dos o tres cosechas de compost al año antes de preparar bancales o macetas.",
+      "queryES": "Luster Leaf Rapitest 1601 kit analisis suelo",
+      "queryUS": "Luster Leaf Rapitest 1601 Soil Test Kit"
+    },
+    {
+      "name": "Apera Instruments PH60S-Z",
+      "badge": "Alta Precisión con Lanza",
+      "bestFor": "Usuarios avanzados que buscan precisión de laboratorio en sustratos densos",
+      "capacity": "-2,00 a 16,00 pH",
+      "method": "Electrodo Swiss Spear reemplazable con app Bluetooth opcional",
+      "cycleTime": "Estabilización en 10–15 segundos",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Precisión de ±0,01 pH con reconocimiento automático de tampones",
+        "Punta en forma de lanza diseñada para semisólidos y compost prensado",
+        "Cabeza de sonda intercambiable cuando el electrodo agota su vida útil"
+      ],
+      "pros": [
+        "Sonda reemplazable que alarga años la vida del cuerpo electrónico",
+        "Registra históricos de pH y temperatura por lote en el móvil",
+        "Estuche rígido con soluciones de calibración y KCl incluidas"
+      ],
+      "cons": [
+        "Precio superior al de los kits colorimétricos y sondas básicas",
+        "La punta de lanza sigue siendo vidrio y no debe golpear piedras"
+      ],
+      "analysis": "El Apera Instruments PH60S-Z destaca por incorporar una sonda de lanza suiza diseñada específicamente para medios semisólidos y sustratos fibrosos, combinada con un cuerpo electrónico de precisión ±0,01 pH. Su ventaja estructural frente a otros medidores compactos es que el módulo del electrodo es sustituible mediante rosca: cuando tras uno o dos años de uso intensivo en compost ácido o alcalino el bulbo pierde velocidad de respuesta, reemplazas solo el cabezal sin desechar el instrumento completo. Además, incluye conectividad Bluetooth con la aplicación ZenTest para guardar registros por fecha y pila, útil si gestionas varias composteras o realizas ensayos comparativos entre compost termófilo y vermicompost. La pantalla cambia de color para confirmar cuando la lectura está estabilizada, evitando anotar valores prematuros. Como todo electrodo de vidrio, exige aclarar con agua destilada tras cada medición y evitar pinchar directamente en montones con restos de cáscara de huevo gruesa o gravilla sin apartarlos primero.",
+      "queryES": "Apera Instruments PH60S medidor ph suelo",
+      "queryUS": "Apera Instruments PH60S Spear pH Tester"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-medir-ph-y-ec-en-compost",
+      "heading": "Por qué medir pH y conductividad eléctrica antes de usar tu compost",
+      "level": 2,
+      "paragraphs": [
+        "Un compost oscuro, suelto y con olor a tierra de bosque puede ocultar desequilibrios químicos invisibles a simple vista. Durante la fase activa inicial suelen acumularse ácidos orgánicos que bajan el pH hacia 4,5–5,5; si aplicas ese material inmaduro en macetas, bloqueas la absorción de calcio y fósforo y fomentas la pudrición radicular. Por el contrario, el uso excesivo de ceniza de leña o cal agrícola dispara el pH por encima de 8,5, inmovilizando hierro y manganeso y provocando clorosis férrica inmediata en frutales, fresas o hortensias.",
+        "La conductividad eléctrica (EC) mide la concentración total de sales e iones disueltos (amonio, potasio, sodio, nitratos y cloruros). Mientras que un buen compost de jardín maduro se sitúa entre 1,0 y 2,5 mS/cm en extracto 1:5, las pilas alimentadas con estiércol concentrado o restos de comida salados alcanzan con facilidad 4,5 a 7,0 mS/cm. Por encima de 3,0 mS/cm conviene diluir el compost al 15–20 % con fibra de coco o sustrato base inerte para no quemar plántulas."
+      ],
+      "bullets": [
+        "pH ideal del compost maduro: 6,5 a 7,8 (neutro a ligeramente alcalino).",
+        "pH ideal del humus de lombriz: 6,5 a 7,2 para máxima disponibilidad de nutrientes.",
+        "EC segura para semilleros (extracto 1:5): inferior a 1,5 mS/cm.",
+        "EC aceptable para mezcla en huerto y macetas (20–30 %): entre 1,5 y 3,0 mS/cm."
+      ],
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "Si tu medidor de EC marca más de 3,5 mS/cm en extracto 1:5, riega el compost tamizado con agua de lluvia o baja mineralización y deja drenar antes de usarlo en semilleros."
+      }
+    },
+    {
+      "id": "metodo-extraccion-1-5-vs-pinchazo-directo",
+      "heading": "Método de extracción 1:5 frente a medición por pinchazo directo",
+      "level": 2,
+      "paragraphs": [
+        "Existen dos formas válidas de evaluar un lote con instrumental digital. La medición directa consiste en introducir la sonda en el compost humedecido dentro de la pila o cubo; es rápida y sirve para vigilar tendencias diarias, pero depende mucho de cuánta agua haya en ese punto concreto y de si existen bolsas de aire alrededor del sensor.",
+        "El protocolo de laboratorio doméstico (dilución 1:5 en volumen) elimina esa variabilidad y permite comparar cosechas de distintas estaciones. Basta con mezclar 50 ml de compost tamizado con 250 ml de agua destilada o desionizada (nunca agua del grifo rica en cal), agitar durante 2 minutos, esperar 20 minutos a que decanten los sólidos y sumergir primero el conductímetro y después el pH-metro en el líquido superior."
+      ],
+      "table": {
+        "headers": [
+          "Parámetro medido (1:5)",
+          "Valor óptimo",
+          "Valor de alerta",
+          "Acción correctiva recomendada"
+        ],
+        "rows": [
+          [
+            "pH < 5,8",
+            "6,5 – 7,5",
+            "Demasiado ácido",
+            "Añadir 20 g de harina de concha o dolomita por cada 10 L y airear"
+          ],
+          [
+            "pH > 8,2",
+            "6,5 – 7,5",
+            "Exceso alcalino",
+            "Incorporar pinocha, posos de café o turba rubia y dejar madurar 3 semanas"
+          ],
+          [
+            "EC > 3,5 mS/cm",
+            "1,0 – 2,5 mS/cm",
+            "Salinidad elevada",
+            "Mezclar al 15 % máximo con sustrato neutro o lavar el compost con riego"
+          ],
+          [
+            "EC < 0,4 mS/cm",
+            "1,0 – 2,5 mS/cm",
+            "Material muy lavado",
+            "Enriquecer con humus fresco, té de compost aireado o harina de roca"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "mantenimiento-y-calibracion-de-sondas",
+      "heading": "Cuidado, calibración y vida útil de los electrodos",
+      "level": 2,
+      "paragraphs": [
+        "La principal causa de fallo prematuro en pH-metros de suelo no es el uso en compost, sino guardarlos en seco o limpiar el bulbo de vidrio con papel abrasivo. El diafragma poroso de referencia necesita estar hidratado permanentemente en solución KCl 3M (nunca en agua destilada, que extrae los iones internos del electrodo por ósmosis y arruina la unión en pocas semanas).",
+        "Calibra tu pH-metro cada 30 días o antes de evaluar una partida grande usando sobres frescos de tampón pH 7,0 y pH 4,0. En cambio, las sondas de conductividad eléctrica de acero inoxidable como la del Hanna HI98331 son mucho más tolerantes: basta con aclararlas bajo el grifo, secarlas con un paño suave sin frotar y calibrar cada dos o tres meses con solución estándar de 1413 µS/cm."
+      ],
+      "bullets": [
+        "No uses agua del grifo para preparar diluciones de prueba: altera tanto el pH como la EC base.",
+        "Limpia restos de grasa o biopelícula del electrodo con agua tibia y un detergente neutro muy diluido.",
+        "Evita sumergir electrodos de vidrio estándar en pilas termófilas por encima de 55 °C."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el medidor adecuado según tu sistema de compostaje",
+    "paragraphs": [
+      "Si gestionas una vermicompostera doméstica o un compostador de jardín pequeño, tu prioridad debe ser el control del pH, ya que las lombrices rojas californianas y las bacterias mesófilas trabajan en una ventana estrecha entre 6,2 y 7,8. Un medidor de penetración directa como el Bluelab Soil pH Pen o el Apera PH60S-Z te ahorra preparar disoluciones semanales y detecta al instante focos ácidos provocados por restos de fruta fermentada. En cambio, si compostas estiércol de gallina, restos de cocina variados o utilizas cenizas de chimenea, el riesgo real es la acumulación de sales; en ese escenario el Hanna Instruments HI98331 resulta mucho más determinante para proteger tus semilleros.",
+      "Antes de comprar, desconfía de los medidores analógicos baratos de dos varillas metálicas sin pilas que prometen medir pH, luz y humedad por menos de 15 euros: su margen de error supera a menudo ±1,5 unidades de pH en sustratos ricos en materia orgánica. Si tu presupuesto es ajustado y solo quieres comprobar la calidad final de dos cosechas al año, un kit colorimétrico como el Luster Leaf Rapitest 1601 ofrece lecturas mucho más fiables de pH y NPK por una fracción del coste de un laboratorio."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué no sirven los medidores analógicos baratos de 3 en 1 para compost?",
+      "answer": "Los medidores de dos varillas sin electrodo de vidrio calculan el pH midiendo una pequeña corriente galvánica entre metales distintos. En compost húmedo lleno de sales e iones disueltos, esa corriente queda falseada por la conductividad del abono y suele marcar lecturas erróneas cercanas a 7,0 aunque el material esté muy ácido."
+    },
+    {
+      "question": "¿Cuál es la conductividad eléctrica ideal del humus de lombriz puro?",
+      "answer": "Un humus de lombriz bien curado y alimentado con restos vegetales equilibrados suele situarse entre 1,2 y 2,5 mS/cm en extracto 1:5. Si supera los 3,0 mS/cm, conviene aplicarlo mezclado al 15–20 % con turba, fibra de coco o tierra de jardín en lugar de usarlo puro en germinación."
+    },
+    {
+      "question": "¿Puedo usar un pH-metro de agua o acuario para medir mi compost?",
+      "answer": "Sí, pero únicamente mediante el método de suspensión 1:5 en agua destilada, esperando a que los sólidos sedimenten antes de sumergir el sensor. Nunca claves un pH-metro de acuario directamente en el compost sólido, porque romperías el bulbo de vidrio ultrafino con las fibras o gravillas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termometros-medidores-humedad-compost",
+    "reotemp-termometro-compost-acero-inoxidable",
+    "por-que-mi-compost-huele-mal-solucion-rapida",
+    "como-eliminar-mosquitas-de-la-fruta-en-el-compost"
+  ]
+}

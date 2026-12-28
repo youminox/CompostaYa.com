@@ -1,0 +1,180 @@
+{
+  "id": 234,
+  "slug": "carton-y-papel-en-el-compost-tintas-pegamentos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "compostadores-jardin",
+  "title": "Cartón y Papel en el Compost: Qué Tintas y Cajas Son Seguras",
+  "metaDescription": "Guía de cartón corrugado, hueveras de pulpa y rollos de cocina: cómo distinguir tintas vegetales de plastificados brillantes y cintas adhesivas.",
+  "primaryKeyword": "carton en el compost",
+  "secondaryKeywords": [
+    "cajas huevos compost",
+    "carton marron carbono",
+    "papel servilletas compostaje"
+  ],
+  "searchIntentSummary": "Guía práctica de cartón y celulosa como material marrón.",
+  "amazonBrandsModels": [
+    "Geobin 246 Gal",
+    "Prosperplast Compogreen 380L"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Ratio C:N ~350:1 (cartón)",
+    "methodOrPhase": "Material marrón absorbente",
+    "cycleOrTemp": "Trocear a 2-5 cm"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-25",
+  "publishedAt": "2027-03-25",
+  "updatedAt": "2027-03-25",
+  "readTime": "5 min de lectura",
+  "wordCount": 1045,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El cartón marrón sin plastificar, las hueveras de pulpa moldeada, los tubos de papel higiénico y las servilletas sin blanquear son excelentes fuentes de carbono (material marrón) para equilibrar el compost. Solo debes retirar siempre la cinta adhesiva plástica, las grapas metálicas y descartar cartones brillantes satinados o cajas con recubrimiento plástico impermeable.",
+  "comparisonTable": {
+    "caption": "Guía rápida de seguridad para cartones y papeles domésticos en el compostador",
+    "headers": [
+      "Tipo de papel o cartón",
+      "¿Apto para compost?",
+      "Preparación necesaria",
+      "Motivo técnico"
+    ],
+    "rows": [
+      [
+        "Cartón corrugado marrón (cajas envío)",
+        "Sí (excelente)",
+        "Quitar cinta, etiquetas térmicas y trocear",
+        "Crea bolsas de aire y aporta mucho carbono"
+      ],
+      [
+        "Hueveras de cartón y tubos papel",
+        "Sí (excelente)",
+        "Desmenuzar o humedecer ligeramente",
+        "Pulpa corta que las lombrices devoran rápido"
+      ],
+      [
+        "Papel de periódico tinta negra/soja",
+        "Sí (en moderación)",
+        "Rasgar en tiras (evitar hojas brillantes)",
+        "Las tintas actuales suelen ser base soja/agua"
+      ],
+      [
+        "Cajas de pizza manchadas de grasa",
+        "Solo la parte limpia o poco manchada",
+        "Trocear; evitar exceso de queso o aceite",
+        "La grasa ligera se absorbe, el exceso pudre"
+      ],
+      [
+        "Cartón brillante, tetrabriks, tickets",
+        "No",
+        "Desechar al contenedor azul o resto",
+        "Llevan película plástica PE o bisfenol A"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Prosperplast Compogreen 380L",
+      "badge": "Compostaje Mixto",
+      "bestFor": "Alternar capas de restos de cocina húmedos con cartón corrugado troceado en jardín",
+      "capacity": "380 litros",
+      "method": "Compostador térmico cerrado de polipropileno",
+      "cycleTime": "3 a 5 meses con buena relación C:N",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Orificios de ventilación laterales en toda la altura",
+        "Doble compuerta inferior para cosechar el compost maduro",
+        "Estructura modular ensamblable sin herramientas"
+      ],
+      "pros": [
+        "Retiene la humedad necesaria para ablandar rápido el cartón corrugado",
+        "Precio muy accesible para jardines medianos"
+      ],
+      "cons": [
+        "El plástico es más fino que en gamas premium térmicas",
+        "Conviene anclarlo o llenarlo pronto en zonas ventosas"
+      ],
+      "analysis": "Para descomponer cartón marrón sin que se seque al sol y salga volando, un compostador cerrado ventilado como el Prosperplast Compogreen 380L funciona mucho mejor que una pila abierta expuesta al viento. Al alternar cada cubo de peladuras con una capa generosa de cartón ondulado picado y humedecido, mantienes la humedad interna constante y evitas que el fondo se encharque.",
+      "queryES": "Prosperplast Compogreen 380L compostador",
+      "queryUS": "Prosperplast Compogreen 380L composter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-carton-salva-tu-compost",
+      "heading": "Por qué el cartón ondulado es el mejor aliado contra el mal olor",
+      "level": 2,
+      "paragraphs": [
+        "Cuando falta hojarasca seca en primavera y verano, el cartón corrugado marrón de las cajas de mensajería es el sustituto perfecto. Su relación carbono-nitrógeno ronda 350:1, lo que significa que una cantidad moderada compensa rápidamente el exceso de nitrógeno de restos de fruta, café o césped fresco.",
+        "Además, la estructura ondulada del cartón crea microcanales de aire que impiden que la pila se aplaste en una masa anaeróbica. En vermicompostadoras, las lombrices rojas adoran poner sus capullos dentro de los huecos húmedos del cartón."
+      ]
+    },
+    {
+      "id": "tintas-pegamentos-y-etiquetas",
+      "heading": "Qué pasa con las tintas negras, de colores y los pegamentos",
+      "level": 2,
+      "paragraphs": [
+        "Existe mucha preocupación heredada de los años ochenta, cuando las tintas de imprenta contenían metales pesados como plomo o cadmio. Hoy en día, la inmensa mayoría de periódicos y cajas de cartón marrón de paquetería utilizan tintas al agua o basadas en aceite de soja, completamente biodegradables.",
+        "Respecto al pegamento que une las solapas de las cajas o los rollos de papel higiénico, suele ser adhesivo de almidón o acetato en cantidades mínimas que no dañan el compost. Lo que sí debes retirar siempre son las cintas de embalaje de plástico transparente o marrón, los hilos de refuerzo de fibra de vidrio y las etiquetas adhesivas térmicas de envío."
+      ],
+      "bullets": [
+        "Regla del brillo: si el cartón refleja la luz como una revista o tiene película plástica al rasgarlo, no va al compost.",
+        "Evita recibos de compra y tickets térmicos: contienen bisfenol A o S (BPA/BPS).",
+        "No uses papel de oficina muy satinado ni sobres con ventanilla de plástico sin quitarla antes."
+      ]
+    },
+    {
+      "id": "como-trocear-y-mojar-el-carton",
+      "heading": "Tamaño ideal y cómo evitar que forme capas impermeables",
+      "level": 2,
+      "paragraphs": [
+        "Nunca metas láminas grandes y planas de cartón entero dentro del compostador: al mojarse, actúan como una teja impermeable que desvía el agua hacia los bordes y bloquea el paso del oxígeno entre capas.",
+        "Corta o rasga el cartón en trozos de 2 a 5 centímetros. Un truco muy cómodo es mojar las cajas en un cubo con agua durante diez minutos: el cartón húmedo se deshace con las manos sin esfuerzo ni tijeras, y ya entra hidratado al compostador."
+      ],
+      "callout": {
+        "label": "Tip para Lombrices",
+        "text": "Si tienes una destructora de papel de oficina en casa que admita cartón fino o papel sin tinta brillante, el triturado en tiras finas es el mejor lecho esponjoso para vermicomposteras."
+      }
+    },
+    {
+      "id": "servilletas-papel-cocina-y-cajas-pizza",
+      "heading": "Servilletas, papel de cocina y cajas de pizza: dónde está el límite",
+      "level": 2,
+      "paragraphs": [
+        "Las servilletas de papel blanco o sin blanquear y el papel absorbente de cocina son celulosa casi pura y se descomponen en semanas. Puedes compostarlos siempre que no estén empapados en productos de limpieza químicos, lejía, limpiacristales o exceso de aceite de fritura.",
+        "En cuanto a las cajas de pizza, la tapa superior suele estar limpia y es cartón perfecto para trocear. La base inferior, si solo tiene algunas manchas ligeras de aceite, también puede ir troceada a un compostador grande de jardín; si está chorreando grasa o restos de queso, recorta la parte saturada y tírala aparte."
+      ]
+    },
+    {
+      "id": "equilibrio-con-hojas-y-madera",
+      "heading": "Por qué conviene mezclarlo con otros marrones",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el cartón es muy práctico, un compost hecho exclusivamente con cartón y restos de cocina tiende a quedar algo pastoso cuando la celulosa se colapsa. Si puedes combinarlo con un poco de hoja seca, paja o viruta fina de madera, mantendrás una textura esponjosa perfecta hasta el día de la cosecha."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El cartón de las hueveras tiene algún químico malo para el huerto?",
+      "answer": "No. Las hueveras de cartón gris o marrón están fabricadas con pulpa de papel reciclado moldeada sin plastificados. Son uno de los mejores materiales marrones tanto para compostadores como para lombrices."
+    },
+    {
+      "question": "¿Puedo compostar filtros de café de papel y bolsitas de té?",
+      "answer": "Los filtros de papel de cafetera son 100% compostables junto con el poso. En las bolsitas de té ten cuidado: muchas marcas comerciales sellan la bolsita con una malla de polipropileno plástico; usa solo bolsitas de papel o té a granel."
+    },
+    {
+      "question": "¿Cuánto cartón puedo echar respecto a los restos de comida?",
+      "answer": "Como norma general visual, añade entre 1 y 2 volúmenes de cartón troceado por cada volumen de restos húmedos de cocina, ajustando según veas la humedad al remover."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadores-jardin-exterior",
+    "graf-garantia-thermo-king-compostador-termico",
+    "keter-mega-composter-650l-analisis",
+    "prosperplast-compogreen-380l-analisis"
+  ]
+}

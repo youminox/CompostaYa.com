@@ -1,0 +1,199 @@
+{
+  "id": 90,
+  "slug": "como-saber-cuando-el-compost-esta-listo-maduro",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "compostadores-jardin",
+  "title": "Cómo Saber Cuándo el Compost Está Listo (Prueba de Berros)",
+  "metaDescription": "Las 5 señales infalibles de madurez real: olor a tierra de bosque, temperatura ambiente, textura homogénea y el test de germinación con semillas.",
+  "primaryKeyword": "como saber cuando el compost esta listo",
+  "secondaryKeywords": [
+    "compost maduro señales",
+    "prueba germinacion compost",
+    "cuando cosechar composta"
+  ],
+  "searchIntentSummary": "Guía práctica para verificar madurez y evitar compost inmaduro.",
+  "amazonBrandsModels": [
+    "Garland Rotary Soil Sieve",
+    "REOTEMP Backyard 20\""
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "C:N 10:1 – 15:1",
+    "methodOrPhase": "Madurez y Test Berros",
+    "cycleOrTemp": "Temp. ambiente / pH 6,5–7,5"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-12",
+  "publishedAt": "2027-01-12",
+  "updatedAt": "2027-01-12",
+  "readTime": "5 min de lectura",
+  "wordCount": 975,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un compost está verdaderamente maduro cuando su temperatura interna iguala a la del ambiente incluso tras voltearlo, tiene color marrón oscuro casi negro, huele a tierra húmeda de bosque (sin rastro de amoníaco ni agrio) y pasa la prueba de germinación de berros con más del 80 % de semillas brotadas en 48–72 horas.",
+  "comparisonTable": {
+    "caption": "Compost inmaduro frente a compost maduro listo para el huerto",
+    "headers": [
+      "Indicador",
+      "Compost inmaduro (en proceso)",
+      "Compost maduro (listo para usar)",
+      "Riesgo si se aplica antes"
+    ],
+    "rows": [
+      [
+        "Color y aspecto",
+        "Restos reconocibles (hojas, cáscaras)",
+        "Marrón oscuro homogéneo, terroso",
+        "Bloqueo temporal de nitrógeno"
+      ],
+      [
+        "Olor",
+        "Ácido, amoniacal o vegetal fermentado",
+        "Tierra de bosque tras la lluvia (geosmina)",
+        "Fitotoxicidad por ácidos orgánicos"
+      ],
+      [
+        "Temperatura tras volteo",
+        "Sube por encima de 30–40 °C",
+        "Se mantiene igual que el aire ambiente",
+        "Quemadura térmica en raíces tiernas"
+      ],
+      [
+        "Test de berros (72 h)",
+        "< 60 % germinación o raíces oscuras",
+        "> 80 % germinación y tallos blancos sanos",
+        "Fallo de nascencia en semilleros"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Garland Rotary Soil Sieve",
+      "badge": "Tamiz para Cosecha Limpia",
+      "bestFor": "Separar compost maduro fino de ramitas aún sin descomponer",
+      "capacity": "Tambor de 40 cm con manivela lateral",
+      "method": "Cribado mecánico sobre carretilla o capazo",
+      "cycleTime": "Procesa 15 L en 1 minuto",
+      "priceRange": "€€",
+      "keySpecs": [
+        "Malla metálica resistente que retiene fragmentos superiores a 6–8 mm",
+        "Manivela ergonómica que evita sacudidas lumbares",
+        "Soporte metálico estable para cubos y carretillas"
+      ],
+      "pros": [
+        "Separa al instante los restos leñosos que vuelven al compostador como inóculo",
+        "Deja un compost suelto perfecto para semilleros y césped"
+      ],
+      "cons": [
+        "Conviene secar ligeramente el compost si está muy húmedo antes de cribar"
+      ],
+      "analysis": "Incluso en un compost bien maduro suelen quedar pequeños trozos de ramitas, cáscaras de nuez o huesos de aguacate que tardan más de un año en desaparecer. Eso no significa que el resto del abono esté verde. Pasarlo por el tamiz rotativo Garland permite cosechar el humus oscuro y fino por debajo y devolver esos fragmentos duros al compostador para que aporten aireación y microorganismos al siguiente lote.",
+      "queryES": "Garland Rotary Soil Sieve tamiz",
+      "queryUS": "Garland Rotary Soil Sieve"
+    },
+    {
+      "name": "REOTEMP Backyard 20\"",
+      "badge": "Termómetro de Verificación",
+      "bestFor": "Confirmar el final de la fase activa antes de cosechar",
+      "capacity": "Vástago de 50 cm de acero inoxidable",
+      "method": "Lectura directa bimetálica en el núcleo",
+      "cycleTime": "30–45 segundos",
+      "priceRange": "€€€",
+      "keySpecs": [
+        "Varilla de 6,35 mm de grosor resistente a pilas densas",
+        "Cabezal sellado y recalibrable",
+        "Zonas de color para distinguir reposo frente a actividad"
+      ],
+      "pros": [
+        "Evita confundir una pila parada por sequedad con compost maduro",
+        "Precisión estable durante años a la intemperie"
+      ],
+      "cons": [
+        "Coste superior a sondas básicas"
+      ],
+      "analysis": "El error más común al evaluar la madurez a ojo es sacar compost de una pila que simplemente se enfrió por falta de aire o agua. Al medir con el REOTEMP Backyard antes y después de un volteo húmedo, compruebas objetivamente si la temperatura vuelve a subir (indicio de que aún queda materia fresca por digerir) o si permanece estable a temperatura ambiente, señal inequívoca de estabilización.",
+      "queryES": "REOTEMP Backyard 20 termometro",
+      "queryUS": "REOTEMP Backyard 20 inch compost thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "las-cinco-senales-de-madurez",
+      "heading": "Las 5 señales sensoriales de que tu compost está maduro",
+      "level": 2,
+      "paragraphs": [
+        "Antes de aplicar tu abono en macetas o semilleros, revisa cinco parámetros básicos. El primero es el aroma: los actinomicetos que dominan la etapa final producen geosmina, la molécula responsable del olor limpio a tierra de bosque tras la lluvia. Si percibes cualquier nota agria, avinagrada o de amoníaco, el proceso sigue incompleto.",
+        "El segundo parámetro es la textura y el color: el material debe ser marrón oscuro o casi negro, suelto y desmenuzable entre los dedos, reduciendo su volumen original entre un 50 % y un 65 %. Los restos de cocina deben ser irreconocibles (salvo cáscaras de huevo o huesos duros)."
+      ],
+      "bullets": [
+        "1. Olor a tierra húmeda de bosque, cero olores químicos o ácidos.",
+        "2. Color marrón café oscuro uniforme sin manchas verdes ni fibras crudas.",
+        "3. Temperatura igual a la del ambiente tras humedecer y voltear.",
+        "4. Textura grumosa suave que se deshace al frotar entre los dedos.",
+        "5. Presencia de lombrices de tierra y cochinillas en los bordes (señal de pH neutro y ausencia de calor)."
+      ]
+    },
+    {
+      "id": "como-hacer-la-prueba-de-berros",
+      "heading": "Cómo hacer la prueba de germinación de berros en 48–72 horas",
+      "level": 2,
+      "paragraphs": [
+        "El test de berros (Lepidium sativum) —o con semillas de rabanito si no tienes berros a mano— es el método doméstico más fiable para detectar fitotoxinas ocultas en el compost antes de arruinar un semillero. Los berros germinan en apenas dos días y son extremadamente sensibles a restos de ácidos orgánicos o amonio libre.",
+        "Coge dos platos o tarrinas pequeñas. En una coloca una capa de 2 cm de tu compost húmedo; en la otra, papel de cocina húmedo o sustrato comercial neutro como control. Esparce 10 semillas en cada recipiente, cubre con un film transparente perforado para mantener la humedad y déjalos en un lugar templado y luminoso."
+      ],
+      "callout": {
+        "label": "Interpretación del Test",
+        "text": "Si a las 72 horas germinan al menos 8 de cada 10 semillas con raíces blancas y cotiledones verdes igual que en el plato de control, tu compost es 100 % seguro para cualquier planta."
+      }
+    },
+    {
+      "id": "que-pasa-si-usas-compost-inmaduro",
+      "heading": "Qué ocurre si aplicas compost verde antes de tiempo",
+      "level": 2,
+      "paragraphs": [
+        "Usar compost sin curar en macetas o junto a semillas recién plantadas provoca dos problemas inmediatos: hambre de nitrógeno y fitotoxicidad. Si la relación carbono-nitrógeno sigue alta, los microorganismos continúan descomponiendo la materia dentro de la maceta consumiendo el nitrógeno disponible del suelo, dejando a tus plantas amarillas.",
+        "Además, los ácidos orgánicos volátiles del compost joven inhiben la elongación de las raíces nuevas. Si necesitas vaciar tu compostador antes de que esté fino del todo, úsalo únicamente como acolchado superficial (mulching) alrededor de árboles o arbustos establecidos, nunca enterrado ni en semilleros."
+      ]
+    },
+    {
+      "id": "la-fase-de-curado-o-maduracion",
+      "heading": "La importancia de las 3–4 semanas de curado final",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios dan por terminado el compost en cuanto baja la temperatura tras la fase termófila. Sin embargo, ese periodo posterior —llamado curado o maduración— es donde los hongos descomponen la lignina más resistente y se forman los ácidos húmicos estables que retienen nutrientes en el suelo.",
+        "Dejar reposar la pila de 3 a 6 semanas adicionales manteniendo una humedad ligera del 40–45 % estabiliza el pH entre 6,5 y 7,5 y multiplica la calidad agronómica del producto final."
+      ]
+    },
+    {
+      "id": "como-almacenar-compost-cosechado",
+      "heading": "Cómo guardar el compost maduro sin que pierda vida microbiana",
+      "level": 2,
+      "paragraphs": [
+        "Si cosechas en otoño pero no vas a usar todo el compost hasta primavera, guárdalo en sacos transpirables (yute o rafia perforada) o en un cajón cubierto bajo sombra, nunca en bolsas de plástico herméticas al sol. Mantenerlo ligeramente húmedo y oxigenado preserva las bacterias beneficiosas hasta el momento de plantarlo en el huerto."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi compost está frío y sigue teniendo hojas enteras?",
+      "answer": "Eso indica que la pila se detuvo por falta de humedad o falta de nitrógeno (material verde), no que esté madura. Humedece al voltear y añade posos de café o restos vegetales frescos."
+    },
+    {
+      "question": "¿Puedo usar semillas de rabanito o lechuga en lugar de berros para la prueba?",
+      "answer": "Sí, las semillas de rabanito o mostaza germinan en 3 a 4 días y también son excelentes bioindicadores de madurez y ausencia de fitotoxinas."
+    },
+    {
+      "question": "¿Qué hago con las cáscaras de huevo o huesos duros que siguen enteros?",
+      "answer": "Tamiza el compost y devuelve esos restos grandes al nuevo lote del compostador; con el tiempo se irán deshaciendo y aportarán calcio y estructura."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadores-jardin-exterior",
+    "graf-garantia-thermo-king-compostador-termico",
+    "keter-mega-composter-650l-analisis",
+    "prosperplast-compogreen-380l-analisis"
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "id": 296,
+  "slug": "compostaje-en-frio-o-lento-ventajas-como-hacerlo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "compostadores-jardin",
+  "title": "Compostaje en Frío (Sin Volteos): Cómo Hacerlo sin Esfuerzo",
+  "metaDescription": "Ideal si tienes poco tiempo: cómo acumular restos en un contenedor de 400–600L dejando que hongos y lombrices del suelo trabajen en 9–12 meses.",
+  "primaryKeyword": "compostaje en frio lento",
+  "secondaryKeywords": [
+    "compost sin voltear",
+    "compostaje pasivo jardin",
+    "compostaje frio vs caliente"
+  ],
+  "searchIntentSummary": "Guía práctica de compostaje pasivo de mínimo mantenimiento.",
+  "amazonBrandsModels": [
+    "Soil Saver Classic",
+    "Keter Mega Composter 650L"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "400–650 L",
+    "methodOrPhase": "Pasivo sin volteos",
+    "cycleOrTemp": "9–12 meses / 15–35 °C"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-25",
+  "publishedAt": "2027-04-25",
+  "updatedAt": "2027-04-25",
+  "readTime": "6 min de lectura",
+  "wordCount": 1185,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El compostaje en frío (o pasivo) consiste en ir apilando restos orgánicos de cocina y jardín en un compostador de 400 a 650 litros sin voltear la pila ni medir temperaturas. Hongos, bacterias mesófilas, cochinillas y lombrices de tierra hacen el trabajo en 9 a 12 meses a cambio de cero esfuerzo físico, siempre que cubras cada carga verde con materia seca.",
+  "comparisonTable": {
+    "caption": "Diferencias prácticas entre compostaje en frío (pasivo) y compostaje en caliente (termófilo)",
+    "headers": [
+      "Criterio",
+      "Compostaje en frío (lento)",
+      "Compostaje en caliente (activo)"
+    ],
+    "rows": [
+      [
+        "Temperatura de trabajo",
+        "15 °C a 35 °C (ambiente)",
+        "55 °C a 65 °C (termófilo)"
+      ],
+      [
+        "Frecuencia de volteo",
+        "Ninguna o 1 vez al año",
+        "Cada 5–7 días"
+      ],
+      [
+        "Tiempo hasta cosecha",
+        "9 a 12 meses",
+        "6 a 12 semanas"
+      ],
+      [
+        "Eliminación de semillas",
+        "No (evitar malas hierbas granadas)",
+        "Sí (inactiva semillas y patógenos)"
+      ],
+      [
+        "Biología dominante",
+        "Hongos, actinomicetos, lombrices",
+        "Bacterias termófilas rápidas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Soil Saver Classic",
+      "badge": "Excelente Para Frío",
+      "bestFor": "Acumular restos de cocina poco a poco durante todo el año sin malos olores",
+      "capacity": "322 litros",
+      "method": "Compostaje pasivo en caja gruesa",
+      "cycleTime": "9 a 12 meses",
+      "priceRange": "€€€",
+      "keySpecs": [
+        "Paredes gruesas de polietileno que conservan humedad sin resecar",
+        "Tapa con cierre seguro frente a animales urbanos",
+        "Base abierta para subida libre de lombrices del suelo"
+      ],
+      "pros": [
+        "No necesita volteos semanales para producir compost oscuro en el fondo",
+        "Mantiene la humedad estable durante meses en verano"
+      ],
+      "cons": [
+        "Capacidad moderada si tienes jardín grande con mucho césped",
+        "Precio elevado"
+      ],
+      "analysis": "El Soil Saver Classic encaja a la perfección con la filosofía del compostaje lento sin esfuerzo. Al tener paredes muy gruesas y fondo abierto directo a la tierra, conserva la humedad justa para que las lombrices de jardín y los hongos saprófitos colonicen las capas inferiores mientras tú simplemente vas echando el cubo de cocina por arriba y cubriendo con hojas secas. Al cabo de nueve meses, basta abrir una de sus compuertas inferiores para extraer compost maduro de la base.",
+      "queryES": "Soil Saver Classic compostador",
+      "queryUS": "Soil Saver Classic composter"
+    },
+    {
+      "name": "Keter Mega Composter 650L",
+      "badge": "Gran Capacidad Pasiva",
+      "bestFor": "Parcelas medianas y grandes que acumulan hojas y poda sin tiempo para voltear",
+      "capacity": "650 litros",
+      "method": "Compostaje pasivo de gran volumen",
+      "cycleTime": "8 a 12 meses",
+      "priceRange": "€€",
+      "keySpecs": [
+        "Gran volumen de 650 L que admite cargas continuas durante todo un año",
+        "Dos puertas inferiores para sacar el compost maduro del fondo",
+        "Base con estructura firme y ventilación pasiva perimetral"
+      ],
+      "pros": [
+        "Absorbe grandes cantidades de hojas de otoño sin colapsar",
+        "Muy buena relación capacidad-precio para compostaje lento"
+      ],
+      "cons": [
+        "Su gran altura hace incómodo voltear el fondo manualmente (pensado para pasivo)",
+        "Requiere espacio plano amplio en el jardín"
+      ],
+      "analysis": "Cuando haces compostaje en frío, el volumen juega a tu favor: como el material tarda más meses en reducir su tamaño, un contenedor pequeño se llena antes de empezar a vaciarse por abajo. El Keter Mega Composter 650L te da margen de sobra para ir apilando restos vegetales durante meses sin preocuparte por hacer lotes ni medir relaciones carbono-nitrógeno al milímetro.",
+      "queryES": "Keter Mega Composter 650L",
+      "queryUS": "Keter Mega Composter 650L"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-el-compostaje-pasivo",
+      "heading": "Qué ocurre dentro de una pila fría sin volteos",
+      "level": 2,
+      "paragraphs": [
+        "El compostaje en frío imita exactamente lo que sucede en el suelo de un bosque: las hojas caen en otoño, se mezclan poco a poco con materia húmeda y un ejército silencioso de hongos, cochinillas, milpiés, ácaros y lombrices de tierra las transforma sin necesidad de que nadie remueva el montón con una horca.",
+        "Al no acumular toda la masa orgánica de golpe ni voltearla semanalmente, la temperatura raramente supera los 30–35 °C. Lejos de ser un defecto, este ambiente templado permite que la macrofauna del suelo viva dentro del propio compostador desde el primer mes, aportando un abono final muy rico en biomasa fúngica ideal para arbustos, frutales y huerta perenne."
+      ],
+      "bullets": [
+        "Cero esfuerzo físico semanal de trasiego con carretilla.",
+        "Funciona perfectamente añadiendo un cubo pequeño de cocina cada pocos días.",
+        "Menor pérdida de nitrógeno por volatilización que en pilas sobrecalentadas."
+      ]
+    },
+    {
+      "id": "regla-de-oro-capas-marrones-en-frio",
+      "heading": "La única regla obligatoria: cubrir siempre lo verde con material seco",
+      "level": 2,
+      "paragraphs": [
+        "Que el compostaje sea pasivo no significa tirar los restos de cocina de cualquier manera. Si dejas peladuras de fruta o césped mojado al descubierto, la falta de aireación superficial atraerá mosquitas de la fruta y generará mal olor.",
+        "La técnica del compostaje en frío sin problemas se resume en una regla tipo lasaña: por cada cubo de restos húmedos de cocina que vacíes, esparce encima una capa de 3 a 5 cm de material seco marrón (hojas secas, paja, cartón troceado o serrín grueso sin tratar). Esa manta seca bloquea olores, frena insectos y mantiene huecos de aire para que el fondo no se apelmace."
+      ],
+      "callout": {
+        "label": "Fondo Drenante",
+        "text": "Al empezar un compostador frío vacío, coloca primero una cama de 10–15 cm de ramas finas podadas en el suelo: actuarán como drenaje y entrada natural de aire desde abajo durante todo el año."
+      }
+    },
+    {
+      "id": "que-no-echar-nunca-en-compostaje-lento",
+      "heading": "Qué residuos debes prohibir en un compostador frío",
+      "level": 2,
+      "paragraphs": [
+        "Como la pila fría no alcanza los 55–65 °C necesarios para pasteurizar semillas y patógenos, debes ser más selectivo con lo que introduces que en el compostaje caliente. Evita por completo malas hierbas con flores o espigas de semillas (grama, diente de león maduro, verdolaga con cápsulas) y restos de plantas enfermas con mildiu, oídio o podredumbre radicular.",
+        "Tampoco metas restos de carne, pescado, huesos, queso o comida cocinada con aceite: al descomponerse despacio a temperatura ambiente, atraerían ratas o moscas antes de integrarse. Limítate a restos vegetales crudos, posos de café, cáscaras de huevo, hojas, flores marchitas y cartón limpio."
+      ]
+    },
+    {
+      "id": "cosecha-continua-por-la-compuerta-inferior",
+      "heading": "Cómo cosechar por abajo mientras sigues echando restos arriba",
+      "level": 2,
+      "paragraphs": [
+        "Al cabo de 9 a 12 meses de alimentación continua, las capas del fondo habrán perdido más de la mitad de su volumen inicial y se habrán convertido en un compost oscuro y terroso, mientras que los 30 cm superiores siguen teniendo peladuras frescas.",
+        "Para cosechar, abre la compuerta inferior del contenedor y saca con una pala pequeña o rastrillo de mano todo el material oscuro ya descompuesto que alcance tu brazo. Al vaciar la base, la columna superior descenderá por gravedad, dejando espacio nuevo arriba para seguir compostando sin interrupción."
+      ]
+    },
+    {
+      "id": "como-acelerar-ligeramente-sin-voltear",
+      "heading": "Dos trucos rápidos si quieres acortar el plazo sin voltear",
+      "level": 2,
+      "paragraphs": [
+        "Si 12 meses te parece demasiado pero tampoco quieres voltear el montón, puedes acelerar el compostaje frío hasta unos 7–8 meses con dos gestos mínimos. El primero es trocear los restos duros (tronchos de brócoli, cáscaras de melón, ramas finas) antes de tirarlos: a menor tamaño de partícula, mayor superficie de ataque para hongos y bacterias.",
+        "El segundo gesto es clavar un aireador manual de espiral una sola vez al mes hasta media altura, girando y tirando hacia arriba en tres puntos distintos. Lleva dos minutos, no vacía el contenedor y evita que la zona central se compacte por su propio peso."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El compost obtenido en frío tiene menos nutrientes que el compost caliente?",
+      "answer": "No, de hecho suele conservar mejor parte del nitrógeno y presenta mayor diversidad de hongos y microfauna viva. La única diferencia es que no esteriliza semillas de malas hierbas."
+    },
+    {
+      "question": "¿Necesito añadir aceleradores químicos de compostaje en el método frío?",
+      "answer": "No son necesarios si el compostador toca directamente la tierra y equilibras restos verdes con hojas secas o cartón. Un puñado de tierra de jardín o compost maduro entre capas actúa como inóculo gratuito."
+    },
+    {
+      "question": "¿Qué hago si el compostador frío se seca en verano?",
+      "answer": "Riega lentamente con la regadera o manguera durante un par de minutos cada dos semanas cuando veas que las capas superiores están polvorientas, siempre sin encharcar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadores-jardin-exterior",
+    "graf-garantia-thermo-king-compostador-termico",
+    "keter-mega-composter-650l-analisis",
+    "prosperplast-compogreen-380l-analisis"
+  ]
+}

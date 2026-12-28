@@ -1,0 +1,204 @@
+{
+  "id": 258,
+  "slug": "ph-ideal-del-compost-como-medirlo-y-corregirlo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termometros-medidores-compost",
+  "title": "pH Ideal del Compost (6,0 a 8,0): Cómo Medirlo y Corregirlo",
+  "metaDescription": "Evolución natural del pH durante las fases del compostaje, cómo tomar una muestra representativa en agua destilada y corrección natural.",
+  "primaryKeyword": "ph ideal del compost maduro",
+  "secondaryKeywords": [
+    "compost muy acido solucion",
+    "medir ph abono casero",
+    "ph alcalino compost"
+  ],
+  "searchIntentSummary": "Guía química práctica del pH en compostaje.",
+  "amazonBrandsModels": [
+    "Bluelab Soil pH Pen",
+    "Luster Leaf Rapitest 1835"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "pH óptimo 6,0–8,0",
+    "methodOrPhase": "Curva ácido-neutra microbiana",
+    "cycleOrTemp": "Muestra 1:2 en agua destilada"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-06",
+  "publishedAt": "2027-04-06",
+  "updatedAt": "2027-04-06",
+  "readTime": "5 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El pH ideal del compost maduro se sitúa entre 6,0 y 8,0 (óptimo 6,5–7,5). Durante los primeros días de descomposición es normal que baje a 4,5–5,5 por la formación de ácidos orgánicos, subiendo después de forma natural hacia la neutralidad al consumirse esos ácidos. Para medirlo con fiabilidad, mezcla 1 parte de compost con 2 partes de agua destilada, deja reposar 20 minutos y mide el sobrenadante.",
+  "comparisonTable": {
+    "caption": "Interpretación del pH del compost y corrección recomendada",
+    "headers": [
+      "Rango de pH",
+      "Interpretación biológica",
+      "Efecto en cultivos",
+      "Cómo corregirlo"
+    ],
+    "rows": [
+      [
+        "< 5,5 (muy ácido)",
+        "Compost inmaduro, anaerobiosis o exceso de cítricos/pino",
+        "Frena raíces y bloquea calcio/magnesio",
+        "Airear + añadir hojas secas, cáscara de huevo o dolomita"
+      ],
+      [
+        "6,0 – 6,4 (ligeramente ácido)",
+        "Apto y equilibrado",
+        "Ideal para patatas, fresas y mayoría de hortalizas",
+        "No requiere corrección"
+      ],
+      [
+        "6,5 – 7,5 (neutro óptimo)",
+        "Compost maduro y estabilizado",
+        "Máxima disponibilidad de NPK y micronutrientes",
+        "Punto ideal de cosecha"
+      ],
+      [
+        "7,6 – 8,2 (alcalino suave)",
+        "Exceso de ceniza, cal o nitrógeno amoniacal",
+        "Aceptable en suelos ácidos; vigilar en macetas",
+        "Mezclar con posos de café, turba de coco o pinocha"
+      ],
+      [
+        "> 8,5 (muy alcalino)",
+        "Sobredosis de ceniza/cal o pérdida de amoníaco",
+        "Provoca clorosis férrica (hojas amarillas)",
+        "Diluir con material ácido (café, corteza) y dejar madurar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bluelab Soil pH Pen",
+      "badge": "Precisión profesional",
+      "bestFor": "Medir el pH de compost, humus de lombriz y tierra de macetas sin margen de error",
+      "capacity": "Electrodo digital de contacto directo",
+      "method": "Sonda potenciométrica con compensación automática de temperatura",
+      "cycleTime": "Lectura en 10–15 segundos",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Resolución de 0,1 pH directamente en compost húmedo o pasta saturada",
+        "Calibración sencilla en dos puntos (pH 4,0 y 7,0)",
+        "Impermeable y con indicador de estabilización de lectura"
+      ],
+      "pros": [
+        "Evita las lecturas erráticas de los medidores analógicos de dos varillas sin pilas",
+        "Muy útil para verificar lotes de compost ácido o mezclas de sustrato"
+      ],
+      "cons": [
+        "Exige mantener la sonda hidratada en solución KCl cuando no se usa"
+      ],
+      "analysis": "Si quieres conocer el pH real de tu compost sin adivinar tonos de color en tiras de papel oscurecidas por el humus, el Bluelab Soil pH Pen es la herramienta más fiable en ámbito doméstico. Su electrodo plano permite medir tanto directamente sobre un puñado de compost húmedo como en una mezcla filtrada 1:2 con agua destilada.",
+      "queryES": "Bluelab Soil pH Pen",
+      "queryUS": "Bluelab Soil pH Pen"
+    },
+    {
+      "name": "Luster Leaf Rapitest 1835",
+      "badge": "Sonda económica sencilla",
+      "bestFor": "Comprobaciones rápidas orientativas en huerto y pilas de jardín",
+      "capacity": "Sonda metálica analógica de mano",
+      "method": "Medición electroquímica directa sin pilas",
+      "cycleTime": "Lectura en 60 segundos",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "No necesita baterías ni soluciones de calibración",
+        "Lectura clara en escala de pH 3,5 a 9,0",
+        "Compacto y ligero para llevar al bancal"
+      ],
+      "pros": [
+        "Muy económico y listo para usar al instante",
+        "Sirve como alerta rápida para detectar pilas demasiado ácidas (< 5,5)"
+      ],
+      "cons": [
+        "Precisión menor (~±0,5 pH) que un pH-metro digital calibrado; requiere limpiar la punta con estropajo fino antes de cada uso"
+      ],
+      "analysis": "Para jardineros que solo quieren confirmar que su pila ha salido de la zona ácida y se mueve en el rango seguro de 6,5 a 7,5, el medidor Luster Leaf Rapitest 1835 cumple de sobra con un coste mínimo. Basta con humedecer bien el compost con agua destilada o de lluvia, limpiar la punta metálica y esperar un minuto a que se estabilice la aguja.",
+      "queryES": "Luster Leaf Rapitest medidor ph suelo",
+      "queryUS": "Luster Leaf Rapitest 1835 Soil pH Meter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "evolucion-natural-del-ph-en-el-compostaje",
+      "heading": "La curva natural del pH durante las fases del compostaje",
+      "level": 2,
+      "paragraphs": [
+        "El pH de una pila de compost no es estático: cambia de forma predecible a medida que se suceden las poblaciones microbianas. En los primeros 3 a 7 días (fase mesófila inicial), las bacterias acidófilas degradan azúcares y almidones simples generando ácidos orgánicos, lo que hace caer el pH hasta 4,5–5,5.",
+        "Cuando la pila se airea bien y entra en fase termófila (50–65 °C), otros microorganismos consumen esos ácidos orgánicos y liberan amonio, haciendo subir el pH hasta 7,5–8,2. Finalmente, durante la fase de maduración y humificación, el pH se estabiliza suavemente en torno a la neutralidad (6,5–7,5)."
+      ],
+      "bullets": [
+        "pH 4,5–5,5 en la semana 1: totalmente normal, no añadas cal todavía.",
+        "pH 6,5–7,5 tras 8–16 semanas: señal química de compost maduro."
+      ]
+    },
+    {
+      "id": "como-tomar-una-muestra-representativa",
+      "heading": "Cómo medir el pH del compost paso a paso sin errores",
+      "level": 2,
+      "paragraphs": [
+        "Medir con tiras de papel directamente sobre compost seco o usar agua del grifo (que suele tener pH 7,5–8,2 por la cal disuelta) falsea por completo el resultado. Para obtener una lectura fiable, toma tres pequeños puñados de distintas zonas del centro de la pila y mézclalos bien en un cuenco limpio.",
+        "Coloca 1 parte de esa mezcla en un vaso limpio y añade 2 partes de agua destilada o desionizada (pH neutro puro). Remueve durante 30 segundos, deja reposar 20 minutos para que se equilibren los iones y mide el líquido superior con tu pH-metro digital o tira reactiva."
+      ],
+      "callout": {
+        "label": "Error clásico",
+        "text": "Nunca uses agua mineral embotellada ni agua del grifo para diluir la muestra: sus bicarbonatos tamponan el resultado y harán que un compost ácido parezca neutro."
+      }
+    },
+    {
+      "id": "como-corregir-un-compost-demasiado-acido",
+      "heading": "Qué hacer si el compost maduro sigue ácido (pH < 5,8)",
+      "level": 2,
+      "paragraphs": [
+        "Si tras varias semanas el compost sigue por debajo de pH 5,8 y huele ligeramente avinagrado, suele deberse a falta de oxígeno (encharcamiento) o a un exceso de restos ácidos sin equilibrar. Lo primero es voltear y airear la pila mezclando material marrón seco (hojas caducas, cartón picado) para reactivar la respiración aeróbica.",
+        "Si buscas una corrección mineral suave, espolvorea cáscara de huevo seca y triturada en polvo o una dosis pequeña de caliza dolomítica (200–300 g por cada 400 L de compost). Evita la cal viva, que esteriliza las bacterias y dispara el pH de golpe."
+      ]
+    },
+    {
+      "id": "como-corregir-un-compost-demasiado-alcalino",
+      "heading": "Qué hacer si el compost está demasiado alcalino (pH > 8,2)",
+      "level": 2,
+      "paragraphs": [
+        "Un compost por encima de pH 8,2 suele ocurrir por echar demasiada ceniza de chimenea o por un exceso de nitrógeno (césped/estiércol) que genera amoníaco libre. Aplicado puro en macetas, puede bloquear el hierro y el manganeso de las plantas.",
+        "Para bajarlo de forma natural, mezcla el compost con materiales ligeramente ácidos ricos en carbono o humedad controlada: posos de café usados, pinocha triturada, corteza de pino o fibra de coco, y deja que la pila madure 3 o 4 semanas más antes de usarla."
+      ]
+    },
+    {
+      "id": "ph-optimo-en-vermicompostaje-con-lombrices",
+      "heading": "El pH crítico en vermicompostadoras de lombrices",
+      "level": 2,
+      "paragraphs": [
+        "Mientras que una pila exterior tolera oscilaciones temporales de pH 5,0 a 8,2, las lombrices rojas (Eisenia fetida) son mucho más sensibles y trabajan cómodas entre pH 6,0 y 7,5. Si el lecho baja de pH 5,5 por exceso de tomate, cítricos o piña, las lombrices intentarán huir trepando por las paredes.",
+        "Añadir una cucharada de cáscara de huevo molida cada 15 días en el vermicompostador actúa como tampón suave que evita caídas ácidas sin elevar nunca el pH por encima de 7,5."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿El compost de posos de café sale muy ácido?",
+      "answer": "No. Aunque el café recién hecho es ácido, los posos usados lavados por el agua caliente tienen un pH casi neutro (6,2–6,8) y se compostan sin acidificar la pila si no superan el 20 % de la mezcla."
+    },
+    {
+      "question": "¿Puedo usar tiras de pH de piscina o acuario para medir el compost?",
+      "answer": "Las de acuario de rango 5,5–8,5 sirven perfectamente sobre el agua destilada filtrada de la muestra 1:2, aunque los pigmentos oscuros del compost pueden teñir un poco el papel si no dejas decantar bien."
+    },
+    {
+      "question": "¿El compost maduro neutro puede usarse en arándanos o hortensias?",
+      "answer": "En pequeñas cantidades no daña, pero las plantas acidófilas prefieren un sustrato en torno a pH 4,5–5,5. Para ellas es mejor reservar compost específico de pinocha y corteza de pino."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termometros-medidores-humedad-compost",
+    "reotemp-termometro-compost-acero-inoxidable",
+    "por-que-mi-compost-huele-mal-solucion-rapida",
+    "como-eliminar-mosquitas-de-la-fruta-en-el-compost"
+  ]
+}

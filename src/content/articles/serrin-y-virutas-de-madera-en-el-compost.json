@@ -1,0 +1,198 @@
+{
+  "id": 248,
+  "slug": "serrin-y-virutas-de-madera-en-el-compost",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "compostadores-jardin",
+  "title": "Serrín y Virutas de Madera en el Compost: C:N 400:1 y Riesgos",
+  "metaDescription": "Cómo compensar el altísimo carbono del aserrín sin robar nitrógeno a la pila y por qué jamás usar serrín de MDF, aglomerado o madera barnizada.",
+  "primaryKeyword": "serrin en el compost",
+  "secondaryKeywords": [
+    "aserrin abono organico",
+    "viruta madera compostador",
+    "pellets madera compost"
+  ],
+  "searchIntentSummary": "Guía técnica de serrín y madera sin tratar.",
+  "amazonBrandsModels": [
+    "Graf Garantia Eco-King 400L",
+    "Jobe's Organics Compost Starter"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Relación C:N ~400:1",
+    "methodOrPhase": "Estructurante alto carbono",
+    "cycleOrTemp": "Mezcla máx. 15–20 % volumen"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-01",
+  "publishedAt": "2027-04-01",
+  "updatedAt": "2027-04-01",
+  "readTime": "5 min de lectura",
+  "wordCount": 1005,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El serrín y las virutas de madera natural sin tratar tienen una relación carbono-nitrógeno (C:N) extrema de entre 300:1 y 500:1, por lo que son excelentes para absorber exceso de humedad y evitar malos olores, pero si añades demasiado frenan el compostaje y causan bloqueo de nitrógeno en el suelo. Úsalos siempre en capas finas (máximo 15–20 % del volumen total) mezclados con restos verdes ricos en nitrógeno, y descarta por completo serrín de MDF, aglomerado, barniz o maderas tratadas.",
+  "comparisonTable": {
+    "caption": "Comportamiento de distintos subproductos de madera en el compostaje doméstico",
+    "headers": [
+      "Material de madera",
+      "Relación C:N aprox.",
+      "Aireación",
+      "Aptitud para compostaje"
+    ],
+    "rows": [
+      [
+        "Viruta gruesa de cepillo (pino/haya natural)",
+        "350:1 – 450:1",
+        "Alta (esponja la pila)",
+        "Excelente en dosis moderadas"
+      ],
+      [
+        "Serrín fino de carpintería (madera maciza)",
+        "400:1 – 500:1",
+        "Baja (se apelmaza húmedo)",
+        "Apto solo en capas finas (< 2 cm)"
+      ],
+      [
+        "Pellets de madera (estufa / lecho mascota)",
+        "400:1",
+        "Media tras hidratarse",
+        "Muy útil como secante de restos líquidos"
+      ],
+      [
+        "Polvo de MDF, aglomerado o contrachapado",
+        "Variable (con resinas)",
+        "Muy baja",
+        "PROHIBIDO (formaldehído y colas sintéticas)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Graf Garantia Eco-King 400L",
+      "badge": "Compostador ventilado",
+      "bestFor": "Procesar mezclas de restos húmedos de cocina con virutas y hojas secas",
+      "capacity": "400 litros",
+      "method": "Compostador estático de suelo con ranuras laterales",
+      "cycleTime": "3 a 6 meses según relación C:N",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Orificios de aireación repartidos en los cuatro paneles",
+        "Doble puerta inferior para extraer el compost maduro",
+        "Polipropileno reciclado resistente a rayos UV"
+      ],
+      "pros": [
+        "Su ventilación perimetral ayuda a evitar que el serrín húmedo se compacte en anaerobiosis",
+        "Tamaño ideal para familias que equilibran cocina con materia seca de jardín"
+      ],
+      "cons": [
+        "Requiere usar un aireador de espiral si añades serrín muy fino de golpe"
+      ],
+      "analysis": "Cuando trabajas con virutas de madera o serrín en el jardín, necesitas un compostador que mantenga buena circulación de oxígeno sin resecar en exceso los bordes. El Graf Eco-King de 400 litros ofrece un volumen suficiente para generar calor moderado y permite alternar capas finas de serrín con cubos de cocina húmedos, absorbiendo lixiviados y eliminando el olor a amoníaco.",
+      "queryES": "Graf Garantia Eco-King 400L",
+      "queryUS": "Graf Eco King 400L composter"
+    },
+    {
+      "name": "Jobe's Organics Compost Starter",
+      "badge": "Inóculo con nitrógeno",
+      "bestFor": "Desbloquear pilas frías con exceso de serrín, virutas o ramas trituradas",
+      "capacity": "Envase de 1,8 kg (4 lb)",
+      "method": "Acelerador biológico orgánico rico en nitrógeno y bacterias",
+      "cycleTime": "Reactiva la pila en 3–7 días",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Aporta nitrógeno orgánico inmediato para compensar el carbono 400:1",
+        "Incluye cepas bacterianas adaptadas a lignina y celulosa",
+        "Certificado OMRI para agricultura ecológica"
+      ],
+      "pros": [
+        "Evita que el serrín se quede intacto durante un año entero",
+        "Fácil de espolvorear sobre cada capa seca"
+      ],
+      "cons": [
+        "No sustituye al volteo ni a la humedad mínima del 50 %"
+      ],
+      "analysis": "Si has añadido demasiado serrín o viruta de madera y notas que la pila se ha quedado fría y estancada, necesitas aportar nitrógeno disponible rápido. Jobe's Organics Compost Starter combina una fuente orgánica nitrogenada con microorganismos específicos que ayudan a las bacterias y hongos a degradar la lignina sin tener que esperar meses a que lleguen restos de césped.",
+      "queryES": "acelerador compost organico nitrogeno",
+      "queryUS": "Jobe's Organics Compost Starter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-serrin-tiene-cn-400-1",
+      "heading": "Qué significa una relación C:N de 400:1 en la práctica",
+      "level": 2,
+      "paragraphs": [
+        "Los microorganismos que fabrican compost necesitan aproximadamente 25 a 30 partes de carbono (energía) por cada parte de nitrógeno (proteínas para reproducirse). El serrín de madera maciza contiene entre 350 y 500 partes de carbono por cada parte de nitrógeno, además de estar formado por celulosa y lignina muy densas.",
+        "Eso convierte al serrín en un consumidor voraz de nitrógeno: si llenas medio compostador con virutas, las bacterias consumirán todo el nitrógeno disponible de los restos de cocina en pocos días y el proceso se detendrá en seco, dejando la pila fría durante meses."
+      ],
+      "bullets": [
+        "Para compensar 1 cubo de serrín necesitas al menos 2–3 cubos de restos verdes muy ricos en nitrógeno (césped fresco, posos de café, restos de cocina).",
+        "El serrín muy fino actúa como arena húmeda y sella los poros de aire; las virutas de cepilladora airean mucho mejor."
+      ]
+    },
+    {
+      "id": "maderas-prohibidas-mdf-aglomerado-y-tratadas",
+      "heading": "Maderas prohibidas: por qué nunca usar MDF, aglomerado ni madera tratada",
+      "level": 2,
+      "paragraphs": [
+        "Antes de aceptar un saco de serrín de un taller o de una obra doméstica, debes saber con certeza qué madera se cortó. El polvo de tableros MDF, aglomerado, DM o contrachapado contiene resinas de urea-formaldehído, poliuretano y pegamentos sintéticos que no son biodegradables en un compostador doméstico y liberan compuestos tóxicos en el suelo de tu huerto.",
+        "Igualmente prohibida está la madera tratada en autoclave (como postes verdes de jardín o palés marcados con MB), que contiene sales de cobre, cromo, boro o pesticidas, así como cualquier madera pintada o barnizada con plomo o disolventes. Utiliza únicamente serrín de madera maciza natural sin tratar (pino, abeto, haya, roble, encina)."
+      ],
+      "callout": {
+        "label": "Alerta sanitaria",
+        "text": "Descarta el serrín de nogal negro (Juglans nigra): contiene juglona, una sustancia alelopática natural que inhibe el crecimiento de tomates, patatas, pimientos y muchas hortalizas."
+      }
+    },
+    {
+      "id": "como-incorporar-serrin-sin-apelmazar-la-pila",
+      "heading": "Cómo dosificar serrín y virutas sin crear costras impermeables",
+      "level": 2,
+      "paragraphs": [
+        "Si echas una capa de 10 cm de serrín fino de golpe y la riegas, el agua forma una masa compacta casi impermeable al oxígeno, generando bolsas anaeróbicas malolientes justo debajo. El método correcto consiste en espolvorearlo en capas muy finas (1 a 2 cm) o mezclarlo previamente con restos húmedos.",
+        "Una aplicación brillante del serrín seco es como 'tapa seca' en el cubo de cocina o sobre restos muy acuosos de melón, sandía y césped: un puñado de virutas absorbe los lixiviados al instante, corta la evaporación de malos olores y aleja a las mosquitas de la fruta."
+      ]
+    },
+    {
+      "id": "riesgo-de-bloqueo-de-nitrogeno-en-el-huerto",
+      "heading": "El peligro de usar compost con serrín sin madurar (robo de nitrógeno)",
+      "level": 2,
+      "paragraphs": [
+        "Si aplicas en tus bancales un compost donde todavía se distinguen trozos claros de viruta o serrín sin descomponer, las bacterias del suelo seguirán intentando digerir esa madera. Para hacerlo, capturarán el nitrato y el amonio disueltos en la tierra de cultivo, dejando a tus lechugas o tomates con hojas amarillas por deficiencia aguda de nitrógeno.",
+        "Asegúrate siempre de que la madera haya adquirido un color marrón oscuro uniforme y una textura quebradiza antes de mezclar el compost con la tierra de las raíces. Si aún ves virutas claras tras tamizar, devuélvelas al compostador o úsalas únicamente como acolchado superficial (mulch) por encima del suelo, sin enterrarlas."
+      ]
+    },
+    {
+      "id": "pellets-de-madera-y-lecho-de-mascotas",
+      "heading": "Pellets de calefacción y lecho de mascotas: cómo usarlos con seguridad",
+      "level": 2,
+      "paragraphs": [
+        "Los pellets de madera prensada (certificados ENplus A1 para estufas o vendidos como lecho natural para gatos y conejos) están hechos de serrín limpio comprimido sin colas químicas. Al mojarse se deshacen en un serrín esponjoso libre de patógenos y semillas.",
+        "Puedes compostar el lecho usado de conejos, cobayas o hámsters (herbívoros) sin ningún problema, ya que su orina aporta exactamente el nitrógeno que le falta a la madera. En cambio, nunca eches al compost de huerto el lecho usado por gatos, aunque sea de pellets de madera, por el riesgo de Toxoplasma gondii."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿El serrín vuelve demasiado ácido el compost?",
+      "answer": "El serrín de pino o abeto es ligeramente ácido (pH 4,5–5,5) al principio, pero durante un compostaje bien equilibrado con restos de cocina y hojas, los microorganismos neutralizan esa acidez y el compost maduro suele terminar cerca de pH 6,5–7,2."
+    },
+    {
+      "question": "¿Puedo echar serrín en un vermicompostador de lombrices?",
+      "answer": "Sí, en cantidades pequeñas (un puñado fino mezclado en cada alimentación húmeda) ayuda a controlar la humedad y el pH. Evita echar mucho serrín seco de golpe porque puede deshidratar la piel de las lombrices."
+    },
+    {
+      "question": "¿Cuánto tarda en descomponerse el serrín dentro del compostador?",
+      "answer": "Si está bien mezclado con abundante nitrógeno y humedad constante del 50 %, el serrín fino tarda entre 4 y 7 meses en humificarse. Las virutas gruesas pueden requerir de 8 a 12 meses si la pila es fría."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadores-jardin-exterior",
+    "graf-garantia-thermo-king-compostador-termico",
+    "keter-mega-composter-650l-analisis",
+    "prosperplast-compogreen-380l-analisis"
+  ]
+}

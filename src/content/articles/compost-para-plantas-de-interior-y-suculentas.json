@@ -1,0 +1,175 @@
+{
+  "id": 228,
+  "slug": "compost-para-plantas-de-interior-y-suculentas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-aceleradores-compost",
+  "title": "Compost y Humus en Plantas de Interior y Suculentas: Dosis",
+  "metaDescription": "Cómo nutrir pothos, monsteras y cactus sin encharcar las raíces ni introducir mosquitas del sustrato usando extracto de humus o dosis del 10%.",
+  "primaryKeyword": "compost para plantas de interior suculentas",
+  "secondaryKeywords": [
+    "abonar suculentas con humus",
+    "compost en plantas interior",
+    "sustrato drenante interior"
+  ],
+  "searchIntentSummary": "Guía práctica para hogares con plantas de interior.",
+  "amazonBrandsModels": [
+    "Plastia Urbalive Worm Farm",
+    "XLUX T10"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "10% humus en suculentas / 20% tropicales",
+    "methodOrPhase": "Abonado orgánico sin mosquitas",
+    "cycleOrTemp": "Extracto líquido o tamizado fino"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-22",
+  "publishedAt": "2027-03-22",
+  "updatedAt": "2027-03-22",
+  "readTime": "5 min de lectura",
+  "wordCount": 1023,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí puedes usar compost maduro o humus de lombriz en plantas de interior y suculentas, pero en dosis moderadas y siempre muy bien tamizado. Aplica un máximo del 10% en volumen para cactus y suculentas (junto a 50% de perlita o piedra pómez) y hasta un 20% en pothos o monsteras. Si prefieres cero riesgo de mosquitas del sustrato, riega con extracto líquido de humus.",
+  "comparisonTable": {
+    "caption": "Dosis recomendadas de humus o compost maduro según el tipo de planta de interior",
+    "headers": [
+      "Grupo de plantas",
+      "Porcentaje de humus/compost",
+      "Material drenante requerido",
+      "Frecuencia de abonado"
+    ],
+    "rows": [
+      [
+        "Cactus y suculentas (echeveria, aloe)",
+        "5% - 10% máximo",
+        "50% - 60% perlita, pómice o arena gruesa",
+        "1 vez en primavera (trasplante o capa fina)"
+      ],
+      [
+        "Aroides tropicales (monstera, philodendron)",
+        "15% - 20%",
+        "30% corteza de pino + perlita",
+        "Cada 3 - 4 meses (top dressing o té)"
+      ],
+      [
+        "Follaje común (pothos, ficus, calathea)",
+        "15% - 25%",
+        "20% perlita o fibra de coco",
+        "Primavera y verano"
+      ],
+      [
+        "Orquídeas epífitas",
+        "0% sólido (solo extracto muy diluido)",
+        "100% corteza de pino y musgo",
+        "Extracto 1:20 mensual en crecimiento"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "XLUX T10",
+      "badge": "Control de Riego",
+      "bestFor": "Medir la humedad real en el fondo de macetas con humus antes de volver a regar",
+      "capacity": "Sonda metálica de 19 cm",
+      "method": "Medición analógica sin pilas",
+      "cycleTime": "Lectura instantánea",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "No requiere baterías ni calibración compleja",
+        "Escala clara de 1 a 10 (seco, húmedo, mojado)",
+        "Sonda fina que no daña raíces delicadas de interior"
+      ],
+      "pros": [
+        "Evita pudriciones de raíz al añadir compost retentivo a macetas de salón",
+        "Muy útil para comprobar el secado completo de suculentas"
+      ],
+      "cons": [
+        "Solo mide humedad, no pH ni fertilidad",
+        "Hay que limpiar la punta tras cada uso para evitar oxidación"
+      ],
+      "analysis": "El mayor peligro al añadir compost o humus de lombriz en macetas de interior no es quemar la planta, sino retener demasiada agua en el tercio inferior del tiesto. El medidor XLUX T10 permite pinchar a 10 o 15 centímetros de profundidad para saber si el sustrato enriquecido sigue húmedo aunque la superficie parezca seca, evitando así el clásico exceso de riego que pudre monsteras y crasas.",
+      "queryES": "XLUX T10 medidor humedad plantas",
+      "queryUS": "XLUX T10 soil moisture meter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-compost-jardin-vs-humus-interior",
+      "heading": "Por qué el humus de lombriz gana al compost de jardín en interior",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el compost de jardín es excelente para bancales exteriores, suele contener semillas de malas hierbas latentes, esporas de hongos y huevos de insectos del suelo que, al entrar en la calidez estable de un salón (20-23 °C), eclosionan justo encima de tus macetas.",
+        "El humus de lombriz producido en un vermicompostador doméstico limpio como el Plastia Urbalive tiene una textura mucho más fina, pH cercano a 7 y carga microbiana beneficiosa sin olores a tierra mojada intensa. Si usas compost exterior en casa, pásalo siempre por un tamiz fino de 3 mm."
+      ]
+    },
+    {
+      "id": "como-preparar-sustrato-suculentas-con-compost",
+      "heading": "La receta exacta para cactus y suculentas sin pudrición",
+      "level": 2,
+      "paragraphs": [
+        "Las suculentas evolucionaron en suelos pobres y minerales que drenan en minutos. Si las plantas en sustrato universal cargado con un 40% de compost, el agua quedará retenida alrededor del cuello y las raíces se pudrirán en semanas.",
+        "La mezcla segura para crasas combina un 50% de componente mineral grueso (piedra pómez, perlita o grava volcánica de 3-6 mm), un 40% de sustrato base ligero (turba rubia o fibra de coco) y apenas un 10% de humus de lombriz bien curado. Obtendrás micronutrientes de liberación lenta sin comprometer la aireación."
+      ],
+      "bullets": [
+        "Nunca uses compost fresco o a medio hacer en suculentas: fermentará dentro de la maceta.",
+        "Evita arenas de playa o de obra demasiado finas porque compactan el humus y forman cemento.",
+        "Aplica el humus solo en primavera-verano, cuando la planta está activa."
+      ]
+    },
+    {
+      "id": "evitar-mosquitas-del-sustrato-en-salon",
+      "heading": "Cómo abonar en salón sin atraer mosquitas del sustrato (Sciaridae)",
+      "level": 2,
+      "paragraphs": [
+        "Las molestas mosquitas negras pequeñas que salen de las macetas de interior ponen sus huevos en los primeros 3 centímetros de sustrato húmedo rico en materia orgánica blanda. Si esparces compost húmedo por encima del tiesto, les estás poniendo la mesa.",
+        "Para evitarlo, incorpora el humus mezclado dentro del sustrato durante el trasplante o cubre la superficie de la maceta con una capa de 1,5 cm de gravilla volcánica, arlita fina o arena de cuarzo decorativa. Esa barrera seca impide que las hembras depositen huevos."
+      ],
+      "callout": {
+        "label": "Alternativa Cero Insectos",
+        "text": "Si ya tienes la maceta plantada y no quieres tocar la tierra, prepara un extracto rápido sumergiendo 2 cucharadas de humus en 1 litro de agua sin cloro durante 12 horas, cuélalo con un filtro de café y riega normalmente."
+      }
+    },
+    {
+      "id": "top-dressing-vs-extracto-liquido",
+      "heading": "Abonado superficial (top dressing) frente a riego con extracto",
+      "level": 2,
+      "paragraphs": [
+        "En plantas grandes de suelo como ficus, strelitzias o monsteras, el abonado superficial (esparcir 1 cm de humus bajo la superficie y remover ligeramente los primeros 2 cm de tierra) funciona de maravilla cada cambio de estación.",
+        "En macetas pequeñas de estantería donde apenas queda hueco hasta el borde, el extracto líquido filtrado (o té de lombriz muy diluido al 1:10) aporta ácidos húmicos y flora beneficiosa sin alterar el volumen del tiesto ni apelmazar la superficie."
+      ]
+    },
+    {
+      "id": "senales-de-exceso-de-compost-en-maceta",
+      "heading": "Señales de que te has pasado con el compost en una maceta",
+      "level": 2,
+      "paragraphs": [
+        "Si tras abonar notas que el sustrato tarda más de 10 días en secarse, aparece moho blanco algodonoso en la superficie o las hojas inferiores de tus plantas amarillean estando blandas, hay exceso de materia orgánica y humedad.",
+        "Espacia los riegos comprobando la profundidad con una sonda de humedad, retira la capa superficial enmohecida y mejora la ventilación de la habitación durante unos días."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El humus de lombriz puede quemar las raíces de las plantas de interior?",
+      "answer": "No. A diferencia del estiércol fresco o los fertilizantes químicos NPK concentrados, el humus de lombriz maduro tiene una conductividad eléctrica suave y libera nutrientes de forma gradual sin quemar raíces."
+    },
+    {
+      "question": "¿Puedo usar el resultado de una compostadora eléctrica tipo Lomi en macetas?",
+      "answer": "Sí, pero en dosis aún menores (máximo 5% a 10% bien mezclado) porque no es compost estabilizado sino materia orgánica deshidratada que volverá a fermentar ligeramente al mojarse."
+    },
+    {
+      "question": "¿Con qué frecuencia se abonan los cactus con humus?",
+      "answer": "Basta una vez al año al inicio de la primavera, ya sea renovando un 10% de la mezcla al trasplantar o regando una sola vez con extracto líquido filtrado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-aireadores-tamices-aceleradores-compost",
+    "como-hacer-te-de-compost-aireado-aact",
+    "diferencia-te-de-compost-extracto-y-lixiviado",
+    "purin-de-ortigas-casero-receta-y-dilucion"
+  ]
+}

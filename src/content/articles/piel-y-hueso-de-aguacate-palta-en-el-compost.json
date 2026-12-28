@@ -1,0 +1,195 @@
+{
+  "id": 170,
+  "slug": "piel-y-hueso-de-aguacate-palta-en-el-compost",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "compostadores-jardin",
+  "title": "Piel y Hueso de Aguacate (Palta) en el Compost: Cómo Acelerarlos",
+  "metaDescription": "Por qué la piel coriácea y el carozo tardan meses enteros y el truco de rallar o hervir ligeramente el hueso para integrarlo rápido sin que germine.",
+  "primaryKeyword": "compostar cascara hueso aguacate palta",
+  "secondaryKeywords": [
+    "cascara palta composta",
+    "hueso aguacate compostador",
+    "tarda mucho aguacate compost"
+  ],
+  "searchIntentSummary": "Guía específica pan-hispana sobre aguacate/palta.",
+  "amazonBrandsModels": [
+    "FCMP Outdoor IM4000",
+    "Prosperplast Compogreen 380L"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "100 % compostable",
+    "methodOrPhase": "Troceado / rallado previo",
+    "cycleOrTemp": "4-8 semanas (vs 12 meses)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-21",
+  "publishedAt": "2027-02-21",
+  "updatedAt": "2027-02-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1000,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Tanto la piel como el hueso (carozo) del aguacate o palta son 100 % compostables, pero si los arrojas enteros tardan entre 6 y 18 meses en desaparecer y el hueso suele germinar dentro de la pila. Para descomponerlos en apenas 4 a 8 semanas, corta la cáscara en tiras de 2 cm y ralla, aplasta o hierve 5 minutos el hueso troceado antes de enterrarlo en el núcleo activo.",
+  "comparisonTable": {
+    "caption": "Tiempo de descomposición de piel y hueso de aguacate según preparación previa",
+    "headers": [
+      "Parte del aguacate",
+      "Sin tratar (entero)",
+      "Troceado / aplastado",
+      "Rallado o escaldado + compost caliente"
+    ],
+    "rows": [
+      [
+        "Cáscara / piel coriácea",
+        "4 a 8 meses",
+        "6 a 10 semanas",
+        "3 a 5 semanas"
+      ],
+      [
+        "Hueso / carozo (semilla)",
+        "12 a 24 meses (germina)",
+        "3 a 5 meses",
+        "4 a 7 semanas (sin germinación)"
+      ],
+      [
+        "Restos de pulpa",
+        "1 a 2 semanas",
+        "3 a 7 días",
+        "2 a 4 días"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "FCMP Outdoor IM4000",
+      "badge": "Doble Cámara para Restos Lentos",
+      "bestFor": "Separar restos frescos con cáscara de aguacate mientras madura el lote anterior",
+      "capacity": "140 litros (2 cámaras de 70 L)",
+      "method": "Tambor giratorio doble",
+      "cycleTime": "6-8 semanas por lote",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Dos compartimentos independientes para alternar llenado y curado",
+        "Aletas internas que mezclan cáscaras duras con material verde",
+        "Puertas correderas robustas en polipropileno reciclado UV"
+      ],
+      "pros": [
+        "Permite que las cáscaras troceadas terminen de deshacerse sin añadir restos nuevos",
+        "Acelera el contacto microbiano gracias al volteo frecuente",
+        "Protege frente a roedores que buscan huesos de fruta"
+      ],
+      "cons": [
+        "Si echas huesos enteros, seguirán saliendo al tamizar",
+        "Requiere suelo nivelado para girar con comodidad"
+      ],
+      "analysis": "El FCMP Outdoor IM4000 es muy práctico cuando consumes aguacates a diario y no quieres encontrarte cáscaras a medio deshacer cada vez que sacas abono. Al contar con dos cámaras separadas, puedes cerrar el primer lado cuando esté lleno y dejar que las cáscaras troceadas completen sus 6 a 8 semanas de curado mientras sigues echando restos frescos en la segunda cámara.",
+      "queryES": "FCMP Outdoor IM4000 compostador",
+      "queryUS": "FCMP Outdoor IM4000 Tumbling Composter"
+    },
+    {
+      "name": "Prosperplast Compogreen 380L",
+      "badge": "Compostador Estático Económico",
+      "bestFor": "Jardines familiares que buscan temperatura termófila para degradar fibras duras",
+      "capacity": "380 litros",
+      "method": "Estático cerrado con ranuras",
+      "cycleTime": "10-14 semanas",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Volumen de 380 L suficiente para sostener fase caliente de 50-60 °C",
+        "Tapa superior con cierre seguro antiviento",
+        "Dos trampillas inferiores para extraer compost maduro"
+      ],
+      "pros": [
+        "Su volumen permite alcanzar temperaturas que inactivan huesos de aguacate",
+        "Excelente relación capacidad-precio en Amazon España",
+        "Montaje rápido por encastre"
+      ],
+      "cons": [
+        "Plástico más fino que modelos de gama alta como Soil Saver",
+        "Conviene tamizar al cosechar si quedaron cáscaras enteras"
+      ],
+      "analysis": "En un compostador estático de 380 litros como el Prosperplast Compogreen, el calor acumulado en el centro (entre 50 °C y 60 °C) ayuda muchísimo a ablandar la lignina y las ceras de la piel de palta. Aunque las mitades enteras tardan meses en desaparecer por completo, si las cortas en tiras y las entierras en el corazón caliente junto con posos de café, se integran en el humus oscuro en menos de dos meses.",
+      "queryES": "Prosperplast Compogreen 380L",
+      "queryUS": "Prosperplast Compogreen 380L Composter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-tardan-tanto-la-piel-y-el-hueso",
+      "heading": "Por qué la piel y el hueso de aguacate resisten meses en la pila",
+      "level": 2,
+      "paragraphs": [
+        "Si alguna vez tamizaste tu compost maduro y encontraste mitades enteras de piel de aguacate intactas como pequeños cuencos de cuero, no hiciste nada mal. La cáscara de la palta contiene un alto porcentaje de cutina, ceras hidrofóbicas y lignina que repelen el agua y dificultan la entrada de bacterias.",
+        "El hueso o carozo es todavía más resistente: es una semilla viva diseñada por la evolución para esperar meses en el suelo tropical hasta encontrar las condiciones exactas de humedad para germinar. Mientras la cubierta exterior permanezca intacta, sus reservas de almidón quedan selladas frente a los microorganismos."
+      ],
+      "bullets": [
+        "La piel aporta estructura y carbono lento, pero forma bolsas de aire o agua si se deja entera.",
+        "El hueso entero casi siempre acaba brotando un tallo de aguacatero dentro del compostador en primavera."
+      ]
+    },
+    {
+      "id": "truco-rallar-aplastar-o-hervir-el-hueso",
+      "heading": "Cómo preparar el hueso para que se descomponga en semanas sin germinar",
+      "level": 2,
+      "paragraphs": [
+        "Para transformar el hueso de aguacate en abono rápido tienes tres métodos muy sencillos en la cocina. El más rápido es dejar secar el hueso un par de días sobre la encimera (se vuelve ligeramente más quebradizo), partirlo en cuatro con un cuchillo fuerte o golpearlo dentro de un paño de cocina con un mazo hasta fragmentarlo en trozos pequeños.",
+        "Si prefieres un resultado casi instantáneo, pásalo por la parte gruesa de un rallador de cocina o hiérvelo 5 minutos en agua (aprovechando el agua residual de cocer pasta o verduras): el calor mata el embrión impidiendo que germine y reblandece los almidones para que las bacterias los devoren en cuatro semanas."
+      ],
+      "callout": {
+        "label": "Tip de Cocina",
+        "text": "Corta la piel del aguacate en tiras de 1 a 2 cm con tijeras de cocina antes de echarla al cubo orgánico; multiplicarás por diez la superficie de ataque microbiano."
+      }
+    },
+    {
+      "id": "aguacate-en-vermicompostera-y-bokashi",
+      "heading": "¿Se puede echar aguacate a las lombrices o al cubo Bokashi?",
+      "level": 2,
+      "paragraphs": [
+        "En una vermicompostera con Eisenia fetida, las lombrices adoran los restos de pulpa blanda y suelen reunirse dentro de las cáscaras vacías como refugio húmedo, pero tardan meses en consumir la piel coriácea y no tocan el hueso entero. Si usas vermicompostera, echa solo piel cortada fina y evita el hueso salvo que esté rallado en dosis mínimas.",
+        "En el método Bokashi, en cambio, puedes introducir tanto la piel como el hueso partido sin problema: la fermentación ácida láctica con salvado inoculado ablanda los tejidos vegetales en dos semanas, acelerando muchísimo su posterior desaparición al enterrarlo en tierra."
+      ]
+    },
+    {
+      "id": "que-nutrientes-aporta-al-abono-final",
+      "heading": "Qué nutrientes aporta el aguacate al compost maduro",
+      "level": 2,
+      "paragraphs": [
+        "Lejos de ser un residuo problemático, el hueso y la piel de palta son ricos en potasio, magnesio, calcio y antioxidantes polifenólicos que enriquecen la estructura del sustrato final.",
+        "No contienen aceites tóxicos para las plantas en cantidades domésticas; los aceites naturales de la pulpa se degradan sin dificultad en un compostaje aerobio bien aireado siempre que no tires litros de guacamole grasiento de golpe."
+      ]
+    },
+    {
+      "id": "que-hacer-si-salen-pieles-enteras-al-tamizar",
+      "heading": "Qué hacer si encuentras cáscaras o huesos enteros al cosechar",
+      "level": 2,
+      "paragraphs": [
+        "Cuando pases el compost maduro por la criba o tamiz de 10 mm, simplemente separa las cáscaras medio deshechas y los huesos que hayan quedado arriba y devuélvelos al compostador activo junto con la nueva tanda fresca.",
+        "De hecho, esas cáscaras ya colonizadas por hongos y bacterias actúan como un excelente inóculo microbiano gratuito para acelerar la descomposición de los restos nuevos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Las hojas o huesos de aguacate son tóxicos para el compost por la persina?",
+      "answer": "No. La persina es una toxina fungicida natural presente sobre todo en hojas y corteza que puede afectar a ciertos animales si la ingieren, pero durante el compostaje se degrada por completo y no perjudica a las plantas ni al suelo."
+    },
+    {
+      "question": "¿Puedo tirar el hueso entero si no tengo tiempo de trocearlo?",
+      "answer": "Sí, pero ten en cuenta que tardará más de un año en deshacerse y probablemente germinará en primavera dentro de la pila o de tus macetas."
+    },
+    {
+      "question": "¿La piel del aguacate sirve como material verde o marrón en el compost?",
+      "answer": "Aunque cuando está fresca contiene humedad, por su alto contenido en lignina y fibra resistente se comporta como un material rico en carbono (marrón lento) una vez seca."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadores-jardin-exterior",
+    "graf-garantia-thermo-king-compostador-termico",
+    "keter-mega-composter-650l-analisis",
+    "prosperplast-compogreen-380l-analisis"
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "id": 120,
+  "slug": "se-pueden-poner-lombrices-en-compostador-giratorio",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "compostadores-giratorios",
+  "title": "¿Se Pueden Poner Lombrices en un Compostador Giratorio?",
+  "metaDescription": "Por qué las lombrices rojas sufren estrés por calor y caídas al girar un tambor, y cuándo sí conviene pasar el compost pre-maduro a una vermicompostera.",
+  "primaryKeyword": "poner lombrices en compostador giratorio",
+  "secondaryKeywords": [
+    "lombrices en tumbler",
+    "combinar tambor y vermicompost",
+    "sobreviven lombrices al girar"
+  ],
+  "searchIntentSummary": "Respuesta técnica a una duda muy frecuente en compostaje.",
+  "amazonBrandsModels": [
+    "Plastia Urbalive Worm Farm",
+    "FCMP Outdoor IM4000"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Lombrices: 15-25 °C vs Tambor: >45 °C",
+    "methodOrPhase": "Separar fases (Pre-compost + Vermi)",
+    "cycleOrTemp": "Mortalidad >35 °C en tambor cerrado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-27",
+  "publishedAt": "2027-01-27",
+  "updatedAt": "2027-01-27",
+  "readTime": "6 min de lectura",
+  "wordCount": 1186,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "No conviene poner lombrices rojas dentro de un compostador giratorio activo. Al estar elevado del suelo y fabricado en plástico negro, el tambor alcanza picos superiores a 40-55 °C que matan a las lombrices, y cada giro las golpea y desorienta. La estrategia ideal es usar el tambor para pre-compostar rápido y pasar ese material frío a una vermicompostera.",
+  "comparisonTable": {
+    "caption": "Condiciones ambientales del compostador giratorio frente a las necesidades de Eisenia fetida",
+    "headers": [
+      "Parámetro",
+      "Necesidad de la lombriz roja",
+      "Compostador giratorio (Tumbler)",
+      "Compatibilidad"
+    ],
+    "rows": [
+      [
+        "Temperatura segura",
+        "15 °C a 25 °C (máx. 30 °C)",
+        "40 °C a 60 °C en fase activa / sol",
+        "Incompatible (riesgo letal por calor)"
+      ],
+      [
+        "Estabilidad física",
+        "Lecho tranquilo y estratificado",
+        "Volteo y caídas bruscas cada 2-3 días",
+        "Incompatible (estrés mecánico)"
+      ],
+      [
+        "Humedad",
+        "70 % - 80 % constante",
+        "45 % - 60 % (se seca rápido en verano)",
+        "Baja (requiere riegos frecuentes)"
+      ],
+      [
+        "Vía de escape térmica",
+        "Migrar a capas inferiores frescas",
+        "Ninguna (cámara cerrada suspendida)",
+        "Nula (sin suelo donde refugiarse)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Plastia Urbalive Worm Farm",
+      "badge": "Hogar Seguro para Lombrices",
+      "bestFor": "Recibir el pre-compost frío salido del tambor y convertirlo en humus de máxima calidad",
+      "capacity": "40 litros (bandejas ampliables)",
+      "method": "Vermicompostaje estático en sombra o interior",
+      "cycleTime": "4 a 6 semanas para refinar pre-compost",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Estructura ventilada que mantiene el sustrato fresco",
+        "Bandejas independientes sin movimientos bruscos",
+        "Grifo inferior para drenar exceso de humedad"
+      ],
+      "pros": [
+        "Entorno estable entre 18 y 24 °C ideal para Eisenia fetida",
+        "Transforma el compost grueso del tambor en humus fino en tiempo récord",
+        "Apta para interior, terraza sombreada o garaje"
+      ],
+      "cons": [
+        "Requiere un espacio adicional sombreado aparte del tambor",
+        "Solo debe recibir material del tambor ya enfriado (<28 °C)"
+      ],
+      "analysis": "La Plastia Urbalive Worm Farm es la pareja perfecta de un compostador giratorio. Si pasas el compost pre-maduro y frío del tambor a sus bandejas, las lombrices lo refinan en pocas semanas produciendo un humus negro, suave y cargado de enzimas que ningún tambor consigue por sí solo.",
+      "queryES": "Plastia Urbalive vermicompostador",
+      "queryUS": "Urbalive Worm Farm"
+    },
+    {
+      "name": "FCMP Outdoor IM4000",
+      "badge": "Pre-compostador Rápido",
+      "bestFor": "Completar la fase caliente (higienización) antes de pasar el material a la vermicompostera",
+      "capacity": "140 litros (2 cámaras)",
+      "method": "Compostaje termófilo en tambor giratorio",
+      "cycleTime": "3 a 5 semanas de pre-compostaje",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Doble cámara para trabajar por tandas limpias",
+        "Alcanza temperatura termófila rápido para eliminar semillas",
+        "Barrera total frente a roedores"
+      ],
+      "pros": [
+        "Digiere rápido cítricos, cebollas y restos difíciles antes de dárselos a las lombrices",
+        "Elimina larvas de insectos y semillas de malas hierbas por calor",
+        "Fácil de vaciar hacia bandejas o carretilla"
+      ],
+      "cons": [
+        "No debe alojar lombrices dentro mientras esté en uso activo",
+        "En verano al sol se calienta por encima de 50 °C"
+      ],
+      "analysis": "El FCMP Outdoor IM4000 brilla como primera etapa del sistema combinado: su doble cámara te permite someter los restos a una fase caliente rápida y segura, entregando después un material pre-digerido e inofensivo para tus lombrices.",
+      "queryES": "FCMP Outdoor IM4000",
+      "queryUS": "FCMP Outdoor IM4000"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-mueren-las-lombrices-en-un-tambor-giratorio",
+      "heading": "Tres razones biológicas por las que un tumbler mata a las lombrices",
+      "level": 2,
+      "paragraphs": [
+        "La primera causa es la temperatura. La lombriz roja californiana (Eisenia fetida) vive cómoda entre 15 °C y 25 °C; por encima de 30 °C entra en estrés severo y a partir de 35 °C muere. Un compostador giratorio bien equilibrado busca precisamente alcanzar la fase termófila (45-60 °C) para descomponer rápido, y al estar fabricado en plástico negro suspendido al aire, absorbe calor solar con facilidad sin posibilidad de disiparlo hacia la tierra.",
+        "La segunda causa es la falta de vía de escape. En un compostador estático apoyado sobre el suelo, si el centro de la pila se calienta a 55 °C, las lombrices simplemente descienden a los bordes o se refugian en la tierra fresca inferior hasta que el montón se enfría. En un tambor giratorio cerrado están atrapadas sin refugio."
+      ],
+      "bullets": [
+        "Calor letal: picos termófilos + radiación solar sobre plástico negro.",
+        "Golpes mecánicos: al girar el tambor, las lombrices caen y pierden su galería.",
+        "Deshidratación: los tambores elevados pierden humedad mucho más rápido que el suelo."
+      ]
+    },
+    {
+      "id": "que-pasa-con-el-estress-al-girar-el-tambor",
+      "heading": "El estrés físico del giro y la pérdida de reproducción",
+      "level": 2,
+      "paragraphs": [
+        "Incluso si colocas el compostador giratorio a la sombra total y nunca supera los 25 °C, el propio principio de funcionamiento del tambor va contra la biología de la lombriz. Las lombrices necesitan estabilidad para desplazarse hacia las zonas frescas de comida y depositar sus capullos (cocones).",
+        "Cada vez que das cinco vueltas al tambor para airear la mezcla, volteas violentamente toda la masa, entierras a las lombrices bajo capas húmedas calientes o ácidas y rompes su entorno. En esas condiciones dejan de reproducirse y tienden a intentar escapar por las ranuras de ventilación."
+      ]
+    },
+    {
+      "id": "como-combinar-tambor-y-vermicompostera-en-2-fases",
+      "heading": "El método híbrido ganador: pre-compost en tambor + acabado con lombrices",
+      "level": 2,
+      "paragraphs": [
+        "Aunque no convivan dentro del mismo recipiente, combinar un compostador giratorio con una vermicompostera es una de las técnicas más productivas en jardinería doméstica. En la fase 1, echas todos los restos vegetales (incluidos cítricos, cebollas, ajos y podas blandas que en crudo molestan a las lombrices) dentro del tambor giratorio con suficiente cartón o hojas secas.",
+        "Tras 3 o 4 semanas de volteos, el volumen se habrá reducido a la mitad, habrá pasado el pico de calor y los ácidos irritantes se habrán neutralizado. En la fase 2, vacías ese pre-compost ya frío (<25 °C) en una vermicompostera a la sombra. Al estar ya pre-digerido por bacterias, las lombrices lo devoran al triple de velocidad que los restos crudos."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Antes de pasar el contenido del tambor a la vermicompostera, introduce la mano o un termómetro en el centro: asegúrate de que esté completamente frío al tacto (<25 °C) y húmedo como una esponja escurrida."
+      }
+    },
+    {
+      "id": "excepcion-cuando-podrian-sobrevivir-en-un-tambor",
+      "heading": "¿Existe alguna excepción donde sobrevivan dentro del tambor?",
+      "level": 2,
+      "paragraphs": [
+        "La única situación en la que unas pocas lombrices sobreviven dentro de un tumbler es cuando dejas una cámara ya madura completamente quieta, a la sombra permanente, en clima templado y sin volver a girarla ni añadir restos frescos que generen calor. Sin embargo, para mantener un tambor inmóvil pierde todo su sentido como compostador giratorio."
+      ]
+    },
+    {
+      "id": "beneficios-del-compost-final-combinado",
+      "heading": "Por qué el resultado combinado supera a ambos sistemas por separado",
+      "level": 2,
+      "paragraphs": [
+        "El compostaje termófilo en tambor higieniza semillas de malas hierbas y patógenos gracias al calor, pero deja un material algo fibroso. El vermicompostaje posterior en frío inocula microorganismos beneficiosos intestinales de la lombriz y transforma esa fibra en agregados finos ricos en nitrato y ácidos húmicos disponibles de inmediato para semilleros, tomates y macetas."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Necesita lombrices un compostador giratorio para funcionar?",
+      "answer": "No. Un compostador giratorio funciona mediante bacterias termófilas, actinomicetos y hongos aeróbicos que no necesitan lombrices para producir excelente compost en 4 a 8 semanas."
+    },
+    {
+      "question": "¿Qué hago si aparecieron lombrices espontáneamente en mi compostador estático?",
+      "answer": "En un compostador estático apoyado sobre tierra es una excelente señal: llegan solas cuando la fase caliente termina. Solo asegúrate de no voltear bruscamente todo el bloque si ves muchas trabajando en la capa inferior."
+    },
+    {
+      "question": "¿Puedo echar el pre-compost del tambor en una vermicompostera sin tamizar?",
+      "answer": "Sí, las lombrices consumirán la materia blanda y dejarán aparte las ramitas duras más gruesas, que podrás retirar fácilmente al cosechar el humus o devolver al tambor para el siguiente ciclo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadores-giratorios-tambor",
+    "fcmp-outdoor-im4000-compostador-giratorio",
+    "joraform-jora-jk125-compostador-termico-giratorio",
+    "vivosun-compostador-giratorio-160l-analisis"
+  ]
+}

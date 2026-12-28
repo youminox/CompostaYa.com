@@ -1,0 +1,207 @@
+{
+  "id": 35,
+  "slug": "pre-compost-electrico-como-usarlo-en-plantas-macetas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "compostadoras-electricas",
+  "title": "Cómo Usar el Pre-Compost Eléctrico en Plantas sin Quemar Raíces",
+  "metaDescription": "Por qué el polvo seco de una deshidratadora no es compost maduro todavía y la proporción exacta (1:10) para curarlo en tierra sin moho ni bloqueos.",
+  "primaryKeyword": "como usar sustrato compostadora electrica",
+  "secondaryKeywords": [
+    "usar abono lomi macetas",
+    "proporcion tierra precompost",
+    "curar sustrato foodcycler"
+  ],
+  "searchIntentSummary": "Guía práctica de aplicación segura del resultado de recicladores eléctricos.",
+  "amazonBrandsModels": [
+    "Pela Lomi Classic",
+    "Vitamix FoodCycler Eco 5"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Proporción 1:10 (10 % máx.)",
+    "methodOrPhase": "Curado en tierra húmeda",
+    "cycleOrTemp": "pH 5,5 - 6,5 (2 - 4 semanas)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1380,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El polvo seco que produce una compostadora eléctrica deshidratadora es pre-compost sin estabilizar, no humus maduro. Si lo aplicas puro o en superficie aparecerá moho blanco y quemará las raíces por calor microbiano y exceso de sales. Mézclalo siempre con tierra viva en proporción 1:10 (un 10 % máximo de pre-compost), riégalo al 50 % de humedad y déjalo curar de 2 a 4 semanas antes de trasplantar.",
+  "comparisonTable": {
+    "caption": "Dosis segura y tiempo de curado según tipo de cultivo o uso",
+    "headers": [
+      "Uso / Tipo de planta",
+      "Proporción máxima (Pre-compost : Tierra)",
+      "Tiempo de curado previo",
+      "Método de aplicación"
+    ],
+    "rows": [
+      [
+        "Macetas de interior y balcones",
+        "1:10 (10 % en volumen)",
+        "3 a 4 semanas en cubo cerrado con aireación",
+        "Mezcla homogénea en todo el sustrato"
+      ],
+      [
+        "Huerto en mesa de cultivo",
+        "1:8 (12 % en volumen)",
+        "2 a 3 semanas enterrado",
+        "Incorporar en los primeros 15 cm y regar"
+      ],
+      [
+        "Árboles, arbustos y césped",
+        "1:5 en surcos o 200 g/m²",
+        "Sin curado previo si se entierra lejos del tronco",
+        "Enterrar a 10 cm o esparcir muy fino antes de lluvia"
+      ],
+      [
+        "Semilleros y esquejes jóvenes",
+        "0 % (No usar)",
+        "Solo tras maduración completa (8+ semanas)",
+        "Evitar por sensibilidad salina de plántulas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pela Lomi Classic",
+      "badge": "Modo Grow para Jardinería",
+      "bestFor": "Usuarios con macetas y huerto urbano que quieren acelerar el curado",
+      "capacity": "3 litros por ciclo",
+      "method": "Deshidratación + adición de pastilla microbiana en modo Grow",
+      "cycleTime": "4 h (Express) / 16-20 h (Grow)",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Programa Grow específico a menor temperatura final",
+        "Compatible con cápsulas de microorganismos LomiPods",
+        "Textura fina homogénea fácil de integrar en sustrato"
+      ],
+      "pros": [
+        "El polvo fino se rehidrata y coloniza rápido al mezclarlo con tierra",
+        "Permite acumular el pre-compost seco en un tarro sin olor",
+        "Reduce drásticamente semillas de malas hierbas"
+      ],
+      "cons": [
+        "Incluso en modo Grow conviene esperar 2 semanas en maceta antes de sembrar",
+        "Las pastillas microbianas suponen un coste recurrente"
+      ],
+      "analysis": "El sustrato obtenido con la Pela Lomi Classic varía en comportamiento según el programa elegido. En el modo rápido de 4 horas, el material sale casi estéril y muy seco; en cuanto toca agua en una maceta, los esporos ambientales de hongos oportunistas lo colonizan con rapidez generando un velo blanco algodonoso. Aunque ese micelio no es dañino para la planta adulta, resulta antiestético en salón y puede competir momentáneamente por el nitrógeno disponible. Utilizar el modo Grow o pre-curar la mezcla en un balde con tierra de jardín durante 15 días elimina por completo este inconveniente.",
+      "queryES": "Pela Lomi compostadora electrica",
+      "queryUS": "Pela Lomi Classic composter"
+    },
+    {
+      "name": "Vitamix FoodCycler Eco 5",
+      "badge": "Mayor Capacidad Familiar",
+      "bestFor": "Casas con jardín o huerto que procesan 5 litros por lote",
+      "capacity": "5 litros por ciclo",
+      "method": "Deshidratación y triturado de alta capacidad",
+      "cycleTime": "4 a 9 horas",
+      "priceRange": "€€€€ / $$$$",
+      "keySpecs": [
+        "Cubeta de 5 litros ideal para grandes tandas semanales",
+        "Filtro de carbón recargable a granel",
+        "Triturado fino uniforme apto para mezcla directa en suelo"
+      ],
+      "pros": [
+        "Gran volumen de enmienda seca para bancales de huerto",
+        "Menor coste de filtros por su diseño rellenable",
+        "Mínimo olor durante el procesamiento de restos vegetales"
+      ],
+      "cons": [
+        "No incluye fase biológica; entrega polvo 100 % deshidratado",
+        "Requiere más tierra de mezcla por cada lote producido"
+      ],
+      "analysis": "Con los 5 litros de capacidad de la Vitamix FoodCycler Eco 5 obtienes alrededor de 600 a 800 gramos de pre-compost seco en cada tanda. Ese volumen, si se vierte sin diluir en una sola maceta, equivale a enterrar medio kilo de fruta y verdura fresca concentrada: la actividad bacteriana disparará la temperatura del cepellón y consumirá todo el oxígeno radicular. La forma idónea de aprovechar la producción del Eco 5 es mantener un contenedor de curado de 40-50 litros en la terraza o jardín, donde vas mezclando cada tanda con tierra usada de macetas viejas y un poco de compost maduro o humus de lombriz.",
+      "queryES": "Vitamix FoodCycler Eco 5",
+      "queryUS": "Vitamix FoodCycler Eco 5"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-es-compost-maduro",
+      "heading": "Por qué el pre-compost eléctrico quema raíces y crea moho",
+      "level": 2,
+      "paragraphs": [
+        "Una deshidratadora eléctrica no realiza compostaje biológico completo: extrae el agua y tritura la materia orgánica en pocas horas. Todos los azúcares simples, almidones y proteínas siguen intactos dentro de ese polvo seco, esperando humedad para reactivarse.",
+        "Cuando echas ese polvo directamente sobre una maceta y riegas, miles de millones de bacterias y hongos del sustrato se lanzan sobre los azúcares disponibles. Esta explosión biológica consume oxígeno alrededor de las raíces, eleva la temperatura local por encima de 40 °C, acidifica el pH (bajando a 4,5-5,0 temporalmente) y bloquea el nitrógeno disponible, provocando amarilleo y necrosis radicular."
+      ],
+      "bullets": [
+        "Alta conductividad eléctrica (sales minerales concentradas por el secado).",
+        "Presencia de ácidos orgánicos volátiles sin estabilizar.",
+        "Aparición rápida de moho blanco saprófito si queda en superficie."
+      ]
+    },
+    {
+      "id": "regla-oro-proporcion-1-10",
+      "heading": "La regla de oro: proporción 1:10 en tierra viva",
+      "level": 2,
+      "paragraphs": [
+        "Para transformar el polvo de tu reciclador eléctrico en un abono seguro, la dilución máxima recomendada en macetas es 1 parte de pre-compost por cada 10 partes de sustrato mineral o tierra vegetal (10 % en volumen). Si tu mezcla habitual lleva fibra de coco o turba estéril sin carga microbiana, añade un puñado de humus de lombriz o tierra de jardín para inocular bacterias beneficiosas.",
+        "Si utilizaste demasiados restos salados o cítricos en ese lote, baja la dosis al 5 % (1:20). En suelos de jardín abierto, donde el drenaje y la fauna edáfica son mucho mayores, puedes llegar al 15 % siempre que lo entierres a 10-15 cm de profundidad y lejos del cuello de las plantas."
+      ]
+    },
+    {
+      "id": "protocolo-curado-en-cubo",
+      "heading": "Cómo curar el sustrato en un cubo en 3 semanas",
+      "level": 2,
+      "paragraphs": [
+        "El método más limpio para pisos y terrazas consiste en dedicar un cubo o maceta grande de 20 a 40 litros exclusivamente como estación de curado. Así no arriesgas ninguna planta viva mientras la materia orgánica se estabiliza."
+      ],
+      "bullets": [
+        "Paso 1: Mezcla 9 partes de sustrato usado o tierra vegetal con 1 parte de pre-compost eléctrico.",
+        "Paso 2: Humedece con regadera hasta lograr la textura de una esponja escurrida (50 % de humedad, sin charcos).",
+        "Paso 3: Tapa de forma holgada para permitir entrada de aire y remueve con una pala pequeña cada 4 o 5 días.",
+        "Paso 4: Tras 2-4 semanas, cuando el sustrato vuelva a temperatura ambiente y huela a tierra de bosque, úsalo sin restricciones."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Si añades un 10 % de humus de lombriz a la cubeta de curado, aceleras la estabilización de 4 semanas a unos 14 días gracias a la carga enzimática ya madura."
+      }
+    },
+    {
+      "id": "alternativa-lombricultura-y-compostera",
+      "heading": "Usarlo como alimento seco para lombrices o compostera de jardín",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes una vermicompostera con lombrices rojas californianas (Eisenia fetida), el polvo eléctrico es un suplemento excelente en pequeñas dosis, ya que está finamente triturado y no atrae mosquitas de la fruta. Espolvorea una capa muy fina (máximo 2 cucharadas por bandeja a la semana) junto con cartón húmedo para no sobrecalentar el lecho.",
+        "También puedes volcar el contenido acumulado en un compostador exterior tradicional o mezclarlo con hojarasca seca en otoño: actuará como un activador rico en nitrógeno fácil de asimilar por la pila."
+      ]
+    },
+    {
+      "id": "que-hacer-si-sobra-precompost",
+      "heading": "Qué hacer si produces más pre-compost del que usan tus plantas",
+      "level": 2,
+      "paragraphs": [
+        "Una familia de tres personas genera entre 1,5 y 2 kilos de pre-compost seco al mes, cantidad suficiente para enriquecer más de 200 litros de tierra al año. Si solo tienes cuatro macetas en casa, acumularás excedente rápidamente.",
+        "Al estar deshidratado por debajo del 10 % de humedad, puedes almacenarlo en botes herméticos o bolsas de papel en un armario durante 6 a 12 meses sin que se pudra. Cuando se llene tu reserva, compártelo con vecinos que tengan huerto, úsalo en alcorques de árboles comunitarios enterrándolo superficialmente o deposítalo en el contenedor marrón municipal ocupando una décima parte del espacio original."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué salió moho blanco en mi maceta tras echar el abono de Lomi?",
+      "answer": "El moho blanco son hongos saprófitos descomponiendo los azúcares residuales del pre-compost en presencia de agua y aire. No suele ser tóxico para plantas adultas, pero indica que quedó demasiado producto en la superficie sin enterrar ni curar."
+    },
+    {
+      "question": "¿Puedo hacer té de compost con el polvo de la compostadora eléctrica?",
+      "answer": "No es recomendable preparar té aeróbico con polvo recién salido de una deshidratadora térmica porque carece de la microfauna diversa del compost maduro; al sumergirlo en agua solo fermentarían azúcares creando bacterias anaeróbicas."
+    },
+    {
+      "question": "¿Cuánto dura almacenado el pre-compost seco?",
+      "answer": "Si el ciclo terminó bien y la humedad es inferior al 10 %, puedes guardarlo en un recipiente hermético y seco entre 6 y 12 meses sin pérdida de nutrientes ni aparición de olores."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadoras-electricas-cocina",
+    "pela-lomi-compostadora-electrica-opiniones",
+    "reencle-prime-compostador-microbiano-analisis",
+    "mejores-compostadoras-domesticas-casa-piso-jardin"
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "id": 40,
+  "slug": "relacion-carbono-nitrogeno-compost-tabla-materiales",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "compostadores-jardin",
+  "title": "Relación Carbono:Nitrógeno (C:N) en el Compost: Tabla Completa",
+  "metaDescription": "Aprende la regla 30:1 con nuestra tabla exacta de valores C:N de más de 40 restos de cocina y jardín para lograr compostaje rápido y sin malos olores.",
+  "primaryKeyword": "relacion carbono nitrogeno compost",
+  "secondaryKeywords": [
+    "materiales verdes y marrones compost",
+    "proporcion carbono nitrogeno",
+    "tabla c n residuos organicos"
+  ],
+  "searchIntentSummary": "Guía técnica de referencia sobre balance C:N.",
+  "amazonBrandsModels": [
+    "Luster Leaf Compost Crank",
+    "Graf Garantia Eco-King 400L"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Objetivo C:N 25:1 - 30:1",
+    "methodOrPhase": "Balance Marrones / Verdes",
+    "cycleOrTemp": "50 - 65 °C sin olor"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1311,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La relación Carbono:Nitrógeno (C:N) ideal para iniciar una pila de compostaje se sitúa entre 25:1 y 30:1, es decir, de 25 a 30 partes de carbono por cada parte de nitrógeno. En la práctica doméstica sin báscula, se consigue mezclando 2 a 3 cubos de materiales marrones secos (hojas secas, cartón, paja) por cada 1 cubo de restos verdes húmedos (peladuras, café, césped fresco).",
+  "comparisonTable": {
+    "caption": "Tabla de referencia Carbono:Nitrógeno (C:N) de residuos comunes de cocina y jardín",
+    "headers": [
+      "Material orgánico",
+      "Clasificación",
+      "Relación C:N aproximada",
+      "Velocidad de descomposición"
+    ],
+    "rows": [
+      [
+        "Estiércol de ave / gallinaza",
+        "Verde (muy alto en N)",
+        "7:1 a 10:1",
+        "Muy rápida (usar en dosis bajas)"
+      ],
+      [
+        "Césped fresco recién cortado",
+        "Verde (Nitrógeno)",
+        "15:1 a 20:1",
+        "Muy rápida (tiende a apelmazarse)"
+      ],
+      [
+        "Restos de frutas y verduras crudas",
+        "Verde (Nitrógeno)",
+        "12:1 a 20:1",
+        "Rápida (aporta mucha agua)"
+      ],
+      [
+        "Posos de café usados",
+        "Verde (Nitrógeno)",
+        "20:1",
+        "Rápida (excelente activador)"
+      ],
+      [
+        "Estiércol de caballo o vaca con cama",
+        "Equilibrado",
+        "25:1 a 30:1",
+        "Rápida a media (ideal directo)"
+      ],
+      [
+        "Hojas secas de otoño",
+        "Marrón (Carbono)",
+        "40:1 a 80:1",
+        "Media (mejor trituradas)"
+      ],
+      [
+        "Paja seca de cereal",
+        "Marrón (Carbono)",
+        "75:1 a 100:1",
+        "Media (aporta gran aireación)"
+      ],
+      [
+        "Cartón corrugado y papel sin tintas",
+        "Marrón (Carbono)",
+        "150:1 a 350:1",
+        "Media-lenta (trocear y humedecer)"
+      ],
+      [
+        "Serrín y astillas de madera sin tratar",
+        "Marrón (Carbono extremo)",
+        "300:1 a 500:1",
+        "Lenta (usar con moderación)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Graf Garantia Eco-King 400L",
+      "badge": "Compostador Jardín 400 L",
+      "bestFor": "Aplicar capas equilibradas de restos verdes y marrones en jardín",
+      "capacity": "400 litros",
+      "method": "Compostaje aeróbico en contacto directo con el suelo",
+      "cycleTime": "4 a 6 meses",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Estructura ventilada en las cuatro caras para flujo constante de O₂",
+        "Tapa abatible en dos mitades con cierre antiviento",
+        "Dos trampillas inferiores para extraer compost maduro"
+      ],
+      "pros": [
+        "Gran capacidad para apilar capas alternas sin quedarse corto",
+        "Contacto abierto con lombrices y microorganismos del suelo",
+        "Fabricado en plástico 100 % reciclado resistente al sol"
+      ],
+      "cons": [
+        "No tiene aislamiento térmico grueso para inviernos extremos",
+        "Conviene usar aireador manual para mezclar bien verdes y marrones"
+      ],
+      "analysis": "El Graf Garantia Eco-King 400L es ideal para poner en práctica la regla 30:1 sin complicaciones. Su boca superior amplia permite alternar cómodamente una capa fina de restos verdes de cocina con dos capas equivalentes de hojas secas, paja o cartón picado. Al mantener un diseño abierto por la base y con ranuras laterales calculadas, evacua el exceso de vapor cuando añades demasiados restos de fruta y evita que las esquinas se pudran. En un volumen de 400 litros es mucho más fácil mantener el equilibrio térmico que en recipientes pequeños.",
+      "queryES": "Graf Garantia Eco-King 400L",
+      "queryUS": "Graf Eco-King 400L composter"
+    },
+    {
+      "name": "Luster Leaf Compost Crank",
+      "badge": "Mezclador de Capas",
+      "bestFor": "Integrar restos verdes nuevos con capas marrones sin vaciar el silo",
+      "capacity": "Longitud 86 cm",
+      "method": "Mezclado vertical en espiral",
+      "cycleTime": "2 minutos por semana",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Espiral metálica rígida para penetrar capas compactas",
+        "Mango giratorio de agarre cómodo",
+        "Alcanza el núcleo de compostadores de 300 a 600 litros"
+      ],
+      "pros": [
+        "Evita que el césped fresco cree costras impermeables",
+        "Mezcla capas ricas en nitrógeno con carbono profundo en segundos",
+        "Muy duradero y sin mantenimiento"
+      ],
+      "cons": [
+        "Exige algo de fuerza si hay ramas largas sin triturar",
+        "Hay que limpiar la punta tras su uso"
+      ],
+      "analysis": "Calcular bien la relación C:N no sirve de mucho si dejas todo el material marrón abajo y todo el material verde apelmazado arriba. El Luster Leaf Compost Crank permite mezclar verticalmente las capas superiores cada vez que aportas un cubo de césped o peladuras, integrándolos con el carbono seco inferior y metiendo oxígeno fresco en el centro de la pila.",
+      "queryES": "Luster Leaf Compost Crank aireador",
+      "queryUS": "Luster Leaf Rapitest Compost Crank"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-el-ratio-30-1",
+      "heading": "Por qué los microorganismos necesitan una dieta 30:1",
+      "level": 2,
+      "paragraphs": [
+        "Las bacterias y hongos del compost utilizan el carbono como fuente de energía (combustible para generar calor) y el nitrógeno como ladrillo para fabricar proteínas y reproducirse. Según estudios microbiológicos clásicos, los microorganismos consumen aproximadamente 30 partes de carbono por cada parte de nitrógeno que asimilan.",
+        "Cuando la mezcla inicial arranca cerca de 25:1 a 30:1, la población microbiana se multiplica exponencialmente y eleva la pila hasta 55-65 °C en pocos días. A medida que avanza el compostaje, parte del carbono se libera como CO₂ gaseoso, por lo que el compost maduro final termina con una relación estable cercana a 10:1 o 15:1."
+      ]
+    },
+    {
+      "id": "que-pasa-si-sobra-nitrogeno-o-carbono",
+      "heading": "Qué ocurre cuando el balance se desvía",
+      "level": 2,
+      "paragraphs": [
+        "Si la pila tiene un exceso de nitrógeno (C:N inferior a 20:1, por ejemplo mucho césped verde y restos de fruta sin hojas secas), las bacterias no tienen suficiente carbono para fijar todo ese nitrógeno. El excedente se transforma en gas amoníaco (olor picante característico) y la pila húmeda se compacta pudriéndose sin oxígeno.",
+        "En el extremo opuesto, un exceso de carbono (C:N superior a 40:1, como un montón de serrín o ramas secas sin restos de cocina) no genera malos olores, pero ralentiza el proceso a 12 o 18 meses porque las bacterias carecen de proteínas para multiplicarse y la pila permanece fría."
+      ],
+      "bullets": [
+        "C:N < 15:1 → Olor a amoníaco, exceso de humedad, pérdida de nitrógeno en el aire.",
+        "C:N 25:1 - 30:1 → Calentamiento rápido (50-65 °C), cero olores, compost listo en 2-4 meses.",
+        "C:N > 50:1 → Pila fría, seca, descomposición muy lenta dominada por hongos."
+      ]
+    },
+    {
+      "id": "regla-practica-sin-calculadora",
+      "heading": "Cómo calcular el equilibrio en volumen sin fórmulas matemáticas",
+      "level": 2,
+      "paragraphs": [
+        "Nadie pesa sus peladuras de patata ni hace cálculos algebraicos en el jardín. Para traducir los valores químicos de la tabla a cubos reales, ten en cuenta que los materiales marrones secos son muy ligeros y esponjosos en comparación con los restos verdes húmedos y densos.",
+        "La regla práctica universal es aportar entre 2 y 3 volúmenes de material marrón por cada 1 volumen de material verde. Si estás usando materiales de carbono extremo como serrín de madera o cartón puro (C:N > 200:1), basta con 1 o 1,5 cubos por cada cubo de restos de cocina."
+      ],
+      "callout": {
+        "label": "Regla Rápida",
+        "text": "Si puedes distinguir el color de tu pila al mezclarse: un tono equilibrado parece tierra marrón con motas verdes dispersas. Si se ve verde brillante o mojado, falta carbono."
+      }
+    },
+    {
+      "id": "tabla-completa-cocina-y-jardin",
+      "heading": "Cómo combinar materiales difíciles (césped, café, cartón, serrín)",
+      "level": 2,
+      "paragraphs": [
+        "Ciertos residuos cotidianos engañan por su aspecto. Los posos de café son de color marrón oscuro, pero su relación C:N es de 20:1 y son ricos en nitrógeno: a efectos del compostaje cuentan como material «verde». Lo mismo ocurre con el estiércol curado o las algas marinas.",
+        "Por el contrario, las hojas de otoño pierden su nitrógeno cuando el árbol lo reabsorbe antes de caer, quedando con valores de 50:1 a 80:1. Guardar sacos de hojas secas en otoño o triturar cajas de cartón sin plásticos te asegura una despensa gratuita de carbono para compensar los excesos de césped y fruta en primavera y verano."
+      ]
+    },
+    {
+      "id": "errores-comunes-al-medir-cn",
+      "heading": "Tres errores típicos al equilibrar Carbono y Nitrógeno",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con la tabla delante, muchos principiantes cometen fallos de aplicación que bloquean la pila durante semanas."
+      ],
+      "bullets": [
+        "Echar serrín tratado o madera pintada: los conservantes antifúngicos matan la flora del compostador; usa solo madera virgen.",
+        "Confundir humedad con nitrógeno: el cartón seco empapado en lluvia sigue siendo carbono (C:N 300:1), no se convierte en verde por estar mojado.",
+        "Dejar piezas enteras gigantes: una rama gruesa tarda años en liberar su carbono; tritúrala antes para que el carbono esté disponible al ritmo de las bacterias."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Los posos de café cuentan como material verde o marrón?",
+      "answer": "Aunque su color es marrón, los posos de café tienen una relación C:N cercana a 20:1 y aportan nitrógeno y minerales, por lo que actúan como material verde activador y deben equilibrarse con hojas secas o cartón."
+    },
+    {
+      "question": "¿Qué pasa si no tengo hojas secas para equilibrar mis restos de cocina?",
+      "answer": "Puedes usar cartón ondulado sin cintas ni tintas brillantes cortado en trozos pequeños, hueveras de cartón, papel de cocina sin blanquear, paja o pellets de madera virgen."
+    },
+    {
+      "question": "¿Puedo usar ceniza de chimenea como fuente de carbono?",
+      "answer": "La ceniza de madera sin tratar aporta potasio y calcio y sube el pH, pero apenas contiene carbono orgánico utilizable por las bacterias porque ya se quemó. Úsala solo en dosis muy pequeñas (1 vaso por carretilla)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadores-jardin-exterior",
+    "graf-garantia-thermo-king-compostador-termico",
+    "keter-mega-composter-650l-analisis",
+    "prosperplast-compogreen-380l-analisis"
+  ]
+}

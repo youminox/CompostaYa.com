@@ -1,0 +1,220 @@
+{
+  "id": 173,
+  "slug": "compostadoras-electricas-microbianas-reales",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "compostadoras-electricas",
+  "title": "Compostadoras Eléctricas Microbianas Reales vs Deshidratadoras",
+  "metaDescription": "Guía comercial de compostadoras eléctricas con bacterias vivas (Reencle, GEME) frente a deshidratadoras térmicas: cuál produce compost vivo real.",
+  "primaryKeyword": "compostadoras electricas microbianas",
+  "secondaryKeywords": [
+    "compostador electrico con bacterias",
+    "compost microbiano electrico",
+    "reencle vs deshidratador",
+    "compost vivo en cocina"
+  ],
+  "searchIntentSummary": "Comparativa por tipo tecnológico: digestión microbiana vs deshidratación eléctrica.",
+  "amazonBrandsModels": [
+    "Reencle Prime",
+    "GEME Bio Composter",
+    "Pela Lomi Classic"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "14 a 19 L continuos",
+    "methodOrPhase": "Bacterias vivas (45-55 °C)",
+    "cycleOrTemp": "Digestión 24 h continua"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-23",
+  "publishedAt": "2027-02-23",
+  "updatedAt": "2027-02-23",
+  "readTime": "8 min de lectura",
+  "wordCount": 1440,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Solo las compostadoras eléctricas microbianas reales (como Reencle Prime y GEME Bio Composter) utilizan un lecho vivo de microorganismos termófilos entre 45 °C y 55 °C para digerir biológicamente los restos de cocina en 24 horas y generar compost activo. Las deshidratadoras populares (como Lomi) simplemente secan y trituran la comida a 90–110 °C, produciendo un pre-compost estéril que requiere curado.",
+  "comparisonTable": {
+    "caption": "Compostadoras eléctricas microbianas reales frente a deshidratadoras térmicas",
+    "headers": [
+      "Modelo",
+      "Tecnología real",
+      "Capacidad diaria",
+      "Temperatura",
+      "Producto final",
+      "Recambios recurrentes"
+    ],
+    "rows": [
+      [
+        "Reencle Prime",
+        "Microbiana aerobia (lecho vivo)",
+        "Hasta 1 kg/día continuo",
+        "45-55 °C",
+        "Compost bio-digerido vivo",
+        "Filtro carbón cada 9-12 meses"
+      ],
+      [
+        "GEME Bio Composter",
+        "Microbiana aerobia (Kobold)",
+        "Hasta 2 kg/día continuo",
+        "45-55 °C",
+        "Compost bio-digerido vivo",
+        "Filtro permanente (sin cambio)"
+      ],
+      [
+        "Pela Lomi Classic",
+        "Deshidratadora + trituradora",
+        "3 L por tanda (4-20 h)",
+        "70-110 °C",
+        "Pre-compost seco estéril",
+        "Carbón + pastillas LomiPods"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Reencle Prime",
+      "badge": "Mejor Microbiana de Encimera",
+      "bestFor": "Cocinas modernas que quieren compostaje biológico real, silencioso y sin recambios caros",
+      "capacity": "14 litros (hasta 1 kg/día)",
+      "method": "Digestión microbiana continua",
+      "cycleTime": "24 h (añadido continuo)",
+      "priceRange": "€€€€ / $$$$",
+      "keySpecs": [
+        "Cultivo iniciador de bacterias resistentes a sal, acidez y temperatura",
+        "Doble sistema de filtrado (malla lavable + carbón activo de larga duración)",
+        "Sensor óptico de apertura sin manos y nivel sonoro de 24-28 dB"
+      ],
+      "pros": [
+        "No hay que esperar a que termine un ciclo para echar peladuras nuevas",
+        "Entrega compost oscuro ya fermentado que no genera explosiones de moho en macetas",
+        "Consumo eléctrico moderado al trabajar a 45-55 °C en lugar de hornear a 110 °C"
+      ],
+      "cons": [
+        "Inversión inicial alta frente a deshidratadores básicos",
+        "No admite huesos duros de vaca ni carozos leñosos grandes"
+      ],
+      "analysis": "El Reencle Prime representa la transición real de las máquinas deshidratadoras hacia el compostaje microbiano doméstico. En su interior mantiene un sustrato vivo inoculado con microorganismos halófilos y termófilos que se reproducen indefinidamente mientras reciben oxígeno del agitador lento y calor suave entre 45 °C y 55 °C. Su mayor ventaja práctica en la cocina diaria es el flujo continuo: puedes abrir la tapa con el pie o el sensor mientras pelas patatas y echar restos en cualquier momento, sin esperar ciclos bloqueados de cuatro horas. Cada dos o tres semanas retiras con la pala el excedente de compost oscuro, dejando siempre un tercio como cama madre para que las bacterias sigan trabajando sin comprar recambios.",
+      "queryES": "Reencle Prime compostador",
+      "queryUS": "Reencle Prime Home Composter"
+    },
+    {
+      "name": "GEME Bio Composter",
+      "badge": "Mayor Capacidad Familiar (19L)",
+      "bestFor": "Familias de 3 a 6 personas que generan 1,5 a 2 kg diarios y buscan cero filtros",
+      "capacity": "19 litros (hasta 2 kg/día)",
+      "method": "Digestión microbiana Kobold",
+      "cycleTime": "6-24 h continuo",
+      "priceRange": "€€€€ / $$$$",
+      "keySpecs": [
+        "Cámara de 19 litros con filtro iónico permanente (sin cartuchos de carbón)",
+        "Complejo microbiano GEME-Kobold resistente hasta 60 °C",
+        "Admite restos cocinados, lácteos suaves y pequeñas espinas"
+      ],
+      "pros": [
+        "Elimina el gasto anual en filtros de carbón activado",
+        "Capacidad muy superior para familias numerosas",
+        "Incluye pala mezcladora automática de alto par"
+      ],
+      "cons": [
+        "Tamaño grande (similar a un cubo de basura mediano de suelo, no cabe bajo muebles)",
+        "Precio elevado de gama alta"
+      ],
+      "analysis": "El GEME Bio Composter lleva la tecnología microbiana al formato familiar de suelo con 19 litros de cámara útil y hasta 2 kg diarios de capacidad de procesamiento. A diferencia del Reencle Prime, que utiliza filtros de carbón reemplazables cada 9-12 meses, GEME integra un sistema de ionización y filtración metálica permanente que neutraliza olores sin consumibles periódicos. Sus microorganismos Kobold digieren restos vegetales, sobras de comida cocinada y pequeños restos proteicos en menos de 24 horas. Por sus dimensiones, está pensado para colocarse en el suelo de la cocina, lavadero o galería cubierta.",
+      "queryES": "GEME Bio Composter",
+      "queryUS": "GEME Bio Composter Machine"
+    },
+    {
+      "name": "Pela Lomi Classic",
+      "badge": "Alternativa Deshidratadora Compacta",
+      "bestFor": "Pisos mínimos que solo buscan reducir volumen en 4 horas antes de tirar al jardín",
+      "capacity": "3 litros por tanda",
+      "method": "Calor alto + cuchillas (sin bacterias activas)",
+      "cycleTime": "4-20 horas por ciclo",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Tamaño muy compacto ideal para encimeras pequeñas",
+        "Tres modos (Eco-Express, Grow y Lomi Approved para bioplásticos)",
+        "Cubeta antiadherente extraíble lavable en lavavajillas"
+      ],
+      "pros": [
+        "Reduce los restos un 80 % en solo 4 horas cuando tienes prisa",
+        "Muy fácil de limpiar al terminar cada lote",
+        "Estética minimalista muy cuidada"
+      ],
+      "cons": [
+        "No produce compost vivo real sino material seco deshidratado",
+        "Exige comprar carbón activo y pastillas continuamente"
+      ],
+      "analysis": "Incluimos la Pela Lomi Classic en esta comparativa para ilustrar la diferencia exacta frente a Reencle y GEME. La Lomi no mantiene un ecosistema microbiano vivo: calienta la cubeta a alta temperatura para evaporar el agua y tritura los restos hasta convertirlos en un serrín seco. Eso tiene dos implicaciones claras: por un lado, ocupa mucho menos en la encimera y se puede apagar semanas enteras sin que muera nada; por otro, el polvo que produce necesita mezclarse con tierra y curarse 14 días para no generar moho blanco ni quemar raíces. Es una gran reductora de residuos, pero no una compostadora microbiana real.",
+      "queryES": "Pela Lomi compostadora",
+      "queryUS": "Pela Lomi Composter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-cientifica-microbiana-vs-deshidratadora",
+      "heading": "Diferencia biológica: digestión microbiana frente a deshidratación térmica",
+      "level": 2,
+      "paragraphs": [
+        "El marketing de los últimos años ha llamado 'compostadoras eléctricas' a dos tipos de aparatos completamente distintos. Las deshidratadoras rápidas (Lomi, Vitamix FoodCycler, Mill) aplican calor seco por encima de 80–100 °C y cuchillas para pulverizar restos en pocas horas. El calor mata patógenos, pero también esteriliza las bacterias beneficiosas y deja los azúcares intactos.",
+        "Las compostadoras microbianas reales (Reencle y GEME) funcionan como un estómago aeróbico climatizado. Mantienen una población viva de bacterias termófilas a 45–55 °C con humedad controlada y agitación suave, digiriendo carbohidratos, grasas y proteínas para convertirlos en materia orgánica parcialmente humificada y biológicamente activa."
+      ],
+      "bullets": [
+        "Microbiana real: proceso continuo 24/7, temperatura moderada, compost vivo utilizable tras breve reposo.",
+        "Deshidratadora: proceso por lotes cerrados, alta temperatura, pre-compost seco que exige curado en tierra."
+      ]
+    },
+    {
+      "id": "consumo-electrico-y-coste-en-recambios",
+      "heading": "Consumo eléctrico real y coste oculto de filtros y consumibles",
+      "level": 2,
+      "paragraphs": [
+        "Aunque una compostadora microbiana permanece enchufada las 24 horas del día, su consumo real ronda entre 1 y 1,5 kWh diarios (menos que una cafetera o un horno eléctrico en un solo uso), ya que solo mantiene una cámara aislada a 50 °C y mueve un motor lento de pocos vatios.",
+        "Donde debes hacer números es en los consumibles. En las deshidratadoras debes reponer carbón activado cada 2–3 meses y pastillas enzimáticas si usas el modo cultivo. En cambio, Reencle solo sustituye su filtro cada 9–12 meses y GEME prescinde de filtros desechables; además, el cultivo bacteriano inicial de ambas se autoregenera indefinidamente si dejas un tercio de cama madre al cosechar."
+      ],
+      "callout": {
+        "label": "Dato Práctico",
+        "text": "Nunca desconectes una compostadora microbiana más de 48 horas con restos húmedos dentro: si el agitador se detiene y el lecho se enfría, pueden proliferar olores anaerobios."
+      }
+    },
+    {
+      "id": "que-se-puede-echar-y-que-esta-prohibido",
+      "heading": "Qué restos admiten las compostadoras microbianas y qué debes evitar",
+      "level": 2,
+      "paragraphs": [
+        "Gracias a sus bacterias adaptadas, tanto Reencle como GEME procesan fruta, verdura, posos de café, cáscaras de huevo trituradas, pan, pasta e incluso pequeñas cantidades de carne cocinada, queso o restos de pescado sin pudrirse.",
+        "Sin embargo, sus palas agitadoras de par moderado pueden bloquearse con huesos duros de vaca o cerdo, huesos enteros de aguacate o melocotón, mazorcas enteras y envases bioplásticos rígidos. Tampoco viertas litros de aceite líquido ni lejía, que aniquilarían la colonia bacteriana."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: qué máquina eléctrica te conviene según tu hogar",
+    "paragraphs": [
+      "La elección entre una microbiana real y una deshidratadora depende de qué valoras más: calidad biológica del abono o flexibilidad de apagado. Si tienes huerto urbano, terraza con muchas macetas y quieres un compost oscuro vivo sin tener que comprar pastillas ni curar polvo seco durante semanas, invierte en una microbiana real.",
+      "Elige Reencle Prime si buscas un formato de encimera o rincón compacto para 1 a 3 personas y el mínimo ruido nocturno. Opta por GEME Bio Composter si sois una familia grande de 4 o más miembros o quieres olvidarte para siempre de comprar filtros de carbón. Reserva la Pela Lomi Classic solo si cocinas de forma intermitente, viajas mucho y prefieres una máquina que puedas desenchufar y guardar en el armario."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Hay que comprar bacterias nuevas cada vez que vacío la máquina?",
+      "answer": "No. Las bacterias iniciales se reproducen dentro del sustrato. Al cosechar, simplemente dejas la máquina llena hasta la marca mínima (aprox. 1/3) para que la colonia siga viva."
+    },
+    {
+      "question": "¿Puedo usar el compost de Reencle o GEME directamente en macetas?",
+      "answer": "Al salir muy rico en nutrientes y sales si echas restos cocinados, conviene mezclarlo en proporción 1:4 o 1:5 con tierra o fibra de coco y dejarlo reposar unos días antes de plantar semillas delicadas."
+    },
+    {
+      "question": "¿Huelen mal dentro de la cocina?",
+      "answer": "En condiciones normales desprenden un aroma muy leve a pan fermentado o tierra húmeda al abrir la tapa; con la tapa cerrada, los filtros mantienen el olor en cero."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadoras-electricas-cocina",
+    "pela-lomi-compostadora-electrica-opiniones",
+    "reencle-prime-compostador-microbiano-analisis",
+    "mejores-compostadoras-domesticas-casa-piso-jardin"
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "id": 227,
+  "slug": "plastia-urbalive-catalogo-compostaje-urbano",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "vermicompostadoras-lombrices",
+  "title": "Plastia Urbalive: Vermicompostador, Bokashi y Huerto Urbano",
+  "metaDescription": "Revisamos la línea de diseño premiado Plastia Urbalive: vermicompostador con patas de madera, cubo Bokashi, bandejas extra y jardineras autorriego.",
+  "primaryKeyword": "plastia urbalive catalogo",
+  "secondaryKeywords": [
+    "marca plastia urbalive",
+    "urbalive bokashi vs worm farm",
+    "bandeja extra urbalive",
+    "plastia compostaje"
+  ],
+  "searchIntentSummary": "Guía comercial de marca Plastia Urbalive.",
+  "amazonBrandsModels": [
+    "Plastia Urbalive Worm Farm",
+    "Plastia Urbalive Bokashi"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "10,5 L a 40+ L modulares",
+    "methodOrPhase": "Vermicompostaje y Bokashi",
+    "cycleOrTemp": "Interior 15 °C a 25 °C"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-22",
+  "publishedAt": "2027-03-22",
+  "updatedAt": "2027-03-22",
+  "readTime": "7 min de lectura",
+  "wordCount": 1331,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El catálogo de Plastia Urbalive destaca por llevar el compostaje al interior del hogar con diseño premiado Red Dot sin sacrificar funcionalidad. Para pisos que quieren producir humus de lombriz con restos vegetales crudos, el Plastia Urbalive Worm Farm con patas de madera es la referencia estética; si cocinas con carnes, lácteos o cítricos y prefieres fermentación rápida en cocina, elige el Plastia Urbalive Bokashi.",
+  "comparisonTable": {
+    "caption": "Comparativa de los equipos principales del catálogo Plastia Urbalive en Amazon",
+    "headers": [
+      "Producto Plastia Urbalive",
+      "Sistema",
+      "Capacidad base",
+      "Admite restos cocinados",
+      "Ubicación recomendada"
+    ],
+    "rows": [
+      [
+        "Plastia Urbalive Worm Farm",
+        "Vermicompostador vertical",
+        "2 bandejas + depósito (ampliable)",
+        "No (solo vegetal crudo)",
+        "Salón, cocina, pasillo o galería"
+      ],
+      [
+        "Plastia Urbalive Bokashi",
+        "Fermentador anaeróbico",
+        "10,5 litros (formato compacto)",
+        "Sí (todo tipo de restos)",
+        "Encimera o bajo fregadero"
+      ],
+      [
+        "Bandeja Extra Urbalive",
+        "Módulo de ampliación",
+        "+15 litros por bandeja",
+        "Solo vegetal crudo",
+        "Sobre Worm Farm existente"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Plastia Urbalive Worm Farm",
+      "badge": "Diseño Red Dot",
+      "bestFor": "Pisos y casas que quieren vermicompostar a la vista sin aspecto industrial",
+      "capacity": "2 bandejas de trabajo (ampliable a 4-5) + cubeta de lixiviado",
+      "method": "Vermicompostaje por migración vertical",
+      "cycleTime": "10 a 14 semanas por bandeja",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Patas de madera maciza de haya que elevan el cuerpo y facilitan limpiar debajo",
+        "Grifo inferior integrado para drenar té de lombriz",
+        "Tapa ajustada con microperforaciones ocultas para ventilación sin olores"
+      ],
+      "pros": [
+        "Estética minimalista en varios colores (marfil, verde, antracita) que encaja en cualquier estancia",
+        "Malla inferior diseñada para que las lombrices suban con facilidad entre bandejas",
+        "Fácilmente ampliable comprando bandejas extra sueltas en Amazon"
+      ],
+      "cons": [
+        "Precio superior al de vermicompostadores básicos de plástico negro",
+        "De serie trae solo 2 bandejas; para familias de 3-4 personas conviene añadir una tercera"
+      ],
+      "analysis": "El Plastia Urbalive Worm Farm, diseñado en República Checa por Jiří Pelcl, rompió la barrera estética del vermicompostaje doméstico. En lugar de parecer un cubo de basura apilado en el trastero, sus líneas suaves y patas de madera permiten integrarlo en una cocina amplia, un lavadero o incluso una entrada luminosa. A nivel técnico, el polipropileno es grueso, liso por dentro para que el humus no se pegue en las esquinas y cuenta con una rampa de rescate en la bandeja inferior para evitar que las lombrices que bajan al depósito de líquidos mueran ahogadas. El grifo frontal queda a buena altura para apoyar un vaso o botella pequeña y recoger el lixiviado semanal. Si en casa sois más de dos personas, te recomendamos sumar desde el primer mes una bandeja adicional Urbalive para no quedarte corto de volumen mientras madura el nivel inferior.",
+      "queryES": "Plastia Urbalive vermicompostador",
+      "queryUS": "Plastia Urbalive worm farm composter"
+    },
+    {
+      "name": "Plastia Urbalive Bokashi",
+      "badge": "Compacto Cocina",
+      "bestFor": "Cocinas urbanas que generan restos mixtos (incluidos cítricos, carne o pescado)",
+      "capacity": "10,5 litros",
+      "method": "Fermentación anaeróbica con salvado Bokashi",
+      "cycleTime": "14 días de fermentación cerrada tras llenado",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Junta de silicona hermética en tapa con cierre de presión",
+        "Prensador incluido para compactar restos y expulsar bolsas de aire",
+        "Grifo inferior abatible para vaciar el líquido fermentado"
+      ],
+      "pros": [
+        "Tamaño más estrecho y manejable que los cubos Bokashi tradicionales de 16 L",
+        "Incluye juego inicial de salvado EM y vaso medidor",
+        "Cero olores mientras la tapa permanece cerrada"
+      ],
+      "cons": [
+        "Su capacidad de 10,5 L se llena rápido en hogares de 4 personas",
+        "El resultado no es tierra lista: requiere enterrarse o pasarse a un segundo compostador"
+      ],
+      "analysis": "El cubo Bokashi de Plastia Urbalive traslada el mismo lenguaje visual limpio del Worm Farm a un fermentador de encimera o bajo fregadero de 10,5 litros. Su mayor acierto ergonómico es la proporción estrecha y profunda, que cabe sin problemas en armarios estándar junto al cubo de envases. La tapa sella mediante goma perimetral y pestillo, garantizando el ambiente anaeróbico estricto que necesitan las bacterias ácido-lácticas para evitar pudriciones. Además, incorpora un prensador rígido que facilita aplastar los restos diarios para sacar el oxígeno atrapado. Ten en cuenta que, como todo sistema Bokashi, tras llenarlo debes dejarlo reposar dos semanas cerrado antes de enterrar la masa fermentada en macetas grandes o jardineras, por lo que muchos usuarios compran dos unidades para alternar llenado y reposo.",
+      "queryES": "Plastia Urbalive Bokashi cubo",
+      "queryUS": "Plastia Urbalive Bokashi composter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "filosofia-plastia-urbalive",
+      "heading": "Qué diferencia a Plastia Urbalive de otras marcas de compostaje",
+      "level": 2,
+      "paragraphs": [
+        "Mientras marcas como FCMP o Graf priorizan el volumen bruto para exteriores, la checa Plastia creó la línea Urbalive pensando en apartamentos europeos donde el compostador convive dentro de la vivienda. Cada pieza combina polímeros duraderos con detalles en madera natural y tonos neutros mate.",
+        "Además, toda la gama está pensada como un ecosistema modular: los lixiviados del Worm Farm o del Bokashi diluido sirven directamente para regar las jardineras autorriego Berberis o Urbalive de la misma marca, cerrando el ciclo de nutrientes en el balcón."
+      ],
+      "bullets": [
+        "Fabricación europea con controles estrictos de plásticos libres de ftalatos.",
+        "Piezas de recambio y bandejas adicionales fáciles de encontrar en Amazon.",
+        "Montaje sin herramientas complejas (las patas de madera encajan en alojamientos moldeados)."
+      ]
+    },
+    {
+      "id": "worm-farm-vs-bokashi-urbalive",
+      "heading": "Urbalive Worm Farm vs Urbalive Bokashi: cuál elegir según tu cocina",
+      "level": 2,
+      "paragraphs": [
+        "La elección entre el vermicompostador y el cubo Bokashi de Urbalive depende de dos preguntas concretas: qué tipo de comida sobra en tu casa y dónde vas a aplicar el resultado.",
+        "Si consumes mucha fruta y verdura fresca cruda, tomas café y quieres sacar humus negro listo para tus plantas de interior o terraza directamente del equipo, el Worm Farm es insustituible. En cambio, si en tu cubo orgánico entran restos de guisos, pan, quesos, pieles de naranja o espinas de pescado, las lombrices morirían o escaparían; en ese caso necesitas el Urbalive Bokashi."
+      ],
+      "callout": {
+        "label": "Combinación Pro",
+        "text": "Algunos usuarios combinan ambos sistemas: fermentan todo en el Urbalive Bokashi durante 14 días y, una vez neutralizada la acidez en una maceta con tierra durante una semana, pasan pequeñas porciones al Worm Farm para que las lombrices lo conviertan en humus finísimo."
+      }
+    },
+    {
+      "id": "mantenimiento-patas-madera-y-bandejas",
+      "heading": "Cuidados de las patas de madera y ampliación de bandejas",
+      "level": 2,
+      "paragraphs": [
+        "Si colocas el Plastia Urbalive Worm Farm en una terraza abierta o balcón húmedo, aplica una mano de aceite de linaza o barniz al agua sobre las patas de madera de haya una vez al año. Aunque quedan protegidas bajo el cuerpo plástico, la humedad continua del suelo de terraza puede oscurecer la madera sin tratar.",
+        "Respecto al número de bandejas, el kit estándar de dos bandejas funciona bien para 1 o 2 personas. Si sois 3 o 4 en casa, añadir una tercera bandeja extra evita que tengas que cosechar humus antes de que las lombrices hayan terminado de migrar arriba."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo configurar tu compra Plastia Urbalive sin gastar de más",
+    "paragraphs": [
+      "Antes de comprar el Plastia Urbalive Worm Farm, verifica qué incluye exactamente el vendedor en Amazon: algunos packs traen solo el equipo plástico y las patas de madera, mientras que otros incluyen bloque de fibra de coco como lecho inicial, pala de mano y manta de cáñamo antihumedad.",
+      "Si ya tienes sustrato neutro o cartón ondulado húmedo en casa, puedes ahorrar comprando la versión base del Worm Farm y adquiriendo por separado entre 250 y 500 lombrices rojas californianas (Eisenia fetida) de un criador especializado.",
+      "Para el Urbalive Bokashi, si no tienes jardín donde enterrar el contenido fermentado cada dos semanas, planifica antes dónde harás la fase de tierra (por ejemplo, una jardinera profunda de balcón o un contenedor de mezcla con sustrato usado). Así evitarás acumular cubos llenos sin salida."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántas bandejas extra se pueden apilar en el Plastia Urbalive Worm Farm?",
+      "answer": "El fabricante recomienda un máximo de 4 a 5 bandejas de trabajo apiladas sobre la base para mantener estable el peso sobre las patas de madera y asegurar buena aireación hasta el nivel inferior."
+    },
+    {
+      "question": "¿El cubo Plastia Urbalive Bokashi huele al abrirlo?",
+      "answer": "Cuando lo abres para echar restos diarios desprende un aroma ácido suave parecido al vinagre de manzana o al yogur fermentado. Si huele a podrido, significa que falta salvado Bokashi o quedó aire sin prensar."
+    },
+    {
+      "question": "¿Las lombrices se escapan del vermicompostador Urbalive por las patas?",
+      "answer": "No, si mantienen humedad adecuada (70-80%) y pH neutro. Las lombrices solo intentan salir si el interior se recalienta, se encharca o se acidifica en exceso por demasiados cítricos o cebolla."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-vermicompostadoras-domesticas-lombrices",
+    "plastia-urbalive-vermicompostador-analisis",
+    "worm-factory-360-vermicompostadora-bandejas",
+    "urban-worm-bag-version-2-analisis"
+  ]
+}

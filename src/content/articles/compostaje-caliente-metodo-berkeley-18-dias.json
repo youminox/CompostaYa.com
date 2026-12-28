@@ -1,0 +1,201 @@
+{
+  "id": 74,
+  "slug": "compostaje-caliente-metodo-berkeley-18-dias",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "compostadores-jardin",
+  "title": "Compostaje Caliente Método Berkeley: Compost Maduro en 18 Días",
+  "metaDescription": "Receta exacta paso a paso de la Universidad de Berkeley: tamaño mínimo de 1 m³, triturado fino, C:N 30:1 y calendario de volteos cada 2 días.",
+  "primaryKeyword": "compostaje caliente metodo berkeley",
+  "secondaryKeywords": [
+    "hacer compost en 18 dias",
+    "pila caliente compostaje",
+    "volteo metodo berkeley"
+  ],
+  "searchIntentSummary": "Guía práctica de técnica avanzada de compostaje rápido.",
+  "amazonBrandsModels": [
+    "REOTEMP Heavy Duty 36\"",
+    "Bosch AXT 25 TC"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "1 m³ mínimo / C:N 30:1",
+    "methodOrPhase": "Termófilo Intensivo",
+    "cycleOrTemp": "18 días (55 - 65 °C)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-04",
+  "publishedAt": "2027-01-04",
+  "updatedAt": "2027-01-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 1045,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El método Berkeley (desarrollado en la Universidad de California) permite obtener compost maduro e higienizado en solo 18 días cumpliendo cuatro requisitos estrictos: armar una pila de al menos 1 metro cúbico de una sola vez, triturar los ingredientes por debajo de 3-5 cm, mantener una relación carbono-nitrógeno de 25-30:1 con 50 % de humedad y voltear la pila completa del exterior hacia el centro cada 48 horas a partir del cuarto día.",
+  "comparisonTable": {
+    "caption": "Calendario exacto de trabajo del Método Berkeley (Días 1 al 18)",
+    "headers": [
+      "Día",
+      "Temperatura esperada",
+      "Acción obligatoria",
+      "Objetivo biológico"
+    ],
+    "rows": [
+      [
+        "Día 1",
+        "Ambiente (20 °C)",
+        "Construir pila de 1 m³ por capas + regar",
+        "Arranque mesófilo e hidratación"
+      ],
+      [
+        "Días 2 - 3",
+        "45 - 55 °C",
+        "No voltear; vigilar con termómetro",
+        "Multiplicación bacteriana inicial"
+      ],
+      [
+        "Día 4",
+        "55 - 65 °C",
+        "Primer volteo completo (exterior al centro)",
+        "Reponer O2 e higienizar bordes"
+      ],
+      [
+        "Días 6, 8, 10, 12, 14",
+        "55 - 65 °C",
+        "Volteo cada 2 días + ajustar humedad",
+        "Mantener fase termófila constante"
+      ],
+      [
+        "Días 16 - 18",
+        "Desciende a 35 - 40 °C",
+        "Último volteo y comprobación final",
+        "Estabilización y cosecha"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "REOTEMP Heavy Duty 36\"",
+      "badge": "Control Térmico",
+      "bestFor": "Medir el centro real de una pila Berkeley de 1 metro de altura",
+      "capacity": "Vástago reforzado de 91 cm (36 pulgadas)",
+      "method": "Termómetro bimetálico profesional de acero inoxidable",
+      "cycleTime": "Lectura en 30 segundos",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Vástago grueso de 9,5 mm (3/8\") que no se dobla en pilas grandes",
+        "Esfera grande sellada herméticamente anti-condensación",
+        "Rango de 0 a 90 °C (o Fahrenheit) calibrado de fábrica"
+      ],
+      "pros": [
+        "Imprescindible para saber exactamente cuándo voltear sin pasarse de 68 °C"
+      ],
+      "cons": [
+        "Pensado para pilas de suelo o cajones grandes de 1 m³, demasiado largo para tambores"
+      ],
+      "analysis": "En el método Berkeley el termómetro marca el ritmo: si no superas los 55 °C falló la mezcla, y si pasas de 68 °C mueren las bacterias beneficiosas. La sonda de 91 cm de REOTEMP alcanza justo el corazón de la pila.",
+      "queryES": "REOTEMP Heavy Duty termometro compost",
+      "queryUS": "REOTEMP Heavy Duty 36 inch compost thermometer"
+    },
+    {
+      "name": "Bosch AXT 25 TC",
+      "badge": "Preparación Rápida",
+      "bestFor": "Triturar ramas, tallos y poda verde al tamaño fino que exige Berkeley",
+      "capacity": "Cajón de 53 litros / hasta 45 mm Ø",
+      "method": "Turbina cónica de 2500 W",
+      "cycleTime": "230 kg/h de astillado fino",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Tritura tanto poda seca como restos verdes tiernos sin atascos",
+        "Reduce el tamaño de partícula aumentando la superficie de ataque bacteriano"
+      ],
+      "pros": [
+        "Ahorra horas de trabajo con tijera o machete al preparar el metro cúbico inicial"
+      ],
+      "cons": [
+        "Inversión alta si solo vas a hacer una pila al año"
+      ],
+      "analysis": "Sin triturado previo el método Berkeley fracasa. Una biotrituradora como la Bosch AXT 25 TC permite procesar en una tarde toda la biomasa leñosa y verde necesaria para levantar la pila de 1 m³.",
+      "queryES": "Bosch AXT 25 TC biotrituradora",
+      "queryUS": "Bosch AXT 25 TC shredder"
+    }
+  ],
+  "sections": [
+    {
+      "id": "requisitos-innegociables-berkeley",
+      "heading": "Los 4 requisitos técnicos que no puedes saltarte",
+      "level": 2,
+      "paragraphs": [
+        "El compostaje en 18 días no admite atajos. En primer lugar, necesitas un volumen mínimo de 1 metro cúbico (1 x 1 x 1 metro) armado en un solo día. Si la pila es más pequeña, pierde calor hacia el aire demasiado rápido y no sostiene los 60 °C tras cada volteo.",
+        "En segundo lugar, toda la materia orgánica debe estar picada en trozos menores de 3 a 5 cm. Cuanto mayor es la superficie expuesta, más rápido colonizan las bacterias. Por último, debes equilibrar la mezcla en torno a una relación C:N de 25-30:1: aproximadamente un tercio de materiales ricos en nitrógeno (césped fresco, estiércol, posos de café, restos de cocina) y dos tercios de materiales carbonados (hojas secas, paja, astillas finas)."
+      ]
+    },
+    {
+      "id": "como-construir-la-pila-dia-1",
+      "heading": "Cómo montar la pila el Día 1 capa a capa",
+      "level": 2,
+      "paragraphs": [
+        "Elige una zona de tierra desnuda (para que drene el exceso de agua) protegida del viento fuerte. Coloca una base de 10 cm de ramitas gruesas o paja suelta para facilitar la entrada de aire desde abajo. A partir de ahí, ve alternando capas finas de 5-8 cm de material marrón y material verde.",
+        "Riega suavemente cada par de capas con regadera o manguera en modo lluvia mientras montas la pila. El objetivo es alcanzar un 50 % de humedad: al apretar un puñado debe sentirse como una esponja bien escurrida, sin chorrear agua."
+      ],
+      "bullets": [
+        "Altura mínima recomendada: 1 metro (máximo 1,4 metros para evitar compactación)",
+        "Cubre la pila terminada con una lona transpirable o capa de paja si llueve mucho",
+        "No añadas restos nuevos después del Día 1"
+      ]
+    },
+    {
+      "id": "regla-del-volteo-cada-48-horas",
+      "heading": "La técnica del volteo cada 2 días (Días 4 al 16)",
+      "level": 2,
+      "paragraphs": [
+        "Deja reposar la pila los tres primeros días para que la temperatura suba por encima de 55 °C. El Día 4 toca el primer volteo: usando una horca, deshaz la pila y vuelve a armarla justo al lado invirtiendo el orden: todo el material frío de los bordes y la cima debe quedar ahora en el núcleo central, y el núcleo caliente pasa al exterior.",
+        "Este volteo cumple dos funciones vitales: inyecta oxígeno fresco antes de que la pila entre en anaerobiosis y asegura que el 100 % del material pase al menos 48 horas por la zona termófila (> 55 °C), eliminando semillas de malas hierbas y patógenos. Repite la operación los días 6, 8, 10, 12, 14 y 16."
+      ],
+      "callout": {
+        "label": "Control de Temperatura",
+        "text": "Si en algún momento el termómetro supera los 68 °C, voltea de inmediato aunque no toque ese día: por encima de 70 °C las bacterias beneficiosas mueren y el compost se esteriliza."
+      }
+    },
+    {
+      "id": "senales-final-dia-18",
+      "heading": "Cómo reconocer que el compost está maduro en el Día 18",
+      "level": 2,
+      "paragraphs": [
+        "Entre el día 14 y el 18 notarás que, tras voltear, la pila ya no vuelve a subir a 60 °C sino que se estabiliza entre 30 y 40 °C. Eso indica que los azúcares y proteínas rápidas se han consumido por completo.",
+        "El volumen original habrá mermado entre un 40 y un 50 %, el color será marrón oscuro casi negro, la textura desmenuzable y el olor limpio a tierra húmeda. Ya puedes aplicarlo al huerto o dejarlo reposar una semana adicional si quieres máxima suavidad para semilleros."
+      ]
+    },
+    {
+      "id": "errores-que-arruinan-los-18-dias",
+      "heading": "Por qué a veces tarda 28 días en lugar de 18",
+      "level": 2,
+      "paragraphs": [
+        "Si la pila no llega a 50 °C el día 3, casi siempre falta nitrógeno o agua. No pierdas tiempo esperando: en el volteo del día 4 incorpora un saco de césped fresco, estiércol o harina de sangre y humedece de nuevo.",
+        "Por el contrario, si huele a amoníaco intenso (orina), hay exceso de nitrógeno; añade paja o serrín fino en el siguiente volteo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede hacer el método Berkeley dentro de un compostador de plástico de 400L?",
+      "answer": "Es muy difícil alcanzar 1 m³ en un compostador de 400L porque pierde calor por las paredes y resulta incómodo voltear cada 48 horas con horca. Funciona mucho mejor con tres palets de madera formando un cajón abierto por delante o en pila libre sobre lona."
+    },
+    {
+      "question": "¿Cuánta agua se necesita aproximadamente para 1 m³?",
+      "answer": "Depende de si usas césped húmedo o paja muy seca, pero suele rondar entre 80 y 150 litros repartidos gradualmente durante el montaje del Día 1."
+    },
+    {
+      "question": "¿Qué pasa si me salto un volteo y volteo cada 3 días en vez de 2?",
+      "answer": "El proceso sigue funcionando perfectamente, aunque el ciclo completo se alargará a unos 24-28 días en lugar de 18."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadores-jardin-exterior",
+    "graf-garantia-thermo-king-compostador-termico",
+    "keter-mega-composter-650l-analisis",
+    "prosperplast-compogreen-380l-analisis"
+  ]
+}

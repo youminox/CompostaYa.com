@@ -1,0 +1,237 @@
+{
+  "id": 77,
+  "slug": "vitamix-foodcycler-eco-5-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "compostadoras-electricas",
+  "title": "Vitamix FoodCycler Eco 5: Opiniones y Capacidad de 5 Litros",
+  "metaDescription": "Todo sobre el Vitamix FoodCycler Eco 5: ideal para familias de 3 a 5 personas, filtro recargable de carbón activado y comparativa contra Mill y Lomi.",
+  "primaryKeyword": "vitamix foodcycler eco 5",
+  "secondaryKeywords": [
+    "foodcycler eco 5",
+    "vitamix eco 5 analisis",
+    "compostadora electrica 5 litros",
+    "foodcycler eco 5 filtros"
+  ],
+  "searchIntentSummary": "Reseña comercial del modelo Vitamix FoodCycler Eco 5.",
+  "amazonBrandsModels": [
+    "Vitamix FoodCycler Eco 5",
+    "Mill Food Recycler",
+    "Pela Lomi 2"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "5 Litros (cubeta cerámica)",
+    "methodOrPhase": "Deshidratado + Molienda",
+    "cycleOrTemp": "4 - 8 horas (~70 °C)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-06",
+  "publishedAt": "2027-01-06",
+  "updatedAt": "2027-01-06",
+  "readTime": "7 min de lectura",
+  "wordCount": 1375,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Vitamix FoodCycler Eco 5 resuelve la mayor limitación de las compostadoras eléctricas de encimera: la capacidad. Con 5 litros útiles (más del doble que el FC-50 original y un 66 % más que el Lomi 2), permite a una familia de 3 a 5 personas procesar toda la carga orgánica diaria en un solo ciclo nocturno. Además, su filtro de carbón es rellenable a granel, recortando drásticamente el gasto anual en consumibles.",
+  "comparisonTable": {
+    "caption": "Vitamix FoodCycler Eco 5 frente a Mill Food Recycler y Pela Lomi 2",
+    "headers": [
+      "Modelo",
+      "Capacidad cubeta",
+      "Ubicación",
+      "Sistema de filtro",
+      "Coste mantenimiento anual"
+    ],
+    "rows": [
+      [
+        "Vitamix FoodCycler Eco 5",
+        "5 litros",
+        "Encimera / despensa",
+        "Carbón rellenable a granel",
+        "Bajo (€25 - €35/año)"
+      ],
+      [
+        "Pela Lomi 2 / Bloom",
+        "3 litros",
+        "Encimera",
+        "Cartuchos propietarios + pods",
+        "Alto (€90 - €140/año)"
+      ],
+      [
+        "Mill Food Recycler",
+        "Cubo grande de suelo",
+        "Suelo de cocina",
+        "Filtros grandes propietarios",
+        "Muy alto (suscripción/filtros)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Vitamix FoodCycler Eco 5",
+      "badge": "Modelo Analizado",
+      "bestFor": "Familias de 3 a 5 personas que cocinan en casa y buscan bajo coste de consumibles",
+      "capacity": "5 litros (aprox. 1,5 - 2 kg de restos frescos por ciclo)",
+      "method": "Deshidratación térmica controlada y molienda silenciosa de alto par",
+      "cycleTime": "4 a 8 horas según humedad de la carga",
+      "priceRange": "€€€€ / $$$$",
+      "keySpecs": [
+        "Cubeta de aluminio fundido con recubrimiento cerámico antiadherente apta para lavavajillas",
+        "Cartucho de carbón activado recargable con pellets estándar de acuario/filtración",
+        "Sensor inteligente de sequedad que detiene la resistencia al bajar del umbral de humedad"
+      ],
+      "pros": [
+        "Capacidad real de 5 litros en un cuerpo sorprendentemente compacto",
+        "Sin dependencia de cápsulas bacterianas ni suscripciones mensuales",
+        "Nivel sonoro discreto (~52 dB) apto para funcionar de noche"
+      ],
+      "cons": [
+        "Precio de compra inicial elevado",
+        "Sin conectividad Wi-Fi ni aplicación móvil"
+      ],
+      "analysis": "Vitamix escuchó a quienes encontraban pequeño el FoodCycler FC-50 de 2 litros. El Eco 5 mantiene una huella contenida sobre la encimera (apenas unos centímetros más ancho y alto), pero ofrece una cubeta profunda de 5 litros capaz de tragar los restos de preparación de comidas y cenas de una familia completa en una sola tanda. En funcionamiento destaca por su silencio y por la solidez de su transmisión: cuando encuentra huesos pequeños de pollo o tallos duros de brócoli, el motor modula la velocidad y aplica micro-reversas automáticas para evitar golpes secos. Pero el argumento económico decisivo frente a Pela Lomi o Mill está en el filtro trasero: en lugar de obligarte a comprar cartuchos plásticos sellados, el depósito del Eco 5 se abre para cambiar los gránulos de carbón activado a granel. Eso convierte a este modelo en la opción más racional a 3-5 años vista.",
+      "queryES": "Vitamix FoodCycler Eco 5",
+      "queryUS": "Vitamix FoodCycler Eco 5"
+    },
+    {
+      "name": "Pela Lomi 2 (Lomi Bloom)",
+      "badge": "Rival en Diseño",
+      "bestFor": "Pisos de 1 a 2 personas que priorizan estética blanca y seguimiento por app",
+      "capacity": "3 litros",
+      "method": "Deshidratación + molienda + modo LomiPods",
+      "cycleTime": "3,5 a 20 horas",
+      "priceRange": "€€€€ / $$$$",
+      "keySpecs": [
+        "App móvil con registro de ciclos y recordatorios",
+        "Modo lento de baja temperatura para cápsulas probióticas",
+        "Cierre de tapa en un solo giro"
+      ],
+      "pros": [
+        "Estética más minimalista para encimeras abiertas",
+        "Modo Grow específico para preservar flora microbiana añadida"
+      ],
+      "cons": [
+        "Capacidad un 40 % menor que el Eco 5 por un precio similar",
+        "Consumibles oficiales mucho más caros"
+      ],
+      "analysis": "El Pela Lomi 2 gana en estética y funciones conectadas, pero pierde claramente en volumen útil y coste operativo frente al Vitamix Eco 5 si cocinas para más de dos personas.",
+      "queryES": "Pela Lomi 2 Bloom compostadora",
+      "queryUS": "Lomi 2 Bloom kitchen composter"
+    },
+    {
+      "name": "Mill Food Recycler",
+      "badge": "Alternativa de Suelo",
+      "bestFor": "Grandes cocinas norteamericanas con alto volumen diario y presupuesto holgado",
+      "capacity": "Cubo vertical de suelo (~15+ L acumulados)",
+      "method": "Secado y triturado nocturno continuo en cubo de pie",
+      "cycleTime": "Ciclo nocturno automático",
+      "priceRange": "€€€€ / $$$$",
+      "keySpecs": [
+        "Formato papelera de pie que admite carga continua durante varios días",
+        "Control térmico y desodorización de gran volumen",
+        "Gestión mediante aplicación"
+      ],
+      "pros": [
+        "No tienes que vaciarlo cada día: acumula varias jornadas secas"
+      ],
+      "cons": [
+        "Precio muy superior y disponibilidad limitada fuera de EE. UU.",
+        "Ocupa espacio fijo en el suelo de la cocina"
+      ],
+      "analysis": "El Mill Food Recycler es excelente para cocinas amplias de Norteamérica, pero su precio, tamaño de suelo y modelo de consumibles lo sitúan en otro escalón frente a la versatilidad de encimera del Vitamix Eco 5.",
+      "queryES": "Mill Food Recycler",
+      "queryUS": "Mill Food Recycler kitchen bin"
+    }
+  ],
+  "sections": [
+    {
+      "id": "capacidad-5l-y-reduccion-volumen",
+      "heading": "Qué significan 5 litros reales en el día a día de una familia",
+      "level": 2,
+      "paragraphs": [
+        "Una cubeta de 2 litros se llena enseguida en cuanto pelas tres patatas, dos zanahorias y preparas una ensalada. El Eco 5 de 5 litros permite acumular restos del desayuno, comida y cena sin tener que aplastarlos. En cada ciclo reduce entre un 80 % y un 90 % del volumen inicial, dejando apenas un vaso grande de sustrato seco y ligero.",
+        "Al igual que otros modelos de FoodCycler, el cubo extraíble cuenta con su propia tapa con junta de goma que puedes guardar aparte mientras acumulas restos durante el día, evitando olores antes de meterlo en la máquina por la noche."
+      ],
+      "bullets": [
+        "Procesa hasta 1,5 - 2 kg de restos vegetales frescos por tanda",
+        "Consumo aproximado de 0,9 a 1,2 kWh por ciclo completo",
+        "Tiempo típico de 4 a 6 horas en cargas mixtas estándar"
+      ],
+      "callout": {
+        "label": "Ahorro en Carbón",
+        "text": "Compra carbón activado en pellets de 4 mm en sacos de 2 a 5 kg; rellenar el filtro del Eco 5 cuesta menos de 2 euros por recarga frente a los 20-30 euros de los cartuchos cerrados."
+      }
+    },
+    {
+      "id": "como-usar-el-resultado-del-eco-5",
+      "heading": "Cómo aprovechar el sustrato seco en macetas, huerto o compostador",
+      "level": 2,
+      "paragraphs": [
+        "El material que entrega el Eco 5 es materia orgánica seca, molida y libre de humedad, pero todavía no está humificada. Si lo echas puro encima de las raíces de una planta de interior y riegas, los hongos y bacterias del sustrato empezarán a descomponerlo rápido generando calor y consumiendo nitrógeno temporalmente.",
+        "La forma correcta de usarlo es mezclarlo con tierra de maceta en proporción 1:10 (1 parte de polvo FoodCycler por 10 de tierra) y esperar 10-14 días antes de trasplantar, o bien incorporarlo a tu compostador exterior de jardín donde se integra en cuestión de días sin atraer moscas ni roedores."
+      ],
+      "table": {
+        "headers": [
+          "Destino del sustrato Eco 5",
+          "Proporción recomendada",
+          "Tiempo de espera antes de plantar"
+        ],
+        "rows": [
+          [
+            "Macetas de balcón / interior",
+            "1:10 con sustrato universal",
+            "10 - 14 días"
+          ],
+          [
+            "Bancales de huerto exterior",
+            "Espolvoreado superficial (1:15)",
+            "7 días tras riego"
+          ],
+          [
+            "Compostador de jardín / vermicompostera",
+            "Hasta 20 % del aporte total",
+            "Inmediato (siempre humedecido)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "limpieza-y-cuidado-cubeta",
+      "heading": "Limpieza de la cubeta cerámica y durabilidad del eje",
+      "level": 2,
+      "paragraphs": [
+        "El recubrimiento cerámico del Eco 5 facilita mucho el vaciado: el polvo seco suele caer entero al volcar la cubeta. Cuando proceses salsas o restos dulces, conviene pasar una esponja suave con agua tibia o usar el lavavajillas ocasionalmente, evitando siempre estropajos metálicos que levanten el antiadherente."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: ¿es el Vitamix FoodCycler Eco 5 para ti?",
+    "paragraphs": [
+      "El Vitamix FoodCycler Eco 5 es hoy la opción más sensata dentro de las compostadoras eléctricas de gama alta para familias de 3 a 5 personas. Combina la mayor capacidad de su segmento sobre encimera (5 litros) con el coste de mantenimiento más bajo gracias a su filtro de carbón recargable.",
+      "Solo te recomendamos descartarlo en dos casos: si buscas compost vivo listo para aplicar directamente sin esperar 14 días en tierra (para eso existe el Reencle Prime microbiano), o si vives solo y prefieres gastar la mitad en un modelo compacto de 2 a 2,5 litros."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Vitamix FoodCycler Eco 5 hace mucho ruido durante el ciclo?",
+      "answer": "No. Durante la mayor parte del ciclo solo se oye un ventilador suave (~45-52 dB), similar a una nevera moderna o un lavavajillas silencioso. Se puede dejar programado por la noche sin molestias."
+    },
+    {
+      "question": "¿Cada cuánto tiempo hay que cambiar el carbón activado del filtro?",
+      "answer": "Con un uso diario (5-7 ciclos por semana), el lecho de carbón aguanta entre 3 y 4 meses antes de empezar a dejar escapar olor durante la fase de calentamiento."
+    },
+    {
+      "question": "¿Se puede usar el polvo del Eco 5 en una vermicompostera con lombrices?",
+      "answer": "Sí, en pequeñas dosis (1 o 2 cucharadas bien hidratadas con agua por semana) mezcladas con cartón húmedo; es un alimento excelente y libre de semillas, aunque no debe echarse seco en gran cantidad porque absorbería toda la humedad del lecho."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadoras-electricas-cocina",
+    "pela-lomi-compostadora-electrica-opiniones",
+    "reencle-prime-compostador-microbiano-analisis",
+    "mejores-compostadoras-domesticas-casa-piso-jardin"
+  ]
+}

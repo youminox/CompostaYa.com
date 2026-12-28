@@ -1,0 +1,246 @@
+{
+  "id": 187,
+  "slug": "sacos-bolsas-transpirables-compostar-hojas",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "accesorios-aceleradores-compost",
+  "title": "Sacos y Bolsas Transpirables de PE para Compostar en Balcón",
+  "metaDescription": "Comparamos bolsas de compostaje reutilizables de polietileno con ventana inferior de extracción (45 a 130L): solución económica para hojas y césped.",
+  "primaryKeyword": "sacos bolsas para hacer compost",
+  "secondaryKeywords": [
+    "bolsa compostaje jardin",
+    "saco compost balcon amazon",
+    "bolsa pe compostaje 100l",
+    "compostador plegable barato"
+  ],
+  "searchIntentSummary": "Guía comercial de sacos flexibles de compostaje.",
+  "amazonBrandsModels": [
+    "VIVOSUN Bolsas Compostaje PE",
+    "Relaxdays Bolsa Compost 125L",
+    "Saco Geotextil Hojas"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "45 a 130 litros",
+    "methodOrPhase": "Polietileno tejido / geotextil",
+    "cycleOrTemp": "Ventana inferior velcro"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-02",
+  "publishedAt": "2027-03-02",
+  "updatedAt": "2027-03-02",
+  "readTime": "8 min de lectura",
+  "wordCount": 1390,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los sacos y bolsas transpirables de polietileno (PE) con cremallera superior y ventana inferior de velcro son la forma más barata y plegable de hacer compost de hojas, restos de poda fina o precompost en balcones y terrazas pequeñas. Por menos de 20 euros ofrecen entre 80 y 130 litros de capacidad sin montaje. VIVOSUN 130L y Relaxdays 125L destacan por costuras reforzadas y asas de transporte.",
+  "comparisonTable": {
+    "caption": "Comparativa de sacos y bolsas reutilizables para compostaje",
+    "headers": [
+      "Modelo",
+      "Capacidad",
+      "Dimensiones aprox.",
+      "Material",
+      "Sistema extracción",
+      "Uso ideal"
+    ],
+    "rows": [
+      [
+        "VIVOSUN Bolsas Compostaje PE",
+        "130 L (34 gal) x 2 uds",
+        "45 x 80 cm",
+        "Polietileno tejido grueso",
+        "Ventana inferior con velcro",
+        "Terrazas y restos de jardín"
+      ],
+      [
+        "Relaxdays Bolsa Compost 125L",
+        "125 L",
+        "45 x 78 cm",
+        "Polietileno recubierto PE",
+        "Compuerta inferior velcro",
+        "Hojas secas y balcón europeo"
+      ],
+      [
+        "Gardzen Bolsa Compostaje 130L",
+        "130 L (34 gal) x 2 uds",
+        "45 x 80 cm",
+        "PE resistente a rayos UV",
+        "Solapa inferior ancha",
+        "Compra conjunta económica USA"
+      ],
+      [
+        "Eforlife Saco Geotextil 56L",
+        "56 L (15 gal)",
+        "35 x 60 cm",
+        "Tela no tejida transpirable",
+        "Ventana inferior velcro",
+        "Balcones muy estrechos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "VIVOSUN Bolsas Compostaje PE",
+      "badge": "Más Vendido",
+      "bestFor": "Terrazas medianas y huertos urbanos que necesitan dos bolsas para alternar tandas",
+      "capacity": "2 x 130 litros (34 galones)",
+      "method": "Compostaje aeróbico en saco flexible con cremallera",
+      "cycleTime": "3 a 6 meses",
+      "priceRange": "€",
+      "keySpecs": [
+        "Pack de 2 sacos cilíndricos de 45 x 80 cm en polietileno tejido",
+        "Cremallera superior de doble carro y ventana inferior amplia",
+        "Asas laterales dobles cosidas para mover o agitar la bolsa"
+      ],
+      "pros": [
+        "Excelente relación cantidad-precio al incluir dos unidades",
+        "Material ligero, impermeable a la lluvia intensa pero con respiraderos",
+        "Se pliega por completo si necesitas guardarlo en invierno"
+      ],
+      "cons": [
+        "Las cremalleras sufren si se fuerzan con tierra atrapada en los dientes",
+        "No aísla del frío invernal como un cajón rígido grueso"
+      ],
+      "analysis": "El pack de 2 bolsas VIVOSUN de 130 litros es la puerta de entrada más práctica para quien quiere compostar hojas, césped y restos vegetales en una terraza sin instalar un arcón de plástico rígido. Al venir dos unidades juntas, puedes llenar una mientras la otra madura, replicando la lógica de los compostadores de doble cámara por una fracción de su precio. Su polietileno tejido mantiene la forma cilíndrica en cuanto llenas el primer tercio de la base y resiste bien la humedad constante sin pudrirse como la tela orgánica. La ventana inferior con velcro facilita comprobar si la capa más antigua ya está oscura y lista para tamizar, aunque conviene limpiar las guías de la cremallera superior de vez en cuando para que no se atasquen con polvo seco.",
+      "queryES": "VIVOSUN bolsas compostaje PE 130L",
+      "queryUS": "VIVOSUN 34 gallon compost bag 2 pack"
+    },
+    {
+      "name": "Relaxdays Bolsa Compost 125L",
+      "badge": "Favorita en España",
+      "bestFor": "Balcones y patios pequeños que buscan una unidad robusta de 125 litros",
+      "capacity": "125 litros",
+      "method": "Saco de polietileno con respiraderos superiores",
+      "cycleTime": "3 a 6 meses",
+      "priceRange": "€",
+      "keySpecs": [
+        "Diámetro de 45 cm y altura de 78 cm en color verde discreto",
+        "Tapa superior con cremallera y orificios de ventilación lateral",
+        "Asas reforzadas arriba y abajo para volcado cómodo"
+      ],
+      "pros": [
+        "Tamaño equilibrado que cabe en cualquier esquina de balcón",
+        "Costuras bien rematadas capaces de soportar el peso húmedo",
+        "Ventana inferior amplia para sacar el mantillo con pala de mano"
+      ],
+      "cons": [
+        "Solo incluye una bolsa por paquete",
+        "Si se coloca a pleno sol de agosto en España el plástico puede resecarse tras 2-3 años"
+      ],
+      "analysis": "La Relaxdays Bolsa Compost 125L es un clásico en Amazon España para pisos con terraza o patios pavimentados donde no se puede clavar un compostador abierto al suelo. Su tejido de polietileno laminado retiene mejor la humedad en climas secos mediterráneos que los sacos de fieltro geotextil, evitando que la mezcla se quede acartonada en verano. Además, incorpora cuatro asas bien distribuidas que permiten inclinar o sacudir el saco cada semana para airear parcialmente el contenido sin necesidad de vaciarlo entero. Para alargar su vida útil más allá de tres temporadas, colócala en una zona de semisombra protegida de la radiación ultravioleta directa de las horas centrales.",
+      "queryES": "Relaxdays bolsa compost 125L",
+      "queryUS": "Relaxdays compost bag 125L"
+    },
+    {
+      "name": "Gardzen Bolsa Compostaje 130L",
+      "badge": "Alternativa USA",
+      "bestFor": "Fabricar mantillo de hojas secas y mezclas de jardín a bajo coste",
+      "capacity": "2 x 130 litros (34 galones)",
+      "method": "Compostaje lento en bolsa de PE ventilada",
+      "cycleTime": "4 a 6 meses",
+      "priceRange": "$",
+      "keySpecs": [
+        "Polietileno tratado frente a rayos UV de 150 g/m²",
+        "Doble asa superior e inferior y solapa de cosecha con velcro",
+        "Incluye par de guantes básicos de jardinería en varios packs"
+      ],
+      "pros": [
+        "Muy económica por litro de capacidad útil",
+        "Resiste bien hojas húmedas y recortes de seto",
+        "Fácil de limpiar con manguera tras vaciar el ciclo"
+      ],
+      "cons": [
+        "Sin aro rígido en la boca: requiere sujetarla al empezar a llenar",
+        "El velcro inferior pierde adherencia si se llena de fibra vegetal"
+      ],
+      "analysis": "La Gardzen de 130 litros compite directamente con VIVOSUN en el mercado estadounidense y ofrece un tejido muy similar pensado para absorber grandes tandas de hojas otoñales y restos verdes. Su punto fuerte es la ligereza y la facilidad con la que se convierte en un depósito temporal de mantillo de hojas: llenas ambas bolsas en noviembre, las humedeces ligeramente, cierras la cremallera dejando un par de dedos abiertos para el aire y en primavera ya tienes la base descompuesta. Conviene colocar las bolsas sobre una bandeja o plato ancho si el suelo del balcón es de baldosa clara, ya que al regar puede escurrir un poco de líquido oscuro por la costura inferior.",
+      "queryES": "Gardzen bolsa compostaje 130L",
+      "queryUS": "Gardzen 34 gallon compost bag"
+    },
+    {
+      "name": "Saco Geotextil Hojas (Eforlife 56L)",
+      "badge": "Máxima Transpiración",
+      "bestFor": "Balcones muy estrechos y compostaje de restos húmedos con riesgo de exceso de agua",
+      "capacity": "56 litros (15 galones)",
+      "method": "Tela geotextil no tejida de alta aireación lateral",
+      "cycleTime": "2 a 4 meses",
+      "priceRange": "€",
+      "keySpecs": [
+        "Fieltro geotextil de 300 g/m² con aireación por los 360 grados",
+        "Base compacta de 35 cm de diámetro apta para repisas o rincones",
+        "Solapa inferior con velcro y cremallera superior"
+      ],
+      "pros": [
+        "Oxigenación lateral muy superior al plástico PE cerrado",
+        "Cero encharcamientos y menor riesgo de olor anaeróbico",
+        "Tamaño manejable para moverla llena sin lesionarse la espalda"
+      ],
+      "cons": [
+        "Se seca muy rápido en climas cálidos y exige riegos frecuentes",
+        "Capacidad reducida: no alcanza temperaturas termófilas"
+      ],
+      "analysis": "A diferencia de los sacos de polietileno laminado, el saco geotextil de tela no tejida respira a través de toda su superficie igual que las macetas textiles de cultivo. Esto lo hace casi inmune al exceso de humedad y a los malos olores cuando se echan restos de cocina ricos en agua, siempre que se mezclen con abundante cartón troceado o fibra de coco. Su volumen de 56 litros (unos 35 x 60 cm) encaja en balcones diminutos donde no cabe un cubo rígido. La contrapartida es la evaporación acelerada: en verano tendrás que pulverizar agua cada pocos días para que las bacterias no se detengan por sequedad.",
+      "queryES": "bolsa compostaje geotextil 56L",
+      "queryUS": "15 gallon fabric compost bag"
+    }
+  ],
+  "sections": [
+    {
+      "id": "pe-tejido-vs-geotextil-en-balcon",
+      "heading": "Polietileno tejido (PE) frente a geotextil: cuál elegir según tu clima",
+      "level": 2,
+      "paragraphs": [
+        "Aunque a simple vista parecen bolsas similares, el polietileno tejido y el fieltro geotextil gestionan la humedad de forma opuesta. El PE actúa como un plástico fino semicerrado que conserva muy bien la humedad interior y protege de la lluvia intensa, por lo que funciona mejor en climas secos, soleados o ventosos.",
+        "El geotextil deja pasar aire y vapor de agua por toda la pared lateral. Es excelente en climas húmedos o atlánticos donde el exceso de lluvia pudriría una mezcla cerrada, pero en terrazas del sur de España o zonas áridas requiere vigilancia semanal para que el sustrato no se seque."
+      ],
+      "bullets": [
+        "Clima seco o balcón ventoso: elige saco de PE tejido (120-130 L).",
+        "Clima muy húmedo o uso con restos de cocina acuosos: elige geotextil transpirable.",
+        "Protección del suelo: pon siempre un plato grande de maceta debajo para recoger posibles lixiviados."
+      ]
+    },
+    {
+      "id": "como-airear-una-bolsa-de-compost",
+      "heading": "Cómo airear un saco flexible sin vaciarlo en el suelo del balcón",
+      "level": 2,
+      "paragraphs": [
+        "El mayor inconveniente de cualquier saco vertical es que la gravedad compacta la capa inferior mientras vas añadiendo peso arriba. Si no oxigenas el centro cada 7 o 10 días, el fondo se vuelve pastoso y pierde aire.",
+        "La ventaja de las bolsas flexibles de 56 a 130 litros es que puedes agarrarlas por las asas laterales y rodarlas suavemente sobre el suelo durante 30 segundos, o introducir un aireador manual de espiral por la boca superior. Así mezclas el núcleo sin manchar la terraza."
+      ],
+      "callout": {
+        "label": "Precaución",
+        "text": "Evita echar carne, pescado o lácteos en bolsas de compostaje en balcón: al no alcanzar 60 °C de forma estable ni ser herméticas como el Bokashi, atraerán moscas y avispas."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: detalles que alargan la vida de tu saco de compost",
+    "paragraphs": [
+      "Revisa siempre dos puntos críticos antes de comprar: la calidad de las costuras de las asas y el diseño de la cremallera superior. Un saco de 125 litros lleno de hojas húmedas puede pesar entre 35 y 45 kg; si tiras de asas mal cosidas, el tejido se desgarra en el primer traslado. Busca costuras dobles en cruz o cintas de nailon que rodeen la parte superior.",
+      "Asimismo, ten en cuenta que las bolsas flexibles no están pensadas para soportar temperaturas termófilas altas durante meses ni para resistir roedores en jardines rurales. En suelo abierto con presencia de ratones, es mejor optar por un compostador rígido de jardín con malla inferior; en balcones, patios cerrados y terrazas urbanas, estos sacos ofrecen la solución más económica y reversible del mercado."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede usar una bolsa de compostaje para restos de cocina?",
+      "answer": "Sí, para peladuras de fruta, verdura, posos de café y cáscaras de huevo trituradas, siempre que añadas el doble de volumen en material marrón seco (cartón sin tinta, hojas secas o fibra de coco) para evitar olores y mosquitas."
+    },
+    {
+      "question": "¿Cuánto tiempo dura un saco de polietileno antes de romperse?",
+      "answer": "Colocado en semisombra, un saco de PE grueso suele durar entre 2 y 4 años (unos 4 a 8 ciclos completos). A pleno sol todo el verano, la radiación UV degrada el tejido más rápido."
+    },
+    {
+      "question": "¿Manchan el suelo del balcón al regar?",
+      "answer": "Pueden soltar un líquido marrón oscuro rico en taninos si te pasas con el agua. Colocar una bandeja recogedora de maceta grande o una loseta vieja debajo evita cualquier mancha en la terraza."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-aireadores-tamices-aceleradores-compost",
+    "como-hacer-te-de-compost-aireado-aact",
+    "diferencia-te-de-compost-extracto-y-lixiviado",
+    "purin-de-ortigas-casero-receta-y-dilucion"
+  ]
+}

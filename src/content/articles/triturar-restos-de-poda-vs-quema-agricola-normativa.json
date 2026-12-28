@@ -1,0 +1,188 @@
+{
+  "id": 128,
+  "slug": "triturar-restos-de-poda-vs-quema-agricola-normativa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "biotrituradoras-trituradoras",
+  "title": "Triturar Restos de Poda vs Quema Agrícola: Normativa y Ventajas",
+  "metaDescription": "Por qué las leyes de residuos prohíben cada vez más la quema de podas y cómo convertir ese problema en abono y acolchado gratuito en tu finca.",
+  "primaryKeyword": "triturar poda en vez de quemar",
+  "secondaryKeywords": [
+    "ley residuos quema podas espana",
+    "aprovechar restos poda jardin",
+    "economia circular poda"
+  ],
+  "searchIntentSummary": "Guía normativa y ambiental de aprovechamiento de podas.",
+  "amazonBrandsModels": [
+    "Bosch AXT 25 TC",
+    "Garland Chipper 790 QG"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Reducción volumen 5:1 a 8:1",
+    "methodOrPhase": "Triturado mecánico vs Combustión",
+    "cycleOrTemp": "Acolchado inmediato o compost 6 meses"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-31",
+  "publishedAt": "2027-01-31",
+  "updatedAt": "2027-01-31",
+  "readTime": "6 min de lectura",
+  "wordCount": 1341,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La quema de restos de poda está restringida de forma general por la Ley 7/2022 de residuos en España (salvo excepciones fitosanitarias o pequeñas explotaciones agrarias autorizadas) y por normativas municipales de calidad del aire en Latinoamérica. Triturar las ramas reduce su volumen hasta 8 veces y transforma un residuo sancionable en acolchado antihierbas y material marrón para compost.",
+  "comparisonTable": {
+    "caption": "Impacto agronómico, legal y práctico: quema de podas frente a triturado",
+    "headers": [
+      "Factor",
+      "Quema agrícola / de jardín",
+      "Triturado mecánico (biotrituradora)"
+    ],
+    "rows": [
+      [
+        "Situación legal",
+        "Prohibida por defecto en zonas urbanas/residenciales; exige permisos en rústico",
+        "100 % legal todo el año, sin permisos ni riesgo de incendio"
+      ],
+      [
+        "Pérdida de nutrientes",
+        "Se volatiliza el 100 % del nitrógeno y el carbono orgánico en humo",
+        "Se conserva el 100 % del carbono, lignina y minerales en el suelo"
+      ],
+      [
+        "Reducción de volumen",
+        "Deja ceniza alcalina (difícil de dosificar en exceso)",
+        "Reduce el volumen de ramas entre un 75 % y un 85 %"
+      ],
+      [
+        "Uso inmediato",
+        "Ninguno salvo pequeñas dosis de ceniza",
+        "Mulching en alcorques, senderos o base marrón para compostaje"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch AXT 25 TC",
+      "badge": "Referencia Eléctrica Silenciosa",
+      "bestFor": "Jardines residenciales de hasta 1.500 m² con ramas de hasta 45 mm",
+      "capacity": "2.500 W / Hasta 45 mm de diámetro / Caja 53 L",
+      "method": "Sistema de turbina helicoidal Turbine-Cut",
+      "cycleTime": "Rendimiento hasta 230 kg/hora",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Motor de 2.500 W con turbina de corte lenta y bajo nivel sonoro (~89 dB)",
+        "Autorrecogida automática de ramas sin empujador continuo",
+        "Tolva desmontable que reduce la altura de almacenaje a 67 cm"
+      ],
+      "pros": [
+        "Aplasta y astilla tanto ramas secas duras como podas verdes sin atascos frecuentes",
+        "Produce un astillado ideal para descomposición rápida en compostador"
+      ],
+      "cons": [
+        "Requiere toma eléctrica de 230 V con alargador de buena sección"
+      ],
+      "analysis": "La Bosch AXT 25 TC es la máquina de referencia para sustituir las quemas en chalets y huertos familiares. A diferencia de las trituradoras económicas de cuchillas planas —que rebotan en las ramas duras y generan mucho ruido agudo—, su turbina de corte gira a bajas revoluciones, traga las ramas de hasta 4,5 cm por sí sola y entrega astillas fibrosas aplastadas que los hongos del compost colonizan mucho más rápido.",
+      "queryES": "Bosch AXT 25 TC biotrituradora",
+      "queryUS": "Bosch AXT 25 TC shredder"
+    },
+    {
+      "name": "Garland Chipper 790 QG",
+      "badge": "Autonomía en Finca",
+      "bestFor": "Parcelas rústicas y fincas sin electricidad con podas gruesas de olivo o frutales",
+      "capacity": "Motor 4T 212 cc / Ramas hasta 76 mm",
+      "method": "Doble cuchilla rotativa de alta inercia + tolva lateral",
+      "cycleTime": "Alto caudal continuo para podas de invierno",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Motor de gasolina 4 tiempos de 7 CV independiente de la red eléctrica",
+        "Ruedas neumáticas para moverla por bancales y terrenos irregulares",
+        "Doble tolva: superior para ramaje fino y lateral para troncos de hasta 7,6 cm"
+      ],
+      "pros": [
+        "Capacidad real para gestionar podas de olivar, almendro o frutales grandes",
+        "Trabaja en cualquier punto de la finca sin cables"
+      ],
+      "cons": [
+        "Requiere mantenimiento de aceite, bujía y protección auditiva"
+      ],
+      "analysis": "Cuando tienes una finca de más de 2.000 m² o árboles frutales adultos lejos de un enchufe, una biotrituradora eléctrica se queda corta. La Garland Chipper 790 QG permite triturar ramas de hasta 7,6 centímetros in situ, dejando el astillado directamente al pie de los árboles como acolchado retenedor de humedad o acumulándolo junto a la pila de compost.",
+      "queryES": "Garland Chipper 790 QG biotrituradora",
+      "queryUS": "gas wood chipper 7hp 3 inch"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-dice-la-normativa-sobre-quema-de-podas",
+      "heading": "Qué dice la normativa actual sobre la quema de restos vegetales",
+      "level": 2,
+      "paragraphs": [
+        "En España, la Ley 7/2022 de residuos y suelos contaminados para una economía circular marcó un punto de inflexión al prohibir con carácter general la quema de residuos vegetales generados en el entorno agrario o silvícola, priorizando su reciclado in situ mediante triturado y compostaje. Aunque reformas posteriores introdujeron excepciones para pequeñas y microexplotaciones agrarias o por motivos fitosanitarios acreditados (como plagas de cuarentena), las quemas siguen sujetas a autorizaciones autonómicas estrictas y prohibidas durante los meses de alto riesgo de incendio.",
+        "En entornos urbanos, urbanizaciones y parcelas residenciales, las ordenanzas municipales prohíben prácticamente siempre hacer hogueras de jardín por las molestias de humo y partículas finas (PM2.5) a los vecinos, con sanciones económicas que superan con creces el coste de una biotrituradora doméstica."
+      ]
+    },
+    {
+      "id": "lo-que-pierdes-cuando-quemas-carbono-y-nitrogeno",
+      "heading": "Lo que pierdes al quemar: el desperdicio oculto de fertilidad",
+      "level": 2,
+      "paragraphs": [
+        "Cuando prendes fuego a un montón de poda, la combustión libera a la atmósfera en forma de CO2, óxidos de nitrógeno y vapor todo el carbono orgánico y prácticamente el 100 % del nitrógeno que el árbol tardó un año en sintetizar. Lo único que queda en el suelo es una pequeña cantidad de ceniza mineral rica en potasio y calcio, pero muy alcalina y carente de estructura.",
+        "Al triturar esas mismas ramas, conservas el 100 % de la lignina y la celulosa. Esas astillas alimentan a los hongos saprófitos del suelo, reconstruyen el humus estable de tu parcela y multiplican la capacidad de retención de agua frente a las sequías de verano."
+      ]
+    },
+    {
+      "id": "dos-destinos-para-el-triturado-acolchado-y-compost",
+      "heading": "Dos formas rentables de usar el triturado: mulching y compostaje",
+      "level": 2,
+      "paragraphs": [
+        "El primer uso directo no requiere ni siquiera compostar: extiende una capa de 5 a 8 centímetros de poda triturada alrededor de frutales, setos y rosales (dejando libre el cuello del tronco para evitar pudriciones). Este acolchado o mulching frena la evaporación del riego hasta en un 40 %, bloquea la luz para que no germinen malas hierbas y protege las raíces de las heladas.",
+        "El segundo destino es usarlo como 'material marrón' en tu compostador. Cada vez que eches restos húmedos de cocina o césped verde (ricos en nitrógeno), añade un volumen equivalente de poda triturada para aportar carbono y crear cámaras de aire."
+      ],
+      "callout": {
+        "label": "Excepción Fitosanitaria",
+        "text": "Si podas ramas claramente infectadas por hongos agresivos de madera, fuego bacteriano o plagas graves como el picudo rojo, no las incorpores a un compost frío ni las uses de acolchado fresco: gestiónalas según el protocolo fitosanitario de tu municipio."
+      }
+    },
+    {
+      "id": "eleccion-del-equipo-segun-volumen-de-poda",
+      "heading": "Cómo elegir biotrituradora según el tamaño de tu jardín o finca",
+      "level": 2,
+      "paragraphs": [
+        "Si tu jardín tiene menos de 500 m² y las ramas no pasan de 30–35 mm, una biotrituradora eléctrica de rodillo o turbina de 2.400–2.500 W es suficiente, silenciosa y apenas ocupa espacio en el garaje. Para setos con mucha hoja verde (como ciprés o tuya), evita los modelos de cuchillas rápidas si no quieres atascos constantes y opta por sistemas de turbina o rodillo.",
+        "Si gestionas una finca rústica sin punto de luz o acumulas podas anuales de frutales de hasta 6–7 cm de grosor, necesitarás un equipo de gasolina con motor de 4 tiempos de al menos 6,5–7 CV o alquilar una astilladora profesional una vez al año durante un fin de semana."
+      ]
+    },
+    {
+      "id": "ahorro-economico-frente-a-sacos-de-corteza",
+      "heading": "Ahorro real frente a comprar corteza de pino y sustratos",
+      "level": 2,
+      "paragraphs": [
+        "Quien quema su poda en febrero y luego acude al centro de jardinería en abril a comprar sacos de corteza de pino decorativa y sustrato universal está pagando dos veces por el mismo recurso. Un solo árbol frutal adulto o un seto de 25 metros genera cada año entre 150 y 300 litros de astillado útil.",
+        "En dos temporadas de poda, el ahorro en sacos de acolchado, bolsas de abono orgánico y desplazamientos al punto limpio amortiza por completo la compra de una biotrituradora eléctrica de gama media."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿La poda triturada fresca roba nitrógeno al suelo si la uso como acolchado?",
+      "answer": "Solo si la entierras y la mezclas dentro de la tierra de cultivo. Si la dejas extendida sobre la superficie como acolchado (mulching), únicamente consume un poco de nitrógeno en la fina capa de contacto sin afectar a las raíces profundas."
+    },
+    {
+      "question": "¿Puedo triturar ramas de ciprés, pino o eucalipto para hacer compost?",
+      "answer": "Sí, aunque sus resinas y aceites esenciales ralentizan un poco la descomposición. Mezcla el triturado de coníferas en proporción máxima del 25–30 % con otros restos de cocina o césped y déjalo madurar al menos 6 meses."
+    },
+    {
+      "question": "¿Qué diámetro máximo de rama tritura una máquina eléctrica doméstica?",
+      "answer": "La mayoría de modelos eléctricos de 2.400–2.500 W admiten hasta 40–45 mm en madera verde recién cortada, y alrededor de 30–35 mm si la madera lleva meses seca y endurecida."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-biotrituradoras-jardin-ramas-compost",
+    "bosch-axt-25-tc-biotrituradora-turbina",
+    "makita-ud2500-biotrituradora-electrica-analisis",
+    "einhell-gc-rs-2540-rodillo-silenciosa"
+  ]
+}

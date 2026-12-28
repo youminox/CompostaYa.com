@@ -1,0 +1,199 @@
+{
+  "id": 84,
+  "slug": "como-usar-compost-como-acolchado-mulching",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-aceleradores-compost",
+  "title": "Cómo Usar el Compost Como Acolchado (Mulching) en el Huerto",
+  "metaDescription": "Método No-Dig (sin labranza) de Charles Dowding: espesor ideal de 3 a 5 cm, distancia segura al tallo y ahorro de hasta un 50% en agua de riego.",
+  "primaryKeyword": "compost como acolchado mulching",
+  "secondaryKeywords": [
+    "huerto no dig sin cavar",
+    "capa compost superficie",
+    "mulching organico huerta"
+  ],
+  "searchIntentSummary": "Guía práctica de aplicación superficial sin labranza.",
+  "amazonBrandsModels": [
+    "Fiskars Xact Horca",
+    "Garland Rotary Soil Sieve"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "3 a 5 cm de espesor",
+    "methodOrPhase": "Acolchado No-Dig",
+    "cycleOrTemp": "Ahorro 40–50 % riego"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-09",
+  "publishedAt": "2027-01-09",
+  "updatedAt": "2027-01-09",
+  "readTime": "5 min de lectura",
+  "wordCount": 990,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Aplicar compost maduro en superficie sin enterrarlo ni voltear la tierra —la base del método No-Dig popularizado por Charles Dowding— protege la estructura microbiana del suelo, bloquea hasta el 80 % de las malas hierbas anuales y reduce las necesidades de riego entre un 40 % y un 50 %. Basta con extender una capa uniforme de 3 a 5 centímetros cada año sobre el bancal húmedo.",
+  "comparisonTable": {
+    "caption": "Dosis y espesores recomendados de compost como acolchado según cultivo",
+    "headers": [
+      "Tipo de cultivo o zona",
+      "Espesor de capa",
+      "Frecuencia anual",
+      "Observación técnica"
+    ],
+    "rows": [
+      [
+        "Bancal nuevo sobre césped (No-Dig)",
+        "10 – 15 cm sobre cartón",
+        "Solo primer año",
+        "El cartón marrón bloquea hierbas perennes"
+      ],
+      [
+        "Mantenimiento huerto hortícolas",
+        "3 – 5 cm",
+        "1 vez al año (otoño o primavera)",
+        "Plantar y sembrar directamente encima"
+      ],
+      [
+        "Frutales y arbustos perennes",
+        "5 – 7 cm en corona",
+        "1 vez al año",
+        "Dejar 5 cm libres alrededor del tronco"
+      ],
+      [
+        "Macetas y jardineras urbanas",
+        "2 cm en superficie",
+        "Cada cambio de temporada",
+        "Evita costra superficial por riego"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Fiskars Xact Horca",
+      "badge": "Herramienta Aireación sin Volteo",
+      "bestFor": "Descompactar suelos arcillosos antes de aplicar el acolchado No-Dig",
+      "capacity": "Púas de acero al boro de 20 cm",
+      "method": "Aireación vertical sin invertir horizontes del suelo",
+      "cycleTime": "Uso estacional rápido",
+      "priceRange": "€€",
+      "keySpecs": [
+        "Cuatro púas forjadas que penetran suelo duro sin romper lombrices",
+        "Mango ergonómico en D con ángulo de 17° para reducir fatiga lumbar",
+        "Peso ligero de 1,8 kg con estructura compuesta resistente"
+      ],
+      "pros": [
+        "Permite oxigenar suelos muy pisoteados sin voltear los terrones",
+        "Durabilidad excelente frente a piedras o raíces gruesas"
+      ],
+      "cons": [
+        "No sustituye a una pala ancha para recoger compost de la pila",
+        "Precio superior a horcas básicas de chapa estampada"
+      ],
+      "analysis": "Aunque el método No-Dig prescinde de la azada y el motocultor, un suelo recién convertido desde césped o muy compactado por maquinaria agradece una aireación vertical previa. La horca Fiskars Xact se clava en el terreno, se inclina ligeramente hacia atrás unos grados para abrir grietas de aire y se retira sin dar la vuelta al suelo. Así respetas las galerías de lombrices y los filamentos micorrícicos mientras facilitas que el agua de lluvia arrastre los ácidos húmicos del acolchado superior hacia la zona radicular.",
+      "queryES": "Fiskars Xact horca jardin",
+      "queryUS": "Fiskars Xact garden fork"
+    },
+    {
+      "name": "Garland Rotary Soil Sieve",
+      "badge": "Tamiz para Capa Fina de Siembra",
+      "bestFor": "Separar compost fino para siembra directa sobre acolchado",
+      "capacity": "Tambor de 40 cm de diámetro con manivela",
+      "method": "Cribado rotativo mecánico",
+      "cycleTime": "Criba un cubo de 15 L en 1 minuto",
+      "priceRange": "€€",
+      "keySpecs": [
+        "Malla metálica galvanizada con paso ideal para semillas pequeñas",
+        "Soporte que encaja directamente sobre carretillas estándar",
+        "Chasis de acero pintado resistente a la humedad"
+      ],
+      "pros": [
+        "Separa palos sin descomponer que luego sirven como fondo de pila",
+        "Multiplica la velocidad frente a tamices planos manuales"
+      ],
+      "cons": [
+        "El compost muy húmedo puede adherirse ligeramente a la malla"
+      ],
+      "analysis": "Para acolchar árboles o calabazas puedes usar compost algo grueso sin tamizar, pero si vas a sembrar zanahorias, rabanitos o lechugas directamente sobre tu capa de mulching, conviene que los últimos 2 cm superiores sean finos y homogéneos. El tamiz rotativo Garland permite procesar varios cubos en minutos sobre la carretilla: lo que cae abajo forma un lecho de siembra mullido que retiene humedad alrededor de la semilla, y los fragmentos leñosos retenidos en el tambor vuelven al compostador como inóculo.",
+      "queryES": "Garland Rotary Soil Sieve tamiz",
+      "queryUS": "Garland Rotary Soil Sieve"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fundamentos-metodo-no-dig",
+      "heading": "Por qué funciona el acolchado con compost frente a cavar el huerto",
+      "level": 2,
+      "paragraphs": [
+        "Durante décadas se asumió que incorporar el compost enterrándolo con azada o fresadora era la mejor forma de nutrir las plantas. Sin embargo, voltear la tierra expone a la luz semillas latentes de malas hierbas que germinan al instante, destruye las redes de hongos micorrícicos y oxida la materia orgánica demasiado rápido.",
+        "Al extender el compost como acolchado superficial (método No-Dig), imitas el suelo del bosque: la materia orgánica queda arriba, donde las lombrices de tierra, cochinillas y microorganismos la incorporan progresivamente hacia abajo sin destruir la estructura porosa. El resultado tras dos temporadas es un suelo esponjoso capaz de absorber lluvias intensas sin encharcarse y de mantener las raíces frescas en olas de calor."
+      ]
+    },
+    {
+      "id": "espesor-ideal-y-como-aplicarlo",
+      "heading": "Espesor ideal de 3 a 5 cm y errores frecuentes al extenderlo",
+      "level": 2,
+      "paragraphs": [
+        "Para bancales ya establecidos, la dosis estándar es de 3 a 5 centímetros de compost maduro una vez al año (equivalente a unos 30–50 litros por metro cuadrado). Aplicar menos de 2 cm apenas frena la evaporación ni la salida de hierbas adventicias; superar los 8 cm en mantenimiento anual desperdicia abono y puede generar exceso de nitrógeno en hortalizas de raíz.",
+        "Antes de repartir el compost, arranca las hierbas perennes profundas (como grama o diente de león) y riega el suelo si está completamente seco. Extiende el compost con un rastrillo dado la vuelta para nivelar sin compactar. No hace falta pisar el bancal: trabaja siempre desde los pasillos laterales."
+      ],
+      "bullets": [
+        "Si vas a iniciar un bancal sobre césped, cubre primero con cartón marrón sin cintas plásticas, moja bien y añade 10–12 cm de compost encima.",
+        "En hortalizas exigentes (tomate, calabacín, col), puedes reforzar con un puñado extra de humus de lombriz justo en el hoyo de plantación.",
+        "Evita usar compost inmaduro o caliente: consume oxígeno y puede quemar raíces tiernas."
+      ]
+    },
+    {
+      "id": "distancia-al-tallo-y-prevencion-hongos",
+      "heading": "Distancia segura al tallo en frutales y hortalizas sensibles",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores clásicos del mulching consiste en amontonar el compost formando un volcán pegado al tronco de árboles jóvenes o al cuello de tomates y pimientos. El contacto permanente de materia orgánica húmeda contra la corteza reblandece los tejidos y favorece infecciones por hongos como Phytophthora o podredumbre del cuello, además de esconder roedores que roen la corteza en invierno.",
+        "Deja siempre un anillo libre de 4 a 5 centímetros alrededor de troncos leñosos y unos 2 centímetros en plántulas recién trasplantadas, formando una ligera forma de rosquilla o plato alrededor de la base."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Si tu compost casero aún tiene restos de ramas o semillas de tomate sin descomponer, úsalo como capa base y remata con 1 cm de compost tamizado o fibra de coco para un acabado limpio."
+      }
+    },
+    {
+      "id": "ahorro-de-agua-y-regulacion-termica",
+      "heading": "Ahorro de hasta un 50 % en riego y protección térmica del suelo",
+      "level": 2,
+      "paragraphs": [
+        "El color oscuro del compost maduro absorbe radiación solar a finales del invierno, adelantando el calentamiento del suelo entre 2 y 3 °C para sembrar antes. En cambio, durante los meses de julio y agosto, la capa porosa actúa como aislante térmico que mantiene la zona radicular varios grados más fresca que un suelo desnudo expuesto al sol.",
+        "Además, al interrumpir la ascensión capilar del agua hacia la superficie y evitar la formación de costra dura tras cada riego, la evaporación directa cae drásticamente. En huertos mediterráneos y zonas semiáridas de Latinoamérica, acolchar con compost permite espaciar los riegos y reducir el consumo total de agua entre un 40 % y un 50 % frente al cultivo en tierra desnuda."
+      ]
+    },
+    {
+      "id": "diferencia-compost-vs-paja-o-corteza",
+      "heading": "Compost frente a paja o corteza de pino: cuándo combinar ambos",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de la paja o las astillas de madera fresca —que tienen una relación carbono-nitrógeno alta y pueden servir de refugio a babosas y caracoles en climas húmedos—, el compost maduro ya está estabilizado (C:N entre 10:1 y 15:1). No roba nitrógeno al cultivo y no esconde plagas bajo huecos grandes.",
+        "Puedes combinar ambos en zonas perennes: aplica primero 3 cm de compost maduro para nutrir el suelo y cubre encima con 4 cm de astilla de poda triturada alrededor de frambuesos, fresas o frutales para maximizar la duración del acolchado."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la mejor época del año para acolchar con compost?",
+      "answer": "El otoño (después de recoger los cultivos de verano) es ideal porque las lluvias invernales integran los nutrientes sin erosión. También puedes hacerlo a inicios de primavera, justo antes de plantar o sembrar."
+    },
+    {
+      "question": "¿Puedo sembrar semillas directamente encima del compost acolchado?",
+      "answer": "Sí, siempre que el compost esté bien maduro (sin olor a amoníaco ni restos identificables) y tenga una textura fina en los primeros 2 cm para que las semillas pequeñas hagan buen contacto con la humedad."
+    },
+    {
+      "question": "¿Qué hago si el acolchado de compost se seca y forma una costra que repele el agua?",
+      "answer": "Riega lentamente en dos tandas separadas por 15 minutos o araña superficialmente con un cultivador de tres púas antes de regar para romper la tensión superficial."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-aireadores-tamices-aceleradores-compost",
+    "como-hacer-te-de-compost-aireado-aact",
+    "diferencia-te-de-compost-extracto-y-lixiviado",
+    "purin-de-ortigas-casero-receta-y-dilucion"
+  ]
+}

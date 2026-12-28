@@ -1,0 +1,196 @@
+{
+  "id": 39,
+  "slug": "como-hacer-compost-casero-paso-a-paso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "compostadores-jardin",
+  "title": "Cómo Hacer Compost Casero Paso a Paso desde Cero",
+  "metaDescription": "Guía completa para principiantes: materiales verdes y marrones, montaje por capas, humedad ideal, volteo y cómo saber cuándo está listo para tus plantas.",
+  "primaryKeyword": "como hacer compost casero",
+  "secondaryKeywords": [
+    "hacer composta en casa",
+    "guia compostaje domestico",
+    "abono organico casero paso a paso"
+  ],
+  "searchIntentSummary": "Artículo pilar informativo principal sobre compostaje casero.",
+  "amazonBrandsModels": [
+    "Graf Garantia Thermo-King 400L",
+    "REOTEMP Backyard 20\""
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "C:N 25:1 - 30:1",
+    "methodOrPhase": "Aeróbico en capas",
+    "cycleOrTemp": "45 - 65 °C (3 - 6 meses)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1327,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer compost casero sin malos olores necesitas equilibrar 2 partes de material marrón seco (ramas trituradas, hojas secas, cartón sin tintas) por cada 1 parte de material verde húmedo (restos de cocina, césped fresco). Mantén una humedad del 50 al 60 % —como una esponja escurrida— y voltea la pila cada 10 a 15 días para garantizar oxígeno constante. En 3 a 6 meses obtendrás abono oscuro con olor a tierra de bosque.",
+  "comparisonTable": {
+    "caption": "Equilibrio Carbono-Nitrógeno (C:N) y humedad ideal en compostaje casero",
+    "headers": [
+      "Categoría",
+      "Ejemplos comunes",
+      "Relación C:N aprox.",
+      "Función en la pila"
+    ],
+    "rows": [
+      [
+        "Materiales Verdes (Nitrógeno)",
+        "Peladuras de fruta, posos de café, césped fresco",
+        "10:1 a 20:1",
+        "Aportan humedad y proteínas para multiplicar bacterias"
+      ],
+      [
+        "Materiales Marrones (Carbono)",
+        "Hojas secas, cartón troceado, paja, serrín sin tratar",
+        "50:1 a 400:1",
+        "Dan estructura aireada, energía y absorben exceso de agua"
+      ],
+      [
+        "Equilibrio objetivo",
+        "2 cubos de marrón por cada 1 cubo de verde",
+        "25:1 a 30:1",
+        "Descomposición rápida entre 45 °C y 65 °C sin olor"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Graf Garantia Thermo-King 400L",
+      "badge": "Compostador Térmico Recomendado",
+      "bestFor": "Jardines medianos que buscan acelerar el compostaje manteniendo el calor interno",
+      "capacity": "400 litros",
+      "method": "Compostaje aeróbico térmico en exterior",
+      "cycleTime": "3 a 5 meses",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Paredes de polipropileno espumado Thermolen con gran aislamiento térmico",
+        "Sistema de montaje rápido sin herramientas y doble trampilla inferior",
+        "Regulación de aireación en la tapa para verano e invierno"
+      ],
+      "pros": [
+        "Retiene mejor la temperatura en otoño e invierno que los compostadores de pared fina",
+        "Material reciclado muy resistente a radiación UV y heladas",
+        "Dos compuertas inferiores amplias para extraer el compost maduro con pala"
+      ],
+      "cons": [
+        "Conviene añadir una rejilla metálica antiroedores en la base si hay topillos",
+        "Sin fondo sólido (se apoya directo sobre tierra para permitir entrada de lombrices)"
+      ],
+      "analysis": "El Graf Garantia Thermo-King 400L es uno de los compostadores de jardín más equilibrados para empezar sin complicaciones. Sus paredes gruesas de Thermolen actúan como un abrigo térmico que ayuda a que la pila alcance la fase termófila (50-60 °C) incluso en meses frescos, reduciendo semillas de malas hierbas y acelerando el ciclo. Su montaje por encaje lleva apenas diez minutos y la trampilla inferior permite ir cosechando el humus maduro de la base mientras sigues aportando restos por la parte superior.",
+      "queryES": "Graf Garantia Thermo King 400L compostador",
+      "queryUS": "Graf Thermo King 400L composter"
+    },
+    {
+      "name": "REOTEMP Backyard 20\"",
+      "badge": "Herramienta Clave de Control",
+      "bestFor": "Medir la temperatura central de la pila y saber cuándo voltear",
+      "capacity": "Sonda de 50 cm (20 pulgadas)",
+      "method": "Control térmico analógico sin pilas",
+      "cycleTime": "Lectura en 30 segundos",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Vástago de acero inoxidable de 50 cm para llegar al núcleo del compost",
+        "Esfera hermética con zonas de temperatura marcadas (Steady, Active, Hot)",
+        "Rango de 0 °C a 95 °C (o equivalente en Fahrenheit)"
+      ],
+      "pros": [
+        "Funciona sin baterías y resiste la intemperie",
+        "Indica con precisión si la pila necesita aireación o más nitrógeno",
+        "Calibración robusta ideal para principiantes y huertos"
+      ],
+      "cons": [
+        "Requiere clavarlo en zona blanda sin forzar contra ramas gruesas",
+        "Solo mide temperatura; la humedad se sigue comprobando a mano"
+      ],
+      "analysis": "Un termómetro de vástago largo como el REOTEMP Backyard de 50 cm elimina las dudas durante los primeros meses de compostaje. Al clavarlo hasta el centro del compostador ves en segundos si las bacterias han arrancado la fase activa (entre 45 °C y 65 °C) o si la temperatura ha caído por falta de oxígeno y toca voltear la mezcla.",
+      "queryES": "REOTEMP termometro compost 50 cm",
+      "queryUS": "REOTEMP Backyard 20 inch compost thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ubicacion-y-base-drenante",
+      "heading": "1. Elige la ubicación y prepara una base con drenaje",
+      "level": 2,
+      "paragraphs": [
+        "Coloca tu compostador o pila directamente sobre tierra desnuda, nunca sobre hormigón sellado si puedes evitarlo. El contacto con el suelo permite que drenen los lixiviados en exceso y facilita que lombrices de tierra, cochinillas y hongos beneficiosos suban de forma natural a colonizar los restos.",
+        "Busca un rincón con semisombra: demasiado sol directo en verano reseca la pila por completo y detiene la actividad bacteriana, mientras que la sombra húmeda constante en invierno dificulta que suba la temperatura. Empieza siempre con una primera cama de 10 a 15 cm de ramas podadas gruesas o ramitas partidas en la base; esta capa actúa como cámara de aire inferior para que el oxígeno circule desde abajo."
+      ]
+    },
+    {
+      "id": "regla-verdes-y-marrones",
+      "heading": "2. Aplica la regla 2:1 entre materiales marrones y verdes",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente al hacer composta en casa es echar únicamente restos húmedos de cocina y recortes de césped verde. Ese exceso de nitrógeno y agua aplasta los huecos de aire, dispara la fermentación anaeróbica y provoca olor a amoníaco o huevo podrido.",
+        "Para mantener una relación carbono-nitrógeno cercana a 25:1 o 30:1, guarda siempre un saco de material marrón seco junto al compostador: hojas secas de otoño, cartón marrón sin cintas ni barnices troceado, paja o virutas de madera sin tratar. Cada vez que vacíes un cubo de restos verdes de cocina, cúbrelo por completo con el doble de volumen de material marrón."
+      ],
+      "bullets": [
+        "Verdes ricos en nitrógeno: peladuras de fruta y verdura, posos de café, bolsas de té sin grapa, césped recién cortado en capas finas.",
+        "Marrones ricos en carbono: hojas secas, cartón corrugado troceado, ramas trituradas, cáscaras de frutos secos, papel de cocina sin aceites.",
+        "Evita en compostadores abiertos de jardín: carne, pescado, lácteos, aceites cocinados y heces de perros o gatos."
+      ]
+    },
+    {
+      "id": "control-humedad-y-aireacion",
+      "heading": "3. Controla la humedad al 50-60 % y voltea cada dos semanas",
+      "level": 2,
+      "paragraphs": [
+        "Las bacterias descomponedoras viven en la fina película de agua que recubre cada partícula, pero mueren si quedan sumergidas. Para comprobar la humedad sin aparatos, coge un puñado del centro de la pila y apriétalo con fuerza en la mano: debe sentirse húmedo y formar una bola que se deshace al tocarla, soltando como máximo una o dos gotas entre los dedos.",
+        "Si gotea abundante agua, incorpora cartón troceado o serrín seco y mezcla bien. Si por el contrario está polvoriento, riega en forma de lluvia fina mientras remueves con una horca o aireador en espiral. Voltear el contenido cada 10 a 15 días reintroduce oxígeno y mueve los bordes fríos hacia el núcleo caliente."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Cuanto más pequeños sean los trozos que echas (entre 2 y 5 cm), mayor superficie tendrán las bacterias para trabajar y antes tendrás compost maduro."
+      }
+    },
+    {
+      "id": "fases-temperatura-compostaje",
+      "heading": "4. Entiende las fases térmicas del compostaje",
+      "level": 2,
+      "paragraphs": [
+        "Una pila bien equilibrada atraviesa primero una fase mesófila (20 °C a 40 °C) durante los primeros días, seguida de una fase termófila en la que el núcleo alcanza entre 45 °C y 65 °C. Esta subida de temperatura es deseable porque acelera la degradación de la celulosa y ayuda a inactivar semillas de malas hierbas y patógenos vegetales.",
+        "Tras varias semanas y dos o tres volteos, la pila entra en fase de enfriamiento y maduración. La temperatura vuelve a igualarse con la ambiental y aparecen lombrices rojas, ácaros beneficiosos y actinomicetos que terminan de estabilizar el humus."
+      ]
+    },
+    {
+      "id": "como-saber-si-esta-listo",
+      "heading": "5. Cómo saber cuándo está listo y cómo tamizarlo",
+      "level": 2,
+      "paragraphs": [
+        "El compost casero está maduro cuando ha transcurrido un mínimo de 3 a 6 meses, su color es marrón oscuro casi negro, presenta una textura suelta y esponjosa y ya no reconoces las peladuras ni las hojas originales (salvo alguna ramita dura). El indicador definitivo es el olfato: debe oler únicamente a tierra húmeda de bosque tras la lluvia, nunca a agrio ni a amoníaco.",
+        "Antes de aplicarlo en semilleros o macetas, pásalo por un tamiz o criba de malla de 1 cm. El material fino ya está listo para usar; los trozos gruesos que quedan sobre la malla devuélvelos al compostador para que sirvan de inóculo microbiano al siguiente lote."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi compostador huele mal o atrae moscas de la fruta?",
+      "answer": "Casi siempre ocurre por exceso de restos húmedos de cocina sin cubrir. Tapa siempre los residuos frescos con una capa generosa de hojas secas, cartón troceado o tierra madura de 5 cm y voltea la pila para recuperar la aireación."
+    },
+    {
+      "question": "¿Se puede hacer compost casero en invierno cuando hace frío?",
+      "answer": "Sí, aunque el proceso se vuelve más lento por debajo de 10 °C. Usar un compostador térmico de paredes gruesas, mantener un volumen mínimo de pila y aportar posos de café o restos ricos en nitrógeno ayuda a conservar el calor interno."
+    },
+    {
+      "question": "¿Cuánto compost se obtiene respecto a la basura que echamos?",
+      "answer": "El volumen final se reduce entre un 60 % y un 75 % respecto al material fresco inicial debido a la evaporación de agua y la liberación de dióxido de carbono durante la respiración microbiana."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadores-jardin-exterior",
+    "graf-garantia-thermo-king-compostador-termico",
+    "keter-mega-composter-650l-analisis",
+    "prosperplast-compogreen-380l-analisis"
+  ]
+}

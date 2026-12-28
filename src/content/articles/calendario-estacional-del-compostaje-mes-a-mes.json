@@ -1,0 +1,200 @@
+{
+  "id": 292,
+  "slug": "calendario-estacional-del-compostaje-mes-a-mes",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-aceleradores-compost",
+  "title": "Calendario Estacional del Compostaje: Qué Hacer Cada Estación",
+  "metaDescription": "Hoja de ruta anual para primavera (cosecha y abonado), verano (control hídrico), otoño (acopio de hojas secas) e invierno (aislamiento térmico).",
+  "primaryKeyword": "calendario compostaje estaciones del ano",
+  "secondaryKeywords": [
+    "cuando cosechar compost ano",
+    "tareas compostaje otono primavera",
+    "planificar compostador"
+  ],
+  "searchIntentSummary": "Guía de planificación anual de compostaje doméstico.",
+  "amazonBrandsModels": [
+    "Graf Garantia Thermo-King 400L",
+    "Worx WG430 Leaf Mulcher"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "4 estaciones / 12 meses",
+    "methodOrPhase": "Ciclo anual continuo",
+    "cycleOrTemp": "Cosecha primavera/otoño"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-23",
+  "publishedAt": "2027-04-23",
+  "updatedAt": "2027-04-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1189,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El calendario del compostaje sigue el ritmo vegetal del jardín: en primavera cosechas y abonas bancales; en verano controlas la humedad y equilibras el exceso de césped verde; en otoño almacenas hojas secas trituradas como reserva anual de carbono; y en invierno proteges el núcleo del frío dejando que madure lentamente hasta el deshielo.",
+  "comparisonTable": {
+    "caption": "Hoja de ruta estacional del compostaje doméstico",
+    "headers": [
+      "Estación",
+      "Material abundante",
+      "Riesgo principal",
+      "Tarea prioritaria"
+    ],
+    "rows": [
+      [
+        "Primavera (mar–may)",
+        "Césped, malas hierbas sin semilla, podas tiernas",
+        "Exceso de nitrógeno y apelmazamiento",
+        "Cosechar compost maduro, tamizar y abonar huerto"
+      ],
+      [
+        "Verano (jun–ago)",
+        "Restos de fruta húmeda y siegas de césped",
+        "Desecación extrema o moscas por fruta",
+        "Regar cada 7–10 días y enterrar restos bajo seco"
+      ],
+      [
+        "Otoño (sep–nov)",
+        "Hojas secas caídas, restos de fin de huerto",
+        "Falta de nitrógeno si solo echas hojas",
+        "Triturar y ensacar hojas secas para todo el año"
+      ],
+      [
+        "Invierno (dic–feb)",
+        "Peladuras de cocina, posos de café, cartón",
+        "Enfriamiento térmico y lluvias excesivas",
+        "Aislar tapa, reducir volteos y evitar encharcar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Graf Garantia Thermo-King 400L",
+      "badge": "Rendimiento 4 Estaciones",
+      "bestFor": "Mantener actividad microbiana incluso durante los meses fríos de otoño e invierno",
+      "capacity": "400 litros",
+      "method": "Compostaje térmico aislado",
+      "cycleTime": "3 a 5 meses",
+      "priceRange": "€€",
+      "keySpecs": [
+        "Paredes de Thermolen espumado que reducen pérdidas de calor nocturnas",
+        "Posición de tapa regulable para verano (ventilación) o invierno (cierre)",
+        "Dos compuertas inferiores para cosechar en primavera y otoño"
+      ],
+      "pros": [
+        "Alarga la temporada activa varios meses respecto a modelos de pared simple",
+        "Protege eficazmente la pila frente a lluvias intensas de otoño"
+      ],
+      "cons": [
+        "En verano muy seco conviene abrir la ventilación y vigilar el riego",
+        "Precio superior a compostadores básicos sin aislamiento"
+      ],
+      "analysis": "Un compostador térmico como el Graf Garantia Thermo-King 400L marca una diferencia tangible en el calendario anual. Mientras que en cajas de plástico fino la pila entra en letargo desde noviembre hasta marzo en zonas de interior, el aislamiento celular del Thermolen permite conservar temperaturas tibias en el centro durante buena parte del invierno, llegando a primavera con el abono mucho más avanzado y listo para tamizar.",
+      "queryES": "Graf Garantia Thermo-King 400L",
+      "queryUS": "Graf Thermo-King 400L composter"
+    },
+    {
+      "name": "Worx WG430 Leaf Mulcher",
+      "badge": "Aliado de Otoño",
+      "bestFor": "Triturar hojas secas en otoño reduciendo su volumen hasta 11:1",
+      "capacity": "Motor 1500W / 13 Amp",
+      "method": "Trituradora eléctrica de hilo",
+      "cycleTime": "Saco lleno en minutos",
+      "priceRange": "€€",
+      "keySpecs": [
+        "Relación de triturado de hasta 11:1 en hojas secas",
+        "Sistema de hilo de nailon sin cuchillas metálicas peligrosas",
+        "Descarga directa sobre saco o cubo de almacenamiento"
+      ],
+      "pros": [
+        "Convierte 10 bolsas de hojas enteras en 1 saco compacto de carbono puro",
+        "Las hojas trituradas se descomponen el triple de rápido sin formar capas impermeables"
+      ],
+      "cons": [
+        "No apta para ramas leñosas gruesas ni hojas muy mojadas",
+        "Requiere toma eléctrica cercana y gafas de protección"
+      ],
+      "analysis": "El secreto de los mejores compostadores no está en primavera, sino en octubre y noviembre. El Worx WG430 permite triturar en pocos minutos las hojas caídas de los árboles antes de guardarlas en sacos secos. Al reducir su tamaño a confeti vegetal, evitas que las hojas enteras de plátano, roble o nogal formen láminas pegadas que bloquean el aire en verano, garantizando materia marrón equilibrada durante los doce meses siguientes.",
+      "queryES": "Worx WG430 trituradora hojas",
+      "queryUS": "Worx WG430 Leaf Mulcher"
+    }
+  ],
+  "sections": [
+    {
+      "id": "primavera-cosecha-tamizado-y-arranque",
+      "heading": "Primavera (marzo a mayo): cosecha, tamizado y nuevo ciclo",
+      "level": 2,
+      "paragraphs": [
+        "Con la subida de las temperaturas en marzo y abril, la actividad microbiana se dispara. Es el momento ideal para abrir las compuertas inferiores del compostador, extraer el compost maduro acumulado durante el invierno y tamizarlo para aplicarlo en los bancales antes de plantar tomates, pimientos o calabacines.",
+        "También es la estación en la que reaparece el césped recién cortado. Nunca eches capas gruesas de hierba fresca sola, porque se compacta en una pasta verde maloliente en 48 horas. Mezcla siempre cada carretilla de césped con una proporción similar de hojas secas guardadas del otoño o cartón rasgado."
+      ],
+      "bullets": [
+        "Cosecha el fondo maduro y devuelve los restos gruesos sin hacer al contenedor.",
+        "Incorpora malas hierbas arrancadas antes de que formen semillas.",
+        "Vigila el equilibrio carbono-nitrógeno ante las primeras siegas."
+      ]
+    },
+    {
+      "id": "verano-control-hidrico-y-olores",
+      "heading": "Verano (junio a agosto): hidratación, sombra y control de moscas",
+      "level": 2,
+      "paragraphs": [
+        "En julio y agosto el enemigo principal del compostaje es la desecación. Las bacterias descomponedoras necesitan una película de agua alrededor de cada partícula para trabajar; si la pila baja del 40 % de humedad, el proceso se detiene por completo aunque haga calor.",
+        "Riega el interior del compostador cada 7 a 10 días con manguera en modo lluvia mientras aireas con una horca o espiral. Además, como en verano abundan restos muy azucarados y jugosos (sandía, melón, tomate), entiérralos siempre bajo 5 cm de material seco o compost viejo para evitar atraer moscas de la fruta y avispas."
+      ],
+      "callout": {
+        "label": "Dato Práctico",
+        "text": "Si tu pila supera los 65 °C en pleno verano, voltéala para disipar calor excesivo; por encima de 70 °C mueren incluso las bacterias termófilas beneficiosas."
+      }
+    },
+    {
+      "id": "otono-la-gran-cosecha-de-carbono",
+      "heading": "Otoño (septiembre a noviembre): el gran acopio de hojas secas",
+      "level": 2,
+      "paragraphs": [
+        "El otoño es la estación estratégica del compostador previsor. Mientras en verano falta material marrón, entre octubre y noviembre cae del cielo gratis en forma de hojas secas. El error habitual es volcar todas las hojas de golpe en el compostador, llenándolo de carbono puro sin nitrógeno.",
+        "Lo inteligente es triturar las hojas secas (pasando el cortacésped por encima o usando una trituradora de hojas) y guardar dos o tres sacos grandes bajo techo o en un rincón seco. Tendrás reserva limpia para equilibrar los restos húmedos de cocina durante todo el invierno y la primavera siguiente."
+      ]
+    },
+    {
+      "id": "invierno-aislamiento-y-paciencia-termica",
+      "heading": "Invierno (diciembre a febrero): proteger el calor y evitar encharcar",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el termómetro cae por debajo de 5 °C, los microorganismos ralentizan su metabolismo. En compostadores pequeños de menos de 300 litros la pila puede enfriarse del todo, pero no significa que esté muerta: las esporas bacterianas y los hongos esperan al primer sol de marzo.",
+        "Durante el invierno reduce los volteos al mínimo para no dejar escapar el poco calor acumulado en el núcleo, mantén la tapa bien cerrada frente a las lluvias frías y, si vives en zona de heladas intensas, rodea las paredes exteriores con sacos de hojas o pacas de paja como manta aislante."
+      ]
+    },
+    {
+      "id": "como-planificar-dos-cosechas-al-ano",
+      "heading": "Cómo organizar dos cosechas limpias cada doce meses",
+      "level": 2,
+      "paragraphs": [
+        "Si dispones de espacio para dos contenedores (o un compostador de doble cámara), la rotación anual se vuelve comodísima. Llenas el primer módulo desde abril hasta septiembre y lo dejas madurar tranquilo durante el otoño y el invierno para cosecharlo en marzo.",
+        "Mientras tanto, empiezas a llenar el segundo módulo desde octubre hasta marzo, dejándolo curar en primavera y verano para obtener una segunda tanda de abono maduro en septiembre, justo a tiempo para preparar los cultivos de invierno."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo seguir tirando restos de cocina al compostador en pleno invierno si está helado?",
+      "answer": "Sí, puedes seguir añadiendo restos de cocina cubiertos con hojas secas. Aunque se congelen temporalmente, la congelación rompe sus paredes celulares y en cuanto suban las temperaturas en primavera se descompondrán el doble de rápido."
+    },
+    {
+      "question": "¿Cuál es el mejor mes del año para empezar a compostar desde cero?",
+      "answer": "La primavera (abril-mayo) y principios de otoño (septiembre-octubre) son los momentos más fáciles para arrancar por las temperaturas suaves y la disponibilidad equilibrada de restos verdes y secos."
+    },
+    {
+      "question": "¿Qué hago si en otoño solo tengo hojas de nogal o eucalipto?",
+      "answer": "Las hojas de nogal negro contienen juglona y las de eucalipto aceites esenciales que ralentizan algo la descomposición. Tritúralas finas, mézclalas en pequeña proporción con otras hojas o restos verdes y déjalas madurar al menos 9–12 meses antes de usarlas en semilleros."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-aireadores-tamices-aceleradores-compost",
+    "como-hacer-te-de-compost-aireado-aact",
+    "diferencia-te-de-compost-extracto-y-lixiviado",
+    "purin-de-ortigas-casero-receta-y-dilucion"
+  ]
+}

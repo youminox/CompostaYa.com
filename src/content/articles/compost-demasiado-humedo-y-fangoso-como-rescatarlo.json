@@ -1,0 +1,196 @@
+{
+  "id": 98,
+  "slug": "compost-demasiado-humedo-y-fangoso-como-rescatarlo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termometros-medidores-compost",
+  "title": "Compost Muy Húmedo y Fangoso: Plan de Rescate Paso a Paso",
+  "metaDescription": "Cómo secar una pila empapada por lluvia o restos acuosos usando cartón troceado, paja seca, volteo oxigenador y drenaje inferior.",
+  "primaryKeyword": "compost muy humedo apelmazado solucion",
+  "secondaryKeywords": [
+    "composta hecha lodo",
+    "exceso agua compostador",
+    "arreglar compost anaerobico"
+  ],
+  "searchIntentSummary": "Guía de emergencia para pilas encharcadas.",
+  "amazonBrandsModels": [
+    "Luster Leaf Compost Crank",
+    "Geobin 246 Gal"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "30–40 % Material Seco",
+    "methodOrPhase": "Rescate Aeróbico",
+    "cycleOrTemp": "Volver a 50 % Humedad"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-16",
+  "publishedAt": "2027-01-16",
+  "updatedAt": "2027-01-16",
+  "readTime": "5 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando tu compost está empapado, fangoso y huele a huevo podrido o amoníaco, la pila ha entrado en fase anaeróbica por falta de oxígeno. Para rescatarlo en 48 horas debes vaciar o voltear la mezcla por completo, incorporar un 30–40 % en volumen de material marrón seco absorbente (cartón ondulado troceado, paja o serrín sin tratar) y rehacer el fondo con una capa drenante de ramas.",
+  "comparisonTable": {
+    "caption": "Materiales secos absorbentes para rescatar un compost encharcado",
+    "headers": [
+      "Material estructurante",
+      "Capacidad de absorción",
+      "Aireación que aporta",
+      "Cómo aplicarlo"
+    ],
+    "rows": [
+      [
+        "Cartón marrón ondulado troceado",
+        "Muy alta (esponja celular)",
+        "Media-alta",
+        "Tiras de 3–5 cm mezcladas por capas"
+      ],
+      [
+        "Paja seca o heno viejo",
+        "Media",
+        "Excelente (tallos huecos)",
+        "Capas sueltas intercaladas al voltear"
+      ],
+      [
+        "Serrín o viruta de madera sin tratar",
+        "Extrema (absorbe rápido)",
+        "Baja (el serrín fino apelmaza)",
+        "Espolvorear con moderación (máx. 15 %)"
+      ],
+      [
+        "Hojas secas trituradas",
+        "Media-alta",
+        "Buena si van con ramitas",
+        "Mezclar 1:1 con los grumos húmedos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Luster Leaf Compost Crank",
+      "badge": "Aireador de Espiral Rápido",
+      "bestFor": "Oxigenar el núcleo de compostadores cerrados sin desmontarlos",
+      "capacity": "Varilla de acero inoxidable de 85 cm",
+      "method": "Extracción y mezclado en espiral",
+      "cycleTime": "Airea una pila de 400 L en 5 minutos",
+      "priceRange": "€€",
+      "keySpecs": [
+        "Punta en hélice que penetra fácil y levanta material del fondo",
+        "Mango giratorio ergonómico de dos manos",
+        "Acero inoxidable resistente a lixiviados ácidos"
+      ],
+      "pros": [
+        "Permite romper bolsas anaeróbicas en el fondo sin vaciar el cubo entero",
+        "Introduce aire y material seco hacia el centro en segundos"
+      ],
+      "cons": [
+        "Si la pila es puro barro compacto, conviene vaciar una vez antes de usarlo"
+      ],
+      "analysis": "Cuando un compostador empieza a apelmazarse por exceso de césped o fruta acuosa, usar una pala desde arriba apenas remueve los primeros 15 cm. El aireador en espiral Luster Leaf Compost Crank se enrosca hasta el fondo del depósito y al tirar hacia arriba trae el lodo oscuro a la superficie, permitiéndote intercalar cartón troceado y abrir chimeneas verticales de oxígeno en cuestión de minutos.",
+      "queryES": "aireador compost espiral acero inoxidable",
+      "queryUS": "Luster Leaf Compost Crank"
+    },
+    {
+      "name": "Geobin 246 Gal",
+      "badge": "Recinto Transpirable de Rescate",
+      "bestFor": "Volcar una pila encharcada para airearla rápido en el jardín",
+      "capacity": "Hasta 930 litros regulables (246 galones)",
+      "method": "Malla perforada abierta de polietileno",
+      "cycleTime": "Secado y reactivación en 48–72 h",
+      "priceRange": "€€",
+      "keySpecs": [
+        "Pared perforada en un 40 % para ventilación lateral masiva",
+        "Diámetro ajustable según el volumen de tu pila",
+        "Se desenrolla y monta en dos minutos"
+      ],
+      "pros": [
+        "Evapora el exceso de humedad mucho más rápido que un cajón cerrado",
+        "Ideal como segunda estación para airear lotes rescatados"
+      ],
+      "cons": [
+        "Sin tapa superior; en zonas muy lluviosas requiere cubrir con lona"
+      ],
+      "analysis": "Si tu compostador cerrado está saturado de agua y no tienes espacio para trabajar la mezcla en el suelo, el Geobin es una solución comodín excelente. Al abrirse como un cilindro de malla rígida de gran diámetro, puedes volcar dentro el contenido fangoso mezclado con paja y hojas secas: la ventilación lateral por toda la circunferencia seca los bordes en pocos días y reactiva la fase termófila.",
+      "queryES": "compostador malla geobin",
+      "queryUS": "Geobin 246 Gal Compost Bin"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-vuelve-fangoso-el-compost",
+      "heading": "Por qué tu compost se ha convertido en lodo maloliente",
+      "level": 2,
+      "paragraphs": [
+        "El compostaje fangoso casi nunca ocurre por culpa de la lluvia sola, sino por una combinación de exceso de nitrógeno húmedo (césped recién cortado en capas gruesas, restos de sandía, melón o lechuga) y falta de estructura porosa. Esos restos blandos colapsan bajo su propio peso, expulsan agua y taponan todos los poros de aire.",
+        "En cuanto el oxígeno desaparece, las bacterias aeróbicas mueren y toman el relevo bacterias anaeróbicas que fermentan la masa lentamente generando olor a huevo podrido (sulfuro de hidrógeno), vinagre rancio o amoníaco."
+      ]
+    },
+    {
+      "id": "paso-1-parar-aportes-y-drenar",
+      "heading": "Paso 1: Detén los restos húmedos y revisa el drenaje inferior",
+      "level": 2,
+      "paragraphs": [
+        "Lo primero es dejar de añadir restos de cocina o césped fresco durante al menos una semana. Comprueba si el fondo del compostador está encharcado porque una base plástica o el suelo arcilloso están taponados. Si usas un tambor giratorio, gira las rejillas hacia abajo para escurrir el líquido libre; si es un cajón de jardín sobre suelo duro, levanta ligeramente un lateral o pincha el fondo con una horca para abrir vías de drenaje."
+      ]
+    },
+    {
+      "id": "paso-2-mezcla-de-rescate-con-marrones",
+      "heading": "Paso 2: Volteo completo con 30–40 % de cartón, paja o ramas",
+      "level": 2,
+      "paragraphs": [
+        "Echar un poco de hojas secas solo por encima no sirve de nada cuando el núcleo es una bola de barro. Saca el contenido sobre una lona o ve extrayéndolo por capas mientras mezclas un 30 % a 40 % en volumen de material marrón seco y rígido.",
+        "El cartón marrón ondulado (sin cintas ni tinta brillante) cortado en tiras de 3–5 cm actúa como esponja absorbiendo el agua libre, mientras que la paja seca o las ramitas troceadas crean canales físicos de aire que impiden que la pila vuelva a aplastarse."
+      ],
+      "bullets": [
+        "Crea un colchón base de 10–15 cm de ramas gruesas o palitos antes de devolver la mezcla al compostador.",
+        "Deshaz con la horca todos los grumos pastosos mayores que un puño.",
+        "Si huele muy fuerte a amoníaco, espolvorea un par de puñados de tierra de jardín o compost maduro para reintroducir bacterias aeróbicas."
+      ],
+      "callout": {
+        "label": "Dato Clave",
+        "text": "Nunca uses papel de periódico satinado ni serrín muy fino en exceso para secar barro: al mojarse forman láminas impermeables o pasta de papel maché que agravan la falta de oxígeno."
+      }
+    },
+    {
+      "id": "paso-3-seguimiento-en-48-horas",
+      "heading": "Paso 3: Qué esperar en las siguientes 48–72 horas",
+      "level": 2,
+      "paragraphs": [
+        "Si la proporción de aire y humedad quedó corregida (alrededor del 50 %, tacto de esponja escurrida), el olor desagradable desaparecerá en menos de 48 horas. Al tercer día notarás que el centro de la pila vuelve a entibiarse (35–50 °C), señal de que las bacterias aeróbicas han recuperado el control.",
+        "Si tras tres días sigue frío y húmedo, repite la prueba del puño y añade otro 15 % de cartón o paja."
+      ]
+    },
+    {
+      "id": "como-evitar-que-vuelva-a-ocurrir",
+      "heading": "Cómo prevenir el encharcamiento en el futuro",
+      "level": 2,
+      "paragraphs": [
+        "Mantén siempre un saco o cubo de hojas secas, viruta de madera o cartón picado justo al lado de tu compostador. Cada vez que eches un cubo de restos de cocina o una tanda de césped fresco, cúbrelo automáticamente con el doble de volumen de material seco. En temporadas de lluvias continuas, asegúrate de que la tapa cierra bien y no deja entrar agua por las bisagras."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede usar en las plantas el compost que estuvo fangoso y maloliente?",
+      "answer": "No mientras esté fangoso y huela mal, porque contiene ácidos orgánicos tóxicos para las raíces. Una vez rescatado con material seco y volteado, espera 3–4 semanas hasta que huela a tierra de bosque antes de aplicarlo."
+    },
+    {
+      "question": "¿Sirve añadir cal agrícola o ceniza para secar el compost húmedo?",
+      "answer": "No es recomendable echar cal viva o mucha ceniza: elevan bruscamente el pH, matan lombrices y volatilizan el nitrógeno en forma de gas amoníaco. Es mucho mejor usar cartón, paja o serrín."
+    },
+    {
+      "question": "¿Qué hago si han salido gusanos blancos grandes en el compost fangoso?",
+      "answer": "Suelen ser larvas de mosca soldado negra (Hermetia illucens), que en realidad devoran rápido el exceso de materia blanda. Al secar y oxigenar la pila con material marrón, su número se reducirá de forma natural."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termometros-medidores-humedad-compost",
+    "reotemp-termometro-compost-acero-inoxidable",
+    "por-que-mi-compost-huele-mal-solucion-rapida",
+    "como-eliminar-mosquitas-de-la-fruta-en-el-compost"
+  ]
+}

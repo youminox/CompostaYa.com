@@ -1,0 +1,199 @@
+{
+  "id": 242,
+  "slug": "semillas-germinando-en-el-compost-tomate-calabaza",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termometros-medidores-compost",
+  "title": "Por Qué Brotan Plantas de Tomate y Calabaza en tu Compost",
+  "metaDescription": "Qué indica sobre la temperatura que alcanzó tu pila (< 55 °C), cómo aprovechar esas plántulas voluntarias o cómo enterrarlas para reincorporarlas.",
+  "primaryKeyword": "semillas brotando en el compost",
+  "secondaryKeywords": [
+    "tomates naciendo en composta",
+    "esterilizar semillas compost",
+    "plantas voluntarias compostador"
+  ],
+  "searchIntentSummary": "Guía práctica sobre germinación involuntaria en pilas frías.",
+  "amazonBrandsModels": [
+    "REOTEMP Backyard 20\"",
+    "Graf Garantia Thermo-King 400L"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Umbral térmico < 55 °C",
+    "methodOrPhase": "Compostaje frío / mesófilo",
+    "cycleOrTemp": "20–45 °C en el núcleo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-29",
+  "publishedAt": "2027-03-29",
+  "updatedAt": "2027-03-29",
+  "readTime": "5 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si brotan plantas de tomate, calabaza, melón o pimiento en tu compostador o al esparcir el compost en el huerto, significa que la pila no alcanzó la fase termófila sostenida (55–65 °C durante al menos 3 días seguidos). A temperaturas inferiores, las semillas no se desnaturalizan y permanecen latentes hasta encontrar humedad y luz. Puedes trasplantar esas plántulas voluntarias o enterrarlas de nuevo para aportar nitrógeno verde.",
+  "comparisonTable": {
+    "caption": "Supervivencia de semillas según la temperatura alcanzada en el núcleo del compost",
+    "headers": [
+      "Rango térmico del núcleo",
+      "Fase biológica",
+      "Efecto en semillas de tomate/calabaza",
+      "Resultado habitual"
+    ],
+    "rows": [
+      [
+        "15 – 40 °C",
+        "Mesófila / compostaje frío",
+        "Nula inactivación; la humedad rompe la latencia",
+        "Germinación masiva en superficie o al aplicar"
+      ],
+      [
+        "45 – 54 °C",
+        "Transición termófila",
+        "Inactivación parcial (sobreviven semillas duras)",
+        "Brotes aislados de calabaza, melón y malas hierbas"
+      ],
+      [
+        "55 – 65 °C (72 h)",
+        "Termófila óptima",
+        "Desnaturalización proteica del embrión",
+        "Compost libre de semillas viables (higienizado)"
+      ],
+      [
+        "> 68 °C",
+        "Sobrecalentamiento",
+        "Esterilización total pero muerte microbiana útil",
+        "Riesgo de ceniza biológica; conviene voltear"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "REOTEMP Backyard 20\"",
+      "badge": "Control térmico preciso",
+      "bestFor": "Verificar si el núcleo supera los 55 °C necesarios para inactivar semillas",
+      "capacity": "Vástago de 50 cm (20 pulgadas)",
+      "method": "Termómetro analógico bimetálico de lectura directa",
+      "cycleTime": "Lectura en 30–45 segundos",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Escala codificada por zonas (Steady / Active / Hot)",
+        "Acero inoxidable calibrable para uso continuo en exterior",
+        "Llega al corazón térmico de pilas de 80 a 100 cm"
+      ],
+      "pros": [
+        "Permite saber al instante si la pila está fría o en fase termófila real",
+        "No requiere pilas y resiste lluvia y golpes de volteo"
+      ],
+      "cons": [
+        "Solo mide en la punta; conviene pinchar en 3 o 4 puntos distintos"
+      ],
+      "analysis": "El REOTEMP Backyard de 20 pulgadas es la herramienta más fiable para dejar de adivinar si tu compostador está esterilizando semillas. Al introducir el vástago de 50 cm hasta el centro geométrico de la pila, su dial muestra claramente si superas la franja de los 55 °C. Si el indicador se queda en la zona templada (35–45 °C), sabrás de antemano que las pepitas de tomate y calabaza seguirán vivas y podrás ajustar la relación carbono-nitrógeno o voltear el borde hacia el interior antes de dar el compost por terminado.",
+      "queryES": "REOTEMP termometro compost 50 cm",
+      "queryUS": "REOTEMP Backyard Compost Thermometer 20 Inch"
+    },
+    {
+      "name": "Graf Garantia Thermo-King 400L",
+      "badge": "Retención de calor",
+      "bestFor": "Alcanzar y mantener fase termófila en jardines pequeños o medianos",
+      "capacity": "400 litros",
+      "method": "Compostador térmico de pared celular aislante (Thermolen)",
+      "cycleTime": "Ciclo activo de 8 a 14 semanas",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Paredes de polipropileno espumado que reducen pérdidas de calor",
+        "Sistema de ventilación integrado en todo el perímetro",
+        "Tapa con posición verano/invierno para regular aireación"
+      ],
+      "pros": [
+        "Ayuda a subir la temperatura interna por encima de 55 °C más rápido",
+        "Protege el núcleo del enfriamiento nocturno en primavera y otoño"
+      ],
+      "cons": [
+        "Si lo llenas poco a poco con restos sueltos tampoco alcanzará fase caliente sin volumen mínimo"
+      ],
+      "analysis": "En compostadores pequeños de plástico fino, el calor generado por las bacterias termófilas se disipa por las paredes antes de esterilizar las semillas de cocina. El Thermo-King 400L de Graf utiliza paneles de Thermolen con microcámaras de aire que actúan como aislante térmico. Al cargarlo con un volumen suficiente de materia verde y marrón bien mezclada, retiene la temperatura en el núcleo durante varios días, reduciendo drásticamente la supervivencia de semillas de hortalizas y adventicias.",
+      "queryES": "Graf Garantia Thermo-King 400L",
+      "queryUS": "Graf Thermo King 400L composter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-sobreviven-semillas-en-compost",
+      "heading": "Por qué sobreviven las semillas de tomate y calabaza en la pila",
+      "level": 2,
+      "paragraphs": [
+        "Las semillas de solanáceas (tomate, pimiento) y cucurbitáceas (calabaza, calabacín, melón, sandía) poseen cubiertas seminales muy resistentes diseñadas evolutivamente para sobrevivir incluso al tránsito por el tracto digestivo de animales. En un compostador doméstico que se alimenta poco a poco cada día con los restos de la cocina, la pila rara vez reúne la masa crítica y el equilibrio carbono-nitrógeno necesarios para disparar una fase termófila por encima de 55 °C.",
+        "Además, en el caso del tomate, el gel mucilaginoso que rodea la semilla contiene inhibidores naturales de germinación. Dentro del compostador húmedo, las bacterias y hongos descomponen ese gel en pocos días; en cuanto la plántula recibe algo de luz por la tapa o al esparcir el compost sobre el bancal, germina de forma explosiva."
+      ],
+      "bullets": [
+        "Temperatura mínima de inactivación fiable: 55 °C sostenidos durante 72 horas.",
+        "En las esquinas y los 10 cm exteriores de cualquier compostador casi nunca se superan los 35 °C.",
+        "Los vermicompostadores con lombrices (15–25 °C) nunca matan semillas: producen humus rico en brotes potenciales."
+      ]
+    },
+    {
+      "id": "que-indica-sobre-tu-metodo-de-compostaje",
+      "heading": "Qué te está diciendo esa germinación sobre la salud de tu compost",
+      "level": 2,
+      "paragraphs": [
+        "Lejos de ser un fallo grave o un compost estropeado, la aparición de tomates y calabazas espontáneos es una señal de que tu compost está vivo, no contiene herbicidas persistentes (como aminopiralida o clopiralida, que deformarían o matarían cualquier brote) y mantiene una humedad y aireación adecuadas para la vida vegetal.",
+        "Lo único que indica con certeza es que trabajaste en compostaje frío o mesófilo. Esto es perfectamente válido para hortalizas y frutales, pero exige precaución si alguna vez añades malas hierbas con espiga o restos de plantas enfermas (como mildiu o nematodos), ya que tampoco habrán quedado higienizados por calor."
+      ],
+      "callout": {
+        "label": "Dato diagnóstico",
+        "text": "Si ves plántulas de tomate sanas y con hojas normales brotando en tu compost, es la prueba biológica más barata de que tu abono está libre de residuos de herbicidas."
+      }
+    },
+    {
+      "id": "como-aprovechar-plantulas-voluntarias",
+      "heading": "Cómo aprovechar las plantas voluntarias en el huerto",
+      "level": 2,
+      "paragraphs": [
+        "Muchas de las plántulas más vigorosas de calabaza y tomate nacen precisamente sobre montones de compost porque cuentan desde el primer día con nutrientes disponibles, micorrizas y una estructura esponjosa. Si tienes espacio en el huerto o en macetas grandes, puedes extraerlas con cuidado cuando tengan dos pares de hojas verdaderas y trasplantarlas a su ubicación definitiva.",
+        "Ten en cuenta una particularidad genética: si la semilla procede de un tomate o una calabaza híbrida F1 de supermercado, la planta hija no será idéntica al fruto original. En calabazas y calabacines de polinización abierta puede haber cruces espontáneos que den frutos amargos; si notas sabor amargo al probar un trozo pequeño crudo, descarta esa planta de inmediato por presencia de cucurbitacinas."
+      ]
+    },
+    {
+      "id": "como-enterrar-o-eliminar-brotes-sin-esfuerzo",
+      "heading": "Cómo reincorporar los brotes si no quieres plantas en el compostador",
+      "level": 2,
+      "paragraphs": [
+        "Si prefieres mantener el compostador limpio o evitar que nazcan tomates entre tus lechugas al abonar los bancales, el manejo es muy sencillo. Cuando veas brotes en la superficie del compostador, simplemente arráncalos o entiérralos con un pequeño volteo a 15–20 cm de profundidad. Al quedar sin luz y rodeados de materia activa, mueren en 48 horas y se convierten en nitrógeno tierno de rápida descomposición.",
+        "Si el problema aparece después de aplicar el compost en el huerto, pasa una azadilla superficial o un rastrillo en un día soleado cuando las plántulas apenas miden 3 o 4 cm: se secarán sobre la tierra en cuestión de horas sin competir con tus cultivos principales."
+      ]
+    },
+    {
+      "id": "como-alcanzar-55-grados-para-esterilizar-semillas",
+      "heading": "Cómo lograr 55–60 °C si quieres un compost libre de semillas",
+      "level": 2,
+      "paragraphs": [
+        "Para inactivar semillas de verdad necesitas un lote térmico planificado. Acumula al menos 1 metro cúbico (o llena de golpe un compostador térmico de 400 L) mezclando 1 parte en volumen de material rico en nitrógeno (césped fresco, restos vegetales de cocina, posos de café) con 2 a 3 partes de material seco rico en carbono (hojas secas trituradas, cartón picado, paja).",
+        "Humedeciendo la mezcla hasta el punto de esponja escurrida (50–60 % de humedad) y midiendo con un termómetro de vástago largo, verás subir la temperatura a 55–65 °C en 48 a 72 horas. Voltea la pila a los 4 o 5 días llevando el material de los bordes fríos hacia el centro caliente para que ninguna semilla escape al tratamiento térmico."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Puedo echar semillas de tomate o calabaza al compostador si no quiero que broten?",
+      "answer": "Si haces compostaje frío o vermicompostaje, lo más práctico es retirar las pepitas grandes de calabaza antes de echar la cáscara o congelar los restos con semillas un par de días no siempre basta (muchas semillas resisten la congelación). La única vía segura dentro del compostador es alcanzar más de 55 °C durante tres días o enterrar los brotes que salgan."
+    },
+    {
+      "question": "¿Es malo que salgan tomates en el compost ya maduro?",
+      "answer": "No afecta a la calidad química ni biológica del compost. Solo supone una pequeña molestia estética o de escarda si lo aplicas en macetas ornamentales o semilleros delicados; en el huerto basta con pasar la azadilla o trasplantar los ejemplares que te interesen."
+    },
+    {
+      "question": "¿El compost de lombriz (humus) también hace brotar semillas?",
+      "answer": "Sí, con mucha frecuencia. Las lombrices trabajan entre 15 y 25 °C y no digieren la mayoría de semillas duras como las de tomate o pimiento; de hecho, su paso por el tubo digestivo de la lombriz a menudo mejora el porcentaje de germinación posterior."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termometros-medidores-humedad-compost",
+    "reotemp-termometro-compost-acero-inoxidable",
+    "por-que-mi-compost-huele-mal-solucion-rapida",
+    "como-eliminar-mosquitas-de-la-fruta-en-el-compost"
+  ]
+}

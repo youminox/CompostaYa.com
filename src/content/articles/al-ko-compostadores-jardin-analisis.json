@@ -1,0 +1,258 @@
+{
+  "id": 281,
+  "slug": "al-ko-compostadores-jardin-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "compostadores-jardin",
+  "title": "AL-KO Compostadores de Jardín: Modelos K390 y Jumbo 800",
+  "metaDescription": "Revisamos los compostadores alemanes AL-KO: ventajas de su diseño hexagonal, ventilación perimetral, resistencia al invierno y precios en Amazon.",
+  "primaryKeyword": "al ko compostadores",
+  "secondaryKeywords": [
+    "marca al ko compostador",
+    "al ko k390 opiniones",
+    "al ko jumbo 800",
+    "compostadores al ko amazon"
+  ],
+  "searchIntentSummary": "Guía comercial de marca AL-KO.",
+  "amazonBrandsModels": [
+    "AL-KO Jumbo 800",
+    "AL-KO K390"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "390 L – 800 L",
+    "methodOrPhase": "Aeróbico hexagonal",
+    "cycleOrTemp": "4–6 meses / 55 °C"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-18",
+  "publishedAt": "2027-04-18",
+  "updatedAt": "2027-04-18",
+  "readTime": "8 min de lectura",
+  "wordCount": 1925,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los compostadores AL-KO destacan en jardinería por su geometría hexagonal que elimina esquinas frías y mejora el flujo de aire ascendente. El AL-KO K390 (390 litros) resulta ideal para parcelas urbanas de hasta 400 m², mientras que el AL-KO Jumbo 800 (800 litros) cubre jardines amplios con abundante césped y poda. Ambos emplean polipropileno reciclado resistente a heladas y radiación UV.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de la gama de compostadores AL-KO y accesorios clave",
+    "headers": [
+      "Modelo",
+      "Capacidad",
+      "Dimensiones",
+      "Puertas de extracción",
+      "Base anti-roedores",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "AL-KO Jumbo 800",
+        "800 litros",
+        "123 × 123 × 96 cm",
+        "2 compuertas amplias",
+        "Opcional (rejilla aparte)",
+        "Jardines 600–1.500 m²"
+      ],
+      [
+        "AL-KO K390",
+        "390 litros",
+        "90 × 90 × 85 cm",
+        "1 compuerta inferior",
+        "Opcional (rejilla aparte)",
+        "Patios y huertos 150–400 m²"
+      ],
+      [
+        "Rejilla suelo AL-KO Jumbo",
+        "Accesorio 800 L",
+        "120 × 120 cm",
+        "No aplica",
+        "Sí (malla PP densa)",
+        "Zonas con topillos o ratones"
+      ],
+      [
+        "Graf Thermo-King 600L (Ref.)",
+        "600 litros",
+        "80 × 80 × 100 cm",
+        "2 compuertas",
+        "Opcional",
+        "Climas muy fríos (-10 °C)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "AL-KO Jumbo 800",
+      "badge": "Gran Capacidad",
+      "bestFor": "Jardines extensos con césped y restos de poda estacional",
+      "capacity": "800 litros",
+      "method": "Compostaje aeróbico pasivo/térmico",
+      "cycleTime": "4 a 7 meses",
+      "priceRange": "€€",
+      "keySpecs": [
+        "Estructura hexagonal en polipropileno reciclado de 4 mm",
+        "Ranuras de ventilación perimetrales integradas en cada panel",
+        "Tapa superior abisagrada con cierre antiviento y dos bocas inferiores"
+      ],
+      "pros": [
+        "Volumen suficiente para alcanzar fase termófila (55–65 °C) con facilidad",
+        "Geometría de 6 lados que evita bolsas anaeróbicas en las esquinas",
+        "Montaje por encaje sin tornillos en menos de 20 minutos"
+      ],
+      "cons": [
+        "No incluye la rejilla inferior anti-roedores de serie",
+        "Su diámetro de 123 cm requiere una zona llana amplia en el jardín"
+      ],
+      "analysis": "El AL-KO Jumbo 800 es uno de los contenedores domésticos más equilibrados cuando el volumen de restos verdes supera lo habitual en una vivienda unifamiliar. Con 800 litros útiles, permite acumular siegas de césped de primavera junto con hojas secas trituradas de otoño sin colapsar tras las primeras semanas. La clave de ingeniería de AL-KO reside en su planta hexagonal: frente a los cajones cuadrados tradicionales, donde las esquinas suelen quedar frías y secas, los ángulos obtusos concentran la masa húmeda hacia el centro y favorecen el efecto chimenea desde las tomas inferiores hacia la tapa. Las paredes de polipropileno negro absorben radiación solar moderada y resisten temperaturas de hasta -20 °C sin volverse quebradizas. Conviene saber que los paneles encajan mediante pestañas a presión; si el terreno tiene desnivel, conviene asentar primero el perímetro con grava compactada para evitar que las juntas cedan cuando la pila alcance los 350 kg de peso húmedo.",
+      "queryES": "AL-KO Jumbo 800 compostador",
+      "queryUS": "AL-KO Jumbo 800 composter"
+    },
+    {
+      "name": "AL-KO K390",
+      "badge": "Mejor Tamaño Urbano",
+      "bestFor": "Familias de 2 a 4 personas con huerto pequeño o jardín compacto",
+      "capacity": "390 litros",
+      "method": "Compostaje aeróbico doméstico",
+      "cycleTime": "5 a 8 meses",
+      "priceRange": "€",
+      "keySpecs": [
+        "Diámetro compacto de 90 cm y altura de 85 cm",
+        "Tapa dividida con bisagra resistente para carga cómoda",
+        "Ranuras de aireación en tres alturas distintas"
+      ],
+      "pros": [
+        "Altura reducida que facilita el volteo manual con horca o aireador espiral",
+        "Precio muy competitivo frente a modelos alemanes de doble pared",
+        "Estética discreta en verde oscuro o negro mate"
+      ],
+      "cons": [
+        "Una sola compuerta de extracción inferior limita el acceso lateral",
+        "En inviernos rigurosos pierde calor más rápido que un contenedor de espuma"
+      ],
+      "analysis": "El AL-KO K390 traslada exactamente la misma filosofía hexagonal del Jumbo a una escala manejable para patios traseros y parcelas adosadas. Con 390 litros de capacidad, responde bien al flujo diario de residuos orgánicos de cocina combinados con restos de poda ligera y cartón troceado. Su altura de 85 cm supone una ventaja ergonómica clara: cualquier usuario puede introducir una barra aireadora hasta el fondo sin necesidad de subirse a un peldaño ni forzar la espalda. El sistema de ventilación escalonada introduce oxígeno fresco en el núcleo de la pila sin resecar en exceso la superficie, aunque en zonas muy ventosas del sur peninsular es recomendable regar ligeramente cada diez días para mantener la humedad entre el 50 % y el 60 %. Al carecer de suelo rígido de fábrica, el contacto directo con la tierra facilita la subida natural de lombrices Eisenia y microorganismos edáficos, acelerando la maduración final del humus.",
+      "queryES": "AL-KO K390 compostador",
+      "queryUS": "AL-KO K390 composter"
+    },
+    {
+      "name": "AL-KO Rejilla de Suelo Anti-Roedores",
+      "badge": "Accesorio Recomendado",
+      "bestFor": "Proteger la base del compostador frente a ratones, ratas y topos",
+      "capacity": "Compatible K390 / Jumbo",
+      "method": "Barrera física permeable",
+      "cycleTime": "Uso permanente",
+      "priceRange": "€",
+      "keySpecs": [
+        "Polipropileno de alta densidad resistente a mordeduras",
+        "Orificios calibrados para paso de lombrices e insectos descomponedores",
+        "Drenaje total de lixiviados hacia el subsuelo"
+      ],
+      "pros": [
+        "Impide galerías subterráneas de roedores sin aislar la pila del suelo",
+        "Evita que el peso de la materia orgánica hunda las paredes en tierra blanda",
+        "Fácil lavado con manguera al vaciar el compostador"
+      ],
+      "cons": [
+        "Se vende por separado respecto al cuerpo principal del compostador",
+        "Requiere nivelar bien el suelo antes de colocar el primer panel"
+      ],
+      "analysis": "Muchos compradores pasan por alto la base cuando adquieren un compostador AL-KO y descubren meses después túneles de ratones atraídos por el calor interior y los restos de cocina. La rejilla de suelo oficial de AL-KO resuelve este problema sin sacrificar el contacto biológico con la tierra viva. Su entramado de polipropileno rígido bloquea el paso de vertebrados excavadores mientras deja vía libre a las lombrices de tierra, cochinillas y ácaros beneficiosos que colonizan la pila desde abajo. Además, actúa como plantilla de montaje: al anclar los paneles hexagonales sobre la rejilla, toda la estructura gana rigidez torsional y evita deformaciones cuando el compost maduro se apelmaza en la zona inferior.",
+      "queryES": "AL-KO rejilla suelo compostador",
+      "queryUS": "AL-KO composter base grid"
+    },
+    {
+      "name": "Graf Garantia Thermo-King 600L",
+      "badge": "Alternativa Térmica",
+      "bestFor": "Comparar aislamiento de pared gruesa frente al polipropileno simple de AL-KO",
+      "capacity": "600 litros",
+      "method": "Compostaje termófilo aislado",
+      "cycleTime": "3 a 5 meses",
+      "priceRange": "€€€",
+      "keySpecs": [
+        "Paredes de Thermolen espumado de gran espesor aislante",
+        "Cierre de tapa regulable para modo verano o invierno",
+        "Dos amplias compuertas de extracción frontal"
+      ],
+      "pros": [
+        "Mantiene actividad microbiana incluso con heladas nocturnas continuas",
+        "Acelera el ciclo de compostaje entre 4 y 6 semanas respecto a pared simple"
+      ],
+      "cons": [
+        "Cuesta casi el doble que el AL-KO K390 y supera al Jumbo en precio",
+        "Menor capacidad bruta que el Jumbo 800"
+      ],
+      "analysis": "Incluir al Graf Garantia Thermo-King 600L como referencia directa permite entender dónde brilla AL-KO y dónde cede terreno. Mientras Graf apuesta por paredes espumadas de Thermolen diseñadas para retener el calor metabólico en inviernos alpinos, AL-KO prioriza el volumen bruto por euro invertido y una ventilación mecánica muy abierta gracias a su forma hexagonal. Si vives en zonas de meseta fría con heladas frecuentes y quieres compost rápido todo el año, Graf amortiza su sobrecoste; si dispones de clima templado o generas grandes volúmenes de restos vegetales de primavera a otoño, el AL-KO Jumbo 800 ofrece mayor capacidad útil a menor coste por litro.",
+      "queryES": "Graf Garantia Thermo-King 600L",
+      "queryUS": "Graf Thermo-King 600L composter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-diseno-hexagonal-al-ko-funciona",
+      "heading": "Por qué el diseño hexagonal de AL-KO mejora la aireación",
+      "level": 2,
+      "paragraphs": [
+        "En la mayoría de compostadores económicos de cuatro caras, las esquinas de 90 grados actúan como zonas muertas donde la humedad se estanca o, por el contrario, el material se seca sin integrarse en el núcleo activo. La marca alemana AL-KO diseñó tanto el K390 como el Jumbo 800 con planta hexagonal de ángulos abiertos de 120 grados. Esta geometría imita la sección de una pila cónica natural, concentrando la masa orgánica hacia el centro y reduciendo la fricción contra las paredes cuando el material desciende por gravedad.",
+        "Cada uno de los seis paneles incorpora branquias horizontales orientadas hacia abajo. Este detalle evita que el agua de lluvia penetre de lado y lave los nutrientes, al tiempo que permite la entrada constante de aire fresco desde la base hasta la parte superior. Cuando el núcleo supera los 45 °C, el aire caliente asciende por la tapa y genera una succión suave en las ranuras inferiores, manteniendo condiciones aeróbicas sin necesidad de volteos diarios."
+      ],
+      "bullets": [
+        "Ángulos interiores de 120° que minimizan las zonas frías sin descomponer.",
+        "Ranuras protegidas contra lluvia lateral para evitar encharcamientos.",
+        "Menor superficie de contacto por litro respecto a módulos rectangulares estrechos."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Orienta la compuerta de extracción hacia el sur o sureste para que la radiación solar ayude a calentar la zona inferior durante los meses de invierno."
+      }
+    },
+    {
+      "id": "al-ko-k390-vs-jumbo-800-capacidad",
+      "heading": "AL-KO K390 frente al Jumbo 800: cómo elegir capacidad real",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al comprar un compostador de jardín es subestimar el volumen de hojas y césped que genera una parcela en primavera y otoño. El AL-KO K390 de 390 litros funciona con soltura para hogares de 2 a 4 personas que compostan principalmente peladuras de cocina, posos de café, cartón y restos de un huerto pequeño de hasta 30 m². Sin embargo, dos cortes seguidos de un césped de 200 m² pueden llenar la mitad del depósito de golpe.",
+        "El AL-KO Jumbo 800 duplica con creces ese margen y permite trabajar con capas alternas gruesas de material marrón (hojas secas, paja o viruta) y material verde sin quedarse sin espacio antes de que la pila reduzca su volumen. En compostaje doméstico, la masa inicial pierde alrededor de un 50 % a 60 % de altura en las primeras cuatro semanas; disponer de 800 litros garantiza masa crítica suficiente para alcanzar temperaturas termófilas capaces de inactivar semillas de malas hierbas."
+      ],
+      "bullets": [
+        "K390 (390 L): ideal para 150–400 m² de jardín y cocina diaria.",
+        "Jumbo 800 (800 L): recomendado a partir de 500 m² o huertos productivos.",
+        "Ambos modelos admiten mezcla 2:1 o 3:1 en volumen de secos frente a verdes."
+      ]
+    },
+    {
+      "id": "montaje-mantenimiento-y-durabilidad",
+      "heading": "Montaje sin herramientas, estabilidad y resistencia a heladas",
+      "level": 2,
+      "paragraphs": [
+        "Tanto el K390 como el Jumbo 800 llegan desmontados en paneles planos fáciles de transportar. El ensamblaje se realiza mediante lengüetas de bloqueo y pasadores plásticos que se ajustan a presión. Un consejo práctico antes de unir los paneles es dejarlos al sol durante 20 minutos si montas el equipo en un día frío: el polipropileno gana flexibilidad y las pestañas encajan sin riesgo de fisuras por tensión.",
+        "Para garantizar estabilidad frente a rachas fuertes de viento cuando el compostador está recién vaciado, conviene fijar las solapas inferiores al terreno con piquetas metálicas o instalar la rejilla base. La tapa superior dispone de un pestillo de seguridad que impide que se abra con golpes de aire o que animales domésticos levanten la cubierta buscando restos frescos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida para comprar un compostador AL-KO en Amazon",
+    "paragraphs": [
+      "Antes de decidirte entre el AL-KO K390 y el Jumbo 800, mide exactamente la superficie llana disponible en tu jardín. El Jumbo 800 necesita un círculo libre de unos 130 cm de diámetro más un metro frontal adicional para maniobrar con la carretilla y la horca frente a sus compuertas de extracción. El K390 cabe cómodamente en rincones de 1 × 1 metro junto a un seto o muro.",
+      "Valora también la compra conjunta de un aireador manual de espiral y de la rejilla de suelo si tu parcela linda con campo abierto. En zonas secas y calurosas, ubica cualquier modelo AL-KO en semisombra bajo un árbol de hoja caduca: recibirás sol tibio en invierno y protección frente al desecamiento extremo en julio y agosto. Por último, verifica en la ficha del vendedor que el envío incluye las dos partes de la tapa y todos los pasadores de unión para evitar demoras en el montaje."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los compostadores AL-KO incluyen base en el paquete estándar?",
+      "answer": "No, tanto el AL-KO K390 como el AL-KO Jumbo 800 vienen abiertos por la parte inferior para permitir el drenaje directo y el acceso de lombrices del suelo. La rejilla anti-roedores se vende como accesorio independiente."
+    },
+    {
+      "question": "¿Cuánto tarda en salir compost maduro en un AL-KO Jumbo 800?",
+      "answer": "Si mantienes una relación equilibrada de 2 partes de materia seca marrón por 1 de materia verde, humedad del 50–60 % y aireas cada dos semanas, obtendrás compost oscuro y suelto en 4 a 6 meses entre primavera y otoño."
+    },
+    {
+      "question": "¿Aguanta el plástico de AL-KO el sol intenso de verano sin agrietarse?",
+      "answer": "Sí, están fabricados en polipropileno reciclado estabilizado frente a rayos UV y temperaturas bajo cero. Aun así, colocarlos en semisombra alarga su vida útil por encima de los 10 años y evita que la pila se reseque rápido."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadores-jardin-exterior",
+    "graf-garantia-thermo-king-compostador-termico",
+    "keter-mega-composter-650l-analisis",
+    "prosperplast-compogreen-380l-analisis"
+  ]
+}

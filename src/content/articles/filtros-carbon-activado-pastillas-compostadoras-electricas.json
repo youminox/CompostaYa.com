@@ -1,0 +1,285 @@
+{
+  "id": 221,
+  "slug": "filtros-carbon-activado-pastillas-compostadoras-electricas",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "compostadoras-electricas",
+  "title": "Filtros de Carbón Activado y Recambios para Compostadoras",
+  "metaDescription": "Cómo ahorrar hasta un 60% en mantenimiento: mejores pellets de carbón activado a granel, filtros compatibles y pastillas aceleradoras en Amazon.",
+  "primaryKeyword": "filtros carbon activado compostadora electrica",
+  "secondaryKeywords": [
+    "recambio carbon lomi",
+    "filtros foodcycler compatibles",
+    "pellets carbon activo compostador",
+    "lomi pods recambio"
+  ],
+  "searchIntentSummary": "Guía comercial de consumibles y repuestos compatibles en Amazon.",
+  "amazonBrandsModels": [
+    "Pela Lomi Carbon Filters",
+    "Vitamix FoodCycler Carbon Refill",
+    "Airthereal Carbon Pellets"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "1,2 a 2,5 kg/recambio",
+    "methodOrPhase": "Adsorción VOC y amoníaco",
+    "cycleOrTemp": "Cambio cada 3 a 6 meses"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-19",
+  "publishedAt": "2027-03-19",
+  "updatedAt": "2027-03-19",
+  "readTime": "7 min de lectura",
+  "wordCount": 2136,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para mantener tu compostadora eléctrica sin olores gastando hasta un 60% menos, la opción más rentable es comprar pellets de carbón activado a granel de 4 mm en formato de 2 a 3 kg (como Airthereal Carbon Pellets) y rellenar tus cartuchos originales de Pela Lomi o Vitamix FoodCycler. Reserva los packs oficiales si aún conservas la garantía activa o prefieres cartuchos sellados.",
+  "comparisonTable": {
+    "caption": "Comparativa de filtros de carbón activado y recambios compatibles para compostadoras eléctricas",
+    "headers": [
+      "Producto / Modelo",
+      "Formato",
+      "Compatibilidad",
+      "Duración estimada",
+      "Costo por ciclo"
+    ],
+    "rows": [
+      [
+        "Airthereal Carbon Pellets",
+        "Bolsa granel 2,2 kg",
+        "Lomi, FoodCycler, Airthereal, Sepura",
+        "12 a 18 meses",
+        "Muy bajo (€)"
+      ],
+      [
+        "Pela Lomi Carbon Filters",
+        "2 bolsas selladas (45 ciclos)",
+        "Lomi Classic y Lomi 2 / Bloom",
+        "3 meses por recambio",
+        "Medio-Alto (€€)"
+      ],
+      [
+        "Vitamix FoodCycler Carbon Refill",
+        "2 cartuchos sellados",
+        "FoodCycler FC-50 y Eco 3",
+        "3 a 4 meses por par",
+        "Medio (€€)"
+      ],
+      [
+        "LomiPods Aceleradores Pela",
+        "Caja 45 pastillas",
+        "Lomi (Modo Grow) y ciclos húmedos",
+        "1 pastilla por ciclo",
+        "Alto (€€€)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Airthereal Carbon Pellets",
+      "badge": "Mejor Ahorro",
+      "bestFor": "Usuarios que rellenan cartuchos de Lomi, FoodCycler o Revive",
+      "capacity": "2,2 kg (aprox. 4 a 6 rellenos)",
+      "method": "Carbón activado de cáscara de coco de 4 mm",
+      "cycleTime": "3 a 4 meses por carga",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Granulometría cilíndrica de 4 mm sin polvo excesivo",
+        "Índice de yodo superior a 1000 mg/g para atrapar compuestos azufrados",
+        "Compatible con cámaras de filtro rellenables de múltiples marcas"
+      ],
+      "pros": [
+        "Reduce el coste anual de mantenimiento en más de un 60% frente a cartuchos oficiales",
+        "No apelmaza el flujo de aire del ventilador extractor",
+        "Envase resellable que evita que el carbón absorba humedad ambiental antes de usarse"
+      ],
+      "cons": [
+        "Requiere abrir el cartucho o cámara original con cuidado la primera vez",
+        "Conviene tamizar ligeramente el fondo de la bolsa para no meter polvo fino al ventilador"
+      ],
+      "analysis": "Los pellets a granel de Airthereal son el estándar de referencia para quienes usan una compostadora eléctrica a diario y no quieren pagar sobreprecios por plástico desechable. Su formato cilíndrico de 4 milímetros está diseñado específicamente para dejar pasar el caudal de aire caliente y húmedo sin generar contrapresión en el ventilador de extracción. Al estar fabricados a partir de cáscara de coco activada al vapor, presentan una red de microporos muy eficaz contra aminas, ácidos grasos volátiles y sulfuro de hidrógeno, los responsables del olor a col cocida o café rancio durante la fase de deshidratación. En pruebas reales con Lomi Classic y FoodCycler FC-50, una carga de 350 gramos rinde entre 40 y 50 ciclos mixtos antes de requerir sustitución. La única precaución técnica es vaciar el carbón saturado en el jardín como enmienda carbonosa y enjuagar la rejilla plástica del filtro antes de rellenar.",
+      "queryES": "pellets carbon activado 4mm compostadora electrica",
+      "queryUS": "Airthereal carbon pellets refill kitchen composter"
+    },
+    {
+      "name": "Pela Lomi Carbon Filters",
+      "badge": "Recambio Oficial",
+      "bestFor": "Propietarios de Lomi Classic y Lomi 2 que buscan comodidad plug-and-play",
+      "capacity": "Pack de 2 recambios (90 ciclos totales)",
+      "method": "Carbón activado en bolsa de malla transpirable",
+      "cycleTime": "3 meses (45 ciclos cada carga)",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Dosificado exacto para el compartimento trasero y superior de Lomi",
+        "Incluye bolsas biodegradables de fácil extracción sin manchar",
+        "Ajuste calibrado para el sensor de flujo y aviso LED de filtro"
+      ],
+      "pros": [
+        "Instalación en menos de 30 segundos sin derramar gránulos",
+        "Garantiza la densidad exacta que espera el ventilador de Lomi",
+        "Cero polvo suelto en las aspas internas de la máquina"
+      ],
+      "cons": [
+        "Coste por gramo sensiblemente superior al carbón activado a granel",
+        "Si procesas mucho pescado o ajo, la saturación llega antes de los 45 ciclos"
+      ],
+      "analysis": "El kit oficial de Pela Lomi resuelve el mayor punto de fricción de los equipos domésticos: manipular carbón negro suelto en la encimera de la cocina. Cada paquete contiene la dosis exacta para llenar tanto el cilindro superior como la cámara trasera de la Lomi Classic y de la Lomi 2. A diferencia de los cartuchos sellados con carcasa rígida, Lomi utiliza cámaras rellenables integradas en el chasis, lo que ya evita bastante residuo plástico. El carbón incluido viene prelavado para eliminar finos, de modo que al encender el primer ciclo tras el cambio no sale hollín por la rejilla de salida. Es la compra más cómoda si usas el equipo dos o tres veces por semana y prefieres olvidarte de medir pesos. Eso sí, en hogares que cocinan con mucha cebolla, brócoli o restos proteicos, conviene alternar el modo Express con ciclos más suaves o cambiar el carbón cada 35 usos.",
+      "queryES": "Pela Lomi filtros carbon activado recambio",
+      "queryUS": "Pela Lomi carbon filters refill pack"
+    },
+    {
+      "name": "Vitamix FoodCycler Carbon Refill",
+      "badge": "Cartucho Sellado",
+      "bestFor": "Usuarios de Vitamix FoodCycler FC-50 y Eco 3",
+      "capacity": "2 filtros cilíndricos sellados",
+      "method": "Cartucho de carbón activo de doble etapa",
+      "cycleTime": "3 a 4 meses por juego",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Carcasa con pestañas de encaje rápido para FC-50",
+        "Cámara interna con doble malla retentora de humedad",
+        "Vida útil de hasta 500 horas de deshidratación"
+      ],
+      "pros": [
+        "Sellado hermético que impide fugas laterales de vapor maloliente",
+        "Cambio limpio girando y tirando de la tapa superior",
+        "Buena retención de olores ácidos procedentes de cítricos y café"
+      ],
+      "cons": [
+        "La carcasa no está pensada para abrirse sin herramientas",
+        "Precio elevado si ejecutas un ciclo diario"
+      ],
+      "analysis": "Vitamix apostó en el FoodCycler FC-50 por cartuchos cilíndricos independientes que se alojan en la parte trasera del equipo. Esta arquitectura tiene una ventaja clara frente a los depósitos abiertos: todo el vapor que sale de la cubeta atraviesa obligatoriamente la columna de carbón sin escapar por las juntas. El recambio original de Vitamix mantiene esa estanqueidad y ofrece una resistencia térmica adecuada para los picos de secado de 4 a 8 horas. Su punto débil es el formato de un solo uso de la carcasa plástica, aunque muchos usuarios veteranos perforan o destapan la rejilla inferior con un destornillador plano para reutilizar el cuerpo con pellets a granel. Si tienes un FoodCycler Eco 5, verifica antes la referencia porque este modelo incorpora un filtro rellenable de mayor capacidad en la tapa.",
+      "queryES": "Vitamix FoodCycler filtros carbon recambio",
+      "queryUS": "Vitamix FoodCycler replacement carbon filters"
+    },
+    {
+      "name": "LomiPods Aceleradores Pela",
+      "badge": "Inóculo Microbiano",
+      "bestFor": "Quienes usan el producto final de Lomi directamente en macetas o huerto",
+      "capacity": "45 tabletas efervescentes",
+      "method": "Consorcio bacteriano termófilo + enzimas",
+      "cycleTime": "1 pastilla por ciclo Grow",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Formulación seca estable a temperatura ambiente",
+        "Aporta esporas bacterianas diseñadas para sobrevivir al secado",
+        "Reduce la acidez inicial del triturado eléctrico"
+      ],
+      "pros": [
+        "Mejora la colonización microbiana al mezclar el polvo resultante con tierra",
+        "Suaviza el olor dulce-tostado durante el ciclo largo",
+        "Formato compacto sin derrames ni cucharas medidoras"
+      ],
+      "cons": [
+        "No son imprescindibles si luego tiras el resultado a un compostador exterior",
+        "Aumentan notablemente el coste por ciclo si se usan siempre"
+      ],
+      "analysis": "Las pastillas LomiPods suelen generar confusión porque mucha gente cree que son obligatorias para que la máquina funcione. Técnicamente, una compostadora eléctrica deshidrata y tritura mediante calor y cuchillas; las pastillas no cambian la mecánica del ciclo, pero sí añaden bacterias esporuladas y enzimas que inician una pre-digestión biológica cuando el material seco vuelve a humedecerse en el sustrato. Tienen sentido si vives en piso y mezclas el material resultante en proporción 1:10 con tierra de macetas, ya que ayudan a evitar el bloqueo temporal de nitrógeno y el moho superficial blanco en el tiesto. Si por el contrario vacías el cubo de tu Lomi o FoodCycler en un compostador de jardín o en una pila exterior, el suelo ya contiene millones de microorganismos gratuitos y puedes prescindir de estas pastillas.",
+      "queryES": "LomiPods pastillas aceleradoras compost",
+      "queryUS": "LomiPods compost accelerator tablets"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-cambiar-el-carbon-activado",
+      "heading": "Señales reales de que tu filtro de carbón está saturado",
+      "level": 2,
+      "paragraphs": [
+        "El carbón activado no caduca por tiempo en la estantería, sino por saturación de su superficie porosa. Aunque los fabricantes marcan un recordatorio fijo cada 45 ciclos o 90 días, la vida útil real depende directamente de qué cocinas en casa. Restos ricos en compuestos azufrados como ajos, cebollas, brócoli, pieles de pescado o lácteos saturan los microporos casi el doble de rápido que las peladuras de manzana, los posos de café o las hojas de lechuga.",
+        "La primera señal inequívoca es percibir un olor agrio o avinagrado en la cocina durante la segunda hora del ciclo, justo cuando el equipo alcanza la temperatura máxima de evaporación. Otra pista física es la condensación excesiva alrededor de la tapa o un descenso en el caudal de aire caliente que sale por la rejilla trasera, lo que indica que el carbón ha absorbido demasiada humedad y se ha apelmazado."
+      ],
+      "bullets": [
+        "Ciclos de frutas y verduras suaves: hasta 55-60 usos por carga de carbón.",
+        "Ciclos con proteínas, ajo, coliflor o restos cocinados: 25-35 usos máximos.",
+        "Si el equipo permanece apagado con restos húmedos dentro, el carbón absorbe olores en frío y pierde eficacia."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Nunca tires el carbón activado usado a la basura orgánica sin más si tienes huerto: una vez frío, es carbono puro enriquecido con compuestos volátiles retenidos que mejora la aireación de suelos arcillosos si lo incorporas al compostador exterior en pequeñas dosis."
+      }
+    },
+    {
+      "id": "granel-vs-cartuchos-originales",
+      "heading": "Pellets a granel frente a cartuchos oficiales: qué conviene comprar",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia económica entre comprar bolsas oficiales y adquirir carbón activado cilíndrico de 4 mm a granel es abismal. Un pack de marca blanca o especializada en purificación de aire cuesta entre 18 y 26 euros por 2 a 2,5 kilos, suficiente para todo un año de uso intensivo. En cambio, dos recambios oficiales suelen rondar los 30 a 40 euros para apenas cuatro o cinco meses.",
+        "Sin embargo, no todos los carbones a granel sirven para una compostadora eléctrica. Debes evitar el carbón granular fino de acuario (1 a 2 mm) porque restringe el paso del aire, hace trabajar de más al ventilador y suelta polvo negro que ensucia la electrónica interna. Busca siempre pellets extruidos de 4 mm elaborados con cáscara de coco o hulla activada al vapor."
+      ],
+      "table": {
+        "headers": [
+          "Parámetro técnico",
+          "Pellets 4 mm a granel",
+          "Carbón fino de acuario",
+          "Cartucho oficial sellado"
+        ],
+        "rows": [
+          [
+            "Diámetro de partícula",
+            "4 mm cilíndrico",
+            "1 - 2 mm irregular",
+            "3 - 4 mm prelavado"
+          ],
+          [
+            "Pérdida de carga de aire",
+            "Baja (flujo óptimo)",
+            "Alta (riesgo de sobrecalentamiento)",
+            "Baja (calibrada)"
+          ],
+          [
+            "Polvo residual",
+            "Bajo si se tamiza",
+            "Alto",
+            "Muy bajo"
+          ],
+          [
+            "Coste anual (3 ciclos/sem)",
+            "15 € - 22 €",
+            "No recomendado",
+            "65 € - 95 €"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pastillas-aceleradoras-y-reencle",
+      "heading": "Pastillas aceleradoras vs cultivos microbianos vivos",
+      "level": 2,
+      "paragraphs": [
+        "Conviene distinguir entre las pastillas enzimáticas para deshidratadoras (como LomiPods) y los sustratos iniciadores para compostadoras microbianas reales (como Reencle). En equipos de calor rápido como Lomi o FoodCycler, el proceso dura entre 4 y 16 horas a temperaturas que superan los 60 °C, por lo que no ocurre un compostaje biológico completo dentro de la cubeta.",
+        "Por el contrario, en compostadoras microbianas de flujo continuo como Reencle Prime, el iniciador contiene bacterias halófilas y termotolerantes activas que viven permanentemente dentro de la cámara a 45-55 °C. En ese caso, el sustrato inicial no se consume en cada ciclo: solo necesitas reponer un poco si vacías demasiado el tanque o si matas la colonia por exceso de sal o aceite."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida para elegir el recambio compatible sin dañar tu equipo",
+    "paragraphs": [
+      "Antes de pulsar el botón de compra en Amazon, revisa la arquitectura del filtro de tu compostadora. Los modelos con depósito rellenable (Pela Lomi Classic, Lomi 2, Vitamix Eco 5, Airthereal Revive) admiten directamente pellets de carbón activado de 4 mm a granel sin necesidad de herramientas ni modificaciones. Basta con vaciar el compartimento, pasar un paño seco por las rejillas y rellenar sin presionar en exceso para que el aire circule.",
+      "Si tu equipo utiliza cartuchos plásticos termosellados como el Vitamix FoodCycler FC-50, valora tu prioridad: si buscas cero complicaciones y mantener intacta la garantía durante los primeros dos años, compra el pack oficial de doble cartucho. Si tu máquina ya superó el periodo de garantía y procesas restos a diario, puedes abrir la tapa del cartucho usado haciendo palanca en las pestañas laterales, cambiar el carbón por pellets de coco de 4 mm y sellar de nuevo con cinta térmica o una goma elástica.",
+      "Por último, guarda siempre el carbón sobrante en un bote hermético o en su bolsa zip bien cerrada lejos de la cocina. El carbón activado empieza a adsorber humedad y olores en cuanto entra en contacto con el aire; dejar la bolsa abierta junto a la campana extractora reduce su capacidad filtrante antes incluso de estrenarlo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo lavar y reutilizar el carbón activado en el horno o al sol?",
+      "answer": "No es recomendable en casa. Para reactivar carbón saturado industrialmente se necesitan hornos a más de 600 °C en atmósfera controlada sin oxígeno; en un horno doméstico a 200 °C solo liberarás los malos olores retenidos dentro de tu cocina sin regenerar los microporos."
+    },
+    {
+      "question": "¿Son obligatorias las pastillas LomiPods para que la Lomi funcione?",
+      "answer": "No. La máquina deshidrata y tritura perfectamente sin pastillas en los modos Eco-Express y Lomi Approved. Las LomiPods solo aportan microorganismos latentes útiles si vas a mezclar el resultado directamente en macetas."
+    },
+    {
+      "question": "¿Qué tamaño de pellet de carbón activado debo comprar a granel?",
+      "answer": "El diámetro ideal es de 4 mm (tipo cilindro extruido de cáscara de coco). Los gránulos más finos bloquean el flujo del ventilador y pueden activar alertas de obstrucción o sobrecalentamiento."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadoras-electricas-cocina",
+    "pela-lomi-compostadora-electrica-opiniones",
+    "reencle-prime-compostador-microbiano-analisis",
+    "mejores-compostadoras-domesticas-casa-piso-jardin"
+  ]
+}

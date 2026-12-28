@@ -1,0 +1,203 @@
+{
+  "id": 192,
+  "slug": "como-compostar-restos-de-poda-de-frutales-y-olivo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "biotrituradoras-trituradoras",
+  "title": "Cómo Compostar Podas de Frutales, Vid y Olivo en Casa",
+  "metaDescription": "Guía estacional de poda invernal: cómo equilibrar la gran carga de carbono leñoso con nitrógeno (estiércol, café o césped) para crear humus rico.",
+  "primaryKeyword": "compostar poda frutales olivo",
+  "secondaryKeywords": [
+    "triturar poda olivo compost",
+    "compostar sarmientos vid",
+    "viruta arboles frutales"
+  ],
+  "searchIntentSummary": "Guía especializada de podas mediterráneas y huertas frutales.",
+  "amazonBrandsModels": [
+    "Makita UD2500",
+    "Graf Garantia Thermo-King 600L"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "C:N leñosa 100:1",
+    "methodOrPhase": "Triturado + nitrógeno",
+    "cycleOrTemp": "4 a 8 meses"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-04",
+  "publishedAt": "2027-03-04",
+  "updatedAt": "2027-03-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 1035,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las ramas de poda de frutales, sarmientos de vid y olivo tienen una relación carbono-nitrógeno muy alta (entre 80:1 y 120:1) y abundante lignina, por lo que si las apilas enteras tardarán años en deshacerse. Para compostarlas en 4 a 8 meses debes triturarlas con biotrituradora de rodillo o turbina y mezclar 2 partes de viruta leñosa con 1 parte de fuente rica en nitrógeno (estiércol fresco, gallinaza, césped o posos de café).",
+  "comparisonTable": {
+    "caption": "Guía de mezcla para compostar diferentes tipos de poda leñosa",
+    "headers": [
+      "Tipo de poda",
+      "Relación C:N aprox.",
+      "Dificultad de triturado",
+      "Aporte de nitrógeno recomendado"
+    ],
+    "rows": [
+      [
+        "Frutales de hueso y pepita",
+        "80:1 a 100:1",
+        "Media (madera limpia)",
+        "1 parte estiércol/césped por 2 de viruta"
+      ],
+      [
+        "Olivo (ramas y hoja)",
+        "70:1 a 90:1",
+        "Media-alta (hoja coriácea)",
+        "Gallinaza diluida, orujo o restos cocina"
+      ],
+      [
+        "Sarmientos de vid",
+        "100:1 a 120:1",
+        "Fácil en rodillo (fibroso)",
+        "Estiércol de oveja/caballo + riego constante"
+      ],
+      [
+        "Poda enferma (oídio, chancro)",
+        "Variable",
+        "Solo si alcanza >60 °C",
+        "Pila caliente controlada o retirar del huerto"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Makita UD2500",
+      "badge": "Triturado Leñoso",
+      "bestFor": "Triturar ramas de olivo, sarmientos de vid y poda de frutales hasta 45 mm sin ruido excesivo",
+      "capacity": "Ramas hasta 45 mm / cajón 67 L",
+      "method": "Rodillo dentado lento de 2.500 W con retroceso automático",
+      "cycleTime": "Triturado continuo",
+      "priceRange": "€€€",
+      "keySpecs": [
+        "Motor de 2.500 W con rodillo de acero lento (40 rpm) y bajo nivel sonoro",
+        "Función de giro inverso automático si entra un nudo demasiado grueso",
+        "Caja rígida integrada de 67 litros con visor lateral de nivel"
+      ],
+      "pros": [
+        "Machaca la madera abriendo las fibras para que los hongos entren rápido",
+        "Muy silenciosa frente a las trituradoras de cuchillas",
+        "Cajón amplio de 67 L cómodo para trasladar la viruta al compostador"
+      ],
+      "cons": [
+        "Pesa unos 27 kg y requiere suelo firme para moverla",
+        "Las hojas finas de olivo húmedas pueden pasar enteras si no se ajusta la contraplaca"
+      ],
+      "analysis": "Para procesar madera dura de olivo, almendro o frutales de hueso, una biotrituradora de rodillo lento como la Makita UD2500 supera ampliamente a las de cuchillas. En lugar de cortar láminas lisas, el rodillo aplasta y astilla la rama en fragmentos irregulares de 2-3 cm, rompiendo la corteza para que el agua y el micelio fúngico colonicen la madera en semanas. Su cajón de 67 litros recoge toda la viruta sin desperdicios.",
+      "queryES": "Makita UD2500 biotrituradora",
+      "queryUS": "Makita UD2500 electric shredder"
+    },
+    {
+      "name": "Graf Garantia Thermo-King 600L",
+      "badge": "Gran Volumen",
+      "bestFor": "Huertas y parcelas con frutales que generan cientos de litros de viruta en invierno",
+      "capacity": "600 litros",
+      "method": "Compostador térmico de pared aislante Thermolen",
+      "cycleTime": "4 a 6 meses",
+      "priceRange": "€€€",
+      "keySpecs": [
+        "Gran capacidad de 600 litros para alcanzar masa crítica termófila",
+        "Paredes aislantes de Thermolen que conservan el calor en febrero-marzo",
+        "Dos tapas abatibles superiores y trampillas inferiores de extracción"
+      ],
+      "pros": [
+        "Volumen suficiente para mezclar capas gruesas de viruta con nitrógeno",
+        "Mantiene temperaturas de 55-65 °C ideales para ablandar lignina",
+        "Muy estable frente al viento en fincas abiertas"
+      ],
+      "cons": [
+        "Necesita terreno nivelado de al menos 85 x 85 cm",
+        "Conviene añadir malla metálica en la base si hay topillos"
+      ],
+      "analysis": "Las tandas de poda invernal generan de golpe mucho volumen de material estructurante. El Graf Thermo-King de 600 litros ofrece la capacidad y el aislamiento térmico necesarios para que esa mezcla de viruta y estiércol alcance temperaturas altas al final del invierno, logrando un compost oscuro y esponjoso listo para el acolchado de verano.",
+      "queryES": "Graf Garantia Thermo-King 600L compostador",
+      "queryUS": "Graf Thermo-King 600L composter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-triturar-es-obligatorio-en-poda",
+      "heading": "Por qué no debes meter ramas enteras en el compostador",
+      "level": 2,
+      "paragraphs": [
+        "Una rama de olivo o de manzano entera tiene una corteza diseñada por el árbol para repeler la humedad y los ataques de hongos. Si la entierras tal cual en tu compostador, ocupará huecos enormes, bloqueará los volteos y seguirá prácticamente intacta dos años después.",
+        "Pasar la poda por una biotrituradora de rodillo o turbina multiplica por veinte la superficie expuesta de la madera y rompe la barrera impermeable de la corteza. El tamaño ideal de viruta para compostar rápido oscila entre 1 y 3 centímetros."
+      ],
+      "bullets": [
+        "Tritura las ramas en verde o recién podadas (en 48-72 horas): la madera verde se corta con la mitad de esfuerzo que la seca.",
+        "Reserva los troncos de más de 4,5 cm para leña o para enterrar en la base de bancales tipo Hügelkultur.",
+        "Si la poda lleva mucha hoja de olivo, mézclala con las ramas para evitar atranques."
+      ]
+    },
+    {
+      "id": "equilibrar-el-exceso-de-carbono-con-nitrogeno",
+      "heading": "Cómo compensar el carbono leñoso con fuentes rápidas de nitrógeno",
+      "level": 2,
+      "paragraphs": [
+        "La viruta de poda fresca tiene una relación C:N cercana a 100:1, mientras que las bacterias del compost trabajan a pleno rendimiento alrededor de 30:1. Si apilas viruta sola, los microorganismos consumirán todo el nitrógeno disponible y la pila permanecerá fría durante meses.",
+        "La receta práctica consiste en construir capas tipo lasaña: 15 cm de viruta triturada bien humedecida seguidos de 5 cm de material rico en nitrógeno como estiércol de caballo u oveja, gallinaza moderada, recortes frescos de césped, restos de cocina o posos de café recogidos en cafeterías."
+      ],
+      "callout": {
+        "label": "Cuidado con el Robo de Nitrógeno",
+        "text": "Nunca incorpores viruta de poda sin compostar dentro de la tierra del huerto: las bacterias secuestrarán el nitrógeno del suelo para digerir la madera y amarillearán tus cultivos."
+      }
+    },
+    {
+      "id": "particularidades-del-olivo-y-los-sarmientos",
+      "heading": "Particularidades de la poda de olivo y los sarmientos de vid",
+      "level": 2,
+      "paragraphs": [
+        "El olivo presenta hojas pequeñas, cerosas y con compuestos fenólicos que ralentizan ligeramente la descomposición inicial. Si tienes mucha hoja de olivo triturada, conviene remojar el montón previamente durante 24 horas o regar cada capa con agua mezclada con un poco de purín de ortigas o té de compost para despertar la actividad microbiana.",
+        "Los sarmientos de vid son muy fibrosos y elásticos. En biotrituradoras de rodillo se procesan muy bien si se introducen en manojos rectos, produciendo una fibra excelente para mantener la aireación en pilas con muchos restos húmedos de cocina."
+      ]
+    },
+    {
+      "id": "que-hacer-con-ramas-con-plagas-o-hongos",
+      "heading": "Cómo actuar si tus frutales tienen pulgón, oídio, repilo o chancro",
+      "level": 2,
+      "paragraphs": [
+        "Una duda clásica en huertas familiares es si se pueden compostar ramas afectadas por enfermedades fúngicas o plagas. Los insectos blandos como el pulgón mueren al instante durante el triturado y el calentamiento inicial.",
+        "Sin embargo, esporas resistentes de hongos (como verticilosis del olivo, chancro bacteriano o fuego bacteriano en peral y manzano) solo se destruyen si garantizas una fase termófila sostenida por encima de 60 °C durante al menos 5 días en toda la masa, algo difícil en pilas domésticas pequeñas. Si sospechas enfermedades vasculares graves, aparta esas ramas del compost del huerto."
+      ]
+    },
+    {
+      "id": "tiempos-y-usos-del-compost-de-poda",
+      "heading": "Tiempos reales y mejor uso del compost leñoso en la huerta",
+      "level": 2,
+      "paragraphs": [
+        "Incluso bien equilibrada, la lignina de la madera tarda más en transformarse que una peladura de calabacín. En un compostador térmico de 400 a 600 litros obtendrás un compost grueso utilizable como acolchado en 4 meses, y un humus fino tamizable en 6 a 8 meses.",
+        "El compost procedente de poda de frutales es extraordinariamente rico en hongos beneficiosos y ácidos húmicos estables. Resulta el mejor abono posible para devolver al pie de los propios frutales, viñas, arbustos de bayas y fresales."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Es malo compostar hojas de olivo por sus polifenoles?",
+      "answer": "No es tóxico si se mezcla con otros materiales. Aunque las hojas de olivo tardan algo más en degradarse por su cera protectora, una vez compostadas durante 6 meses aportan excelente materia orgánica estable."
+    },
+    {
+      "question": "¿Puedo usar ceniza de leña de poda junto con la viruta?",
+      "answer": "En dosis muy pequeñas sí (un espolvoreado ligero por capa), pero evita echar cubos enteros de ceniza porque alcaliniza en exceso la pila (pH >8,5) y frena a las bacterias."
+    },
+    {
+      "question": "¿Cuánto nitrógeno necesito si no tengo estiércol cerca?",
+      "answer": "Puedes usar gallinaza granulada comercial (un puñado por cada capa de 15 cm), posos de café de bares locales o recortes frescos de césped de primavera."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-biotrituradoras-jardin-ramas-compost",
+    "bosch-axt-25-tc-biotrituradora-turbina",
+    "makita-ud2500-biotrituradora-electrica-analisis",
+    "einhell-gc-rs-2540-rodillo-silenciosa"
+  ]
+}

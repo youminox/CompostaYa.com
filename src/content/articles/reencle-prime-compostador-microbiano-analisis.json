@@ -1,0 +1,244 @@
+{
+  "id": 3,
+  "slug": "reencle-prime-compostador-microbiano-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "compostadoras-electricas",
+  "title": "Reencle Prime: Análisis del Compostador Eléctrico Microbiano",
+  "metaDescription": "Evaluamos Reencle Prime de 14L: digestión real con microorganismos Bacillus en 24h, ruido de 28 dB, sustrato listo para macetas y coste de uso.",
+  "primaryKeyword": "reencle prime compostador",
+  "secondaryKeywords": [
+    "reencle prime opiniones",
+    "compostador microbiano reencle",
+    "reencle amazon",
+    "reencle compost real"
+  ],
+  "searchIntentSummary": "Análisis de modelo específico Reencle Prime en Amazon.",
+  "amazonBrandsModels": [
+    "Reencle Prime",
+    "GEME Bio Composter",
+    "Pela Lomi Classic"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "14 litros (1 kg/día)",
+    "methodOrPhase": "Fermentación microbiana continua",
+    "cycleOrTemp": "24 h (40 - 55 °C)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "8 min de lectura",
+  "wordCount": 1490,
+  "requiresImage": true,
+  "image": "/images/articles/reencle-prime-compostador-microbiano-analisis.webp",
+  "imageAlt": "Compostador eléctrico microbiano Reencle Prime junto a un mueble de cocina de roble con una pala de madera mostrando compost oscuro y húmedo",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "El Reencle Prime es el compostador eléctrico de cocina más convincente si buscas compostaje biológico real y no solo residuos deshidratados. Su cámara de 14 litros mantiene un cultivo vivo de microorganismos Bacillus capaz de digerir hasta 1 kg diario de restos orgánicos en 24 horas con un ruido mínimo de 28 dB, aunque requiere espacio fijo en cocina y permanecer enchufado de forma continua.",
+  "comparisonTable": {
+    "caption": "Reencle Prime frente a GEME Bio Composter y Pela Lomi Classic",
+    "headers": [
+      "Modelo",
+      "Capacidad diaria",
+      "Tecnología",
+      "Nivel sonoro",
+      "Tipo de resultado"
+    ],
+    "rows": [
+      [
+        "Reencle Prime",
+        "14 L (hasta 1 kg/día)",
+        "Cultivo microbiano Bacillus continuo",
+        "28 dB",
+        "Compost vivo oscuro y esponjoso"
+      ],
+      [
+        "GEME Bio Composter",
+        "19 L (hasta 2 kg/día)",
+        "Microorganismos termófilos Kobe",
+        "35 - 40 dB",
+        "Compost vivo muy rápido (6 - 24 h)"
+      ],
+      [
+        "Pela Lomi Classic",
+        "3 L por ciclo",
+        "Deshidratación térmica + molienda",
+        "45 dB",
+        "Biomasa seca (requiere curado en tierra)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Reencle Prime",
+      "badge": "Modelo Analizado",
+      "bestFor": "Familias que buscan compost vivo diario sin ciclos de espera ni malos olores",
+      "capacity": "14 litros (hasta 1 kg/día)",
+      "method": "Fermentación aeróbica microbiana continua",
+      "cycleTime": "24 horas en flujo continuo",
+      "priceRange": "€€€€ / $$$$",
+      "keySpecs": [
+        "Triple sistema de filtración con malla metálica lavable y doble filtro de carbón activado",
+        "Sensor infrarrojo de apertura manos libres en la base y tapa interior transparente",
+        "Cultivo iniciador de cepas Bacillus resistente a sal, ácidos suaves y temperatura"
+      ],
+      "pros": [
+        "Funciona como un cubo de basura vivo: añades restos en cualquier momento sin esperar fin de ciclo",
+        "Silencio sobresaliente de 28 dB que permite tenerlo en cocinas abiertas al salón",
+        "Entrega humus ligero rico en actividad microbiana tras solo 24 horas de digestión"
+      ],
+      "cons": [
+        "Tamaño vertical considerable (46,7 cm de alto) que no cabe bajo encimeras estándar",
+        "Precio elevado y consumo eléctrico permanente de unos 1,2 kWh al día"
+      ],
+      "analysis": "El Reencle Prime resuelve la mayor crítica hacia las compostadoras de encimera convencionales: en lugar de cocinar y moler la comida para obtener un polvo inerte, reproduce a escala doméstica una fermentación aeróbica controlada. Al estrenarlo, hidratas el sustrato iniciador con agua y dejas que la máquina estabilice la colonia de bacterias Bacillus alrededor de 45 °C mientras una pala lenta airea la mezcla sin hacer apenas ruido. A partir de ese momento puedes levantar la tapa mediante el sensor de pie y echar peladuras, restos de fruta, arroz, carne blanda o pescado cocinado. En 24 horas la mezcla ha reducido su volumen hasta en un 90 % y adquiere una textura terrosa oscura. Como el cultivo se autoregenera con los propios nutrientes añadidos, no necesitas comprar sobres iniciadores cada mes; solo extraes con la pala incluida el exceso de compost cuando el nivel sube hasta la marca máxima, dejando siempre un fondo vivo para continuar el proceso.",
+      "queryES": "Reencle Prime compostador electrico",
+      "queryUS": "Reencle Prime home composter"
+    },
+    {
+      "name": "GEME Bio Composter",
+      "badge": "Mayor Capacidad",
+      "bestFor": "Hogares grandes de 4 a 6 personas con alto volumen diario de residuos",
+      "capacity": "19 litros (hasta 2 kg/día)",
+      "method": "Fermentación aeróbica con microbios Kobe",
+      "cycleTime": "6 a 24 horas",
+      "priceRange": "€€€€ / $$$$",
+      "keySpecs": [
+        "Cámara de 19 litros con filtro iónico metálico permanente sin recambios",
+        "Digestión de hasta 2 kg diarios incluyendo restos proteicos y lácteos",
+        "Eje mezclador de acero inoxidable de alto par"
+      ],
+      "pros": [
+        "No requiere comprar filtros de carbón activado nunca gracias a su catalizador permanente",
+        "Dobla la capacidad diaria de carga frente al Reencle Prime"
+      ],
+      "cons": [
+        "Más voluminoso y pesado en cocina o lavadero",
+        "Ligeramente más audible (35-40 dB) y con mayor consumo base"
+      ],
+      "analysis": "El GEME Bio Composter es el rival directo del Reencle Prime dentro del segmento microbiano real. Su gran ventaja técnica reside en el filtro de oxidación metálica permanente, que evita el gasto periódico en cartuchos de carbón activado, y en una cámara de 19 litros capaz de absorber los residuos de una familia numerosa o incluso de un pequeño huerto urbano. A cambio, ocupa bastante más superficie en planta y resulta más ruidoso que los 28 dB casi imperceptibles del Reencle Prime. Si sois una o dos personas o tienes una cocina abierta donde valoras la estética compacta y el silencio absoluto, el Reencle sigue siendo más fácil de integrar.",
+      "queryES": "GEME Bio Composter",
+      "queryUS": "GEME Bio Composter"
+    },
+    {
+      "name": "Pela Lomi Classic",
+      "badge": "Alternativa Compacta",
+      "bestFor": "Encimeras pequeñas y presupuesto más ajustado",
+      "capacity": "3 litros por lote",
+      "method": "Deshidratación térmica y trituración",
+      "cycleTime": "4 a 20 horas",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Tamaño reducido apto para encimera bajo armarios altos",
+        "Tres modos de funcionamiento con cubeta extraíble antiadherente",
+        "Peso ligero de 9 kg frente a los 11 kg del Reencle"
+      ],
+      "pros": [
+        "Cuesta menos de la mitad que un compostador microbiano continuo",
+        "Solo consume electricidad cuando activas un ciclo puntual"
+      ],
+      "cons": [
+        "Hay que esperar horas antes de abrir la tapa y añadir nuevos restos",
+        "Requiere mezcla y curado en tierra antes de usar el producto en plantas"
+      ],
+      "analysis": "Comparar Pela Lomi Classic con Reencle Prime ayuda a entender dos filosofías opuestas. Lomi se enchufa, se llena, tritura durante unas horas y se apaga, lo que reduce el consumo eléctrico total si cocinas poco. Sin embargo, el material seco que entrega carece de la madurez biológica del sustrato que sale del Reencle Prime, y la cubeta de 3 litros obliga a gestionar tandas constantes. Quien tiene jardín o muchas macetas suele amortizar mejor el enfoque continuo del Reencle.",
+      "queryES": "Pela Lomi Classic",
+      "queryUS": "Pela Lomi Classic"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tecnologia-microbiana-bacillus-como-digiere-en-24-horas",
+      "heading": "Tecnología microbiana Bacillus: cómo digiere los restos en 24 horas",
+      "level": 2,
+      "paragraphs": [
+        "El secreto del Reencle Prime no está en unas cuchillas afiladas, sino en el equilibrio térmico y de humedad que mantiene dentro de su cubeta de acero. El cultivo iniciador combina microorganismos halotolerantes y acidotolerantes del género Bacillus junto con una base fibrosa porosa que retiene el oxígeno.",
+        "Cuando introduces restos de comida, las palas giran de forma intermitente a baja velocidad para fragmentar los alimentos reblandecidos y exponerlos al oxígeno ambiental. Al trabajar en torno a 45 °C – 50 °C, la actividad enzimática se multiplica respecto a un compostador frío de jardín sin llegar a esterilizar las bacterias beneficiosas. Por eso el material no se pudre ni genera amoníaco intenso, sino que se mineraliza rápidamente."
+      ],
+      "bullets": [
+        "Humedad óptima del lecho: entre el 35 % y el 50 %; si está muy seco se ralentiza y si se encharca huele.",
+        "Temperatura estable de trabajo: 40 °C a 55 °C mediante resistencia inferior controlada por termostato.",
+        "Reducción real de masa húmeda: entre el 85 % y el 90 % en 24 horas para restos vegetales."
+      ],
+      "callout": {
+        "label": "Consejo de Uso",
+        "text": "Si notas que la mezcla interna se vuelve pastosa tras echar mucha fruta acuosa, añade un puñado de serrín sin tratar, cáscara de arroz o cartón de huevera troceado para recuperar la aireación al instante."
+      }
+    },
+    {
+      "id": "mantenimiento-filtros-y-ruido-real-en-cocina",
+      "heading": "Mantenimiento, filtros de carbón y ruido real en cocina",
+      "level": 2,
+      "paragraphs": [
+        "En el uso cotidiano, el mantenimiento del Reencle Prime es sorprendentemente sencillo si respetas el límite de carga diaria de 1 kilogramo. Cada 15 días conviene retirar la malla metálica superior para enjuagarla bajo el grifo y eliminar el polvillo orgánico que sube con el vapor templado. El filtro de carbón activado situado en la parte trasera dura entre 6 y 9 meses dependiendo de cuánto cocines con ajo, cebolla o pescado.",
+        "En cuanto a acústica, los 28 dB declarados se cumplen en la práctica: el ventilador de extracción y el motor reductor emiten un murmullo más bajo que el compresor de un frigorífico moderno. Puedes tenerlo encendido toda la noche en un apartamento tipo loft sin que resulte molesto."
+      ],
+      "table": {
+        "headers": [
+          "Elemento de mantenimiento",
+          "Frecuencia recomendada",
+          "Coste aproximado"
+        ],
+        "rows": [
+          [
+            "Limpieza de malla metálica superior",
+            "Cada 2 semanas",
+            "0 € (lavable con agua)"
+          ],
+          [
+            "Sustitución de filtro de carbón activado",
+            "Cada 6 - 9 meses",
+            "30 € - 40 € por recambio"
+          ],
+          [
+            "Vaciado parcial del compost maduro",
+            "Cada 3 - 5 semanas",
+            "0 € (dejar siempre hasta línea MIN)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-usar-el-compost-de-reencle-en-plantas-y-huerto",
+      "heading": "Cómo usar el compost de Reencle en plantas y huerto",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el sustrato que extraes del Reencle Prime ya ha pasado por una digestión microbiana real, sigue siendo un compost joven muy concentrado en nutrientes y sales minerales procedentes de la comida cocinada. Aplicarlo directamente como único sustrato en una maceta quemaría las raíces por exceso de conductividad eléctrica.",
+        "La pauta segura recomendada por horticultores y por el propio fabricante es mezclarlo con tierra vegetal, fibra de coco o sustrato universal en una proporción de 1 parte de compost Reencle por cada 4 o 5 partes de tierra (en torno al 20 %). Para semilleros delicados, conviene rebajar esa proporción al 10 % y dejar reposar la mezcla una semana antes de sembrar."
+      ],
+      "bullets": [
+        "Nunca vacíes la cubeta por completo: deja siempre el lecho microbiano hasta la línea mínima.",
+        "Evita echar aceites líquidos en cantidad, huesos duros o huesos de aguacate que puedan trabar la pala.",
+        "Si te vas de vacaciones más de 10 días, activa el modo reposo o desenchúfalo tras secar ligeramente el lecho."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Conclusión práctica: ¿es Reencle Prime para ti?",
+    "paragraphs": [
+      "El Reencle Prime es la opción más equilibrada del mercado para pisos y casas con terraza o huerto urbano que desean compostaje biológico continuo sin tener lombrices ni cubos fermentando al sol. Frente a los deshidratadores como Lomi o FoodCycler, ahorra el trabajo de esperar ciclos y entrega un producto mucho más cercano al humus maduro.",
+      "Solo debes tener en cuenta dos requisitos antes de comprarlo en Amazon: necesitas un hueco libre en el suelo o en una mesa auxiliar de unos 33 x 30 cm con toma de corriente cercana, y debes asumir un gasto eléctrico continuo cercano a 6 o 7 euros al mes. Si generas residuos orgánicos a diario y valoras el silencio absoluto, cumple con creces lo que promete."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Reencle Prime necesita comprar bacterias iniciadoras cada mes?",
+      "answer": "No. El paquete iniciador viene incluido en la caja y la colonia de microorganismos se mantiene viva de forma indefinida mientras sigas alimentándola con restos orgánicos y dejes sustrato base por encima de la línea mínima al vaciar."
+    },
+    {
+      "question": "¿Puedo tirar restos de carne, pescado o comida cocinada en el Reencle?",
+      "answer": "Sí, admite pequeñas cantidades de carne blanda, pescado sin espinas gruesas, pan, pasta y sobras cocinadas, aunque conviene equilibrar la sal y la grasa añadiendo restos vegetales ricos en fibra como peladuras o posos de café."
+    },
+    {
+      "question": "¿Qué ocurre si se va la luz unas horas en casa?",
+      "answer": "Si el corte dura unas horas, el cultivo microbiano entra en latencia sin morir. Al volver la electricidad, el sistema retoma la temperatura y la aireación de forma automática sin necesidad de reiniciar el cultivo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadoras-electricas-cocina",
+    "pela-lomi-compostadora-electrica-opiniones",
+    "mejores-compostadoras-domesticas-casa-piso-jardin",
+    "vitamix-foodcycler-fc-50-analisis"
+  ]
+}

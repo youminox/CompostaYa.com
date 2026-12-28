@@ -1,0 +1,206 @@
+{
+  "id": 56,
+  "slug": "temperatura-ideal-del-compost-como-medirla",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termometros-medidores-compost",
+  "title": "Temperatura Ideal del Compost: Cómo Leer tu Termómetro",
+  "metaDescription": "Rangos mesófilo (20–40 °C), termófilo óptimo (55–65 °C) y zona de peligro (>70 °C donde mueren bacterias buenas): dónde pinchar el vástago.",
+  "primaryKeyword": "temperatura ideal del compost",
+  "secondaryKeywords": [
+    "grados compost fase termofila",
+    "como usar termometro compost",
+    "compost demasiado caliente"
+  ],
+  "searchIntentSummary": "Guía técnica pilar sobre monitoreo térmico.",
+  "amazonBrandsModels": [
+    "REOTEMP Backyard 20\"",
+    "Garden Weasel Compost Thermometer"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Núcleo 55 - 65 °C (3+ días)",
+    "methodOrPhase": "Mesófila -> Termófila -> Maduración",
+    "cycleOrTemp": "Peligro térmico > 70 °C"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1115,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La temperatura ideal del compost en su fase activa termófila se sitúa entre 55 y 65 °C durante al menos 3 días seguidos, rango suficiente para eliminar semillas de malas hierbas y patógenos sin dañar a los microorganismos útiles. Por debajo de 40 °C el proceso es lento (mesófilo), y por encima de 70 °C mueren las bacterias beneficiosas, por lo que conviene voltear la pila de inmediato.",
+  "comparisonTable": {
+    "caption": "Fases térmicas del compostaje y lectura práctica en termómetro de vástago",
+    "headers": [
+      "Rango de temperatura",
+      "Fase biológica",
+      "Qué está ocurriendo en la pila",
+      "Acción recomendada"
+    ],
+    "rows": [
+      [
+        "10 a 20 °C",
+        "Latente / Fría",
+        "Actividad microbiana muy lenta o pila recién montada",
+        "Revisar humedad (50–60 %) y añadir nitrógeno verde"
+      ],
+      [
+        "20 a 45 °C",
+        "Mesófila",
+        "Bacterias y hongos iniciales consumen azúcares simples",
+        "Dejar trabajar; subirá sola si el volumen es > 0,5 m³"
+      ],
+      [
+        "45 a 65 °C (Óptimo 55–65 °C)",
+        "Termófila activa",
+        "Descomposición rápida de celulosa y muerte de patógenos/semillas",
+        "Mantener 3–5 días y voltear cuando empiece a bajar de 50 °C"
+      ],
+      [
+        "> 70 °C",
+        "Sobrecalentamiento crítico",
+        "Muerte masiva de bacterias útiles y riesgo de pérdida de N",
+        "Voltear de inmediato para disipar calor y airear"
+      ],
+      [
+        "20 a 30 °C (tras fase caliente)",
+        "Maduración / Curado",
+        "Actinomicetos, hongos y lombrices estabilizan el humus",
+        "Dejar reposar 3–4 semanas antes de tamizar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "REOTEMP Backyard 20\"",
+      "badge": "Estándar Pro",
+      "bestFor": "Compostadores de jardín y pilas de tamaño medio (hasta 1 m³)",
+      "capacity": "Vástago 50 cm (20 pulgadas)",
+      "method": "Bimetálico analógico en acero inoxidable",
+      "cycleTime": "Lectura en 30-45 s",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Dial hermético antiniebla con 3 zonas de color (Steady, Active, Hot)",
+        "Rango de medición de 0 a 200 °F / -18 a 93 °C",
+        "Vástago grueso de 6 mm resistente a flexión en pilas densas"
+      ],
+      "pros": [
+        "Lectura muy clara de un vistazo gracias al código de colores",
+        "Acero inoxidable 304 duradero frente a ácidos orgánicos",
+        "No usa pilas y es recalibrable con tuerca trasera"
+      ],
+      "cons": [
+        "La versión estándar de EE. UU. viene en °F (busca la versión °C si prefieres Celsius)",
+        "Para pilas gigantes de granja conviene el modelo de 36 pulgadas"
+      ],
+      "analysis": "El REOTEMP Backyard de 50 cm es el termómetro de referencia en compostaje doméstico porque resuelve los dos fallos habituales de los termómetros baratos de cocina: la condensación interna en la esfera y la fragilidad del vástago. Su tubo de acero inoxidable de 6 mm penetra sin doblarse en pilas compactas con ramas trituradas, alcanzando exactamente el centro térmico de un compostador estándar de 300 a 600 litros. La escala dividida en zonas te indica de inmediato si la pila está en fase mesófila, termófila activa o entrando en peligro por encima de los 70 °C.",
+      "queryES": "REOTEMP termometro compost 50 cm",
+      "queryUS": "REOTEMP Backyard 20 inch Compost Thermometer"
+    },
+    {
+      "name": "Garden Weasel Compost Thermometer",
+      "badge": "Lectura Dual °C/°F",
+      "bestFor": "Seguimiento sencillo de temperatura en compostadores domésticos",
+      "capacity": "Vástago largo de acero inoxidable",
+      "method": "Termómetro analógico de esfera amplia",
+      "cycleTime": "Lectura en 45 s",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Doble escala visible en grados Celsius y Fahrenheit",
+        "Esfera amplia de fácil lectura sin agacharse en exceso",
+        "Punta afilada para inserción limpia en capas fibrosas"
+      ],
+      "pros": [
+        "Escala en °C muy cómoda para usuarios de España y Latinoamérica",
+        "Precio contenido con buena precisión (±2 °C)",
+        "Sin baterías ni electrónica sensible a la lluvia"
+      ],
+      "cons": [
+        "Vástago algo más fino que el REOTEMP si hay ramas muy duras",
+        "Conviene guardar o proteger de golpes directos en la esfera"
+      ],
+      "analysis": "El termómetro de compost Garden Weasel es una alternativa práctica y económica para quienes buscan lectura directa en grados Celsius sin complicarse con conversiones. Su esfera amplia muestra con claridad el salto desde la zona tibia hasta el umbral termófilo de 55 °C, permitiéndote decidir con criterio el momento exacto del volteo. Al tener una punta bien mecanizada, entra con suavidad en compostadores de plástico o madera sin desgarrar las bolsas de aire internas.",
+      "queryES": "Garden Weasel termometro compost",
+      "queryUS": "Garden Weasel Compost Thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-medir-la-temperatura-del-compost",
+      "heading": "Por qué medir la temperatura transforma la velocidad y seguridad del compost",
+      "level": 2,
+      "paragraphs": [
+        "A simple vista, dos pilas de compost pueden parecer idénticas por fuera mientras una está fría a 22 °C y la otra hierve a 60 °C en su interior. Medir la temperatura con un termómetro de vástago largo es la forma más objetiva de saber si tus microorganismos están trabajando a pleno rendimiento o si la pila se ha bloqueado por falta de agua, aire o nitrógeno.",
+        "Además, alcanzar y sostener la fase termófila higieniza el abono: entre 55 y 65 °C durante al menos 72 horas consecutivas se destruyen la mayoría de semillas de malas hierbas (como cenizo o amaranto), esporas de hongos de jardín y bacterias patógenas."
+      ]
+    },
+    {
+      "id": "las-cuatro-fases-termicas-explicadas",
+      "heading": "De 20 °C a 70 °C: qué ocurre en cada fase térmica",
+      "level": 2,
+      "paragraphs": [
+        "Al montar una pila equilibrada, las bacterias mesófilas arrancan entre 20 y 40 °C consumiendo los azúcares y almidones más fáciles. Su propia respiración genera calor residual que, si la pila tiene suficiente masa aislante, eleva la temperatura en 24–48 horas hasta superar los 45 °C.",
+        "Entre 45 y 65 °C dominan las bacterias termófilas, capaces de atacar fibras de celulosa y hemicelulosa a gran velocidad. Sin embargo, si el calor sigue subiendo y rebasa los 70 °C, entras en zona de peligro: la mayoría de microorganismos beneficiosos mueren o esporulan, el proceso se detiene de golpe y el nitrógeno se volatiliza."
+      ],
+      "callout": {
+        "label": "Regla del Volumen",
+        "text": "Para alcanzar fase termófila (55–65 °C) de forma sostenida necesitas un volumen mínimo de unos 300 a 500 litros (aprox. 80x80x80 cm) montado de una vez. Los compostadores pequeños alimentados poco a poco suelen compostar en frío (20–35 °C) y también funcionan, aunque tardan más."
+      }
+    },
+    {
+      "id": "como-y-donde-pinchar-el-termometro",
+      "heading": "Dónde y cómo pinchar el termómetro para no obtener lecturas falsas",
+      "level": 2,
+      "paragraphs": [
+        "Un error habitual es clavar el termómetro apenas 10 cm en la parte superior o cerca de las paredes del compostador, donde el aire exterior enfría la mezcla. Debes introducir el vástago completo (40 a 50 cm) en ángulo ligeramente descendente hacia el núcleo geométrico de la pila y esperar de 30 a 45 segundos hasta que la aguja se estabilice.",
+        "Si tienes una pila alargada o un cajón ancho, toma tres medidas en puntos distintos del centro para verificar que el calentamiento es homogéneo. Nunca fuerces el vástago si notas un tope duro: podrías estar chocando con una rama gruesa o una piedra y doblar la sonda."
+      ]
+    },
+    {
+      "id": "cuando-voltear-segun-la-curva-del-termometro",
+      "heading": "Cuándo voltear exactamente la pila según la lectura del dial",
+      "level": 2,
+      "paragraphs": [
+        "El termómetro te indica el momento exacto del volteo sin tener que adivinar por calendario. Cuando la pila alcance los 55–65 °C, déjala trabajar entre 3 y 5 días para higienizar el núcleo. En cuanto notes que la aguja empieza a descender por debajo de 48–50 °C (señal de que se agotó el oxígeno o el alimento fácil en el centro), es momento de voltear.",
+        "Al voltear, lleva los bordes exteriores fríos hacia el centro y el núcleo ya procesado hacia fuera. Verás que en 24 horas la temperatura vuelve a subir a 55 °C. Tras dos o tres picos térmicos sucesivos, aunque voltees y humedezcas, la temperatura ya no pasará de 30–35 °C: eso significa que el compost ha entrado en fase de maduración."
+      ]
+    },
+    {
+      "id": "que-hacer-si-no-calienta-o-si-se-pasa-de-70-c",
+      "heading": "Soluciones rápidas si no sube de 30 °C o si supera los 70 °C",
+      "level": 2,
+      "paragraphs": [
+        "Si tras 4 días tu pila nueva no pasa de 25–30 °C, comprueba tres cosas: volumen insuficiente, sequedad (menos del 40 % de agua) o falta de nitrógeno. Añade restos verdes frescos, posos de café o un poco de estiércol y riega mientras volteas.",
+        "Por el contrario, si el dial marca 68–72 °C —algo frecuente cuando se usa mucha gallinaza o césped fresco—, voltea inmediatamente para liberar vapor, extiende la pila un par de horas o añade carbono seco (viruta o paja) para frenar la combustión biológica."
+      ],
+      "bullets": [
+        "Temperatura ideal para vermicomposteras: 15 a 25 °C (por encima de 32 °C las lombrices mueren; nunca busques fase termófila con lombrices dentro)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es obligatorio que mi compost alcance 60 °C para que sea buen abono?",
+      "answer": "No es obligatorio. El compostaje en frío (20–35 °C) produce un abono excelente lleno de vida microbiana, pero tarda de 6 a 12 meses y no destruye las semillas de malas hierbas."
+    },
+    {
+      "question": "¿Por qué sale humo blanco de la pila al voltearla en invierno?",
+      "answer": "No es humo, es vapor de agua caliente chocando con el aire frío. Es una señal estupenda de que el núcleo está activo entre 50 y 65 °C."
+    },
+    {
+      "question": "¿Puedo usar un termómetro de cocina digital para medir el compost?",
+      "answer": "Los de cocina tienen sondas muy cortas (10–15 cm) que solo miden la capa superficial fría y su electrónica suele estropearse con la humedad exterior. Un termómetro de vástago de 50 cm es mucho más preciso."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termometros-medidores-humedad-compost",
+    "reotemp-termometro-compost-acero-inoxidable",
+    "por-que-mi-compost-huele-mal-solucion-rapida",
+    "como-eliminar-mosquitas-de-la-fruta-en-el-compost"
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "id": 82,
+  "slug": "como-medir-humedad-del-compost-prueba-del-puno",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termometros-medidores-compost",
+  "title": "Humedad Óptima del Compost (45–60%): Prueba del Puño y Sondas",
+  "metaDescription": "Cómo comprobar en 5 segundos si tu compost está como una esponja escurrida y cómo calibrar sondas de humedad profunda para evitar zonas muertas.",
+  "primaryKeyword": "humedad ideal compost prueba puno",
+  "secondaryKeywords": [
+    "test esponja compostaje",
+    "compost muy seco o humedo",
+    "medir agua pila abono"
+  ],
+  "searchIntentSummary": "Guía práctica de control hídrico del compostaje.",
+  "amazonBrandsModels": [
+    "REOTEMP Garden and Compost Moisture Meter",
+    "XLUX T10"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "45 % – 60 % Humedad",
+    "methodOrPhase": "Prueba del Puño / Sonda",
+    "cycleOrTemp": "Película fina aeróbica"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-08",
+  "publishedAt": "2027-01-08",
+  "updatedAt": "2027-01-08",
+  "readTime": "5 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La humedad ideal de una pila de compost oscila entre el 45 % y el 60 % en peso, equivalente al tacto de una esponja bien escurrida. Si al apretar un puñado del interior de la pila caen varias gotas seguidas, hay exceso de agua y riesgo anaeróbico; si el material se desmorona al abrir la mano sin dejar humedad en la palma, las bacterias han detenido la descomposición por sequedad.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido de humedad en el compostaje doméstico",
+    "headers": [
+      "Resultado de la prueba del puño",
+      "Humedad estimada",
+      "Estado biológico de la pila",
+      "Acción correctora inmediata"
+    ],
+    "rows": [
+      [
+        "Se deshace al abrir la mano, sin brillo",
+        "< 35 %",
+        "Latencia microbiana, pila fría y lenta",
+        "Riego fino por capas al voltear"
+      ],
+      [
+        "Mantiene forma compacta, palma húmeda, 0–2 gotas",
+        "45 % – 60 %",
+        "Actividad aeróbica óptima y fase termófila",
+        "Mantener rutina y tapar para evitar evaporación"
+      ],
+      [
+        "Gotea al apretar suave, textura pastosa",
+        "65 % – 75 %",
+        "Desplazamiento de oxígeno, olor agrio inicial",
+        "Mezclar cartón troceado, paja u hojas secas"
+      ],
+      [
+        "Escurre chorro oscuro, aspecto fangoso",
+        "> 75 %",
+        "Anaerobiosis y pudrición (amoníaco/ácido sulfhídrico)",
+        "Volteo completo + 30 % de estructurante seco"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "REOTEMP Garden and Compost Moisture Meter",
+      "badge": "Sonda Profesional de Compost",
+      "bestFor": "Pilas de jardín de más de 400 L y usuarios que buscan calibración real",
+      "capacity": "Vástago de acero inoxidable de 38 cm o 61 cm",
+      "method": "Medición de conductividad calibrable con dial 1–10",
+      "cycleTime": "Lectura instantánea sin pilas",
+      "priceRange": "€€€",
+      "keySpecs": [
+        "Rueda de calibración en el cabezal para ajustar según tipo de mezcla",
+        "Vástago largo de acero inoxidable resistente a ácidos orgánicos",
+        "Funciona con 1 pila AAA para lectura estable en suelos y compost"
+      ],
+      "pros": [
+        "Llega al núcleo real de pilas profundas sin tener que excavar",
+        "Permite recalibrar el punto húmedo según la salinidad de tu mezcla",
+        "Construcción robusta pensada específicamente para compost, no solo macetas"
+      ],
+      "cons": [
+        "Precio elevado comparado con medidores básicos de jardinería",
+        "Requiere limpiar la punta tras cada uso para evitar lecturas erróneas"
+      ],
+      "analysis": "La mayoría de higrómetros baratos de jardín fallan en el compost porque están diseñados para tierra mineral compacta y se corroen con los ácidos húmicos. El medidor de humedad de REOTEMP resuelve ambos problemas mediante un vástago largo de acero inoxidable y un dial de calibración manual. Antes de usarlo por primera vez, preparas una muestra que pase la prueba del puño (esponja escurrida), introduces la sonda y ajustas el dial para fijar ese punto como referencia óptima en tu pila concreta. A partir de ahí, puedes comprobar en segundos si el centro del compostador está seco mientras la superficie parece húmeda, evitando volteos innecesarios.",
+      "queryES": "REOTEMP compost moisture meter",
+      "queryUS": "REOTEMP Garden and Compost Moisture Meter"
+    },
+    {
+      "name": "XLUX T10",
+      "badge": "Opción Básica Económica",
+      "bestFor": "Macetas, bancales superficiales y compostadores pequeños de balcón",
+      "capacity": "Sonda única de 18 cm",
+      "method": "Medidor analógico de humedad sin pilas",
+      "cycleTime": "Lectura en 5 segundos",
+      "priceRange": "€",
+      "keySpecs": [
+        "Escala visual de 1 a 10 dividida en zonas seca, húmeda y mojada",
+        "No requiere baterías ni mantenimiento complejo",
+        "Punta única que daña menos las raíces en sustratos terminados"
+      ],
+      "pros": [
+        "Muy barato y fácil de interpretar de un vistazo",
+        "Útil para comprobar la humedad del humus ya cosechado o en vermicomposteras"
+      ],
+      "cons": [
+        "Longitud insuficiente (18 cm) para alcanzar el centro de un compostador de 400 L",
+        "Sensible a bolsas de aire en pilas con muchas ramas o cáscaras"
+      ],
+      "analysis": "El XLUX T10 es un clásico higrómetro analógico de jardinería que cumple bien cuando trabajas con vermicompostadoras de bandejas, compostadores de balcón o sustratos mezclados con humus maduro. Su varilla de 18 cm no llega al corazón de una pila grande de jardín, pero sirve como indicador rápido en los primeros palmos o tras tamizar el abono. Al funcionar por diferencia de potencial entre metales sin pilas, necesita que el material esté ligeramente presionado alrededor de la punta para marcar correctamente; si la pila tiene huecos de aire por presencia de ramas gruesas, la aguja caerá artificialmente hacia la zona seca.",
+      "queryES": "XLUX T10 medidor humedad suelo",
+      "queryUS": "XLUX T10 soil moisture meter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-el-rango-45-60",
+      "heading": "Por qué las bacterias necesitan exactamente entre 45 % y 60 % de agua",
+      "level": 2,
+      "paragraphs": [
+        "Los microorganismos responsables del compostaje —bacterias mesófilas, termófilas y actinomicetos— no comen materia seca directamente: absorben nutrientes disueltos en la fina película de agua que recubre cada partícula orgánica. Cuando la humedad cae por debajo del 40 %, esa película se rompe, las bacterias forman esporas latentes y la temperatura de la pila desciende hasta igualarse con el ambiente.",
+        "En el extremo contrario, cuando el contenido de agua supera el 65 %, el líquido desplaza al aire de los poros entre restos vegetales. Sin oxígeno libre, mueren las bacterias aeróbicas eficientes y toman el relevo microorganismos anaeróbicos que fermentan la materia lentamente, generando ácido butírico, sulfuro de hidrógeno (olor a huevo podrido) y lixiviados ácidos que arruinan la estructura del abono."
+      ]
+    },
+    {
+      "id": "como-hacer-prueba-del-puno-paso-a-paso",
+      "heading": "Cómo hacer la prueba del puño paso a paso sin equivocarte",
+      "level": 2,
+      "paragraphs": [
+        "La capa superficial de cualquier compostador engaña: el sol o el viento la secan rápido, mientras que el centro puede estar empapado. Para tomar una muestra fiable, aparta los primeros 15 o 20 centímetros con una pala o aireador y coge un puñado de material del núcleo activo (usa guantes de jardinería si la pila está caliente).",
+        "Aprieta el puñado con firmeza durante tres segundos y observa qué sucede entre tus dedos. Si no sale agua líquida pero notas la palma claramente húmeda y al abrir la mano la bola mantiene su forma sin deshacerse, estás en la zona ideal del 50–55 %. Si caen una o dos gotas sueltas, sigues en un margen seguro cercano al 60 %. Si escurre un hilillo continuo o la masa queda embarrada como plastilina, debes incorporar material marrón seco de inmediato."
+      ],
+      "bullets": [
+        "Muestra siempre del interior (15–25 cm de profundidad), nunca de la corteza superior.",
+        "Repite la prueba en dos puntos distintos si el compostador supera los 400 litros.",
+        "En vermicomposteras con Eisenia fetida, el rango óptimo sube ligeramente al 65–75 % porque las lombrices respiran a través de la piel húmeda."
+      ]
+    },
+    {
+      "id": "como-calibrar-y-usar-sondas-profundas",
+      "heading": "Uso y calibración de sondas de humedad profunda en pilas grandes",
+      "level": 2,
+      "paragraphs": [
+        "Las sondas de humedad miden en realidad la conductividad eléctrica del medio, no el porcentaje gravimétrico puro de agua. Esto significa que un compost rico en sales minerales o restos de cocina marcará más humedad que una pila cargada de serrín y hojas secas aunque ambas tengan el mismo contenido hídrico real.",
+        "Para obtener lecturas consistentes, calibra tu sonda frente a la prueba del puño. Introduce la varilla en un punto donde ya hayas verificado manualmente que la textura es de esponja escurrida y anota el valor del dial (o ajusta el potenciómetro si tu modelo lo permite, como en la sonda REOTEMP). Inserta la sonda en ángulo oblicuo en tres puntos alrededor del centro y limpia el vástago con un paño seco después de cada medición para evitar que la corrosión por ácidos orgánicos falsee futuras lecturas."
+      ],
+      "callout": {
+        "label": "Dato Clave",
+        "text": "Un síntoma clásico de falta de agua son las colonias blancas secas y polvorientas de actinomicetos en los bordes: indican que la pila estuvo caliente pero se está quedando por debajo del 40 % de humedad."
+      }
+    },
+    {
+      "id": "corregir-compost-seco-sin-encharcar",
+      "heading": "Cómo hidratar una pila seca sin crear bolsas de lodo",
+      "level": 2,
+      "paragraphs": [
+        "Echar un cubo de agua directamente desde arriba es el error más común al rescatar un compost seco. El agua busca el camino más fácil, escurre por los laterales hacia el suelo sin mojar el núcleo hidrofóbico y deja el fondo encharcado.",
+        "La forma correcta consiste en hidratar por capas mientras volteas o aireas la pila. A medida que mueves el material con una horca o aireador de espiral, pulveriza agua con regadera de alcachofa fina o manguera en modo lluvia suave, añadiendo también restos frescos acuosos (peladuras de melón, lechuga, posos de café húmedos). Espera 24 horas y vuelve a comprobar con la prueba del puño antes de añadir más agua."
+      ]
+    },
+    {
+      "id": "diferencias-vermicompost-y-compost-termofilo",
+      "heading": "Humedad en compostaje termófilo frente a vermicompostaje",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la regla de la esponja escurrida aplica a ambos sistemas, el margen operativo cambia según el organismo protagonista. En pilas termófilas de jardín (45–65 °C), un 50 % de humedad maximiza el intercambio gaseoso y evita que el peso del agua colapse la estructura porosa durante la fase de calentamiento intenso.",
+        "En cambio, en bandejas de vermicompostaje con lombriz roja californiana (Eisenia fetida), el entorno debe mantenerse más húmedo, entre el 65 % y el 75 %. Las lombrices carecen de pulmones y realizan el intercambio gaseoso a través de la cutícula húmeda; si el lecho baja del 55 %, dejan de reproducirse y migran hacia el fondo buscando condensación. En estos sistemas conviene colocar una manta de cáñamo o cartón húmedo sobre la superficie para frenar la evaporación sin saturar el drenaje."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cada cuánto tiempo debo revisar la humedad del compost?",
+      "answer": "En verano o climas secos conviene hacer la prueba del puño cada 7 a 10 días, coincidiendo con el aporte de restos de cocina. En invierno o dentro de compostadores cerrados bien aislados, basta con revisarla cada 3 semanas."
+    },
+    {
+      "question": "¿Sirve el agua de lluvia o de grifo para regar el compost?",
+      "answer": "El agua de lluvia es ideal porque no contiene cloro ni exceso de cal. Si usas agua de grifo muy clorada, déjala reposar 24 horas en una regadera abierta antes de aplicarla para no dañar las bacterias beneficiosas de la capa superior."
+    },
+    {
+      "question": "¿Por qué mi compostador gotea líquido oscuro por abajo si arriba está seco?",
+      "answer": "Ocurre cuando falta material estructurante marrón (ramitas, cartón, hojas secas) en el fondo. Los restos verdes se aplastan por su propio peso, expulsan jugo hacia la base y el núcleo queda compacto, impidiendo que la humedad se reparta de forma uniforme."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termometros-medidores-humedad-compost",
+    "reotemp-termometro-compost-acero-inoxidable",
+    "por-que-mi-compost-huele-mal-solucion-rapida",
+    "como-eliminar-mosquitas-de-la-fruta-en-el-compost"
+  ]
+}

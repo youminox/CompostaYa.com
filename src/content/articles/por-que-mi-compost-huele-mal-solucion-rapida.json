@@ -1,0 +1,202 @@
+{
+  "id": 54,
+  "slug": "por-que-mi-compost-huele-mal-solucion-rapida",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termometros-medidores-compost",
+  "title": "Por Qué Mi Compost Huele Mal (Podrido o Amoníaco) y Solución",
+  "metaDescription": "Diagnóstico exacto según el tipo de olor: huevos podridos (anaeróbico/agua) vs amoníaco (exceso de nitrógeno) y protocolo de rescate en 24 horas.",
+  "primaryKeyword": "por que mi compost huele mal",
+  "secondaryKeywords": [
+    "quitar mal olor compostador",
+    "compost olor amoniaco",
+    "composta apesta solucion"
+  ],
+  "searchIntentSummary": "Guía de resolución de problemas de altísimo volumen de búsqueda.",
+  "amazonBrandsModels": [
+    "Luster Leaf Compost Crank",
+    "REOTEMP Garden and Compost Moisture Meter"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Humedad 50-60% / C:N 25:1-30:1",
+    "methodOrPhase": "Diagnóstico olfativo y rescate aeróbico",
+    "cycleOrTemp": "Corrección de olor en 24 - 48 horas"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1110,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un compost sano huele únicamente a tierra húmeda de bosque. Si huele a huevos podridos o alcantarilla, sufre falta de oxígeno y exceso de agua (> 65 % humedad) que provoca fermentación anaeróbica. Si huele a amoníaco u orina, tiene exceso de nitrógeno (césped fresco o estiércol). En ambos casos, mezcla material marrón seco (cartón o viruta) y airea a fondo para eliminar el olor en 24 a 48 horas.",
+  "comparisonTable": {
+    "caption": "Tabla de diagnóstico rápido según el olor del compostador",
+    "headers": [
+      "Olor detectado",
+      "Causa biológica exacta",
+      "Indicador físico",
+      "Acción de rescate inmediata"
+    ],
+    "rows": [
+      [
+        "Huevos podridos / alcantarilla",
+        "Anaerobiosis por exceso de agua o compactación (ácido sulfhídrico)",
+        "Masa apelmazada, brillante y fría (< 30 °C)",
+        "Voltear entero + añadir 30 % de cartón, hojas secas o viruta"
+      ],
+      [
+        "Amoníaco / orina fuerte",
+        "Exceso de nitrógeno (C:N < 15:1) y volatilización de NH3",
+        "Pila muy caliente (> 65 °C) con mucho césped o gallinaza",
+        "Incorporar carbono seco (paja, papel, serrín) + regar suave si está seco"
+      ],
+      [
+        "Vinagre agrio / encurtido",
+        "Inicio de fermentación láctica anaeróbica en restos de fruta",
+        "Acidez alta (pH < 5,0) en capa superficial húmeda",
+        "Airear con espiral y cubrir con 5 cm de tierra o hojas secas"
+      ],
+      [
+        "Carne o queso en descomposición",
+        "Inclusión de proteína animal en compostador aeróbico abierto",
+        "Presencia de moscas y larvas en superficie",
+        "Retirar restos cárnicos o enterrarlos profundo cubiertos con marrón"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Luster Leaf Compost Crank",
+      "badge": "Aireador Espiral",
+      "bestFor": "Oxigenar el núcleo de compostadores cerrados sin vaciarlos",
+      "capacity": "Longitud 86 cm",
+      "method": "Barrena manual en espiral de acero",
+      "cycleTime": "Aireación en 3 minutos",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Varilla de acero revestido con mango ergonómico giratorio",
+        "Diseño en sacacorchos que levanta material del fondo a la superficie",
+        "Apto para compostadores verticales de 300 a 800 L"
+      ],
+      "pros": [
+        "Rompe bolsas anaeróbicas profundas sin desmontar el cajón",
+        "Mucho menos esfuerzo físico que voltear con horca",
+        "Permite mezclar material marrón seco hacia el centro húmedo"
+      ],
+      "cons": [
+        "Se frena si encuentra ramas gruesas sin triturar",
+        "No sustituye al vaciado total si la base está encharcada"
+      ],
+      "analysis": "Cuando un compostador vertical empieza a oler mal, el problema casi siempre está en el tercio inferior, donde el peso aplasta los restos y expulsa el aire. Meter una pala o una horca dentro de un cajón de 400 litros es incómodo y poco efectivo. El Luster Leaf Compost Crank resuelve este problema con una espiral metálica que se enrosca girando la manivela superior y, al tirar hacia arriba, extrae los restos pegajosos del fondo mezclándolos con las capas superiores más secas. En tres minutos de uso semanal introduces oxígeno en todo el perfil y devuelves la actividad aeróbica sin malos olores.",
+      "queryES": "aireador compost espiral Luster Leaf",
+      "queryUS": "Luster Leaf Compost Crank"
+    },
+    {
+      "name": "REOTEMP Garden and Compost Moisture Meter",
+      "badge": "Medidor Humedad",
+      "bestFor": "Detectar exceso de agua en el núcleo antes de que huela",
+      "capacity": "Sonda de 38 cm (15 pulgadas)",
+      "method": "Sensor analógico de humedad en profundidad",
+      "cycleTime": "Lectura instantánea",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Escala de 1 a 10 calibrada para compost y suelo",
+        "Vástago largo para medir dentro de la pila, no solo arriba",
+        "Funciona sin pilas mediante diferencial eléctrico natural"
+      ],
+      "pros": [
+        "Evita regar por error una pila que ya está saturada en el fondo",
+        "Permite verificar la zona óptima de humedad (50–60 %)",
+        "Construcción robusta para uso exterior continuo"
+      ],
+      "cons": [
+        "En materiales muy sueltos con grandes huecos de aire marca de menos",
+        "Conviene limpiar la punta tras cada medición"
+      ],
+      "analysis": "A simple vista la superficie de un compostador puede parecer seca mientras el corazón de la pila está empapado al 75 % y entrando en pudrición anaeróbica. El medidor de humedad REOTEMP con sonda de 38 cm te permite comprobar el estado real del interior en segundos sin meter la mano. Manteniendo la lectura en el tramo medio-alto de la escala (equivalente al 50–60 % de humedad real) previenes tanto el estancamiento por encharcamiento como la paralización por sequía, eliminando de raíz el 90 % de los problemas de olor.",
+      "queryES": "medidor humedad compost sonda larga REOTEMP",
+      "queryUS": "REOTEMP Garden and Compost Moisture Meter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-compost-sano-no-huele-mal",
+      "heading": "Por qué el compost bien gestionado nunca huele a basura",
+      "level": 2,
+      "paragraphs": [
+        "Existe el mito extendido de que hacer compost en casa implica soportar olores desagradables. En realidad, cuando las bacterias aeróbicas y los actinomicetos trabajan con suficiente oxígeno y humedad equilibrada (50–60 %), los compuestos volátiles que producen son inodoros o desprenden ese aroma limpio a tierra mojada conocido como geosmina.",
+        "El mal olor es siempre una alarma biológica que indica que la población microbiana cambió hacia bacterias anaeróbicas o que la relación Carbono-Nitrógeno se ha desequilibrado drásticamente."
+      ]
+    },
+    {
+      "id": "olor-a-huevos-podridos-causa-y-rescate",
+      "heading": "Olor a huevos podridos o alcantarilla: exceso de agua y falta de aire",
+      "level": 2,
+      "paragraphs": [
+        "Si al levantar la tapa percibes un olor penetrante a sulfuro o charca estancada, tu pila ha superado el 65 % de humedad o está demasiado compactada. Sin canales de aire, el oxígeno se agota en cuestión de horas y toman el mando bacterias anaeróbicas reductoras de azufre que liberan ácido sulfhídrico.",
+        "Este fallo es típico tras lluvias fuertes en compostadores sin tapa, o por echar grandes cantidades de restos de fruta acuosa (melón, tomate, lechuga) sin compensar con material marrón estructurante. El rescate exige abrir físicamente la masa, drenar el exceso de líquido y reintroducir aire."
+      ],
+      "bullets": [
+        "Paso 1: Remueve a fondo toda la pila con aireador de espiral o horca hasta llegar al fondo.",
+        "Paso 2: Añade un 30 % en volumen de material marrón seco absorbente (cartón ondulado troceado, hojas secas, paja o viruta de madera).",
+        "Paso 3: Deja la tapa entreabierta unas horas si no llueve para evaporar el exceso de vapor."
+      ]
+    },
+    {
+      "id": "olor-a-amoniaco-causa-y-correccion",
+      "heading": "Olor a amoníaco u orina: exceso de nitrógeno verde",
+      "level": 2,
+      "paragraphs": [
+        "Un olor picante que irrita ligeramente la nariz al acercarse indica amoníaco (NH3). Ocurre cuando la relación C:N cae por debajo de 15:1 al acumular demasiado material verde rico en proteínas: césped recién cortado en capas gruesas, posos de café masivos o estiércol fresco de gallina.",
+        "Las bacterias disponen de más nitrógeno del que pueden asimilar y liberan el sobrante en forma de gas amoniacal, perdiendo además gran parte del valor fertilizante de tu futuro abono. Para frenarlo, incorpora carbono seco de rápida absorción como serrín sin tratar, papel triturado o paja picada y mezcla bien."
+      ],
+      "callout": {
+        "label": "Dato Técnico",
+        "text": "El césped recién cortado tiene una humedad del 80 % y una relación C:N de 15:1. Nunca lo eches en capas de más de 3 cm; déjalo secar al sol un día o mézclalo 1:1 con hojas secas antes de meterlo al compostador."
+      }
+    },
+    {
+      "id": "protocolo-de-rescate-en-24-horas",
+      "heading": "Protocolo de rescate paso a paso para eliminar el olor en 24 horas",
+      "level": 2,
+      "paragraphs": [
+        "Si tu compostador ya huele mal hoy, aplica este plan de choque en 15 minutos. Primero, prepara dos cubos grandes de material marrón seco y esponjoso (cartón de hueveras roto a mano, viruta gruesa o ramas trituradas). Segundo, vacía o voltea la masa del compostador sobre una lona o remuévela por capas intercalando ese material seco.",
+        "Tercero, realiza la prueba del puño: al apretar un puñado del centro debe sentirse húmedo como una esponja escurrida, sin soltar gotas de agua. Cuarto, cubre la parte superior con una capa selladora de 5 cm de hojas secas o compost maduro. En 24 a 48 horas el oxígeno habrá reactivado las bacterias aeróbicas y el mal olor desaparecerá."
+      ]
+    },
+    {
+      "id": "prevencion-y-mantenimiento-semanal",
+      "heading": "Rutina preventiva para no volver a tener malos olores",
+      "level": 2,
+      "paragraphs": [
+        "Mantener un compostador sin olores cuesta menos esfuerzo que rescatarlo. Ten siempre un saco o cubo de material marrón seco justo al lado del compostador y aplica la regla de oro: cada vez que viertas un cubo de restos de cocina, cúbrelo por completo con una capa equivalente de carbono seco.",
+        "Además, airea los 30 cm superiores con una horca o aireador de espiral cada 7 a 10 días y coloca una base de 10 cm de ramas gruesas en el fondo cuando inicies el compostador para garantizar el drenaje inferior."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El mal olor significa que el compost se ha estropeado y debo tirarlo?",
+      "answer": "En absoluto. La materia orgánica no se «estropea» de forma irreversible: en cuanto reequilibres el carbono seco y el oxígeno, las bacterias aeróbicas reemplazan a las anaeróbicas y el compost termina madurando con normalidad."
+    },
+    {
+      "question": "¿Puedo usar ceniza de madera o cal para quitar el mal olor del compost?",
+      "answer": "Ten cuidado: la ceniza y la cal suben el pH rápidamente y, si el olor viene de exceso de nitrógeno, un pH alcalino acelera aún más la liberación de gas amoníaco. Es mucho mejor usar cartón seco, serrín o viruta."
+    },
+    {
+      "question": "¿Por qué huele mal mi vermicompostera de lombrices?",
+      "answer": "Casi siempre por sobrealimentación o exceso de agua. Deja de añadir comida durante 7 días, mezcla cartón seco troceado y cáscara de huevo molida, y deja la tapa ligeramente abierta o revisa el grifo de lixiviados."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termometros-medidores-humedad-compost",
+    "reotemp-termometro-compost-acero-inoxidable",
+    "como-eliminar-mosquitas-de-la-fruta-en-el-compost",
+    "temperatura-ideal-del-compost-como-medirla"
+  ]
+}

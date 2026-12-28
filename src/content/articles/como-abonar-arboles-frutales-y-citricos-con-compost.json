@@ -1,0 +1,202 @@
+{
+  "id": 212,
+  "slug": "como-abonar-arboles-frutales-y-citricos-con-compost",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-aceleradores-compost",
+  "title": "Cómo Abonar Árboles Frutales y Cítricos con Compost Casero",
+  "metaDescription": "Aplicación en corona bajo la línea de goteo (nunca pegado al tronco), kilos por edad del árbol y combinación con acolchado de astilla.",
+  "primaryKeyword": "abonar arboles frutales con compost",
+  "secondaryKeywords": [
+    "compost limonero naranjo",
+    "cuanto abono por arbol frutal",
+    "corona abonado frutales"
+  ],
+  "searchIntentSummary": "Guía agronómica para frutales de jardín y macetón.",
+  "amazonBrandsModels": [
+    "Fiskars Xact Horca",
+    "Bosch AXT 25 TC"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "5–25 kg por árbol/año",
+    "methodOrPhase": "Corona bajo línea de goteo",
+    "cycleOrTemp": "Finales de invierno / otoño"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-14",
+  "publishedAt": "2027-03-14",
+  "updatedAt": "2027-03-14",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para abonar frutales y cítricos con compost casero sin provocar pudriciones de cuello, extiende el abono en forma de corona circular bajo la proyección exterior de las ramas (línea de goteo), dejando siempre un anillo libre de 20 a 30 cm alrededor del tronco. Aplica entre 5 kg en árboles jóvenes y 15–25 kg en ejemplares adultos a finales de invierno, cubriendo después con 5 cm de acolchado de madera triturada.",
+  "comparisonTable": {
+    "caption": "Dosis anual recomendada de compost maduro según la edad y porte del árbol frutal",
+    "headers": [
+      "Edad / Porte del árbol",
+      "Cantidad de compost maduro",
+      "Radio de la corona de abonado",
+      "Época óptima de aplicación"
+    ],
+    "rows": [
+      [
+        "Árbol recién plantado (1–2 años)",
+        "4 a 6 kg (aprox. 8–10 L)",
+        "30 a 70 cm del tronco",
+        "Finales de invierno (antes de brotación)"
+      ],
+      [
+        "Frutal joven en producción (3–5 años)",
+        "10 a 15 kg (20–25 L)",
+        "40 a 120 cm del tronco",
+        "Febrero–marzo y refuerzo suave en junio"
+      ],
+      [
+        "Frutal o cítrico adulto (+6 años)",
+        "20 a 30 kg (35–50 L)",
+        "Bajo todo el borde exterior de copa",
+        "Finales de otoño o finales de invierno"
+      ],
+      [
+        "Cítrico en macetón grande (60–100 L)",
+        "2 a 3 kg superficiales",
+        "Borde exterior de la maceta",
+        "Primavera y principios de verano"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Fiskars Xact Horca",
+      "badge": "Sin Dañar Raíces",
+      "bestFor": "Descompactar ligeramente el alcorque y mezclar el compost superficial sin cortar raíces",
+      "capacity": "4 púas de acero al boro",
+      "method": "Aireación vertical superficial sin volteo profundo",
+      "cycleTime": "5 minutos por árbol",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Púas forjadas resistentes para suelos arcillosos o pedregosos",
+        "Mango ergonómico con ángulo de trabajo cómodo para la espalda",
+        "Longitud de 120 cm apta para usuarios de distintas estaturas"
+      ],
+      "pros": [
+        "No corta las raicillas absorbentes superficiales como haría una azada",
+        "Facilita que el agua de lluvia arrastre nutrientes del compost al subsuelo",
+        "Construcción muy sólida sin holguras entre cabeza y mango"
+      ],
+      "cons": [
+        "No sirve para cavar hoyos de plantación en tierra virgen muy dura",
+        "Precio superior al de las horcas básicas de chapa"
+      ],
+      "analysis": "Los cítricos (limoneros, naranjos, mandarinos) y muchos frutales tienen gran parte de sus raíces absorbentes en los primeros 15 cm de suelo. Si utilizas una azada para cavar el alcorque e incorporar el compost, destrozas esa red radicular justo antes de la brotación. La Fiskars Xact Horca permite clavar sus púas unos 10–15 cm y hacer un suave movimiento de palanca para abrir fisuras en la tierra compactada sin voltear el terreno, dejando que el compost y los microorganismos penetren de forma natural con el primer riego.",
+      "queryES": "Fiskars Xact horca jardin",
+      "queryUS": "Fiskars Xact digging fork"
+    },
+    {
+      "name": "Bosch AXT 25 TC",
+      "badge": "Acolchado de Poda Propia",
+      "bestFor": "Convertir las ramas de poda del frutal en mulching protector sobre el compost",
+      "capacity": "Ramas de hasta 45 mm",
+      "method": "Trituración por turbina silenciosa",
+      "cycleTime": "175 kg/h",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Astilla ramas verdes y secas en fragmentos ideales para acolchado",
+        "Motor de 2500 W silencioso con tolva desmontable",
+        "Depósito recogedor de 53 L para llevar directo al alcorque"
+      ],
+      "pros": [
+        "Aprovechas la propia poda invernal para proteger el compost aplicado",
+        "Mantiene la humedad bajo los cítricos durante olas de calor",
+        "Frena la salida de malas hierbas competidoras en el alcorque"
+      ],
+      "cons": [
+        "No tritures ramas con enfermedades graves de chancro o goma para acolchar",
+        "Requiere toma de corriente cercana o alargador robusto"
+      ],
+      "analysis": "Aplicar compost maduro al sol directo en verano provoca que la radiación ultravioleta seque la capa superficial y mate buena parte de la vida microbiana en pocos días. Al triturar las ramas sanas de la poda de invierno con la Bosch AXT 25 TC, obtienes una astilla gruesa rica en lignina que extiendes en capa de 5 cm justo encima del compost. Esa cobertura protege a las lombrices del suelo, reduce la evaporación del riego a la mitad y va liberando carbono lento que alimenta micorrizas beneficiosas.",
+      "queryES": "Bosch AXT 25 TC biotrituradora",
+      "queryUS": "Bosch AXT 25 TC shredder"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-de-la-corona-y-linea-de-goteo",
+      "heading": "Por qué nunca debes amontonar compost pegado al tronco",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más destructivos en jardinería es hacer un volcán de compost o estiércol alrededor de la base del tronco. El cuello radicular de los árboles frutales y, muy especialmente, de los cítricos está diseñado para estar seco y ventilado al aire libre.",
+        "Si apilas materia orgánica húmeda contra la corteza del tronco, favoreces el ataque de hongos vasculares letales como Phytophthora (gomosis del cuello). Además, las raíces encargadas de absorber agua y minerales no están junto al tronco grueso, sino en la periferia, justo debajo de las puntas exteriores de la copa donde cae el agua de lluvia (la llamada línea de goteo). Deja siempre un anillo despejado de 25 cm alrededor del tronco y reparte el compost en corona hacia fuera."
+      ],
+      "bullets": [
+        "Zona libre obligatoria: 20 a 30 cm alrededor del cuello del tronco.",
+        "Zona de máxima absorción: desde la mitad de la copa hasta 30 cm más allá de la línea de goteo.",
+        "Capa recomendada: entre 2 y 4 cm de espesor de compost maduro tamizado o semigrueso."
+      ]
+    },
+    {
+      "id": "calendario-de-abonado-para-frutales-y-citricos",
+      "heading": "Cuándo abonar frutales de hoja caduca frente a cítricos",
+      "level": 2,
+      "paragraphs": [
+        "Los frutales de hueso y pepita (manzano, peral, melocotonero, cerezo) arrancan su demanda fuerte de nutrientes al final del reposo invernal. Aplicar el compost entre febrero y marzo (o al final del otoño en zonas sin lluvias torrenciales) asegura que los nutrientes estén mineralizados justo para la floración y el cuajado.",
+        "Los cítricos (limonero, naranjo, mandarino), al ser árboles de hoja perenne, mantienen actividad radicular casi todo el año y son grandes consumidores de nitrógeno, potasio y micronutrientes como hierro y zinc. Les beneficia mucho una aportación principal de compost en marzo y un segundo refuerzo más ligero (o una capa fina de humus de lombriz) a finales de junio para sostener el engorde del fruto."
+      ],
+      "callout": {
+        "label": "Tip para Cítricos",
+        "text": "Si tu limonero muestra hojas nuevas amarillas con nervios verdes (clorosis férrica), evita añadir ceniza al compost de ese árbol; usa compost maduro enriquecido con posos de café o quelatos de hierro."
+      }
+    },
+    {
+      "id": "paso-a-paso-incorporacion-y-acolchado",
+      "heading": "Paso a paso: descompactar, extender compost y proteger con mulching",
+      "level": 2,
+      "paragraphs": [
+        "Primero, retira a mano las malas hierbas altas de la corona bajo el árbol sin cavar hondo. Si el suelo está muy apelmazado, clava una horca de jardín cada 20 cm unos 10 cm de profundidad y balancea ligeramente para airear sin voltear la tierra.",
+        "A continuación, distribuye la dosis de compost correspondiente a la edad del árbol de forma uniforme, riega abundantemente para asentar el abono y cubre toda la corona con 4 a 6 cm de astilla de poda triturada, hojas secas o paja (manteniendo siempre el tronco despejado). Ese acolchado multiplica la actividad de las lombrices de tierra, que se encargarán de bajar el compost hacia las raíces."
+      ]
+    },
+    {
+      "id": "frutales-en-maceton-y-terraza",
+      "heading": "Cómo abonar limoneros y frutales enanos en macetón",
+      "level": 2,
+      "paragraphs": [
+        "En macetas grandes de 50 a 100 litros no puedes extender una corona amplia, y el lavado por riegos frecuentes agota rápido los nutrientes. En primavera, retira con cuidado los 2–3 centímetros superiores de sustrato viejo (sin dañar raicillas) y sustitúyelos por una mezcla al 50 % de compost muy maduro y humus de lombriz.",
+        "Asegúrate de que el compost esté completamente curado (sin calor ni olor ácido), ya que en el volumen limitado de una maceta un compost inmaduro consumiría el oxígeno de las raíces y frenaría la brotación."
+      ]
+    },
+    {
+      "id": "errores-comunes-que-reducen-la-cosecha",
+      "heading": "Errores frecuentes al abonar árboles con compost casero",
+      "level": 2,
+      "paragraphs": [
+        "El primer error es aplicar compost fresco de menos de 2 meses en contacto con raíces superficiales; además de robar nitrógeno temporalmente si contiene madera sin degradar, puede quemar puntas tiernas.",
+        "El segundo fallo es olvidar que el compost de solo cocina tiene poco potasio respecto a las necesidades de fructificación; si quieres fruta más dulce y resistente, incorpora pieles de plátano al compostador durante el año o refuerza el abonado otoñal con humus de lombriz."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar compost que aún tiene trozos de ramas sin deshacer del todo para los árboles?",
+      "answer": "Sí. A diferencia de los semilleros o macetas pequeñas, los árboles frutales toleran muy bien un compost semigrueso (sin tamizar fino) siempre que no esté caliente ni huela mal; los trozos leñosos restantes actúan como esponja y acolchado superficial."
+    },
+    {
+      "question": "¿Cuántos litros pesa un cubo de compost maduro para calcular la dosis?",
+      "answer": "Un compost maduro con humedad óptima (45–55 %) pesa aproximadamente entre 0,55 y 0,65 kg por litro. Es decir, un cubo doméstico estándar de 10 litros equivale a unos 6 kilos de compost."
+    },
+    {
+      "question": "¿Es mejor abonar los cítricos con compost de jardín o con humus de lombriz?",
+      "answer": "Ambos son excelentes y complementarios: el compost aporta más volumen de materia orgánica para mejorar la estructura del suelo, mientras que el humus de lombriz ofrece una carga concentrada de microorganismos y ácidos húmicos de absorción muy rápida."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-aireadores-tamices-aceleradores-compost",
+    "como-hacer-te-de-compost-aireado-aact",
+    "diferencia-te-de-compost-extracto-y-lixiviado",
+    "purin-de-ortigas-casero-receta-y-dilucion"
+  ]
+}

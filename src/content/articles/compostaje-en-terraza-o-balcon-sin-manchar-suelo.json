@@ -1,0 +1,195 @@
+{
+  "id": 168,
+  "slug": "compostaje-en-terraza-o-balcon-sin-manchar-suelo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "compostadores-giratorios",
+  "title": "Cómo Compostar en Terraza o Balcón sin Manchar las Baldosas",
+  "metaDescription": "Bandejas colectoras, control de lixiviados, elección del tamaño de tambor o vermicompostera y normas de convivencia con vecinos.",
+  "primaryKeyword": "compostar en terraza sin manchar",
+  "secondaryKeywords": [
+    "compostaje balcon urbano",
+    "evitar goteo compostador terraza",
+    "compostera en piso con terraza"
+  ],
+  "searchIntentSummary": "Guía práctica urbana para balcones y terrazas pavimentadas.",
+  "amazonBrandsModels": [
+    "Hozelock EasyMix 2-in-1",
+    "Plastia Urbalive Worm Farm"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "70 a 120 L cerrados",
+    "methodOrPhase": "Base estanca + bandeja",
+    "cycleOrTemp": "Cero goteo al suelo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-20",
+  "publishedAt": "2027-02-20",
+  "updatedAt": "2027-02-20",
+  "readTime": "6 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para compostar en una terraza o balcón pavimentado sin manchar las baldosas con lixiviados oscuros ni molestar a los vecinos, evita los compostadores estáticos de base abierta. Utiliza un tambor giratorio compacto o una vermicompostera de bandejas cerradas sobre una bandeja colectora impermeable, controla la humedad por debajo del 55 % con cartón troceado y recoge cualquier gota en un depósito sellado.",
+  "comparisonTable": {
+    "caption": "Sistemas de compostaje aptos para suelo pavimentado de terraza o balcón",
+    "headers": [
+      "Sistema",
+      "Riesgo de manchar baldosas",
+      "Peso lleno aprox.",
+      "Ventaja principal en piso"
+    ],
+    "rows": [
+      [
+        "Tambor giratorio compacto (70-100 L)",
+        "Medio-bajo (con bandeja debajo)",
+        "45-65 kg",
+        "Permite volteo limpio sin sacar la mezcla"
+      ],
+      [
+        "Vermicompostera de bandejas con grifo",
+        "Muy bajo (depósito estanco)",
+        "20-35 kg",
+        "Cero olor y formato vertical estrecho"
+      ],
+      [
+        "Cubo Bokashi hermético (16 L)",
+        "Nulo (totalmente sellado)",
+        "12-16 kg",
+        "Cabe bajo el fregadero o en rincón mínimo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Hozelock EasyMix 2-in-1",
+      "badge": "Tambor Antiderrame para Terraza",
+      "bestFor": "Terrazas pavimentadas que quieren compostar restos vegetales rápidos en tambor rodante",
+      "capacity": "100 litros",
+      "method": "Tambor giratorio sobre base colectora",
+      "cycleTime": "6-8 semanas",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Base estanca integrada con depósito para recoger líquido lixiviado sin goteos",
+        "Tapa Click & Spray para aplicar el té líquido diluido directamente en macetas",
+        "Tambor desmontable que gira con suavidad sobre rodillos"
+      ],
+      "pros": [
+        "La base actúa como bandeja antiderrame protegiendo el gres o la madera",
+        "No requiere horca ni remover a mano en el balcón",
+        "Cierre hermético con trabas que frena mosquitas"
+      ],
+      "cons": [
+        "Una sola cámara: mientras madura conviene guardar restos aparte o tener 2 unidades",
+        "Si se llena al máximo de restos húmedos pesa al rodar"
+      ],
+      "analysis": "El Hozelock EasyMix 2-in-1 fue diseñado pensando precisamente en terrazas urbanas pavimentadas. A diferencia de los tambores giratorios tradicionales elevados sobre patas metálicas —que suelen gotear líquido marrón sobre las losetas cuando llueve o hay exceso de humedad—, el tambor del EasyMix descansa sobre una cuna inferior cerrada que recoge todo el drenaje en un depósito con boquilla. Así mantienes las baldosas impecables y aprovechas el líquido diluido para regar tus macetas.",
+      "queryES": "Hozelock EasyMix compostador",
+      "queryUS": "Hozelock EasyMix 2-in-1 Composter"
+    },
+    {
+      "name": "Plastia Urbalive Worm Farm",
+      "badge": "Cero Manchas en Balcón",
+      "bestFor": "Balcones estrechos o galerías cubiertas donde se busca estética y limpieza absoluta",
+      "capacity": "40 litros (2 bandejas + colector)",
+      "method": "Vermicompostera cerrada con grifo",
+      "cycleTime": "3 meses por bandeja",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Depósito inferior estanco con grifo de vaciado controlado",
+        "Patas de madera elevadas que permiten limpiar debajo sin esfuerzo",
+        "Sellado superior preciso contra insectos y malos olores"
+      ],
+      "pros": [
+        "Imposible manchar el suelo salvo descuido al abrir el grifo",
+        "Ocupa apenas 50 x 38 cm en cualquier esquina del balcón",
+        "Produce humus puro de máxima calidad para jardineras"
+      ],
+      "cons": [
+        "No admite exposición a sol directo de verano (> 30 °C) ni heladas fuertes",
+        "No procesa ramas gruesas ni restos cítricos en exceso"
+      ],
+      "analysis": "Para balcones pequeños o terrazas con tarima de madera delicada, la Plastia Urbalive Worm Farm ofrece una limpieza imposible de igualar por un compostador tradicional. Todo el sistema permanece cerrado sobre patas de madera elevadas, y el exceso de humedad desciende a una cubeta inferior estanca con grifo. Basta colocar un frasco bajo el grifo una vez por semana para recoger el líquido sin que caiga una sola gota a las baldosas.",
+      "queryES": "Plastia Urbalive Worm Farm",
+      "queryUS": "Urbalive Worm Farm Composter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-los-lixiviados-manchan-las-baldosas",
+      "heading": "Por qué los lixiviados manchan el gres y cómo evitarlos desde el día uno",
+      "level": 2,
+      "paragraphs": [
+        "El líquido oscuro que escurre de un compostador demasiado húmedo contiene ácidos húmicos, taninos y materia orgánica disuelta. Si cae sobre baldosas porosas de barro cocido, piedra natural o tarima de madera exterior, penetra en los poros y deja cercos marrones muy difíciles de quitar sin limpiadores ácidos.",
+        "La prevención empieza por no usar nunca un compostador de jardín sin base en una terraza. Además, debes controlar la humedad añadiendo un 30 % a 40 % de material marrón seco absorbente (cartón ondulado troceado, fibra de coco o viruta de madera sin tratar) cada vez que incorpores peladuras de fruta o verdura."
+      ],
+      "bullets": [
+        "Si al apretar un puñado de mezcla caen más de dos gotas de agua, añade cartón seco de inmediato.",
+        "En tambores giratorios, las ranuras de drenaje laterales gotean justo después de voltear: ten siempre una bandeja debajo."
+      ]
+    },
+    {
+      "id": "bandejas-colectoras-y-alfombras-protectoras",
+      "heading": "Bandejas colectoras y protecciones para el suelo de la terraza",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con un compostador cerrado, conviene crear una doble barrera de seguridad sobre el pavimento. La solución más económica y eficaz es colocar una bandeja de plástico rígido para maletero de coche o un plato rectangular grande de jardinera bajo las patas del tambor o de la vermicompostera.",
+        "Si utilizas un tambor giratorio de patas altas que gotea por la junta de la puerta al rodar, coloca una alfombrilla de caucho reciclado lavable con borde elevado (bunded tray) de al menos 60 x 80 cm. Así, cualquier salpicadura al abrir la trampilla para cosechar cae sobre la goma y se limpia con un paño húmedo en segundos."
+      ],
+      "callout": {
+        "label": "Truco Urbano",
+        "text": "Cuando coseches humus o compost en la terraza, extiende un saco de rafia abierto o un plástico de pintor bajo la puerta de descarga antes de abrirla."
+      }
+    },
+    {
+      "id": "eleccion-tamano-y-peso-en-balcones",
+      "heading": "Peso máximo y ubicación en balcones estrechos",
+      "level": 2,
+      "paragraphs": [
+        "Un balcón estándar soporta entre 200 y 300 kg por metro cuadrado, pero conviene repartir el peso y elegir formatos compactos. Un tambor giratorio de 70 a 100 litros lleno ronda los 50 kg, mientras que una vermicompostera de cuatro bandejas apenas alcanza los 30 kg.",
+        "Coloca siempre el compostador pegado a la pared interior del edificio (donde la estructura soporta mayor carga y recibe menos sol directo y lluvia lateral) en lugar de apoyarlo contra la barandilla exterior. Evitar la lluvia directa es clave: el agua de tormenta dispara la producción de lixiviado."
+      ]
+    },
+    {
+      "id": "convivencia-con-vecinos-olores-y-moscas",
+      "heading": "Normas de convivencia: cero olores y cero mosquitas",
+      "level": 2,
+      "paragraphs": [
+        "En comunidades de vecinos, compostar en el balcón está permitido siempre que no genere malos olores, lixiviados hacia el piso inferior ni plagas de insectos. Para garantizar una convivencia perfecta, evita restos de carne, pescado o lácteos en tambores pequeños o vermicomposteras: procésalos primero en un cubo Bokashi hermético dentro de la cocina.",
+        "Entierra siempre los restos frescos bajo una capa de material seco y mantén los orificios de ventilación cubiertos con malla mosquitera fina si vives en zonas cálidas."
+      ]
+    },
+    {
+      "id": "rutina-limpia-de-mantenimiento-semanal",
+      "heading": "Rutina semanal de 5 minutos para una terraza impecable",
+      "level": 2,
+      "paragraphs": [
+        "Dedica cinco minutos cada domingo a vaciar la bandeja colectora o el grifo de tu vermicompostera, diluir ese líquido 1:10 para tus macetas (o desecharlo por el desagüe si huele agrio) y pasar una escoba de goma bajo las patas.",
+        "Mantener el entorno seco y ordenado evita que restos olvidados de hojas secas obstruyan los sumideros de la terraza cuando llueve."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cómo quito una mancha de lixiviado si ya cayó en mis baldosas?",
+      "answer": "En gres porcelánico basta con agua tibia y percarbonato de sodio o jabón neutro. En piedra natural o barro poroso, aplica una pasta de bicarbonato sódico con agua oxigenada de 10 volúmenes, deja actuar 20 minutos y frota con cepillo de cerdas suaves."
+    },
+    {
+      "question": "¿Es mejor un tambor giratorio o una vermicompostera para una terraza pequeña?",
+      "answer": "Si tienes sol directo muchas horas al día, el tambor giratorio soporta mejor el calor (las lombrices morirían por encima de 30 °C). Si tu terraza es sombreada o cubierta, la vermicompostera es más ligera, limpia y silenciosa."
+    },
+    {
+      "question": "¿Puedo usar un compostador estático de plástico con un plato gigante debajo?",
+      "answer": "No es recomendable: los compostadores estáticos grandes necesitan contacto directo con la tierra para drenar y recibir fauna del suelo; sobre baldosas con plato tienden a encharcar el fondo y oler mal."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadores-giratorios-tambor",
+    "fcmp-outdoor-im4000-compostador-giratorio",
+    "joraform-jora-jk125-compostador-termico-giratorio",
+    "vivosun-compostador-giratorio-160l-analisis"
+  ]
+}

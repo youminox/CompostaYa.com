@@ -1,0 +1,214 @@
+{
+  "id": 99,
+  "slug": "subpod-classic-mini-compostador-enterrado",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "vermicompostadoras-lombrices",
+  "title": "Subpod Classic y Mini: Análisis del Vermicompostador de Bancal",
+  "metaDescription": "Analizamos Subpod: cómo integra lombrices directamente dentro de tu bancal elevado o huerto, aireación lateral, banco integrado y alternativas.",
+  "primaryKeyword": "subpod compostador enterrado",
+  "secondaryKeywords": [
+    "subpod opiniones",
+    "subpod mini amazon",
+    "vermicompostador enterrado huerto",
+    "compostador en bancal"
+  ],
+  "searchIntentSummary": "Reseña comercial del modelo Subpod Classic/Mini.",
+  "amazonBrandsModels": [
+    "Subpod Classic",
+    "Tumbleweed Worm Buffet",
+    "Hungry Bin Flow-Through"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "15 kg/sem (Classic) / 10 kg (Mini)",
+    "methodOrPhase": "Vermicompostaje In-Situ",
+    "cycleOrTemp": "Aislamiento térmico del suelo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-17",
+  "publishedAt": "2027-01-17",
+  "updatedAt": "2027-01-17",
+  "readTime": "7 min de lectura",
+  "wordCount": 1390,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Subpod (en versiones Classic de doble cámara y Mini de una cámara) es un vermicompostador diseñado para enterrarse directamente dentro de un bancal elevado o en la tierra del huerto. Al rodearse de sustrato, las lombrices disfrutan de estabilidad térmica natural en verano e invierno y salen a fertilizar las raíces circundantes por sí mismas, convirtiendo la tapa reforzada en un práctico asiento de jardín.",
+  "comparisonTable": {
+    "caption": "Subpod Classic y Mini frente a alternativas de vermicompostaje exterior",
+    "headers": [
+      "Modelo",
+      "Instalación",
+      "Capacidad semanal",
+      "Ventaja principal",
+      "Protección térmica"
+    ],
+    "rows": [
+      [
+        "Subpod Classic / Mini",
+        "Enterrado en bancal o suelo",
+        "10–15 kg/semana",
+        "Fertiliza el huerto directo + banco",
+        "Excelente (aislado por la tierra)"
+      ],
+      [
+        "Tumbleweed Worm Buffet",
+        "Enterrado en el suelo (cilindro)",
+        "2–4 kg/semana",
+        "Mucho más barato y compacto",
+        "Buena (enterrado 35 cm)"
+      ],
+      [
+        "Hungry Bin Flow-Through",
+        "Sobre suelo con ruedas",
+        "Hasta 14 kg/semana",
+        "Cosecha inferior limpia portátil",
+        "Media (expuesto al aire)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Subpod Classic",
+      "badge": "Referencia en Bancales Elevados",
+      "bestFor": "Huertos con bancales de madera o tierra profunda y familias de 3–5 personas",
+      "capacity": "Classic: 2 cámaras (10–15 kg/semana) / Mini: 1 cámara (5–10 kg/semana)",
+      "method": "Vermicompostaje subterráneo de flujo lateral hacia el cultivo",
+      "cycleTime": "Proceso continuo; fertilización automática desde el mes 1",
+      "priceRange": "€€€",
+      "keySpecs": [
+        "Paredes laterales con cientos de ranuras para entrada y salida de lombrices",
+        "Tapa superior reforzada que soporta el peso de una persona sentada",
+        "Paneles de ventilación integrados bajo la tapa para evitar anaerobiosis"
+      ],
+      "pros": [
+        "La tierra alrededor protege a las lombrices de olas de calor y heladas",
+        "No tienes que preocuparte de recoger lixiviados: riegan el bancal directamente",
+        "Elimina olores y moscas al quedar bajo nivel del suelo"
+      ],
+      "cons": [
+        "Precio elevado para ser una caja plástica perforada sin electrónica",
+        "Requiere excavar un hueco amplio dentro del bancal o jardín para instalarlo"
+      ],
+      "analysis": "El Subpod nació en Australia para resolver el gran talón de Aquiles de las vermicompostadoras exteriores: el sobrecalentamiento letal en verano. Al enterrar la caja hasta el cuello dentro de un bancal elevado de al menos 40 cm de profundidad, la tierra húmeda actúa como amortiguador térmico natural. Las lombrices rojas (Eisenia fetida) comen los restos de cocina dentro del Subpod y luego salen por las ranuras laterales a depositar su humus directamente junto a las raíces de tus tomates, lechugas o fresas, creando galerías aireadas en todo el bancal. La versión Classic cuenta con dos compartimentos separados por un panel perforado (ideal para rotar lados al cosechar humus extra para macetas), mientras que el Subpod Mini ofrece un solo cajón más fácil de encajar en bancales estrechos. Su tapa soporta hasta 100 kg como banco para trabajar sentado en el huerto.",
+      "queryES": "Subpod compostador enterrado",
+      "queryUS": "Subpod Classic In-Garden Composter"
+    },
+    {
+      "name": "Tumbleweed Worm Buffet",
+      "badge": "Alternativa Económica Enterrada",
+      "bestFor": "Jardines pequeños, jardineras o presupuesto ajustado",
+      "capacity": "18 litros aprox. (2–4 kg semanales)",
+      "method": "Cilindro de vermicompostaje enterrado",
+      "cycleTime": "Continuo alrededor del punto de entierro",
+      "priceRange": "€",
+      "keySpecs": [
+        "Cilindro compacto de plástico reciclado fácil de enterrar en 10 minutos",
+        "Tapa roscada verde discreta a ras de suelo",
+        "Ranuras laterales para migración libre de lombrices"
+      ],
+      "pros": [
+        "Cuesta una fracción del precio del Subpod",
+        "Instalación mínima sin sacrificar espacio útil de cultivo en el bancal"
+      ],
+      "cons": [
+        "Capacidad muy inferior (insuficiente para familias grandes)",
+        "No sirve como banco ni tiene ventilación superior tan cuidada"
+      ],
+      "analysis": "El Tumbleweed Worm Buffet aplica exactamente el mismo principio de vermicompostaje in-situ del Subpod pero en formato miniatura y por una quinta parte del precio. Puedes enterrar dos o tres cilindros repartidos por un huerto largo para alimentar distintas zonas de cultivo. Frente al Subpod, pierde capacidad de carga diaria, comodidad de aireación con horca pequeña y el plus de servir de asiento en el bancal, pero es la forma más barata de probar el compostaje enterrado.",
+      "queryES": "Tumbleweed Worm Buffet",
+      "queryUS": "Tumbleweed Worm Buffet in-ground composter"
+    },
+    {
+      "name": "Hungry Bin Flow-Through",
+      "badge": "Alternativa Portátil sobre Suelo",
+      "bestFor": "Patios pavimentados sin bancales de tierra donde quieras cosechar humus en saco",
+      "capacity": "120 litros (hasta 2 kg diarios)",
+      "method": "Flujo continuo cónico sobre ruedas",
+      "cycleTime": "Cosecha inferior limpia cada 2–4 semanas",
+      "priceRange": "€€€",
+      "keySpecs": [
+        "Totalmente autónomo sobre ruedas, no requiere excavar",
+        "Bandeja inferior de cosecha limpia y depósito de lixiviados",
+        "Gran capacidad para familias numerosas"
+      ],
+      "pros": [
+        "Ideal si tu objetivo principal es cosechar humus embolsado para macetas",
+        "Funciona sobre terrazas de losa o cemento"
+      ],
+      "cons": [
+        "Menos protegido frente a olas de calor extremas que un sistema enterrado"
+      ],
+      "analysis": "Por un rango de precio similar al del Subpod Classic, el Hungry Bin ofrece la solución opuesta: en lugar de enterrarse en el huerto para nutrir el suelo directamente, se mantiene móvil sobre ruedas para producir humus limpio que luego repartes donde quieras. Si tienes terraza sin tierra profunda, el Hungry Bin es la única opción viable; si tienes bancales elevados productivos, el Subpod ahorra el trabajo de cosechar y repartir.",
+      "queryES": "Hungry Bin vermicompostador",
+      "queryUS": "Hungry Bin Flow-Through Worm Composter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "subpod-classic-vs-mini-cual-elegir",
+      "heading": "Subpod Classic frente a Subpod Mini: dimensiones y capacidad real",
+      "level": 2,
+      "paragraphs": [
+        "El Subpod Classic mide aproximadamente 75 × 45 × 43 cm y se divide internamente en dos cámaras iguales, pensadas para hogares de 3 a 5 personas que generan entre 10 y 15 kg de restos vegetales a la semana. Necesitas un bancal de al menos 90 cm de ancho y 45 cm de profundidad para que quede rodeado de tierra suficiente por todos los lados.",
+        "El Subpod Mini reduce el largo a la mitad (45 × 45 × 43 cm) manteniendo una sola cámara capaz de procesar 5 a 10 kg semanales. Es mucho más fácil de encajar en jardineras urbanas estrechas o rincones de huerto pequeño, y resulta la opción lógica para parejas o personas que viven solas."
+      ],
+      "bullets": [
+        "Población recomendada de arranque: 1.000 lombrices rojas (500 g) para Mini; 2.000 lombrices (1 kg) para Classic.",
+        "Radio de influencia radicular: las lombrices distribuyen nutrientes en un radio de hasta 1 metro alrededor de la caja.",
+        "Aireación integrada: las rejillas bajo la tapa mantienen oxígeno incluso enterrado."
+      ],
+      "callout": {
+        "label": "Consejo de Instalación",
+        "text": "Deja que las rejillas de ventilación superiores del Subpod sobresalgan al menos 5 cm por encima del nivel final de la tierra del bancal para evitar que entre agua de riego o lluvia por los respiraderos."
+      }
+    },
+    {
+      "id": "como-cosechar-humus-del-subpod",
+      "heading": "Cómo cosechar humus del Subpod si también quieres abono para macetas",
+      "level": 2,
+      "paragraphs": [
+        "Aunque gran parte de la magia del Subpod es que fertiliza el bancal automáticamente sin que tengas que vaciarlo, el nivel de humus negro dentro de las cámaras irá subiendo con los meses. En el Subpod Classic basta con dejar de alimentar una de las dos cámaras durante 3 semanas: las lombrices cruzarán el divisor central perforado hacia la cámara activa y podrás sacar el humus limpio con una pala de mano.",
+        "En el Subpod Mini de una sola cámara, aplica la migración lateral alimentando solo un lado durante 15 días o saca las capas inferiores tras retirar los restos frescos superiores hacia un cubo temporal."
+      ]
+    },
+    {
+      "id": "proteccion-contra-topos-y-calor",
+      "heading": "Protección frente a roedores, hormigas y climas extremos",
+      "level": 2,
+      "paragraphs": [
+        "Las ranuras del Subpod están dimensionadas para dejar pasar lombrices e insectos beneficiosos pero frenar a ratas y pájaros. Si en tu huerto hay topos agresivos que excavan túneles bajo los bancales, colocar una malla metálica galvanizada en la base del bancal antes de instalar el Subpod garantiza protección total.",
+        "En veranos muy secos, riega ligeramente el interior del Subpod junto con el bancal para que el lecho no baje del 65 % de humedad, y mantén la manta de yute o cartón húmedo sobre la superficie."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "¿Merece la pena el Subpod frente a un compostador normal?",
+    "paragraphs": [
+      "El Subpod es un producto de nicho con un precio alto para su simplicidad material, pero resuelve de forma brillante dos problemas frecuentes del huerto urbano: dónde esconder un compostador sin que afeen el jardín y cómo mantener vivas las lombrices en veranos tórridos o inviernos fríos.",
+      "Si estás construyendo bancales elevados nuevos y quieres un sistema limpio que funcione como asiento y fertilizador continuo del propio suelo, el Subpod Classic o Mini es una inversión muy satisfactoria. Si buscas gastar poco o necesitas mucho humus suelto para cientos de macetas en terraza, una torre convencional o un Tumbleweed Worm Buffet cumplen mejor por menos dinero."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar el Subpod en un bancal poco profundo de 25 cm?",
+      "answer": "No es recomendable, porque casi la mitad del cuerpo quedaría por encima de la tierra perdiendo su aislamiento térmico y dificultando la salida de lombrices."
+    },
+    {
+      "question": "¿Las raíces de las hortalizas invaden el interior del Subpod?",
+      "answer": "Algunas raíces finas de tomates o árboles cercanos pueden asomarse por las ranuras buscando nutrientes, pero puedes cortarlas fácilmente con una pala de mano cuando coseches el humus."
+    },
+    {
+      "question": "¿Se puede usar Subpod con restos cocinados o cítricos?",
+      "answer": "Como en cualquier vermicompostador con Eisenia fetida, evita carnes, lácteos, aceites y exceso de cítricos o cebolla para no acidificar el lecho ni atraer plagas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-vermicompostadoras-domesticas-lombrices",
+    "plastia-urbalive-vermicompostador-analisis",
+    "worm-factory-360-vermicompostadora-bandejas",
+    "urban-worm-bag-version-2-analisis"
+  ]
+}

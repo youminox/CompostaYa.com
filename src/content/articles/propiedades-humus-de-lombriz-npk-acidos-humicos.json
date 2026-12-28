@@ -1,0 +1,206 @@
+{
+  "id": 236,
+  "slug": "propiedades-humus-de-lombriz-npk-acidos-humicos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "vermicompostadoras-lombrices",
+  "title": "Propiedades del Humus de Lombriz: NPK, Ácidos Húmicos y Flora",
+  "metaDescription": "Por qué un gramo de humus alberga miles de millones de microorganismos beneficiosos, retiene agua en el suelo y desbloquea fósforo y micronutrientes.",
+  "primaryKeyword": "propiedades del humus de lombriz",
+  "secondaryKeywords": [
+    "beneficios humus lombriz",
+    "composicion quimica vermicompost",
+    "acidos fulvicos y humicos"
+  ],
+  "searchIntentSummary": "Guía científica sobre el valor fertilizante del humus.",
+  "amazonBrandsModels": [
+    "Luster Leaf Rapitest 1601",
+    "Plastia Urbalive Worm Farm"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "NPK ~ 2-1,5-1,5 + micronutrientes",
+    "methodOrPhase": "Ácidos húmicos, fúlvicos y flora",
+    "cycleOrTemp": "pH neutro 6,8 - 7,3"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-26",
+  "publishedAt": "2027-03-26",
+  "updatedAt": "2027-03-26",
+  "readTime": "5 min de lectura",
+  "wordCount": 1119,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El humus de lombriz (vermicompost) destaca más por su biología y estructura que por un NPK químico alto: aporta en torno a un 1,5-2,5% de nitrógeno, fósforo y potasio de liberación lenta, junto a ácidos húmicos y fúlvicos que desbloquean nutrientes del suelo, retienen hasta cuatro veces su peso en agua y multiplican la flora microbiana beneficiosa alrededor de las raíces.",
+  "comparisonTable": {
+    "caption": "Perfil agronómico típico del humus de lombriz casero frente al compost térmico tradicional",
+    "headers": [
+      "Parámetro agronómico",
+      "Humus de lombriz (Eisenia fetida)",
+      "Compost térmico de jardín",
+      "Efecto en la planta"
+    ],
+    "rows": [
+      [
+        "NPK aproximado",
+        "2,0 - 1,5 - 1,5",
+        "1,2 - 0,8 - 1,0",
+        "Nutrición suave sin quemar raíces"
+      ],
+      [
+        "pH habitual",
+        "6,8 - 7,3 (muy neutro)",
+        "6,5 - 7,8 (variable)",
+        "Máxima disponibilidad de minerales"
+      ],
+      [
+        "Ácidos húmicos y fúlvicos",
+        "Altos (5% - 10% extracto seco)",
+        "Medios (2% - 5%)",
+        "Quelatan hierro, calcio y fósforo"
+      ],
+      [
+        "Carga microbiana activa",
+        "Hasta 10^9 UFC/g (muy diversa)",
+        "Menor tras fase termófila",
+        "Protege raíces contra hongos patógenos"
+      ],
+      [
+        "Capacidad de retención hídrica",
+        "Muy alta (estructura coloidal)",
+        "Media-Alta",
+        "Reduce frecuencia de riego en verano"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Plastia Urbalive Worm Farm",
+      "badge": "Producción Casera",
+      "bestFor": "Fabricar humus de lombriz puro en casa con restos vegetales crudos",
+      "capacity": "2 bandejas apilables (ampliable)",
+      "method": "Vermicompostaje vertical con lombrices rojas",
+      "cycleTime": "10 a 14 semanas por bandeja",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Diseño de interior sin olores con patas de madera",
+        "Grifo inferior para cosechar lixiviado rico en flora",
+        "Bandejas perforadas de fácil migración"
+      ],
+      "pros": [
+        "Permite obtener humus de calidad comercial gratis a partir de peladuras",
+        "Control total sobre la dieta de las lombrices (cero metales pesados)"
+      ],
+      "cons": [
+        "Requiere mantener dieta vegetal cruda equilibrada con cartón",
+        "Inversión inicial superior a comprar un saco suelto"
+      ],
+      "analysis": "El humus comercial en saco suele perder parte de su microbiología viva tras meses almacenado en plástico al sol. Producirlo en casa con un vermicompostador como el Plastia Urbalive Worm Farm garantiza que aplicas agregados húmedos recién cosechados, con bacterias fijadoras de nitrógeno, micorrizas compatibles y enzimas activas en su punto máximo.",
+      "queryES": "Plastia Urbalive vermicompostador",
+      "queryUS": "Plastia Urbalive worm farm"
+    },
+    {
+      "name": "Luster Leaf Rapitest 1601",
+      "badge": "Análisis NPK y pH",
+      "bestFor": "Comprobar pH, nitrógeno, fósforo y potasio de tu sustrato tras aplicar humus",
+      "capacity": "40 pruebas químicas (10 de cada parámetro)",
+      "method": "Colorimetría líquida en cápsulas",
+      "cycleTime": "Lectura en 10 minutos",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Tubos comparadores de color específicos para pH, N, P y K",
+        "Mucho más fiable que las sondas metálicas baratas",
+        "Ideal para ajustar mezclas de huerto urbano y semilleros"
+      ],
+      "pros": [
+        "Permite verificar si tu humus casero cubre las carencias del suelo",
+        "Muy sencillo de interpretar incluso sin experiencia química"
+      ],
+      "cons": [
+        "Las cápsulas son consumibles (40 usos en total)",
+        "Requiere agua destilada para mayor precisión"
+      ],
+      "analysis": "Si quieres pasar de abonar a ojo a medir qué aporta realmente tu humus al huerto, el kit colorimétrico Luster Leaf Rapitest 1601 te permite analizar en diez minutos el nivel de nitrógeno, fósforo, potasio y pH de tu tierra antes y después de incorporar el vermicompost.",
+      "queryES": "Luster Leaf Rapitest 1601 kit analisis suelo",
+      "queryUS": "Luster Leaf Rapitest 1601 soil test kit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-npk-del-humus-engana",
+      "heading": "Por qué su valor NPK parece bajo y aun así hace explotar las plantas",
+      "level": 2,
+      "paragraphs": [
+        "Quien mira una etiqueta de fertilizante mineral 15-15-15 y la compara con un humus de lombriz 2-1,5-1,5 suele pensar que el humus es flojo. Ese error ignora la diferencia entre nutrientes salinos solubles (que se lavan con dos riegos y queman raíces si te pasas) y nutrientes biológicamente integrados.",
+        "En el humus, el nitrógeno, el fósforo y el potasio están ligados a complejos orgánicos y biomasa microbiana que los liberan exactamente al ritmo que la raíz excreta exudados para pedirlos. No hay picos tóxicos ni lixiviación masiva."
+      ]
+    },
+    {
+      "id": "acidos-humicos-y-fulvicos",
+      "heading": "El papel de los ácidos húmicos y fúlvicos en el desbloqueo mineral",
+      "level": 2,
+      "paragraphs": [
+        "Durante su paso por el intestino de la lombriz roja (Eisenia fetida), la materia vegetal se combina con secreciones mucosas y glándulas calcíferas que neutralizan el pH y sintetizan sustancias húmicas estables.",
+        "Los ácidos fúlvicos, de molécula pequeña, entran fácilmente en las raíces transportando hierro, magnesio y zinc (efecto quelante) que estaban bloqueados en suelos calizos. Los ácidos húmicos, de cadena larga, actúan como esponjas coloidales que mejoran la capacidad de intercambio catiónico (CIC) de la tierra."
+      ],
+      "bullets": [
+        "Desbloquea fósforo precipitado en suelos con pH alto.",
+        "Estimula la emisión de pelos absorbentes en trasplantes jóvenes gracias a trazas naturales de fitohormonas tipo auxinas.",
+        "Reduce la compactación de suelos arcillosos y da cohesión a tierras arenosas."
+      ]
+    },
+    {
+      "id": "microbiologia-viva-y-proteccion-radicular",
+      "heading": "Miles de millones de microorganismos por gramo",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia del compostaje termófilo a 65 °C, que esteriliza temporalmente parte de la biota, el vermicompostaje ocurre a temperatura ambiente (18-25 °C). El tracto digestivo de la lombriz funciona como una incubadora selectiva: destruye patógenos como Salmonella o E. coli pero multiplica bacterias promotoras del crecimiento vegetal (PGPR) y actinomicetos.",
+        "Al incorporar humus fresco alrededor de las raíces de tomates o rosales, esa flora beneficiosa ocupa el espacio ecológico disponible e impide que hongos oportunistas como Pythium o Fusarium colonicen la planta."
+      ],
+      "callout": {
+        "label": "Dato Científico",
+        "text": "Un solo gramo de humus de lombriz húmedo recién cosechado puede contener entre 1.000 y 10.000 millones de microorganismos activos, diez veces más que un suelo agrícola convencional."
+      }
+    },
+    {
+      "id": "retencion-de-agua-y-estructura-granular",
+      "heading": "Estructura en grumos y ahorro de agua en verano",
+      "level": 2,
+      "paragraphs": [
+        "Si miras el humus maduro de cerca, verás pequeñas bolitas negras uniformes (coprolitos o deyecciones de lombriz) recubiertas de mucílago seco. Esa geometría granular permite que el aire circule entre los grumos mientras el interior retiene humedad como una microesponja.",
+        "Añadir apenas un 15% o 20% de humus en macetas de terraza o bancales elevados reduce notablemente el estrés hídrico durante las olas de calor sin provocar encharcamiento."
+      ]
+    },
+    {
+      "id": "como-conservar-sus-propiedades",
+      "heading": "Cómo guardar el humus cosechado sin matar su flora",
+      "level": 2,
+      "paragraphs": [
+        "Nunca seques el humus de lombriz al sol directo ni lo guardes en bolsas negras herméticas bajo calor intenso: la radiación UV y la falta de oxígeno destruyen la flora microbiana que le da su valor diferencial.",
+        "Almacénalo a la sombra, en cubos con tapa perforada o sacos transpirables, manteniendo un 35-45% de humedad residual (húmedo al tacto, nunca empapado). Así conservará sus propiedades vivas durante más de seis meses."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El humus de lombriz sirve como único sustrato para plantar?",
+      "answer": "No se recomienda plantar en 100% humus puro porque es demasiado denso y retiene mucha agua. La mezcla óptima oscila entre el 10% y el 30% de humus mezclado con fibra de coco, turba, tierra vegetal y perlita."
+    },
+    {
+      "question": "¿Por qué el humus casero varía de color según lo que comen las lombrices?",
+      "answer": "Una dieta rica en posos de café, hojas secas y cartón produce un humus negro intenso casi de color café espresso; si comen mucha verdura verde y fruta clara puede verse marrón oscuro."
+    },
+    {
+      "question": "¿Es mejor aplicar humus sólido o té de humus líquido?",
+      "answer": "El sólido aporta estructura, retención de agua y nutrientes de larga duración al sustrato; el té aireado o extracto líquido actúa como inóculo microbiano rápido de choque vía riego o foliar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-vermicompostadoras-domesticas-lombrices",
+    "plastia-urbalive-vermicompostador-analisis",
+    "worm-factory-360-vermicompostadora-bandejas",
+    "urban-worm-bag-version-2-analisis"
+  ]
+}

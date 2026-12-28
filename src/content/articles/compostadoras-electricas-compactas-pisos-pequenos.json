@@ -1,0 +1,247 @@
+{
+  "id": 189,
+  "slug": "compostadoras-electricas-compactas-pisos-pequenos",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "compostadoras-electricas",
+  "title": "Compostadoras Eléctricas Compactas (2 a 3L) para Pisos",
+  "metaDescription": "Selección de los recicladores eléctricos de encimera más compactos de 2 a 3 litros en Amazon para cocinas pequeñas de 1 o 2 personas sin terraza.",
+  "primaryKeyword": "compostadora electrica compacta piso",
+  "secondaryKeywords": [
+    "compostadora pequena encimera",
+    "compostador electrico 2 litros",
+    "compostaje piso pequeno",
+    "reciclador cocina compacto"
+  ],
+  "searchIntentSummary": "Guía comercial por tamaño/espacio para encimeras pequeñas.",
+  "amazonBrandsModels": [
+    "Vitamix FoodCycler FC-50",
+    "Airthereal Revive R500",
+    "Pela Lomi Classic",
+    "Smart Cara PCS-400"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "2 a 3 litros útiles",
+    "methodOrPhase": "Deshidratación + molienda",
+    "cycleOrTemp": "Ciclos de 3 a 6 horas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-03",
+  "publishedAt": "2027-03-03",
+  "updatedAt": "2027-03-03",
+  "readTime": "8 min de lectura",
+  "wordCount": 1440,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para cocinas pequeñas de 1 o 2 personas sin terraza, las compostadoras eléctricas compactas de 2 a 3 litros ocupan menos espacio que una freidora de aire y reducen el volumen de restos orgánicos hasta en un 85-90 % en pocas horas. Vitamix FoodCycler FC-50 (2 L) y Airthereal Revive R500 (2,5 L) destacan por su huella estrecha, mientras que Pela Lomi Classic (3 L) ofrece un ciclo dedicado para bioplásticos.",
+  "comparisonTable": {
+    "caption": "Comparativa de compostadoras eléctricas compactas para encimera pequeña",
+    "headers": [
+      "Modelo",
+      "Capacidad cubeta",
+      "Dimensiones aprox.",
+      "Duración ciclo",
+      "Filtro de olor",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Vitamix FoodCycler FC-50",
+        "2 litros",
+        "28 x 32 x 36 cm",
+        "4 a 8 horas",
+        "Doble cartucho carbón",
+        "Encimeras mínimas y 1-2 personas"
+      ],
+      [
+        "Airthereal Revive R500",
+        "2,5 litros",
+        "25 x 25 x 33 cm",
+        "2 a 5 horas",
+        "Carbón activado recargable",
+        "Mejor relación tamaño-precio"
+      ],
+      [
+        "Pela Lomi Classic",
+        "3 litros",
+        "40 x 32 x 30 cm",
+        "4 a 20 horas (3 modos)",
+        "Carbón activado rellenable",
+        "Pisos con macetas y bioplásticos"
+      ],
+      [
+        "Smart Cara PCS-400",
+        "2 litros",
+        "27 x 31 x 35 cm",
+        "3 a 5 horas",
+        "Filtro Eco de carbón activo",
+        "Diseño elegante y cubeta cerámica"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Vitamix FoodCycler FC-50",
+      "badge": "Más Estrecha",
+      "bestFor": "Estudios y cocinas muy pequeñas de 1 o 2 personas que buscan fiabilidad Vitamix",
+      "capacity": "2 litros",
+      "method": "Deshidratación térmica y triturado con enfriamiento",
+      "cycleTime": "4 a 8 horas según humedad",
+      "priceRange": "€€€",
+      "keySpecs": [
+        "Cubeta extraíble de aluminio con recubrimiento antiadherente apta lavavajillas",
+        "Sistema de doble filtro de carbón activado en la parte trasera",
+        "Tapa de cubeta independiente con filtro para guardar restos varios días"
+      ],
+      "pros": [
+        "Ocupa poquísimo ancho de encimera (unos 28 cm)",
+        "Incluye tapa propia en la cubeta para acumular restos sin encenderla cada día",
+        "Consumo eléctrico moderado (~0,8 kWh por ciclo)"
+      ],
+      "cons": [
+        "Capacidad de 2 L justa si cocinas mucha verdura voluminosa",
+        "Los cartuchos de carbón propietarios son más caros que el carbón a granel"
+      ],
+      "analysis": "La Vitamix FoodCycler FC-50 sigue siendo una de las opciones más inteligentes para pisos de una o dos personas porque no te obliga a tener un cubo de basura orgánica aparte. Su cubeta interior de 2 litros trae una tapa independiente con filtro de carbón que puedes dejar junto al fregadero durante 2 o 3 días; cuando se llena, la introduces en la máquina, pulsas un botón y en unas horas obtienes un polvo seco e inodoro reducido al 10 % del volumen inicial. Su diseño vertical aprovecha la altura en lugar de robar encimera, aunque debes dejar unos centímetros detrás para evacuar el aire caliente sin calentar el azulejo.",
+      "queryES": "Vitamix FoodCycler FC-50 compostadora",
+      "queryUS": "Vitamix FoodCycler FC-50 electric composter"
+    },
+    {
+      "name": "Airthereal Revive R500",
+      "badge": "Calidad-Precio",
+      "bestFor": "Presupuestos ajustados que necesitan 2,5 L en formato cuadrado ultracompacto",
+      "capacity": "2,5 litros",
+      "method": "Secado a alta temperatura, triturado y enfriado",
+      "cycleTime": "2 a 5 horas",
+      "priceRange": "€€",
+      "keySpecs": [
+        "Huella cuadrada de solo 25 x 25 cm en encimera",
+        "Filtro superior rellenable con pellets de carbón activado a granel",
+        "Cubeta de aluminio fundido con cuchillas integradas apta para lavavajillas"
+      ],
+      "pros": [
+        "Precio muy inferior al de Lomi o Vitamix con medio litro más de cubeta",
+        "Filtros rellenables económicos sin depender de cartuchos propietarios",
+        "Función de autolimpieza rápida con agua"
+      ],
+      "cons": [
+        "Cuchillas algo menos potentes con tallos muy duros o huesos pequeños",
+        "Tapa de plástico más sencilla que la de modelos premium"
+      ],
+      "analysis": "La Airthereal Revive R500 demuestra que no hace falta gastar 400 euros para tener un reciclador de encimera funcional en un piso pequeño. Con una base de apenas 25 x 25 cm —similar a una tostadora grande o cafetera de cápsulas— ofrece 2,5 litros reales de cubeta, suficientes para los restos de 2 personas durante un par de días. Su mayor acierto operativo es el depósito de carbón activado rellenable a granel: cuando notes olor tras 3 meses de uso, vacías los gránulos gastados y rellenas con carbón activado estándar por pocos euros. Para prolongar la vida del recubrimiento antiadherente, evita introducir huesos duros o cáscaras de marisco gruesas.",
+      "queryES": "Airthereal Revive R500 compostador electrico",
+      "queryUS": "Airthereal Revive R500 electric kitchen composter"
+    },
+    {
+      "name": "Pela Lomi Classic",
+      "badge": "Más Versátil",
+      "bestFor": "Pisos con plantas que buscan 3 modos de ciclo y compatibilidad con bioplásticos",
+      "capacity": "3 litros",
+      "method": "Deshidratación, molienda y modo Lomi Approved con cápsulas",
+      "cycleTime": "4 horas (Express) a 20 horas (Lomi Approved)",
+      "priceRange": "€€€€",
+      "keySpecs": [
+        "3 modos de uso: Eco-Express, Bioplastic y Grow (para enriquecer sustrato)",
+        "Tapa transparente para observar el progreso del ciclo",
+        "Dos cámaras de filtro rellenables con carbón activado"
+      ],
+      "pros": [
+        "Cubeta de 3 litros más amplia dentro de la gama compacta",
+        "El modo Grow a menor temperatura conserva mejor el material para macetas",
+        "Acepta bolsas y envases certificados Lomi Approved"
+      ],
+      "cons": [
+        "Es la más ancha de la comparativa (40 cm) y ocupa más fondo de encimera",
+        "Precio elevado junto con las pastillas LomiPods opcionales"
+      ],
+      "analysis": "La Pela Lomi Classic sube hasta los 3 litros de capacidad y añade flexibilidad para quienes quieren aprovechar el resultado final en macetas de interior o balcón. Mientras el modo Eco-Express deshidrata los restos en 4 horas para desechar o almacenar sin olor, el modo Grow trabaja a temperatura más moderada durante unas 16-20 horas junto con sus pastillas de microorganismos para generar un pre-abono menos estéril. Si tienes una encimera muy estrecha, mide bien sus 40 cm de ancho antes de comprar; en cocinas con algo más de fondo, su estética limpia en blanco mate se integra con naturalidad.",
+      "queryES": "Pela Lomi compostadora electrica",
+      "queryUS": "Pela Lomi Classic electric composter"
+    },
+    {
+      "name": "Smart Cara PCS-400",
+      "badge": "Diseño Premium",
+      "bestFor": "Cocinas de diseño que priorizan cubeta cerámica duradera y bajo olor",
+      "capacity": "2 litros",
+      "method": "Secado, esterilización térmica y molienda de 3 etapas",
+      "cycleTime": "3 a 5 horas",
+      "priceRange": "€€€",
+      "keySpecs": [
+        "Cubeta con revestimiento cerámico antiadherente resistente al rayado",
+        "Motor de alto par con sistema de bloqueo de seguridad en tapa",
+        "Modo de almacenamiento ventilado previo al ciclo de triturado"
+      ],
+      "pros": [
+        "El recubrimiento cerámico aguanta mejor las cáscaras de huevo que el teflón básico",
+        "Estética minimalista muy cuidada y compacta",
+        "Control de olores muy eficaz con filtro de carbón multicapa"
+      ],
+      "cons": [
+        "Disponibilidad variable según stock en Amazon España",
+        "Recambios de filtro específicos algo costosos"
+      ],
+      "analysis": "La Smart Cara PCS-400 comparte arquitectura interna con la gama compacta coreana que inspiró al FoodCycler, pero añade un revestimiento cerámico en la cubeta que resiste mejor la abrasión de cáscaras de huevo y semillas pequeñas. Su ciclo automático detecta la humedad de la carga y ajusta la duración entre 3 y 5 horas para no malgastar electricidad cuando metes restos relativamente secos. Con apenas 27 cm de ancho, cabe perfectamente al lado del escurreplatos o bajo muebles altos si se separa ligeramente al abrir la tapa.",
+      "queryES": "Smart Cara PCS-400 compostadora",
+      "queryUS": "Smart Cara PCS-400 food waste composter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-sale-realmente-de-una-compostadora-compacta",
+      "heading": "Qué obtienes realmente: precompost seco frente a humus vivo",
+      "level": 2,
+      "paragraphs": [
+        "Conviene aclarar una duda frecuente antes de comprar: las trituradoras térmicas compactas de 2 a 3 litros no producen compost maduro vivo en 4 horas, sino una biomasa deshidratada, estéril y muy reducida en volumen (hasta un 85-90 % menos).",
+        "Al no contener humedad ni olores, puedes guardar ese polvo seco en un tarro durante meses o mezclarlo en una proporción máxima del 10 % con tierra vieja de macetas para que los microorganismos del sustrato lo terminen de mineralizar en 3 a 4 semanas. Nunca lo apliques puro sobre raíces tiernas porque al rehidratarse puede generar hongos superficiales."
+      ],
+      "bullets": [
+        "Reducción media de peso y volumen: entre un 80 % y un 90 % por ciclo.",
+        "Consumo eléctrico típico: entre 0,5 y 1,0 kWh por tanda (unos 0,10-0,20 €).",
+        "Dosis segura en macetas: máximo 1 parte de residuo seco por cada 10 partes de sustrato."
+      ]
+    },
+    {
+      "id": "cuanto-espacio-libre-necesitan-en-encimera",
+      "heading": "Medidas reales en encimera: altura bajo muebles y ventilación",
+      "level": 2,
+      "paragraphs": [
+        "Un error habitual al comprar para un piso pequeño es mirar solo el ancho de la base y olvidar la altura necesaria para abrir la tapa superior y extraer la cubeta. La mayoría de estas máquinas miden entre 32 y 36 cm de alto cerradas, pero necesitan al menos 52-55 cm libres hasta los armarios superiores de cocina para sacar el cesto con comodidad.",
+        "Si tu cocina tiene muebles altos muy bajos, comprueba la distancia entre la encimera y el mueble o ubica la compostadora en una esquina despejada o sobre un carrito auxiliar con enchufe cercano."
+      ],
+      "callout": {
+        "label": "Dato Eléctrico",
+        "text": "Evita enchufar la compostadora eléctrica en regletas compartidas con microondas o hervidores de agua: sus resistencias alcanzan picos de 500-700 W durante el secado."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: elegir entre 2 L, 2,5 L y 3 L para tu piso",
+    "paragraphs": [
+      "Calcula el volumen según cuántas personas comen en casa: para 1 o 2 personas que cocinan platos sencillos, una cubeta de 2 a 2,5 litros (FoodCycler FC-50 o Airthereal Revive R500) basta para 1 o 2 días de restos sin ocupar media encimera. Si cocinas muchas verduras frescas, cremas o ensaladas a diario, el salto a 3 litros (como Lomi Classic) evita tener que hacer dos ciclos seguidos.",
+      "Fíjate también en el coste de mantenimiento a dos años vista. Los modelos con depósito de carbón rellenable a granel te costarán menos de 15 euros al año en filtros, mientras que los cartuchos sellados de marca pueden suponer entre 40 y 60 euros anuales si usas la máquina casi todos los días."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo meter una compostadora eléctrica compacta debajo del fregadero?",
+      "answer": "No mientras esté funcionando. Durante el ciclo emite aire caliente y vapor filtrado que necesitan disiparse en un espacio abierto; dentro de un armario cerrado se acumularía condensación y calor."
+    },
+    {
+      "question": "¿Consumen mucha electricidad si las uso cada dos días?",
+      "answer": "Un ciclo estándar consume entre 0,6 y 0,9 kWh. Usándola 3 veces por semana supone unos 10 kWh al mes, equivalente a menos de 2 euros mensuales en la mayoría de tarifas domésticas."
+    },
+    {
+      "question": "¿Qué residuos no debo meter en una cubeta compacta de 2-3 litros?",
+      "answer": "Evita huesos grandes de vaca o cerdo, carozos duros de melocotón o aguacate enteros, aceite líquido en abundancia y conchas de mejillón o almeja, ya que pueden atascar las palas o rayar el antiadherente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadoras-electricas-cocina",
+    "pela-lomi-compostadora-electrica-opiniones",
+    "reencle-prime-compostador-microbiano-analisis",
+    "mejores-compostadoras-domesticas-casa-piso-jardin"
+  ]
+}

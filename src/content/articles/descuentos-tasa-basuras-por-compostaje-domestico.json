@@ -1,0 +1,175 @@
+{
+  "id": 238,
+  "slug": "descuentos-tasa-basuras-por-compostaje-domestico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bokashi-cubos-cocina",
+  "title": "Descuentos en la Tasa de Basuras por Compostaje Doméstico",
+  "metaDescription": "Cómo funcionan las bonificaciones municipales (10% a 40%) en ayuntamientos de España y programas de compostadoras gratuitas en ciudades de Latam.",
+  "primaryKeyword": "bonificacion tasa basuras compostaje",
+  "secondaryKeywords": [
+    "ayuntamiento regala compostador",
+    "descuento impuesto basura compost",
+    "programas compostaje urbano"
+  ],
+  "searchIntentSummary": "Guía informativa de incentivos municipales en auge.",
+  "amazonBrandsModels": [
+    "Graf Garantia Thermo-King 400L",
+    "Skaza Bokashi Organko 1"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "10% a 40% bonificación anual",
+    "methodOrPhase": "Ordenanza fiscal municipal",
+    "cycleOrTemp": "Solicitud en sede electrónica"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-27",
+  "publishedAt": "2027-03-27",
+  "updatedAt": "2027-03-27",
+  "readTime": "5 min de lectura",
+  "wordCount": 1049,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cada vez más ayuntamientos de España y municipios de Latinoamérica ofrecen bonificaciones de entre el 10% y el 40% en la tasa anual de recogida de basuras a los hogares que acreditan realizar compostaje doméstico o comunitario. Para acceder al descuento necesitas disponer de un compostador homologado (propio o cedido por el municipio), inscribirte en el registro municipal y superar una inspección básica o aportar foto geolocalizada.",
+  "comparisonTable": {
+    "caption": "Tipos habituales de incentivos municipales al compostaje doméstico en España y Latam",
+    "headers": [
+      "Tipo de programa",
+      "Beneficio habitual",
+      "Requisitos frecuentes",
+      "Dónde se aplica"
+    ],
+    "rows": [
+      [
+        "Bonificación en tasa de basuras (España)",
+        "10% a 40% de descuento anual",
+        "Vivienda con jardín/huerto o compostador activo + registro",
+        "Decenas de municipios (Ley 7/2022 de residuos)"
+      ],
+      [
+        "Cesión gratuita de compostador",
+        "Compostador de 300-400 L o cubo Bokashi gratis",
+        "Asistir a taller de 1 hora y empadronamiento",
+        "Mancomunidades y ayuntamientos rurales/urbanos"
+      ],
+      [
+        "Programas de compostaje comunitario",
+        "Descuento similar al doméstico (10-25%)",
+        "Aportar residuos regularmente con llave o app",
+        "Pisos sin jardín ni terraza"
+      ],
+      [
+        "Incentivos en ciudades de Latam",
+        "Entrega de composteras, kits o abono / puntos verdes",
+        "Registro vecinal y capacitación ambiental",
+        "Bogotá, CDMX, Buenos Aires, Santiago y municipios"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Graf Garantia Thermo-King 400L",
+      "badge": "Estándar Municipal",
+      "bestFor": "Cumplir los requisitos técnicos de compostador térmico cerrado en ordenanzas de jardín",
+      "capacity": "400 litros",
+      "method": "Compostaje térmico cerrado en polipropileno Thermolen",
+      "cycleTime": "3 a 5 meses",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Fabricación alemana en Thermolen reciclado de pared aislante",
+        "Tapa con bloqueo de viento de dos posiciones (verano/invierno)",
+        "Modelo frecuentemente utilizado por mancomunidades y ayuntamientos"
+      ],
+      "pros": [
+        "Cumple sin objeciones cualquier inspección municipal de compostaje cerrado",
+        "Excelente aislamiento térmico que acelera la descomposición en invierno"
+      ],
+      "cons": [
+        "No incluye rejilla antiroedores inferior de serie (se compra aparte si hay topos)",
+        "Requiere suelo de tierra o césped nivelado"
+      ],
+      "analysis": "Si tu ayuntamiento exige acreditar un compostador cerrado homologado para conceder la bonificación de la tasa de basuras y no tiene unidades gratuitas en stock, el Graf Garantia Thermo-King 400L es la apuesta más segura. Es literalmente el mismo modelo que reparten muchas mancomunidades en España por su resistencia a los rayos UV, su cierre superior seguro frente al viento y su capacidad ideal para familias de 2 a 4 personas.",
+      "queryES": "Graf Garantia Thermo-King 400L",
+      "queryUS": "Graf Thermo-King 400L composter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-han-subido-los-descuentos-en-espana",
+      "heading": "El impulso legal detrás de las bonificaciones en la tasa de residuos",
+      "level": 2,
+      "paragraphs": [
+        "La Ley 7/2022 de residuos y suelos contaminados para una economía circular obliga a todos los municipios españoles a implantar una tasa de basuras específica que cubra el coste real del servicio y refleje el principio de 'quien contamina paga'. Al mismo tiempo, la ley permite aplicar reducciones claras a los vecinos que reducen su fracción orgánica en origen.",
+        "Dado que la materia orgánica supone alrededor del 40% del peso de la bolsa de basura doméstica, a los ayuntamientos les sale rentable bonificar entre un 15% y un 40% del recibo a quienes compostan en casa, porque ahorran costes de transporte y tasas de vertedero."
+      ]
+    },
+    {
+      "id": "requisitos-habituales-para-pedir-la-bonificacion",
+      "heading": "Requisitos habituales que pide el ayuntamiento",
+      "level": 2,
+      "paragraphs": [
+        "Cada ordenanza fiscal municipal fija sus propias condiciones y plazos (normalmente antes del 31 de diciembre para aplicar al ejercicio siguiente, o durante el primer trimestre del año). Sin embargo, la mayoría comparte cuatro exigencias básicas.",
+        "Primero, estar al corriente del pago de impuestos locales y figurar como titular del recibo o inquilino autorizado. Segundo, disponer de un compostador cerrado en parcela propia (o acreditar uso de compostador comunitario). Tercero, firmar una declaración responsable de que tratas allí tus restos orgánicos, y cuarto, aceptar una visita de verificación o enviar fotografías periódicas."
+      ],
+      "bullets": [
+        "Busca en Google: 'bonificación tasa basuras compostaje [tu municipio]'.",
+        "Consulta la ordenanza fiscal reguladora de la tasa de recogida de residuos en la sede electrónica.",
+        "Guarda la factura de compra de tu compostador si lo adquieres por tu cuenta en Amazon."
+      ]
+    },
+    {
+      "id": "que-pasa-si-vives-en-piso-sin-jardin",
+      "heading": "¿Se puede pedir descuento viviendo en un piso con vermicompostador o Bokashi?",
+      "level": 2,
+      "paragraphs": [
+        "Tradicionalmente las ordenanzas se redactaron pensando en viviendas unifamiliares con jardín, pero cada vez más municipios amplían la bonificación a pisos urbanos mediante dos vías: la adhesión a islas de compostaje comunitario en el barrio (mediante tarjeta o aplicación de registro) o la acreditación de vermicompostaje doméstico en terraza.",
+        "Antes de comprar un equipo esperando el descuento, llama al departamento de Medio Ambiente o Hacienda de tu ayuntamiento para confirmar si aceptan compostaje en balcón o solo en parcela con suelo."
+      ],
+      "callout": {
+        "label": "Consejo Administrativo",
+        "text": "En muchas mancomunidades, aunque no exista todavía descuento fiscal en tu pueblo, sí ofrecen cursos gratuitos de 60 minutos donde te entregan un compostador de 300-400 L o un cubo de aireación sin coste."
+      }
+    },
+    {
+      "id": "programas-en-latinoamerica",
+      "heading": "Incentivos y entregas gratuitas en ciudades de Latinoamérica",
+      "level": 2,
+      "paragraphs": [
+        "En Latinoamérica, el modelo más extendido no suele ser el descuento directo en el predial o tasa municipal (salvo excepciones locales), sino los programas municipales de entrega gratuita de composteras domiciliarias, núcleos de lombrices rojas y capacitación vecinal.",
+        "Ciudades como Buenos Aires (programa BA Composta), Ciudad de México, Bogotá, Santiago de Chile y diversos municipios metropolitanos lanzan convocatorias periódicas para entregar composteras giratorias o kits de vermicompostaje a familias comprometidas con separar sus residuos."
+      ]
+    },
+    {
+      "id": "como-pasar-la-inspeccion-sin-problemas",
+      "heading": "Cómo superar la verificación municipal a la primera",
+      "level": 2,
+      "paragraphs": [
+        "Si tu municipio realiza una visita técnica o pide fotos de seguimiento al cabo de seis meses, querrán comprobar que el compostador está realmente en uso y bien gestionado: sin malos olores, sin plagas visibles y con capas equilibradas de restos verdes y material marrón seco.",
+        "Mantener el compostador en una zona sombreada, con hojas secas o cartón cubriendo siempre la capa superior y una humedad moderada garantiza pasar la inspección sin incidencias y renovar la bonificación año tras año."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto dinero se ahorra al año con la bonificación por compostaje?",
+      "answer": "Depende de la tasa de cada municipio. En tasas anuales de 90 € a 180 €, un descuento del 20% al 30% supone ahorrar entre 20 € y 55 € cada año, amortizando el compostador en 2 o 3 ejercicios."
+    },
+    {
+      "question": "¿Sirve un compostador casero hecho con palés para pedir la bonificación?",
+      "answer": "Algunos ayuntamientos rurales sí aceptan compostadores de madera o palés si están bien cerrados, pero muchos municipios urbanos exigen compostadores comerciales cerrados para evitar quejas vecinales por roedores."
+    },
+    {
+      "question": "¿Tengo que renovar la solicitud todos los años?",
+      "answer": "En algunos municipios la bonificación es automática tras el alta mientras no cambies de domicilio; en otros hay que presentar una declaración o foto anual dentro del plazo fiscal."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadoras-bokashi-cocina",
+    "mejores-cubos-compost-encimera-filtro-carbon",
+    "skaza-bokashi-organko-2-opiniones",
+    "hozelock-bokashi-kitchen-composter-16l"
+  ]
+}

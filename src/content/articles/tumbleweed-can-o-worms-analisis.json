@@ -1,0 +1,217 @@
+{
+  "id": 115,
+  "slug": "tumbleweed-can-o-worms-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "vermicompostadoras-lombrices",
+  "title": "Tumbleweed Can-O-Worms: Análisis del Clásico Circular",
+  "metaDescription": "Revisamos la torre redonda Can-O-Worms: 3 bandejas de gran diámetro, montículo de rescate para lombrices en la base y durabilidad en exteriores.",
+  "primaryKeyword": "tumbleweed can o worms",
+  "secondaryKeywords": [
+    "can o worms opiniones",
+    "tumbleweed vermicompostador",
+    "can o worms amazon",
+    "vermicompostera redonda"
+  ],
+  "searchIntentSummary": "Reseña comercial del modelo Tumbleweed Can-O-Worms.",
+  "amazonBrandsModels": [
+    "Tumbleweed Can-O-Worms",
+    "WormBox Modular",
+    "Worm Factory 360"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "3 bandejas circulares (aprox. 55 L)",
+    "methodOrPhase": "Vermicompostaje vertical por migración",
+    "cycleOrTemp": "2 a 3 meses por bandeja"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-25",
+  "publishedAt": "2027-01-25",
+  "updatedAt": "2027-01-25",
+  "readTime": "7 min de lectura",
+  "wordCount": 1505,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Tumbleweed Can-O-Worms es la vermicompostera circular clásica por excelencia, fabricada en plástico reciclado resistente a exteriores y equipada con 3 bandejas amplias y un montículo de rescate en la base para evitar que las lombrices se ahoguen en el lixiviado. Frente a rivales rectangulares como WormBox Modular o Worm Factory 360, ocupa algo más de anchura pero ofrece mayor superficie de alimentación.",
+  "comparisonTable": {
+    "caption": "Comparativa: Tumbleweed Can-O-Worms frente a WormBox Modular y Worm Factory 360",
+    "headers": [
+      "Modelo",
+      "Formato y bandejas",
+      "Sistema anti-ahogamiento",
+      "Ampliable",
+      "Uso ideal"
+    ],
+    "rows": [
+      [
+        "Tumbleweed Can-O-Worms",
+        "Circular 3 bandejas (51 cm Ø)",
+        "Montículo central de rescate en base",
+        "No estándar (3 fijas)",
+        "Terrazas cubiertas, garajes y patios"
+      ],
+      [
+        "WormBox Modular",
+        "Cuadrada 3 o 4 bandejas",
+        "Rampa lateral interna",
+        "Sí (hasta 5-6 bandejas)",
+        "Pisos y balcones estrechos"
+      ],
+      [
+        "Worm Factory 360",
+        "Cuadrada 4 bandejas (hasta 6)",
+        "Escalera de rescate en base",
+        "Sí (muy modular)",
+        "Familias de 3-5 personas en EE. UU."
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Tumbleweed Can-O-Worms",
+      "badge": "Clásico Indestructible",
+      "bestFor": "Garajes, porches y terrazas cubiertas de 2 a 4 personas que buscan durabilidad probada",
+      "capacity": "3 bandejas circulares de trabajo + colector inferior (~55 L útiles)",
+      "method": "Migración vertical de Eisenia fetida hacia la comida fresca",
+      "cycleTime": "8 a 12 semanas por bandeja madura",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Diámetro amplio de 51 cm sin esquinas muertas donde se estanque la comida",
+        "Montículo cónico moldeado en la bandeja colectora para que suban lombrices caídas",
+        "5 patas robustas y grifo inferior antigoteo con bloqueo"
+      ],
+      "pros": [
+        "Plástico grueso australiano resistente a rayos UV y cambios de temperatura",
+        "Sin esquinas cuadradas: la aireación y el drenaje perimetral son más uniformes",
+        "El montículo de rescate en la base salva muchísimas lombrices frente a cubetas planas"
+      ],
+      "cons": [
+        "Su forma redonda (51 cm de diámetro) aprovecha peor los rincones de cocinas pequeñas",
+        "Las bandejas llenas de humus pesan bastante al levantarlas para cosechar"
+      ],
+      "analysis": "La Tumbleweed Can-O-Worms lleva más de dos décadas siendo el estándar de referencia en vermicompostaje doméstico. Su diseño circular de 51 cm de diámetro ofrece una superficie de alimentación generosa en cada bandeja, algo clave para las lombrices rojas (Eisenia fetida), que trabajan siempre en los primeros 15 centímetros superiores. Al eliminar las esquinas rectas, evita que queden bolsas de restos ácidos sin airear en los ángulos. Uno de sus detalles más inteligentes está en la base colectora de líquidos: en lugar de un fondo plano donde las lombrices que caen terminan ahogándose en el lixiviado, Tumbleweed moldea una isla o montículo central con pendiente estriada que les permite trepar de vuelta hacia la primera bandeja perforada. Sus cinco patas elevadas facilitan colocar un vaso o regadera bajo el grifo y evitan el contacto directo con hormigas.",
+      "queryES": "Tumbleweed Can-O-Worms",
+      "queryUS": "Tumbleweed Can-O-Worms"
+    },
+    {
+      "name": "WormBox Modular",
+      "badge": "Mejor en Esquinas",
+      "bestFor": "Pisos urbanos y balcones estrechos que necesitan encajar el cubo en una esquina",
+      "capacity": "3 a 5 bandejas cuadradas (48 a 80 L)",
+      "method": "Migración vertical en torre cuadrada apilable",
+      "cycleTime": "8 a 10 semanas por bandeja",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Disponible en packs de 3, 4 o 5 bandejas con posibilidad de ampliación",
+        "Ruedas opcionales y múltiples colores modernos",
+        "Base con rampa de rescate y grifo frontal"
+      ],
+      "pros": [
+        "Encaja pegada a la pared aprovechando mejor el espacio de un balcón estrecho",
+        "Escalable si aumenta la población de lombrices o los restos de cocina",
+        "Muy popular en Europa con buena disponibilidad de repuestos"
+      ],
+      "cons": [
+        "Las bandejas son algo más pequeñas en superficie individual que el círculo de Can-O-Worms",
+        "Requiere vigilar las esquinas para no acumular restos muy húmedos"
+      ],
+      "analysis": "La WormBox Modular es la alternativa europea favorita frente a la Can-O-Worms cuando el espacio manda. Su planta cuadrada de 38 x 38 cm se pega sin huecos a cualquier pared de cocina o galería, y permite empezar con 3 bandejas y comprar una cuarta bandeja suelta más adelante si tu colonia crece.",
+      "queryES": "WormBox vermicompostador",
+      "queryUS": "WormBox modular worm composter"
+    },
+    {
+      "name": "Worm Factory 360",
+      "badge": "Más Completa EE. UU.",
+      "bestFor": "Familias de 3 a 5 personas en América que buscan kit completo con termómetro y accesorios",
+      "capacity": "4 bandejas ampliables hasta 6 (~65-90 L)",
+      "method": "Flujo vertical multicapa con chimenea de aireación",
+      "cycleTime": "6 a 10 semanas por bandeja",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Incluye 4 bandejas de serie ampliables a 6",
+        "Tapa térmica y base con escalera de rescate para lombrices",
+        "Kit habitual con fibra de coco, piedra pómez, rastrillo y termómetro"
+      ],
+      "pros": [
+        "Mayor capacidad de partida (4 bandejas frente a 3 de Can-O-Worms)",
+        "Excelente ventilación vertical que reduce condensación en la tapa",
+        "Accesorios de arranque incluidos en la mayoría de packs"
+      ],
+      "cons": [
+        "Precio superior y disponibilidad limitada en Amazon.es",
+        "Piezas algo más complejas de limpiar que la cubeta lisa de Tumbleweed"
+      ],
+      "analysis": "La Worm Factory 360 domina el catálogo de Amazon.com por traer todo lo necesario para arrancar el primer día y por ofrecer cuatro bandejas de serie. Si buscas procesar más volumen semanal y vives en Norteamérica o Latinoamérica con acceso a Amazon.com, ofrece mayor capacidad escalable que la Can-O-Worms.",
+      "queryES": "Worm Factory 360",
+      "queryUS": "Worm Factory 360"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-el-diametro-circular",
+      "heading": "Ventajas del diseño circular de 51 cm y el montículo de rescate",
+      "level": 2,
+      "paragraphs": [
+        "Las lombrices rojas californianas son organismos epigeos: viven en los primeros 10 a 15 centímetros de hojarasca, no excavan túneles profundos. Por eso, en una vermicompostera importa más el área superficial de cada bandeja que la altura total de la torre. Con sus 51 cm de diámetro, cada bandeja de la Can-O-Worms ofrece más de 2.000 cm² de superficie activa, suficiente para procesar entre 1,5 y 2,5 kg de restos vegetales por semana cuando la colonia está madura.",
+        "Además, la forma redonda elimina los ángulos de 90 grados donde suelen acumularse cáscaras húmedas y formar zonas anaeróbicas. En la base colectora, el montículo central estriado evita una de las mayores frustraciones de los principiantes: encontrar decenas de lombrices ahogadas al vaciar el depósito del grifo."
+      ],
+      "bullets": [
+        "3 bandejas apilables de gran diámetro con perforaciones de migración calibradas.",
+        "Tapa con ajuste firme y ventilación superior que frena el acceso de moscas grandes.",
+        "Plástico 100 % reciclado de pared gruesa apto para exterior bajo techo."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Deja el grifo abierto con un tarro debajo o vacíalo cada 3-4 días en verano; aunque tenga montículo de rescate, mantener la base casi seca es la mejor garantía de salud para tus lombrices."
+      }
+    },
+    {
+      "id": "durabilidad-en-exteriores-y-ubicacion",
+      "heading": "Durabilidad en exteriores y rango térmico óptimo",
+      "level": 2,
+      "paragraphs": [
+        "Nacida en Australia, la Tumbleweed Can-O-Worms está pensada para soportar porches, garajes, patios cubiertos y cobertizos mejor que los cubos plásticos delgados de interior. Su polipropileno reciclado grueso resiste años sin volverse quebradizo.",
+        "Aun así, recuerda que las lombrices rojas trabajan cómodas entre 15 °C y 25 °C y sufren por encima de 30 °C o por debajo de 5 °C. Nunca la dejes a pleno sol en verano porque el plástico negro oscuro actuaría como un horno; colócala siempre a la sombra permanente, pegada a un muro fresco o bajo un porche."
+      ]
+    },
+    {
+      "id": "como-arrancar-y-cosechar-las-3-bandejas",
+      "heading": "Cómo arrancar la primera bandeja y cosechar humus sin perder lombrices",
+      "level": 2,
+      "paragraphs": [
+        "No montes las tres bandejas vacías desde el primer día. Empieza usando solo la bandeja inferior sobre la base colectora, prepara un lecho húmedo de fibra de coco y cartón troceado de unos 10 cm, introduce 500 g de lombrices rojas (Eisenia fetida) y aliméntalas con moderación durante las dos primeras semanas mientras se adaptan.",
+        "Cuando esa primera bandeja esté llena de humus oscuro y granulado casi hasta el borde, coloca la segunda bandeja encima asegurándote de que su fondo perforado toque la superficie del humus inferior, y empieza a echar la comida únicamente arriba. En pocas semanas, las lombrices migrarán hacia arriba atravesando los agujeros en busca de alimento fresco, dejándote la bandeja inferior lista para cosechar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: cuándo elegir la Tumbleweed Can-O-Worms",
+    "paragraphs": [
+      "La Tumbleweed Can-O-Worms es la compra ideal si dispones de un porche, terraza cubierta, garaje o lavadero donde su huella circular de 51 cm no estorbe el paso, y quieres una vermicompostera robusta que dure más de diez años sin grietas ni deformaciones. Su gran superficie circular y el montículo de rescate en la base la hacen muy agradecida para principiantes.",
+      "Si en cambio vives en un piso con balcón muy estrecho y necesitas pegar la torre a una esquina, la WormBox Modular cuadrada aprovechará mejor esos centímetros. Y si estás en Estados Unidos buscando el máximo de bandejas desde el primer día con kit de inicio completo, compara la oferta vigente de la Worm Factory 360."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántas lombrices necesito para estrenar la Tumbleweed Can-O-Worms?",
+      "answer": "Lo ideal para arrancar con buen ritmo es empezar con 500 gramos (unas 500 a 1.000 lombrices rojas Eisenia fetida). Con esa población inicial la colonia se duplica cada 2 o 3 meses hasta equilibrarse con la comida disponible."
+    },
+    {
+      "question": "¿Se puede dejar la Can-O-Worms a la intemperie bajo la lluvia?",
+      "answer": "La tapa protege bien de lluvia ligera, pero si llueve fuerte de lado puede entrar agua por las ranuras de ventilación y lavar las bandejas. Es mucho mejor situarla bajo un alero, porche o tejadillo."
+    },
+    {
+      "question": "¿Por qué las lombrices suben a la tapa los primeros días?",
+      "answer": "Es un comportamiento normal de exploración durante las primeras 48-72 horas tras el envío. Dejar una luz suave encendida encima las dos primeras noches las anima a esconderse dentro del lecho húmedo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-vermicompostadoras-domesticas-lombrices",
+    "plastia-urbalive-vermicompostador-analisis",
+    "worm-factory-360-vermicompostadora-bandejas",
+    "urban-worm-bag-version-2-analisis"
+  ]
+}

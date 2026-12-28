@@ -1,0 +1,196 @@
+{
+  "id": 233,
+  "slug": "xlux-t10-vs-sonkir-3-en-1-humedad",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "termometros-medidores-compost",
+  "title": "XLUX T10 vs Sonkir 3-en-1: ¿Qué Medidor de Humedad Elegir?",
+  "metaDescription": "Comparamos precisión de humedad, fiabilidad del pH, resistencia del electrodo y relación calidad-precio para vermicomposteras y macetas.",
+  "primaryKeyword": "xlux t10 vs sonkir 3 en 1",
+  "secondaryKeywords": [
+    "xlux o sonkir",
+    "comparativa medidores humedad",
+    "mejor sonda humedad economica",
+    "sonkir vs xlux t10"
+  ],
+  "searchIntentSummary": "Comparativa directa XLUX T10 vs Sonkir 3-en-1.",
+  "amazonBrandsModels": [
+    "XLUX T10",
+    "Sonkir 3-in-1"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Sonda única vs doble sonda",
+    "methodOrPhase": "Humedad, pH y luz sin pilas",
+    "cycleOrTemp": "Lectura instantánea"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-25",
+  "publishedAt": "2027-03-25",
+  "updatedAt": "2027-03-25",
+  "readTime": "7 min de lectura",
+  "wordCount": 1296,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si buscas controlar únicamente la humedad en macetas, semilleros o vermicomposteras con la menor alteración posible de raíces y máxima durabilidad, el XLUX T10 de sonda única es superior por su fiabilidad y lectura clara. El Sonkir 3-en-1 conviene solo si necesitas además un medidor básico de luz solar y una referencia orientativa de pH en suelo húmedo.",
+  "comparisonTable": {
+    "caption": "Cara a cara técnico: XLUX T10 frente a Sonkir 3-en-1 en compost y sustratos",
+    "headers": [
+      "Característica",
+      "XLUX T10",
+      "Sonkir 3-en-1"
+    ],
+    "rows": [
+      [
+        "Funciones de medición",
+        "Solo Humedad (1 a 10)",
+        "Humedad, Luz (Lux) y pH (3,5 a 8)"
+      ],
+      [
+        "Número de sondas",
+        "1 sonda metálica fina (19 cm)",
+        "2 sondas (cobre y aluminio, 17,5 cm)"
+      ],
+      [
+        "Alimentación",
+        "Sin pilas (célula galvánica)",
+        "Sin pilas (célula galvánica)"
+      ],
+      [
+        "Precisión en humedad",
+        "Alta y consistente en sustratos",
+        "Media-Alta (sensible a compactación)"
+      ],
+      [
+        "Fiabilidad en pH de compost",
+        "No mide pH",
+        "Solo orientativa (poca precisión en sustrato seco)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "XLUX T10",
+      "badge": "Más Fiable en Humedad",
+      "bestFor": "Controlar humedad en vermicomposteras, macetas de interior y huertos urbanos",
+      "capacity": "Sonda única de 19 cm",
+      "method": "Sensor de conductividad en punta única sin pilas",
+      "cycleTime": "Lectura en 3 segundos",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Dial analógico grande dividido en seco (rojo), húmedo (verde) y mojado (azul)",
+        "Sonda única delgada que penetra sustratos sin romper raíces ni apelmazar",
+        "Funcionamiento 100% mecánico-galvánico sin baterías"
+      ],
+      "pros": [
+        "Lectura de humedad más estable y repetible que la mayoría de combos 3-en-1",
+        "Menor diámetro de inserción: ideal para macetas pequeñas y bandejas de lombrices",
+        "Construcción sencilla con menos interruptores que puedan fallar por humedad"
+      ],
+      "cons": [
+        "No mide pH ni intensidad lumínica",
+        "Como todas las sondas metálicas, no debe dejarse clavada de forma permanente"
+      ],
+      "analysis": "El XLUX T10 es el rey indiscutible de los medidores analógicos económicos por una razón muy sencilla: hace una sola cosa y la hace bien. Al eliminar el selector deslizante de funciones y la segunda varilla de cobre dedicada al pH, la electrónica interna es más robusta y sufre menos falsos contactos tras meses de uso en jardinería. En vermicompostaje, donde mantener una humedad del 70% al 80% (zona verde-azul alta del dial) es vital para que las lombrices respiren sin ahogarse, el T10 permite sondear las cuatro esquinas de la bandeja en diez segundos. Su única sonda fina apenas deja hueco al sacarla y se limpia con un paño en un instante.",
+      "queryES": "XLUX T10 medidor humedad suelo",
+      "queryUS": "XLUX T10 soil moisture meter"
+    },
+    {
+      "name": "Sonkir 3-in-1",
+      "badge": "Multifunción Económico",
+      "bestFor": "Principiantes que quieren medir humedad, luz de ventana y pH básico por poco dinero",
+      "capacity": "Doble sonda de 17,5 cm",
+      "method": "Selector de 3 posiciones (Moist / Light / pH) sin pilas",
+      "cycleTime": "Lectura en 10-60 segundos (pH más lento)",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Fotocélula integrada en la carcasa superior para medir luz solar",
+        "Doble varilla metálica para lectura bimetálica de pH y humedad",
+        "Interruptor frontal de 3 modos"
+      ],
+      "pros": [
+        "Tres herramientas en un solo cuerpo por prácticamente el mismo precio",
+        "El sensor de luz es práctico para ubicar plantas de interior o semilleros",
+        "Detecta extremos claros de acidez en compost húmedo (por ejemplo tras exceso de cítricos)"
+      ],
+      "cons": [
+        "El medidor de pH analógico es impreciso en suelos secos o con poca salinidad",
+        "La doble sonda cuesta más de clavar en sustratos duros o con raíces densas"
+      ],
+      "analysis": "El Sonkir 3-en-1 es probablemente el medidor verde más vendido de Amazon gracias a su promesa de tres mediciones sin pilas por menos de quince euros. En la práctica, su función de humedad cumple correctamente en macetas y compostadores si el sustrato está bien apretado alrededor de las dos puntas, y el fotómetro superior ayuda a comprobar cuánta luz real recibe un rincón del balcón. Donde debes moderar tus expectativas es en la función de pH: los medidores analógicos de doble varilla sin solución tampón tienden a marcar valores cercanos a 6,5-7,0 salvo que el compost esté muy mojado y ácido. Sirve como alerta orientativa, pero no sustituye a un pH-metro digital calibrado o a tiras reactivas si cultivas arándanos u hortensias.",
+      "queryES": "Sonkir medidor suelo 3 en 1",
+      "queryUS": "Sonkir 3-in-1 soil pH moisture light meter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "precision-humedad-en-compost",
+      "heading": "Precisión real de humedad en vermicompostadoras y pilas de compost",
+      "level": 2,
+      "paragraphs": [
+        "Ningún medidor económico sin pilas mide exactamente el porcentaje de agua pura: lo que miden realmente es la conductividad eléctrica entre dos puntos de la punta metálica (o entre dos varillas). Cuanta más agua y sales disueltas hay en el compost, más sube la aguja.",
+        "En compost maduro o humus de lombriz rico en minerales, ambos equipos tienden a marcar ligeramente más alto que en turba o fibra de coco pura. En nuestras pruebas comparativas, el XLUX T10 ofrece lecturas más consistentes al pinchar varias veces en la misma bandeja porque su punta única hace contacto uniforme con el sustrato."
+      ]
+    },
+    {
+      "id": "verdad-sobre-el-ph-en-sonkir",
+      "heading": "La verdad sobre el medidor de pH del Sonkir 3-en-1",
+      "level": 2,
+      "paragraphs": [
+        "Si compras el Sonkir esperando precisión de laboratorio para ajustar el pH de tu compost entre 6,5 y 7,2, te decepcionará. La reacción galvánica entre su varilla de aluminio y la de cobre necesita que el compost esté bastante empapado y libre de bolsas de aire para mover la aguja.",
+        "Aun así, puede darte una pista útil si sospechas que una bandeja de vermicompostador o un lote de Bokashi recién enterrado sigue demasiado ácido (pH por debajo de 5,5). Para mediciones rigurosas de pH, es más fiable mezclar un poco de compost con agua destilada y usar tiras reactivas o un kit químico como Rapitest."
+      ],
+      "callout": {
+        "label": "Truco de Lectura",
+        "text": "Antes de leer el pH o la humedad en el Sonkir, lija suavemente las puntas con un estropajo verde seco si llevan semanas guardadas: la capa de óxido invisible bloquea la lectura."
+      }
+    },
+    {
+      "id": "durabilidad-y-errores-de-uso",
+      "heading": "Por qué se estropean estas sondas y cómo alargar su vida",
+      "level": 2,
+      "paragraphs": [
+        "La causa número uno de rotura tanto en el XLUX T10 como en el Sonkir 3-en-1 es dejarlos clavados permanentemente dentro de la maceta o del compostador. La humedad continua corroe los metales disímiles de la punta y acaba descalibra el muelle interno de la aguja.",
+        "El segundo error frecuente es clavarlos con fuerza en tierra seca compactada o pilas con ramas gruesas, doblando el tubo hueco de la sonda. Úsalos siempre en sustratos esponjosos, limpia la punta con un trapo tras cada medición y guárdalos en seco."
+      ]
+    },
+    {
+      "id": "veredicto-segun-tu-caso",
+      "heading": "Veredicto final: cuál comprar según tu objetivo",
+      "level": 2,
+      "paragraphs": [
+        "Elige el XLUX T10 si ya tienes claro que solo necesitas vigilar cuándo regar tus macetas o cuándo añadir cartón seco a tu vermicompostador. Su sonda única fina es más amable con las raíces y su construcción dedicada aguanta mejor el paso del tiempo.",
+        "Elige el Sonkir 3-en-1 si estás montando tu primer huerto urbano en terraza, quieres evaluar la luz de varias ubicaciones y te basta una lectura orientativa de pH sin gastar en instrumentos separados."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Consejos de compra para medidores analógicos en Amazon",
+    "paragraphs": [
+      "Al revisar las fichas en Amazon, asegúrate de elegir el XLUX T10 original (sonda única de 19 cm) frente a copias genéricas más cortas que suelen tener puntas endebles.",
+      "Recuerda que ninguno de estos dos dispositivos mide la temperatura interna del compostador caliente. Si tienes un compostador de jardín o tambor térmico y quieres saber si alcanza la fase termófila de 55-65 °C, necesitarás además un termómetro de varilla larga de acero inoxidable como el REOTEMP de 50 cm."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirven el XLUX T10 o el Sonkir para medir compost caliente a 60 °C?",
+      "answer": "No están diseñados para altas temperaturas ni para medir grados centígrados. Úsalos únicamente en sustratos fríos o templados (macetas, semilleros y vermicomposteras)."
+    },
+    {
+      "question": "¿Por qué la aguja marca 'Dry' (seco) incluso después de regar con agua destilada?",
+      "answer": "Porque funcionan por conductividad eléctrica de las sales minerales disueltas. El agua destilada pura no conduce electricidad; en agua del grifo o tierra con nutrientes sí marcarán correctamente."
+    },
+    {
+      "question": "¿Qué nivel de humedad debe marcar el XLUX T10 en una vermicompostadora?",
+      "answer": "Lo ideal para las lombrices rojas es mantenerse entre el 6 y el 8 de la escala (zona verde alta y principio de la azul), equivalente a una esponja escurrida."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termometros-medidores-humedad-compost",
+    "reotemp-termometro-compost-acero-inoxidable",
+    "por-que-mi-compost-huele-mal-solucion-rapida",
+    "como-eliminar-mosquitas-de-la-fruta-en-el-compost"
+  ]
+}

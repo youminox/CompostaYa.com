@@ -1,0 +1,197 @@
+{
+  "id": 64,
+  "slug": "como-evitar-atascos-en-biotrituradora-con-hojas-blandas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "biotrituradoras-trituradoras",
+  "title": "Cómo Evitar Atascos en tu Biotrituradora con Ramas Verdes",
+  "metaDescription": "El truco de alternar ramas leñosas secas con restos tiernos, ajuste correcto de la contraplaca de aluminio y uso del giro inverso sin forzar el motor.",
+  "primaryKeyword": "evitar atascos biotrituradora",
+  "secondaryKeywords": [
+    "desatascar biotrituradora rodillo",
+    "ajustar contraplaca bosch makita",
+    "triturar palmera biotrituradora"
+  ],
+  "searchIntentSummary": "Guía práctica de operación y solución de atascos.",
+  "amazonBrandsModels": [
+    "Makita UD2500",
+    "Black+Decker BEGAS5800"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "2:1 Madera seca / verde",
+    "methodOrPhase": "Rodillo vs Turbina",
+    "cycleOrTemp": "Calibración 0,1 - 0,3 mm"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los atascos en biotrituradoras de rodillo ocurren porque las hojas tiernas, tallos húmedos y fibras largas no se parten contra la contraplaca y forman una masa compacta entre los dientes. Para evitarlos, alterna siempre dos ramas leñosas secas por cada manojo de poda verde, deja orear las ramas recién cortadas 48 horas, ajusta la contraplaca de aluminio hasta que roce suavemente y usa el giro inverso en pulsos cortos de 2 segundos.",
+  "comparisonTable": {
+    "caption": "Causas frecuentes de atasco según el tipo de material y solución inmediata",
+    "headers": [
+      "Material problemático",
+      "Por qué atasca",
+      "Prevención práctica",
+      "Apto para rodillo"
+    ],
+    "rows": [
+      [
+        "Brotes verdes y hojas húmedas",
+        "La fibra blanda se aplasta sin partirse",
+        "Alternar con ramas secas o esperar 48 h",
+        "Solo mezclado (2:1)"
+      ],
+      [
+        "Hojas de palmera o yuca",
+        "Hilos largos que se enrollan en el eje",
+        "Cortar en trozos de 15 cm o no triturar",
+        "No recomendado"
+      ],
+      [
+        "Hiedra y enredaderas",
+        "Lianas flexibles envuelven el rodillo",
+        "Secar al sol 4-5 días antes de pasar",
+        "Con precaución"
+      ],
+      [
+        "Tierra y raíces con barro",
+        "Desgasta el filo y bloquea la salida",
+        "Sacudir y lavar raíces antes de triturar",
+        "Nunca con barro"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Makita UD2500",
+      "badge": "Fácil Desatasco",
+      "bestFor": "Quienes buscan acceso rápido a la cámara de corte sin herramientas complejas",
+      "capacity": "67 litros (cajón rígido con visor)",
+      "method": "Rodillo fresador de 2500 W con panel frontal desmontable",
+      "cycleTime": "Hasta 45 mm de diámetro",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Panel delantero abatible para limpiar restos húmedos en segundos",
+        "Interruptor de giro inverso automático ante sobrecarga",
+        "Ajuste lateral de contraplaca mediante pomo sin llave"
+      ],
+      "pros": [
+        "Limpieza de cámara muy cómoda si se cuelan hojas pegajosas",
+        "Cajón de 67 L de los más amplios de su categoría"
+      ],
+      "cons": [
+        "Sigue necesitando intercalar madera seca cuando hay mucha hoja blanda"
+      ],
+      "analysis": "La Makita UD2500 destaca frente a otras trituradoras de rodillo porque facilita enormemente la vida cuando llega un atasco inevitable. Su cubierta frontal se retira aflojando un único pomo, permitiendo extraer el tapón de fibra verde directamente sin desmontar la tolva entera.",
+      "queryES": "Makita UD2500 biotrituradora",
+      "queryUS": "Makita UD2500 shredder"
+    },
+    {
+      "name": "Black+Decker BEGAS5800",
+      "badge": "Rodillo Económica",
+      "bestFor": "Podas ligeras de jardín pequeño con presupuesto contenido",
+      "capacity": "45 litros (cajón plástico)",
+      "method": "Rodillo silencioso de 2800 W",
+      "cycleTime": "Hasta 45 mm de diámetro",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Motor de 2800 W con marcha atrás integrada",
+        "Empujador plano incluido para acompañar restos cortos",
+        "Ruedas traseras para traslado sencillo"
+      ],
+      "pros": [
+        "Buena potencia bruta por su precio en madera seca y semileñosa"
+      ],
+      "cons": [
+        "Con poda verde húmeda requiere ajuste fino constante de la contraplaca"
+      ],
+      "analysis": "La Black+Decker BEGAS5800 cumple muy bien triturando ramas secas de setos y frutales, pero muestra las limitaciones clásicas del rodillo cuando entran hojas frescas de laurel o adelfa. Aplicando la técnica de alternancia 2:1 funciona sin sobresaltos.",
+      "queryES": "Black Decker BEGAS5800 biotrituradora",
+      "queryUS": "Black Decker silent shredder"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-atascan-las-hojas-verdes",
+      "heading": "Por qué las hojas blandas bloquean las biotrituradoras de rodillo",
+      "level": 2,
+      "paragraphs": [
+        "Las biotrituradoras silenciosas de rodillo no cortan como una licuadora rápida; funcionan por aplastamiento y cizalla lenta (entre 40 y 60 rpm). Un rodillo dentado presiona la rama contra una placa plana de aluminio llamada contraplaca. Cuando la madera está seca o semidura, la presión la fractura limpiamente en trozos de 2 a 3 cm ideales para dar aireación al compostador.",
+        "El problema surge cuando introducimos brotes tiernos, hojas carnosas o tallos recién cortados de setos. Al estar cargados de savia y agua, los tejidos se deforman como un chicle sin llegar a romperse. Quedan comprimidos entre el diente del rodillo y la rampa de salida hasta formar un tapón fibroso que frena el motor y dispara el disyuntor térmico."
+      ]
+    },
+    {
+      "id": "tecnica-alternancia-2-1-madera-seca",
+      "heading": "La regla 2:1 y el oreado previo de 48 horas",
+      "level": 2,
+      "paragraphs": [
+        "La solución más eficaz no cuesta dinero ni exige cambiar de máquina: organiza tu montón de poda antes de encender el motor. Separa las ramas gruesas y secas a un lado y las ramillas verdes con hoja al otro. Alimenta la tolva siguiendo una proporción de dos ramas leñosas por cada manojo de brotes tiernos.",
+        "Las astillas duras actúan como un cepillo mecánico que empuja y limpia los residuos blandos pegados a los dientes del rodillo. Si toda tu poda es verde (por ejemplo, tras recortar un seto de aligustre o ciprés en primavera), déjala extendida al sol durante 48 a 72 horas antes de triturar: al perder parte del agua superficial, las hojas se vuelven quebradizas y pasan limpiamente."
+      ],
+      "bullets": [
+        "No metas haces apretados de golpe; introduce ramilletes sueltos",
+        "Evita empujar con fuerza bruta hacia abajo si notas que el motor cae de vueltas",
+        "Retira las lianas largas o córtalas con tijera en tramos de 30 cm"
+      ]
+    },
+    {
+      "id": "como-ajustar-contraplaca-aluminio",
+      "heading": "Cómo calibrar la contraplaca de aluminio paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Muchas veces el atasco continuo se debe simplemente a que la contraplaca se ha separado por el desgaste natural o por vibraciones. Si queda una holgura de más de 1 mm entre el rodillo y la placa, las ramas delgadas pasan dobladas como un acordeón sin cortarse.",
+        "Para ajustarla con seguridad, apaga la máquina y gira el pomo lateral en sentido horario mientras el rodillo está en marcha en vacío hasta escuchar un leve roce metálico continuo (sonido de raspado muy suave). En ese punto exacto, retrocede un cuarto de vuelta el pomo. Con esa luz mínima de 0,1 a 0,3 mm obtendrás un corte nítido sin desgastar prematuramente el aluminio."
+      ],
+      "callout": {
+        "label": "Precaución de Seguridad",
+        "text": "Desenchufa siempre el cable de la corriente eléctrica antes de abrir la tolva o meter la mano con guantes gruesos para retirar un tapón vegetal."
+      }
+    },
+    {
+      "id": "uso-correcto-giro-inverso",
+      "heading": "Uso correcto del giro inverso sin quemar el condensador",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el rodillo se bloquea, la reacción instintiva suele ser mantener pulsado el botón de marcha atrás durante diez segundos seguidos. Eso recalienta innecesariamente el bobinado del motor. Lo correcto es accionar el giro inverso en pulsos breves de 2 segundos, esperar otros 2 segundos y volver a dar avance normal.",
+        "Si tras tres pulsos alternos la rama sigue atrapada, desconecta el equipo de la red eléctrica, abre la carcasa o desmonta la tolva y extrae el atasco manualmente con unos alicates o un gancho de madera."
+      ]
+    },
+    {
+      "id": "aprovechar-triturado-en-compost",
+      "heading": "Cómo usar el triturado mixto en tu pila de compost",
+      "level": 2,
+      "paragraphs": [
+        "El material que sale tras alternar ramas secas y verdes tiene una ventaja añadida para el compostaje: equilibra de forma natural la relación carbono-nitrógeno (C:N). Las astillas secas aportan carbono estructurante y aireación, mientras que las hojas trituradas suman nitrógeno y humedad inicial.",
+        "Si vas a almacenarlo como material seco de reserva junto al compostador, extiéndelo unos días para que pierda humedad y no fermente en el saco antes de usarlo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué salen las ramas cortadas en ristra como una salchicha sin separarse?",
+      "answer": "Es la señal inequívoca de que la contraplaca de aluminio está demasiado separada del rodillo o presenta un surco por desgaste. Aprieta el pomo de ajuste hasta notar un roce ligero y retrocede un cuarto de vuelta."
+    },
+    {
+      "question": "¿Puedo triturar hojas de palmera o cañas de bambú en una máquina de rodillo?",
+      "answer": "No es recomendable en máquinas domésticas de rodillo. Las hojas de palmera tienen fibras longitudinales extremadamente tenaces que se enrollan en el eje y pueden dañar los retenes del motor."
+    },
+    {
+      "question": "¿Cada cuánto conviene limpiar la cámara de corte?",
+      "answer": "Al terminar cada jornada de poda, pasa dos o tres ramas completamente secas por la tolva para arrastrar la savia verde y cepilla en seco los restos acumulados alrededor de la contraplaca."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-biotrituradoras-jardin-ramas-compost",
+    "bosch-axt-25-tc-biotrituradora-turbina",
+    "makita-ud2500-biotrituradora-electrica-analisis",
+    "einhell-gc-rs-2540-rodillo-silenciosa"
+  ]
+}

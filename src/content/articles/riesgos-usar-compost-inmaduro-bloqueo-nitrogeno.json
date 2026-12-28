@@ -1,0 +1,201 @@
+{
+  "id": 164,
+  "slug": "riesgos-usar-compost-inmaduro-bloqueo-nitrogeno",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-aceleradores-compost",
+  "title": "Riesgos de Usar Compost Inmaduro: Bloqueo de Nitrógeno y Raíces",
+  "metaDescription": "Qué ocurre cuando entierras materia sin terminar de descomponer junto a tus plantas (inmovilización de N y ácidos fitotóxicos) y cómo solucionarlo.",
+  "primaryKeyword": "peligros compost inmaduro plantas",
+  "secondaryKeywords": [
+    "robo de nitrogeno compost",
+    "compost verde quema plantas",
+    "fitotoxicidad abono fresco"
+  ],
+  "searchIntentSummary": "Guía técnica preventiva sobre madurez del compost.",
+  "amazonBrandsModels": [
+    "REOTEMP Backyard 20\"",
+    "Luster Leaf Rapitest 1601"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "C:N maduro < 20:1",
+    "methodOrPhase": "Estabilidad y pH 6,5-7,5",
+    "cycleOrTemp": "Temp. ambiente (sin calor)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-18",
+  "publishedAt": "2027-02-18",
+  "updatedAt": "2027-02-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 1040,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Aplicar compost inmaduro directamente en la zona radicular provoca dos daños claros: inmovilización de nitrógeno (las bacterias secuestran el nitrógeno disponible del suelo para terminar de digerir restos ricos en carbono, amarilleando las hojas) y fitotoxicidad por ácidos orgánicos volátiles, amonio libre y calor residual que queman raíces jóvenes y frenan la germinación de semillas.",
+  "comparisonTable": {
+    "caption": "Diferencias medibles entre compost inmaduro (activo) y compost maduro listo para usar",
+    "headers": [
+      "Parámetro",
+      "Compost inmaduro / fresco",
+      "Compost maduro estabilizado",
+      "Efecto en el cultivo"
+    ],
+    "rows": [
+      [
+        "Relación C:N",
+        "Superior a 25:1",
+        "Entre 12:1 y 18:1",
+        "Inmaduro roba N; maduro libera N"
+      ],
+      [
+        "Temperatura interna",
+        "Más de 5 °C sobre ambiente",
+        "Igual a la temperatura ambiente",
+        "Inmaduro recalienta y asfixia raíces"
+      ],
+      [
+        "Olor",
+        "Agrio, amoniacal o a restos",
+        "A tierra húmeda de bosque",
+        "Olor agrio indica ácidos fitotóxicos"
+      ],
+      [
+        "pH habitual",
+        "Inestable (< 5,5 o > 8,5)",
+        "Neutro a ligeramente alcalino (6,5-7,8)",
+        "Evita quemaduras radiculares"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "REOTEMP Backyard 20\"",
+      "badge": "Control Térmico de Madurez",
+      "bestFor": "Confirmar que el núcleo de la pila ha vuelto a temperatura ambiente tras la fase termófila",
+      "capacity": "Vástago de 50 cm (20\")",
+      "method": "Termómetro bimetálico de acero inox",
+      "cycleTime": "Lectura en 30 segundos",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Esfera sellada herméticamente resistente a lluvia y condensación",
+        "Rangos codificados por color (Steady, Active, Hot)",
+        "Acero inoxidable 304 de grado alimentario resistente a torsión"
+      ],
+      "pros": [
+        "Permite distinguir si el compost está frío por madurez real o por falta de oxígeno",
+        "Construcción robusta que dura años clavada en la pila",
+        "Lectura muy clara a distancia"
+      ],
+      "cons": [
+        "No mide pH ni relación carbono-nitrógeno",
+        "Requiere introducirlo hasta el centro real del montón"
+      ],
+      "analysis": "Un error frecuente al evaluar si el compost está listo es fiarse solo del color oscuro de la superficie mientras el corazón de la pila sigue a 42 °C. El REOTEMP Backyard de 20 pulgadas (50 cm) alcanza el núcleo de cualquier compostador doméstico para confirmar que el ciclo térmico ha concluido. Cuando volteas la pila húmeda y la aguja ya no sube de la temperatura ambiente durante varios días seguidos, sabes con certeza que la fase activa terminó y solo queda la curación final.",
+      "queryES": "REOTEMP termometro compost 20 pulgadas",
+      "queryUS": "REOTEMP Backyard Compost Thermometer 20 Inch"
+    },
+    {
+      "name": "Luster Leaf Rapitest 1601",
+      "badge": "Test Químico N-P-K y pH",
+      "bestFor": "Comprobar nitrógeno disponible y pH antes de mezclar compost en semilleros",
+      "capacity": "40 pruebas (10 pH, 10 N, 10 P, 10 K)",
+      "method": "Cápsulas colorimétricas",
+      "cycleTime": "Resultados en 10 minutos",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Analiza pH, Nitrógeno, Fósforo y Potasio por separado",
+        "Comparadores de color fáciles de interpretar",
+        "Permite detectar carencia de N tras usar sustratos con madera sin curar"
+      ],
+      "pros": [
+        "Detecta bloqueos de nitrógeno antes de trasplantar plántulas",
+        "Muy económico por cada análisis individual",
+        "Ideal para ajustar mezclas de maceta y huerto"
+      ],
+      "cons": [
+        "Requiere agua destilada para mayor precisión",
+        "Las cápsulas son de un solo uso"
+      ],
+      "analysis": "El kit Luster Leaf Rapitest 1601 resulta muy práctico cuando sospechas que un lote de compost casero ha quedado con demasiado carbono o acidez. Al realizar un extracto en agua destilada de tu mezcla final de sustrato, puedes verificar en diez minutos si el pH se ha estabilizado entre 6,5 y 7,5 y si existe nitrógeno disponible en lugar de estar secuestrado por bacterias descomponedoras. Es especialmente útil antes de rellenar mesas de cultivo o semilleros delicados.",
+      "queryES": "Luster Leaf Rapitest 1601 kit suelo",
+      "queryUS": "Luster Leaf 1601 Rapitest Soil Test Kit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-el-bloqueo-o-robo-de-nitrogeno",
+      "heading": "Qué es el bloqueo de nitrógeno y por qué amarillean las plantas",
+      "level": 2,
+      "paragraphs": [
+        "Cuando incorporas al suelo un compost que todavía contiene virutas de madera, hojas secas o cartón sin digerir (relación carbono-nitrógeno superior a 25:1 o 30:1), los microorganismos del suelo se lanzan a descomponer ese exceso de carbono. Para construir sus propias proteínas celulares, esas bacterias necesitan nitrógeno de forma inmediata.",
+        "Como el compost inmaduro no les aporta suficiente nitrógeno, las bacterias consumen el nitrato y el amonio disueltos en la tierra que rodean a tus cultivos. El resultado es la llamada inmovilización o robo de nitrógeno: las hojas viejas de tus tomates, lechugas o frutales se tornan verde pálido o amarillas (clorosis) y el crecimiento se detiene durante semanas aunque la tierra parezca rica y oscura."
+      ],
+      "bullets": [
+        "Afecta sobre todo a compost mezclado dentro del suelo; si se deja solo como acolchado superficial (mulching), el robo de nitrógeno es mínimo.",
+        "Se agrava al usar restos de poda triturados o serrín sin haber completado al menos 3 meses de compostaje."
+      ]
+    },
+    {
+      "id": "acidos-fitotoxicos-amonio-y-calor-residual",
+      "heading": "Fitotoxicidad: ácidos orgánicos, amonio y quemaduras de raíces",
+      "level": 2,
+      "paragraphs": [
+        "El bloqueo de nitrógeno ocurre cuando sobra carbono, pero el problema opuesto —un compost demasiado fresco rico en restos verdes o estiércol— resulta igual de agresivo. Durante las primeras semanas de descomposición se liberan ácidos orgánicos volátiles (como ácido acético y butírico) y altas concentraciones de amonio libre.",
+        "Si estas sustancias entran en contacto con raíces tiernas o semillas recién germinadas, queman los pelos absorbentes y provocan podredumbre radicular. Además, un compost que aún conserva actividad microbiana intensa consume el oxígeno disponible en los poros del sustrato, asfixiando las raíces en macetas."
+      ]
+    },
+    {
+      "id": "prueba-de-la-bolsa-y-test-de-germinacion",
+      "heading": "Dos pruebas caseras fiables para saber si tu compost está maduro",
+      "level": 2,
+      "paragraphs": [
+        "Antes de usar un lote nuevo en semilleros, realiza dos comprobaciones sencillas. La primera es la prueba de la bolsa cerrada: introduce dos puñados de compost húmedo en una bolsa hermética de plástico, sella y déjala a temperatura ambiente durante 48 horas. Al abrirla, si huele a tierra de bosque está estabilizado; si percibes olor agrio, a vinagre o a amoníaco, todavía está activo y necesita más curado.",
+        "La segunda es el test de germinación con semillas rápidas como rábano o berro. Mezcla partes iguales de tu compost y fibra de coco o perlita en un vaso pequeño, siembra diez semillas y compáralo con otro vaso de sustrato comercial. Si germinan menos del 80 % o las radículas salen marrones y torcidas, existe fitotoxicidad activa."
+      ],
+      "callout": {
+        "label": "Regla Práctica",
+        "text": "Un compost maduro nunca debe superar en más de 2 °C la temperatura ambiente ni permitir reconocer a simple vista peladuras, hojas enteras o trozos de papel."
+      }
+    },
+    {
+      "id": "como-corregir-un-suelo-bloqueado-por-compost-fresco",
+      "heading": "Cómo rescatar plantas afectadas por compost inmaduro",
+      "level": 2,
+      "paragraphs": [
+        "Si ya mezclaste compost sin curar en tus bancales y notas clorosis en las hojas inferiores, no intentes desenterrarlo todo si las raíces ya están extendidas. La solución más rápida es aportar una fuente líquida de nitrógeno orgánico inmediatamente asimilable, como emulsión de pescado, harina de sangre o purín de ortigas diluido al 1:10.",
+        "Este aporte extra alimenta simultáneamente a las bacterias hambrientas y a la planta mientras termina la descomposición en el suelo. En macetas pequeñas con quemadura por exceso de frescor, lo más seguro es trasplantar la planta a sustrato neutro y dejar el lote de compost aireándose en un saco abierto durante cuatro semanas más."
+      ]
+    },
+    {
+      "id": "cuanto-tiempo-dejar-madurar-antes-de-tamizar",
+      "heading": "Fase de curado: el paso olvidado tras el compostaje activo",
+      "level": 2,
+      "paragraphs": [
+        "Incluso después de un compostaje caliente exitoso de seis semanas, la materia orgánica necesita entre 30 y 60 días adicionales de curado a temperatura ambiente. Durante esta fase lenta bajan las bacterias termófilas y toman el relevo hongos y actinomicetos que sintetizan sustancias húmicas estables.",
+        "Dejar reposar la pila tamizada en un rincón sombreado con un 45 % de humedad garantiza un abono seguro que incluso puedes usar al 30 % en bandejas de semillero sin riesgo alguno."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar compost medio hecho como acolchado superficial (mulch)?",
+      "answer": "Sí, siempre que no lo entierres ni lo pegues al tallo de plantas jóvenes. Al quedarse sobre la superficie del suelo, el intercambio de oxígeno es total y la inmovilización de nitrógeno se limita a los primeros milímetros de contacto."
+    },
+    {
+      "question": "¿Cuánto tarda en desaparecer el bloqueo de nitrógeno en un bancal?",
+      "answer": "Sin añadir fertilizante adicional, suele tardar entre 4 y 8 semanas en temporada cálida, que es el tiempo que tardan los microbios en digerir el exceso de carbono."
+    },
+    {
+      "question": "¿El humus de lombriz también puede estar inmaduro?",
+      "answer": "Es mucho más raro porque pasa por el intestino de la lombriz, pero si cosechas antes de tiempo y quedan restos de fruta sin digerir o lixiviado muy ácido, conviene dejarlo airear 15 días antes de usarlo en semilleros."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-aireadores-tamices-aceleradores-compost",
+    "como-hacer-te-de-compost-aireado-aact",
+    "diferencia-te-de-compost-extracto-y-lixiviado",
+    "purin-de-ortigas-casero-receta-y-dilucion"
+  ]
+}

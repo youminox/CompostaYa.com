@@ -1,0 +1,218 @@
+{
+  "id": 225,
+  "slug": "compostadores-malla-metalica-galvanizada-hojas",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "compostadores-jardin",
+  "title": "Compostadores de Malla Metálica Galvanizada para Hojas Secas",
+  "metaDescription": "Los mejores recintos plegables de alambre galvanizado en Amazon para fabricar mantillo de hojas (leaf mold) y almacenar material marrón de otoño.",
+  "primaryKeyword": "compostador malla metalica hojas",
+  "secondaryKeywords": [
+    "jaula compostaje metalica",
+    "compostador alambre hojas",
+    "compostador malla galvanizada",
+    "recinto hojas secas"
+  ],
+  "searchIntentSummary": "Guía comercial por material metálico para hojas secas.",
+  "amazonBrandsModels": [
+    "Relaxdays Compostador Malla Metalica 560L",
+    "Geobin 246 Gal",
+    "Deuba Compostador Metalico"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "450 L a 930 L",
+    "methodOrPhase": "Mantillo de hojas (Leaf Mold)",
+    "cycleOrTemp": "6 a 12 meses de maduración"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-21",
+  "publishedAt": "2027-03-21",
+  "updatedAt": "2027-03-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1572,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para procesar grandes cantidades de hojas secas y podas sin gastar de más, el Relaxdays Compostador de Malla Metálica 560L ofrece la mejor rigidez estructural y durabilidad frente al óxido. Si necesitas aún más volumen y ligereza para moverlo por la parcela, el Geobin 246 Gal alcanza los 930 litros, mientras que el Deuba Metálico destaca por su formato modular cuadrado económico.",
+  "comparisonTable": {
+    "caption": "Comparativa de compostadores de malla metálica galvanizada y recintos para hojas en Amazon",
+    "headers": [
+      "Modelo",
+      "Capacidad",
+      "Material y grosor",
+      "Sistema de montaje",
+      "Uso principal"
+    ],
+    "rows": [
+      [
+        "Relaxdays Compostador Malla Metálica 560L",
+        "560 litros (90x90x70 cm)",
+        "Acero galvanizado recubierto verde",
+        "4 paneles unidos por espirales metálicas",
+        "Hojas, podas de jardín y compostaje frío"
+      ],
+      [
+        "Geobin 246 Gal",
+        "Hasta 930 litros (variable)",
+        "Polipropileno reciclado perforado",
+        "Lámina circular con llaves de cierre",
+        "Grandes volúmenes de hojarasca otoñal"
+      ],
+      [
+        "Deuba Compostador Metálico",
+        "560 - 700 litros",
+        "Rejilla metálica galvanizada",
+        "Paneles encajables con ganchos",
+        "Hojas secas y reserva de material marrón"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Relaxdays Compostador Malla Metalica 560L",
+      "badge": "Más Resistente",
+      "bestFor": "Jardines con árboles caducifolios que generan sacos de hojas cada otoño",
+      "capacity": "560 litros (90 x 90 x 70 cm)",
+      "method": "Compostaje abierto de máxima aireación / Mantillo de hojas",
+      "cycleTime": "6 a 12 meses para mantillo de hojas",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Cuatro paneles de rejilla de acero con recubrimiento anticorrosión",
+        "Unión mediante varillas en espiral de acero sin necesidad de herramientas",
+        "Luz de malla de 10 x 4 cm que retiene hojas sin ahogar la ventilación"
+      ],
+      "pros": [
+        "Montaje y desmontaje en 5 minutos para vaciar la pila cómodamente",
+        "Mucho más estable que las mallas flexibles cuando se llena hasta arriba",
+        "Permite abrir un lateral por completo para meter la horca o la pala"
+      ],
+      "cons": [
+        "No retiene el calor en invierno al estar totalmente abierto al aire",
+        "No es apto para restos de comida cocinada porque deja pasar roedores"
+      ],
+      "analysis": "El compostador metálico de Relaxdays de 560 litros es la solución clásica para el rincón trasero del jardín donde se acumulan hojas caídas, tallos de flores secas y recortes de setos. Su diseño de cuatro paneles rígidos unidos por varillas helicoidales tiene una ventaja práctica enorme frente a los compostadores de plástico cerrado: cuando llega el momento de voltear la pila o cosechar el mantillo del fondo, basta con desenroscar una espiral vertical, abrir un lateral como si fuera una puerta y trabajar sin obstáculos. El recubrimiento verde sobre acero galvanizado resiste bien la humedad del mantillo y se integra visualmente junto a vallas o setos. Eso sí, al tener aberturas de 10 x 4 cm, úsalo exclusivamente para residuos vegetales de jardín y nunca para restos de cocina crudos o cocinados.",
+      "queryES": "Relaxdays compostador malla metalica 560L",
+      "queryUS": "Relaxdays wire mesh garden composter"
+    },
+    {
+      "name": "Geobin 246 Gal",
+      "badge": "Mayor Capacidad",
+      "bestFor": "Parcelas grandes que necesitan hasta 930 litros de capacidad ajustable",
+      "capacity": "Hasta 930 litros (246 galones)",
+      "method": "Recinto cilíndrico abierto regulable",
+      "cycleTime": "6 a 10 meses",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Diámetro ajustable desde 60 cm hasta 120 cm mediante ranuras",
+        "Fabricado en plástico HDPE reciclado muy flexible",
+        "Pesa menos de 3 kg vacío y se enrolla para guardarlo"
+      ],
+      "pros": [
+        "Capacidad casi un 70% superior a una jaula metálica estándar",
+        "No se oxida nunca aunque esté en contacto con hojas mojadas ácidas",
+        "Precio muy económico por litro de volumen útil"
+      ],
+      "cons": [
+        "Al no ser metal rígido, puede deformarse ligeramente si pisas el contenido",
+        "Requiere clavijas o estacas si la zona sufre vientos fuertes antes de llenarse"
+      ],
+      "analysis": "Aunque técnicamente no es de alambre metálico, el Geobin 246 Gal compite directamente en Amazon con las jaulas galvanizadas porque cumple la misma función con aún más versatilidad. Su gran baza es la flexibilidad: puedes cerrarlo en un diámetro pequeño para concentrar calor con poca materia o abrirlo hasta los 120 cm cuando llegan las podas de otoño. Al estar perforado con cientos de orificios circulares, permite que los hongos saprófitos —los verdaderos responsables de convertir las hojas secas en mantillo oscuro rico en humus fúngico— respiren sin encharcarse. Para quienes tienen alergia a las varillas metálicas que pinchan o se oxidan tras cinco años, es la alternativa más práctica y duradera.",
+      "queryES": "Geobin compostador jardin 930L",
+      "queryUS": "Geobin 246 gal expandable composter"
+    },
+    {
+      "name": "Deuba Compostador Metalico",
+      "badge": "Económico",
+      "bestFor": "Montar sistemas de doble o triple jaula para rotación de hojas",
+      "capacity": "560 litros aprox.",
+      "method": "Jaula de rejilla galvanizada económica",
+      "cycleTime": "6 a 12 meses",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Paneles de alambre galvanizado de montaje rápido",
+        "Estructura cuadrada estable de 90 x 90 cm",
+        "Reutilizable y apilable en invierno si se pliega"
+      ],
+      "pros": [
+        "Precio muy competitivo para comprar dos unidades juntas",
+        "Buena rigidez lateral para contener ramas finas y hojarasca",
+        "Permite acceso directo de lombrices de tierra desde el suelo"
+      ],
+      "cons": [
+        "Acabado de las soldaduras algo más básico que en modelos premium",
+        "Las hojas muy pequeñas pueden escaparse por la malla si no están húmedas"
+      ],
+      "analysis": "El compostador metálico de Deuba apunta a un perfil muy concreto: el jardinero práctico que prefiere instalar dos jaulas económicas en paralelo en lugar de un único arcón plástico caro. Tener dos recintos de malla contiguos te permite llenar uno durante todo el otoño con hojas y restos de siega mezclados, y dejarlo reposar todo el año siguiente mientras llenas el segundo. Su estructura galvanizada cumple sin lujos, aunque conviene usar guantes de jardinería durante el montaje por si queda alguna rebaba en los extremos de los alambres. Si tus hojas son muy menudas (como las de acacia o abedul), forra ligeramente el interior con cartón marrón antes de llenar para que no se salgan por los huecos.",
+      "queryES": "Deuba compostador metalico jardin",
+      "queryUS": "Deuba galvanized wire mesh composter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-usar-malla-metalica-para-hojas",
+      "heading": "Por qué las hojas secas prefieren una jaula de malla antes que un plástico cerrado",
+      "level": 2,
+      "paragraphs": [
+        "Las hojas caídas de otoño no se descomponen igual que los restos de cocina. Mientras que las peladuras ricas en nitrógeno se fermentan rápido gracias a bacterias que generan calor, las hojas secas están cargadas de lignina y celulosa con una relación C:N cercana a 60:1. Su transformación en mantillo de hojas (leaf mold) la realizan principalmente hongos beneficiosos que trabajan en frío y necesitan mucha humedad y aire.",
+        "En un compostador térmico cerrado de plástico, las hojas secas suelen quedarse secas en el centro o apelmazadas en láminas impermeables. En cambio, una jaula de malla metálica deja pasar la lluvia natural y el aire por los cuatro costados, creando el entorno húmedo y oxigenado exacto que buscan los hongos del bosque."
+      ],
+      "bullets": [
+        "Ahorra espacio en tu compostador principal de cocina reservando las hojas en la jaula.",
+        "El mantillo de hojas resultante es el mejor sustrato base para semilleros y acolchado.",
+        "Cero coste eléctrico y mantenimiento mínimo: solo humedecer si el invierno es muy seco."
+      ]
+    },
+    {
+      "id": "hojas-enteras-vs-trituradas",
+      "heading": "Hojas enteras frente a hojas pasadas por cortacésped",
+      "level": 2,
+      "paragraphs": [
+        "Si metes hojas enteras de plátano de sombra, roble o castaño dentro de una jaula metálica, el proceso de descomposición tardará entre 12 y 18 meses porque la cutícula cerosa de la hoja intacta frena la entrada de los hongos.",
+        "En cambio, si pasas el cortacésped o una biotrituradora eléctrica por encima de las hojas antes de echarlas a la malla, reducirás el tiempo de espera a unos 6 u 8 meses y evitarás que el viento se lleve las hojas de la capa superior."
+      ],
+      "callout": {
+        "label": "Truco de Jardín",
+        "text": "Añade un par de paladas de césped fresco o un poco de posos de café entre capas de hojas cada 20 cm. Ese pequeño extra de nitrógeno dispara la actividad fúngica sin generar malos olores."
+      }
+    },
+    {
+      "id": "proteccion-contra-viento-y-fugas",
+      "heading": "Cómo evitar que las hojas salgan volando por los huecos de la malla",
+      "level": 2,
+      "paragraphs": [
+        "El único inconveniente de las rejillas metálicas de 10 x 4 cm aparece en días de viento fuerte cuando la jaula está recién cargada con hojas ligeras y secas. La solución más sencilla y 100% compostable consiste en forrar las paredes interiores con láminas de cartón marrón abierto (sin cinta adhesiva) conforme vas subiendo el nivel.",
+        "El cartón frena las rachas de viento laterales, retiene la humedad necesaria en los bordes y se acabará descomponiendo junto con las hojas al cabo de pocos meses. Si además riegas ligeramente cada capa con la manguera al llenar la jaula, el peso del agua asienta el conjunto al instante."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué tamaño y tipo de malla elegir para tu jardín",
+    "paragraphs": [
+      "Calcula el volumen según la cantidad de árboles caducifolios de tu parcela. Para un jardín urbano estándar de 100 a 250 m², un recinto de 560 litros como el Relaxdays o el Deuba es suficiente para absorber las hojas de otoño y convertirlas en mantillo sin invadir el césped.",
+      "Si tienes varios árboles grandes o una parcela superior a 500 m², te compensará montar dos módulos contiguos o elegir un Geobin extensible de 930 litros para tener siempre un recinto en fase de llenado y otro en reposo.",
+      "Fíjate también en el acabado del alambre: busca acero galvanizado en caliente o recubierto de epoxi verde/negro para evitar que el óxido debilite las soldaduras tras dos inviernos de contacto directo con hojas húmedas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo echar restos de comida en un compostador de malla metálica?",
+      "answer": "No es recomendable. Al tener aberturas amplias, las ratas, ratones, perros y aves accederán fácilmente a los restos de cocina. Limítalo a hojas, hierba, flores secas y ramas trituradas."
+    },
+    {
+      "question": "¿Cuánto tarda en hacerse el mantillo de hojas en una jaula metálica?",
+      "answer": "Si las hojas están enteras y húmedas, entre 12 y 18 meses. Si las trituras previamente con el cortacésped y mantienes la pila húmeda, en 6 a 8 meses tendrás un mantillo oscuro y suelto."
+    },
+    {
+      "question": "¿Necesita tapa un compostador de malla para hojas?",
+      "answer": "No es obligatoria; de hecho, dejar que entre la lluvia ayuda a mantener la humedad. Solo conviene taparlo con una lona si lo usas como depósito para guardar hojas completamente secas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadores-jardin-exterior",
+    "graf-garantia-thermo-king-compostador-termico",
+    "keter-mega-composter-650l-analisis",
+    "prosperplast-compogreen-380l-analisis"
+  ]
+}

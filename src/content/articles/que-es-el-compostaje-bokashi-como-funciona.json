@@ -1,0 +1,207 @@
+{
+  "id": 47,
+  "slug": "que-es-el-compostaje-bokashi-como-funciona",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bokashi-cubos-cocina",
+  "title": "Qué Es el Método Bokashi Japonés y Cómo Funciona en Cocina",
+  "metaDescription": "Guía clara sobre fermentación anaeróbica con microorganismos eficaces (EM): por qué no pudre los restos, qué alimentos acepta y sus 2 fases.",
+  "primaryKeyword": "que es el compostaje bokashi",
+  "secondaryKeywords": [
+    "fermentacion bokashi explicacion",
+    "compostaje anaerobico cocina",
+    "beneficios metodo bokashi"
+  ],
+  "searchIntentSummary": "Artículo pilar informativo sobre el método Bokashi.",
+  "amazonBrandsModels": [
+    "Skaza Bokashi Organko 2",
+    "Hozelock Bokashi 16L"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "15 - 20 g salvado / capa",
+    "methodOrPhase": "Fermentación anaeróbica (pH 3,5 - 4,0)",
+    "cycleOrTemp": "14 días en cubo + 14 días en tierra"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1120,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El método Bokashi es una fermentación anaeróbica en cubo hermético desarrollada en Japón que transforma todo tipo de restos de cocina —incluidos carne, pescado, lácteos y cítricos— mediante salvado inoculado con microorganismos eficaces (EM). En lugar de pudrirse con mal olor, los residuos se encurten a pH ácido (3,5–4,0) durante 14 días sin perder nitrógeno y luego maduran 2 semanas enterrados en tierra o en compostador.",
+  "comparisonTable": {
+    "caption": "Diferencias técnicas entre compostaje tradicional y fermentación Bokashi",
+    "headers": [
+      "Parámetro",
+      "Compostaje aeróbico tradicional",
+      "Método Bokashi anaeróbico"
+    ],
+    "rows": [
+      [
+        "Tipo de proceso",
+        "Descomposición aeróbica con oxígeno",
+        "Fermentación láctica sin oxígeno"
+      ],
+      [
+        "Temperatura de trabajo",
+        "45 a 65 °C en fase termófila",
+        "18 a 28 °C (temperatura ambiente interior)"
+      ],
+      [
+        "pH del proceso",
+        "Neutro a ligeramente alcalino (6,5–8,0)",
+        "Ácido (3,5–4,2)"
+      ],
+      [
+        "Alimentos prohibidos / admitidos",
+        "Sin carne, pescado, lácteos ni aceites",
+        "Admite carne, huesos pequeños, lácteos y cítricos"
+      ],
+      [
+        "Tiempo en cocina o jardín",
+        "3 a 6 meses hasta madurar",
+        "14 días de fermentación + 14–21 días enterrado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Skaza Bokashi Organko 2",
+      "badge": "Diseño Urbano",
+      "bestFor": "Cocinas modernas con espacio limitado en encimera",
+      "capacity": "9,6 L",
+      "method": "Fermentación anaeróbica EM",
+      "cycleTime": "14 días de fermentado",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Plástico reciclado libre de BPA con cierre hermético",
+        "Tapa interior prensadora para expulsar bolsas de aire",
+        "Grifo inferior antigoteo para drenar té de bokashi"
+      ],
+      "pros": [
+        "Estética cuidada apta para dejar a la vista en cocina",
+        "Doble fondo que separa el líquido lixiviado sin encharcar",
+        "Incluye dosificador de salvado y prensa compactadora"
+      ],
+      "cons": [
+        "Capacidad de 9,6 L algo justa para familias de más de 3 personas",
+        "El grifo requiere enjuague tras vaciar residuos grasos"
+      ],
+      "analysis": "El Skaza Bokashi Organko 2 resuelve el principal freno del compostaje en pisos urbanos: el volumen y la estética. Con 9,6 litros útiles y un cuerpo cilíndrico de polipropileno reciclado posconsumo, cabe bajo el fregadero o sobre la encimera sin desentonar. Su punto fuerte técnico es la tapa de doble sellado combinada con un disco prensador interno que facilita expulsar el oxígeno tras cada aporte diario. Esto mantiene el ambiente estrictamente anaeróbico necesario para que prosperen Lactobacillus y levaduras frente a bacterias putrefactivas. La rejilla del fondo eleva los sólidos unos centímetros sobre el depósito de lixiviado, evitando que las capas inferiores se pudran por exceso de humedad. Si cocinas a diario para una o dos personas, un cubo tarda entre 2 y 3 semanas en llenarse; para hogares más grandes conviene trabajar en pareja con dos unidades alternas.",
+      "queryES": "Skaza Bokashi Organko 2",
+      "queryUS": "Skaza Bokashi Organko 2"
+    },
+    {
+      "name": "Hozelock Bokashi 16L",
+      "badge": "Mayor Capacidad",
+      "bestFor": "Familias de 3 a 5 personas que generan más restos diarios",
+      "capacity": "16 L",
+      "method": "Fermentación anaeróbica EM",
+      "cycleTime": "14 días de fermentado",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Volumen de 16 litros con asa de transporte reforzada",
+        "Grifo dosificador frontal de fácil apertura",
+        "Pack habitual con bolsa de salvado activador incluida"
+      ],
+      "pros": [
+        "Capacidad amplia para espaciar los ciclos de enterrado",
+        "Polipropileno grueso muy resistente a golpes y manchas",
+        "Relación capacidad-precio muy competitiva en formato doble"
+      ],
+      "cons": [
+        "Ocupa más superficie en la base de la cocina",
+        "Cierre de tapa algo más rígido al principio"
+      ],
+      "analysis": "El Hozelock Bokashi 16L está pensado para hogares con mayor volumen de desperdicio orgánico o para quienes combinan restos de cocina con flores marchitas y pequeños recortes de terraza. Sus 16 litros ofrecen casi un 65 % más de autonomía que los cubos compactos de diseño, lo que reduce la frecuencia con la que debes trasladar el precompost al jardín o a una maceta grande. Incorpora una rejilla de drenaje robusta en la base y un grifo frontal que permite extraer el líquido fermentado cada tres o cuatro días sin inclinar el recipiente. Al tener una boca ancha cuadrada, resulta cómodo compactar las capas con el pisón incluido, asegurando que no queden cámaras de aire alrededor de cáscaras de huevo o huesos pequeños. Es una herramienta funcional, duradera y sin piezas frágiles.",
+      "queryES": "Hozelock Bokashi 16L",
+      "queryUS": "Hozelock Bokashi 16L"
+    }
+  ],
+  "sections": [
+    {
+      "id": "origen-y-principio-biologico-del-bokashi",
+      "heading": "Origen japonés y principio biológico de los microorganismos eficaces",
+      "level": 2,
+      "paragraphs": [
+        "La palabra japonesa bokashi significa literalmente «materia orgánica fermentada» y fue popularizada en la década de 1980 por el profesor Teruo Higa en la Universidad de Ryukyus. A diferencia de la pila tradicional del jardín, donde bacterias aeróbicas y hongos descomponen la celulosa generando calor de hasta 65 °C, el sistema Bokashi opera mediante fermentación láctica anaeróbica a temperatura ambiente.",
+        "El motor del proceso es el consorcio EM (Microorganismos Eficaces), compuesto principalmente por bacterias ácido-lácticas (Lactobacillus plantarum y L. casei), levaduras (Saccharomyces cerevisiae) y bacterias fototróficas (Rhodopseudomonas palustris). Al sellar el cubo y añadir salvado inoculado, estos microbios consumen los azúcares simples de la fruta y verdura produciendo ácido láctico, lo que desploma el pH por debajo de 4,0 en menos de una semana e impide la proliferación de patógenos."
+      ],
+      "bullets": [
+        "Rango de pH óptimo tras 7 días: 3,5 a 4,2 (similar al yogur o al chucrut).",
+        "Olor característico: agridulce, avinagrado o a sidra fermentada, nunca a putrefacción.",
+        "Retención de nutrientes: al no haber volatilización térmica, conserva casi el 100 % del nitrógeno y carbono originales."
+      ]
+    },
+    {
+      "id": "por-que-no-pudre-los-restos-de-cocina",
+      "heading": "Por qué el Bokashi encurte en lugar de pudrir la materia orgánica",
+      "level": 2,
+      "paragraphs": [
+        "Cuando tiras restos de comida en una bolsa de basura cerrada sin inoculante, las bacterias anaeróbicas oportunistas —como Clostridium— degradan las proteínas generando ácido sulfhídrico, cadaverina y amoníaco. Eso es la putrefacción. En el cubo Bokashi ocurre exactamente lo contrario: la inoculación masiva con Lactobacillus desplaza por competencia a las bacterias putrefactivas y acidifica el medio rápidamente.",
+        "Por esta razón visualmente los restos dentro del cubo apenas cambian de forma al cabo de dos semanas. Una cáscara de naranja o una espina de pescado siguen siendo reconocibles, aunque su estructura celular interna se ha ablandado por la acción enzimática. Esa «conservación ácida» es la clave que permite procesar carne cocinada, quesos y sobras guisadas dentro de casa sin atraer moscas ni malos olores."
+      ],
+      "callout": {
+        "label": "Dato Microbiológico",
+        "text": "Si aparece moho blanco algodonoso en la superficie superior, el proceso va bien: son actinomicetos y levaduras benignas. Solo el moho negro o verde acompañado de olor fecal indica entrada excesiva de aire o falta de salvado."
+      }
+    },
+    {
+      "id": "alimentos-admitidos-y-prohibidos",
+      "heading": "Qué alimentos acepta el método Bokashi y cuáles debes evitar",
+      "level": 2,
+      "paragraphs": [
+        "Una de las mayores ventajas frente a la vermicompostera de lombrices rojas californianas es su espectro casi universal. Las lombrices mueren si el medio baja de pH 5,5 o si reciben cítricos y cebolla en exceso; el cubo Bokashi, en cambio, prospera precisamente con restos ácidos, grasos y proteicos que en un compostador normal atraerían roedores.",
+        "Sin embargo, existen límites físicos y sanitarios que conviene respetar. Los líquidos puros en gran cantidad (sopas, leche o aceite de fritura) saturan el grifo de drenaje y diluyen la acidez del salvado. Los huesos grandes de vacuno o cerdo no se deshacen en el ciclo corto de tierra, y las heces de perros o gatos pueden portar parásitos resistentes al pH 3,5."
+      ],
+      "bullets": [
+        "Admitidos sin restricción: frutas, verduras, cítricos, cebolla, ajo, posos de café y bolsitas de té sin grapas.",
+        "Admitidos troceados (< 3 cm): restos de carne, pescado, marisco, lácteos, pan, pasta y comida cocinada.",
+        "Prohibidos: líquidos en volumen (caldos, leche), aceite usado en cantidad, ceniza alcalina, papel plastificado y excrementos de mascotas."
+      ]
+    },
+    {
+      "id": "las-dos-fases-del-proceso-fermentacion-y-maduracion",
+      "heading": "Las dos fases obligatorias: fermentación en cubo y maduración en suelo",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente de quienes se inician es pensar que al abrir el cubo tras 14 días obtendrán tierra negra lista para las macetas. El producto que sale del cubo Bokashi es un precompost ácido: si lo pones directamente en contacto con raíces vivas, su pH de 3,8 quemará las plantas jóvenes.",
+        "Por ello el método consta de dos etapas inseparables. La Fase 1 dura entre 14 y 21 días dentro del cubo hermético una vez lleno, drenando cada 3 días el líquido (té de bokashi) por el grifo. La Fase 2 consiste en enterrar ese precompost en una zanja de 20–25 cm en el huerto, mezclarlo en una maceta grande con tierra vieja (1:2) o volcarlo en un compostador aeróbico. En 14 a 28 días, los microorganismos del suelo neutralizan el pH hasta 6,5–7,0 y disuelven por completo la materia blanda."
+      ]
+    },
+    {
+      "id": "como-aprovechar-el-te-de-bokashi-sin-danar-plantas",
+      "heading": "Cómo usar el líquido drenado (té de bokashi) en riego y desagües",
+      "level": 2,
+      "paragraphs": [
+        "Durante la fermentación, las células vegetales rompen sus paredes y liberan agua rica en ácidos orgánicos, aminoácidos y minerales solubles. Este líquido que recoges por el grifo no es fertilizante puro listo para usar: su acidez elevada (pH cercano a 4,0) exige dilución estricta antes de tocar cualquier cultivo.",
+        "Para regar plantas ornamentales o de huerto, diluye siempre 1 parte de té de bokashi en 100 partes de agua sin cloro (10 ml por cada litro de agua) y aplícalo en las primeras 24 horas tras extraerlo, ya que pierde actividad microbiana rápidamente. Si te sobra líquido, puedes verterlo puro directamente en los desagües del fregadero o ducha: sus enzimas y bacterias lácticas ayudan a disolver biopelículas de grasa y reducir olores en las tuberías."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito obligatoriamente dos cubos Bokashi para no parar de reciclar?",
+      "answer": "Es lo más práctico. Mientras el primer cubo lleno reposa sellado durante 14 días para completar su fermentación anaeróbica, vas llenando el segundo cubo con los restos diarios de la cocina sin interrumpir el ciclo."
+    },
+    {
+      "question": "¿Puedo echar el precompost Bokashi a mis lombrices Eisenia fetida?",
+      "answer": "Sí, pero con moderación. Al tener pH muy ácido (3,5–4,0), debes añadirlo en una esquina del vermicompostador en pequeñas dosis mezcladas con cartón húmedo o tierra vieja para que las lombrices puedan retirarse si les resulta ácido al principio."
+    },
+    {
+      "question": "¿Cuánto dura el té de bokashi una vez extraído del grifo?",
+      "answer": "Lo ideal es diluirlo (1:100) y aplicarlo en el mismo día. Si se guarda cerrado varios días, las bacterias lácticas agotan los azúcares y el líquido empieza a generar olor desagradable."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadoras-bokashi-cocina",
+    "mejores-cubos-compost-encimera-filtro-carbon",
+    "skaza-bokashi-organko-2-opiniones",
+    "hozelock-bokashi-kitchen-composter-16l"
+  ]
+}

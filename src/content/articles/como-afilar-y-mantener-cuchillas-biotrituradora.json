@@ -1,0 +1,191 @@
+{
+  "id": 96,
+  "slug": "como-afilar-y-mantener-cuchillas-biotrituradora",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "biotrituradoras-trituradoras",
+  "title": "Cómo Afilar, Invertir y Mantener las Cuchillas de tu Biotrituradora",
+  "metaDescription": "Cuándo dar la vuelta a las cuchillas reversibles, limpieza de resina con alcohol isopropílico y calibración del tornillo de presión en rodillos.",
+  "primaryKeyword": "afilar cuchillas biotrituradora",
+  "secondaryKeywords": [
+    "cambiar cuchillas einhell bosch",
+    "quitar resina rodillo trituradora",
+    "mantenimiento biotrituradora"
+  ],
+  "searchIntentSummary": "Guía práctica de mantenimiento mecánico.",
+  "amazonBrandsModels": [
+    "Bosch AXT Rapid 2200",
+    "Einhell GC-KS 2540"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Cada 15–25 h de uso",
+    "methodOrPhase": "Cuchillas y Rodillos",
+    "cycleOrTemp": "Ángulo bisel 35–40°"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-15",
+  "publishedAt": "2027-01-15",
+  "updatedAt": "2027-01-15",
+  "readTime": "5 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El mantenimiento de una biotrituradora eléctrica depende de su mecanismo: en modelos de cuchillas rápidas debes invertir sus filos reversibles cada 15–25 horas de trabajo o afilar el bisel a 35–40° manteniendo el equilibrio de peso; en modelos de rodillo o turbina debes limpiar la resina con alcohol isopropílico y ajustar el tornillo de la placa de corte (contracuchilla) hasta que roce suavemente sin frenar el rotor.",
+  "comparisonTable": {
+    "caption": "Programa de mantenimiento según el tipo de biotrituradora",
+    "headers": [
+      "Sistema de corte",
+      "Frecuencia de revisión",
+      "Tarea principal",
+      "Herramienta necesaria"
+    ],
+    "rows": [
+      [
+        "Disco de cuchillas (Bosch Rapid / Einhell KS)",
+        "Cada 15–25 h o si expulsa tiras largas",
+        "Invertir cuchillas reversibles o afilar bisel",
+        "Llave Allen, lima plana o piedra, fijatornillos"
+      ],
+      [
+        "Rodillo fresador (Bosch D / Einhell RS)",
+        "Cada 10–15 h o si no corta la corteza",
+        "Calibrar placa de presión (contracuchilla)",
+        "Llave Allen y galga o papel de prueba"
+      ],
+      [
+        "Turbina cónica (Bosch AXT 25 TC)",
+        "Cada temporada o tras triturar coníferas",
+        "Limpiar resina y ajustar placa de corte",
+        "Alcohol isopropílico o limpiador de resina"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch AXT Rapid 2200",
+      "badge": "Cuchilla Láser Reversible",
+      "bestFor": "Mantenimiento rápido en casa girando el filo 180°",
+      "capacity": "Ramas hasta 40 mm Ø / 2200 W",
+      "method": "Disco con cuchilla doble reversible",
+      "cycleTime": "Cambio de cara en 5 minutos",
+      "priceRange": "€€",
+      "keySpecs": [
+        "Cuchilla suiza templada con doble filo simétrico",
+        "Acceso directo abriendo la tolva con un pomo de seguridad",
+        "Repuestos originales económicos disponibles todo el año"
+      ],
+      "pros": [
+        "Duplica su vida útil simplemente desmontando y girando la cuchilla",
+        "Fácil de equilibrar tras un afilado suave con lima"
+      ],
+      "cons": [
+        "Sensible a piedras o tierra pegada en raíces si se meten por error"
+      ],
+      "analysis": "La Bosch AXT Rapid 2200 facilita mucho el mantenimiento mecánico porque su cuchilla única de doble filo viene perfectamente equilibrada de fábrica. Cuando notas que la máquina vibra más o que las ramas salen astilladas en tiras largas en lugar de virutas limpias, basta con desenchufar, abrir la tolva, soltar los dos tornillos con llave Allen y darle la vuelta de 180° para estrenar un filo nuevo en cinco minutos.",
+      "queryES": "Bosch AXT Rapid 2200 cuchilla repuesto",
+      "queryUS": "Bosch AXT Rapid 2200 blade"
+    },
+    {
+      "name": "Einhell GC-KS 2540",
+      "badge": "Doble Cuchilla Económica",
+      "bestFor": "Usuarios con tolva abatible para limpieza rápida tras poda verde",
+      "capacity": "Ramas hasta 40 mm Ø / 2500 W",
+      "method": "Disco con 2 cuchillas independientes reversibles",
+      "cycleTime": "Limpieza en 3 minutos",
+      "priceRange": "€",
+      "keySpecs": [
+        "Dos cuchillas de acero reversibles montadas sobre el plato",
+        "Tolva abatible con microinterruptor de seguridad",
+        "Bolsa colectora desmontable"
+      ],
+      "pros": [
+        "Acceso muy cómodo al disco de corte para rascar restos húmedos",
+        "Cuchillas de repuesto muy baratas"
+      ],
+      "cons": [
+        "Al afilar dos cuchillas independientes debes pesarlas para evitar vibraciones"
+      ],
+      "analysis": "En la Einhell GC-KS 2540, el disco monta dos cuchillas independientes frente a la cuchilla entera de Bosch. Eso permite sustituir una sola si muerde un alambre o piedra oculta, pero exige que ambas tengan exactamente el mismo peso y longitud si decides afilarlas con amoladora o lima para no desequilibrar el eje del motor.",
+      "queryES": "Einhell GC-KS 2540 cuchillas repuesto",
+      "queryUS": "Einhell GC-KS 2540 blades"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-invertir-o-afilar-cuchillas",
+      "heading": "Señales de que tus cuchillas han perdido el filo",
+      "level": 2,
+      "paragraphs": [
+        "Una biotrituradora de cuchillas rápidas con el filo en buen estado corta las ramas limpiamente y apenas requiere empujar con el bastón plástico. Cuando el borde se redondea o sufre pequeñas mellas, la máquina empieza a vibrar más, el motor cae de vueltas al meter madera de 2 cm y las ramas salen machacadas o unidas entre sí como ristras de salchichas.",
+        "Antes de afilar nada, desconecta siempre el enchufe de la corriente y espera a que el disco esté totalmente parado. Revisa primero si el segundo lado de tus cuchillas reversibles sigue virgen: es mucho más seguro y rápido darles la vuelta que pasar una piedra."
+      ]
+    },
+    {
+      "id": "como-afilar-sin-destemplar-ni-desequilibrar",
+      "heading": "Cómo afilar correctamente sin destemplar el acero ni desequilibrar el disco",
+      "level": 2,
+      "paragraphs": [
+        "Si ambos filos ya están gastados y vas a afilar en casa, sujeta la cuchilla en un tornillo de banco y trabaja con una lima plana fina de metal o piedra de afilar húmeda, siguiendo exactamente el ángulo original del bisel (habitualmente entre 35° y 40°). Nunca afiles la cara plana trasera: trabaja solo sobre el bisel inclinado.",
+        "Evita usar una amoladora angular a toda velocidad si no tienes práctica: recalentar el borde fino hasta que se ponga azul destempla el acero y lo vuelve blando en minutos. Además, en discos con dos cuchillas separadas, da el mismo número de pasadas a ambas y compruébalas en una báscula de cocina de precisión (diferencias de más de 1–2 gramos provocan vibraciones peligrosas en los rodamientos)."
+      ],
+      "bullets": [
+        "Desenchufa siempre la máquina y usa guantes gruesos anticorte al manipular el disco.",
+        "Limpia el óxido y la savia antes de afilar para no embotar la lima.",
+        "Aplica una gota de fijador de roscas medio (azul) si los tornillos de la cuchilla no llevan arandela de seguridad."
+      ]
+    },
+    {
+      "id": "limpieza-de-resina-con-alcohol-isopropilico",
+      "heading": "Cómo quitar la resina de pino y ciprés sin dañar el metal",
+      "level": 2,
+      "paragraphs": [
+        "Triturar restos de coníferas (ciprés, tuya, pino, abeto) o laureles húmedos deja una película pegajosa de resina sobre el disco, el rodillo y las paredes de la tolva. Con el tiempo, esa resina se mezcla con serrín y forma una costra dura que frena el giro e impide el corte limpio.",
+        "No uses rascadores de acero duros que rayen el recubrimiento antiadherente o los dientes del rodillo. Pulveriza alcohol isopropílico, limpiador específico de resinas para sierras o aceite multiusos penetrante, deja actuar 5 minutos y retira la pasta reblandecida con un cepillo de latón suave o estropajo verde de cocina. Seca bien y pulveriza una fina capa de lubricante seco de silicona o PTFE al terminar."
+      ],
+      "callout": {
+        "label": "Truco Preventivo",
+        "text": "Al acabar una sesión con ramas resinosas, pasa dos o tres ramas completamente secas de madera limpia (o cartón duro) para que arrastren la savia fresca antes de apagar la máquina."
+      }
+    },
+    {
+      "id": "calibracion-tornillo-presion-rodillos",
+      "heading": "Calibración de la contracuchilla en biotrituradoras de rodillo y turbina",
+      "level": 2,
+      "paragraphs": [
+        "En las biotrituradoras silenciosas de rodillo o turbina (como Bosch AXT 25 D, 25 TC o Einhell GC-RS), no hay cuchillas planas que afilar con frecuencia: el corte se produce al aplastar la rama entre los dientes del rotor y una placa metálica de aluminio o acero llamada contracuchilla o placa de presión.",
+        "Con el desgaste normal, aumenta la holgura entre el rodillo y la placa, haciendo que las ramas salgan sin cortarse del todo (especialmente la corteza fibrosa). Para calibrarla, enciende la máquina en vacío y gira lentamente el pomo lateral de ajuste (normalmente con llave Allen) en sentido horario hasta que oigas un ligero roce metálico rítmico o veas caer diminutas virutas de aluminio; en ese instante, retrocede un cuarto de vuelta para dejar la tolerancia perfecta."
+      ]
+    },
+    {
+      "id": "almacenamiento-entre-temporadas",
+      "heading": "Puesta a punto antes de guardar la máquina hasta la próxima poda",
+      "level": 2,
+      "paragraphs": [
+        "Nunca guardes una biotrituradora sucia de savia y hojas húmedas en el cobertizo durante meses: la humedad fermenta y oxida el acero de corte en pocas semanas. Vacía el cajón, abre la tolva, cepilla todo el polvo vegetal en seco (nunca metas manguera a presión cerca del motor eléctrico) y protege las partes metálicas expuestas con un paño ligeramente impregnado en aceite."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo lavar el interior de la biotrituradora con manguera de jardín?",
+      "answer": "No es recomendable dirigir agua a la tolva ni al chasis porque puede filtrarse a los bobinados del motor y rodamientos. Limpia siempre en seco con cepillo y usa un trapo húmedo o alcohol isopropílico solo en las piezas desmontadas o el rotor."
+    },
+    {
+      "question": "¿Cuánto cuesta un juego de cuchillas de repuesto nuevas?",
+      "answer": "Para modelos domésticos de Bosch o Einhell suelen costar entre 15 € y 30 €, por lo que cuando ambos lados están muy mellados suele compensar cambiarlas por unas nuevas equilibradas de fábrica."
+    },
+    {
+      "question": "¿Por qué mi biotrituradora de rodillo escupe las ramas en trozos unidos por la corteza?",
+      "answer": "Significa que la contracuchilla o placa de presión está demasiado separada del rodillo. Ajusta el tornillo lateral de calibración hasta oír el roce suave y retrocede un cuarto de vuelta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-biotrituradoras-jardin-ramas-compost",
+    "bosch-axt-25-tc-biotrituradora-turbina",
+    "makita-ud2500-biotrituradora-electrica-analisis",
+    "einhell-gc-rs-2540-rodillo-silenciosa"
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "id": 117,
+  "slug": "scd-probiotics-all-seasons-bokashi-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "bokashi-cubos-cocina",
+  "title": "SCD Probiotics All Seasons Bokashi (19L): Análisis para América",
+  "metaDescription": "Analizamos el cubo Bokashi más vendido en Amazon.com (5 galones / 19L): ideal para familias grandes, tapa a presión y salvado oficial All Seasons.",
+  "primaryKeyword": "scd probiotics all seasons bokashi",
+  "secondaryKeywords": [
+    "scd probiotics bokashi",
+    "all seasons indoor composter",
+    "bokashi 5 galones amazon",
+    "cubo bokashi usa"
+  ],
+  "searchIntentSummary": "Reseña comercial del modelo SCD Probiotics All Seasons Bokashi.",
+  "amazonBrandsModels": [
+    "SCD Probiotics All Seasons Bokashi",
+    "Skaza Bokashi Organko 1",
+    "Hozelock Bokashi 16L"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "19 L (5 galones EE. UU.)",
+    "methodOrPhase": "Fermentación anaeróbica Bokashi",
+    "cycleOrTemp": "14 días de sellado tras llenado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-26",
+  "publishedAt": "2027-01-26",
+  "updatedAt": "2027-01-26",
+  "readTime": "7 min de lectura",
+  "wordCount": 1469,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El SCD Probiotics All Seasons Bokashi de 19 litros (5 galones) es la referencia práctica para familias de 3 a 5 personas en Estados Unidos y Latinoamérica. Destaca por su gran volumen útil, su plástico grueso apto para prensado fuerte y la calidad de su salvado inoculado oficial, aunque su tapa a presión resulta más dura de abrir a diario que la del Skaza Bokashi Organko 1 o el Hozelock de 16 L.",
+  "comparisonTable": {
+    "caption": "Comparativa: SCD Probiotics All Seasons frente a Skaza Organko 1 y Hozelock Bokashi 16L",
+    "headers": [
+      "Modelo",
+      "Capacidad",
+      "Tipo de tapa",
+      "Grifo inferior",
+      "Mercado principal"
+    ],
+    "rows": [
+      [
+        "SCD Probiotics All Seasons",
+        "19 L (5 gal)",
+        "Tapa a presión tipo cubeta estanca",
+        "Sí (integrado)",
+        "Amazon.com y América"
+      ],
+      [
+        "Skaza Bokashi Organko 1",
+        "16 L",
+        "Tapa con pestaña de apertura cómoda",
+        "Sí (integrado)",
+        "Amazon.es y Europa"
+      ],
+      [
+        "Hozelock Bokashi 16L",
+        "16 L",
+        "Tapa con cierre de goma y asa",
+        "Sí (integrado)",
+        "Amazon.es y Reino Unido"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SCD Probiotics All Seasons Bokashi",
+      "badge": "Ganador en América (19L)",
+      "bestFor": "Familias numerosas en EE. UU. y Latinoamérica que cocinan a diario y buscan máxima capacidad",
+      "capacity": "19 litros (5 galones)",
+      "method": "Fermentación anaeróbica láctica con salvado All Seasons",
+      "cycleTime": "14 días de fermentación cerrada",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Cubeta de 5 galones en polipropileno de grado alimentario libre de BPA",
+        "Grifo inferior de drenaje y rejilla separadora de fondo",
+        "Incluye bolsa inicial de salvado Bokashi All Seasons"
+      ],
+      "pros": [
+        "Mayor capacidad del segmento (19 L) para familias de 4-5 personas",
+        "Hermeticidad total gracias a la tapa a presión de cierre industrial",
+        "Salvado oficial SCD Probiotics de muy alta actividad microbiana"
+      ],
+      "cons": [
+        "La tapa a presión exige bastante fuerza en los dedos para abrirla cada día",
+        "Diseño tipo cubo industrial pensado para suelo o despensa, no para encimera"
+      ],
+      "analysis": "El SCD Probiotics All Seasons Bokashi es el rey indiscutible del fermentado doméstico en Amazon.com por una razón pragmática: ofrece 19 litros reales de volumen en un cubo robusto que soporta años de prensado intenso. Fabricado en Estados Unidos con plástico de grado alimentario libre de BPA, está pensado para colocarse bajo el fregadero, en la despensa o en el garaje, donde recibe restos de comida de toda una familia durante dos o tres semanas seguidas. Su punto fuerte es la combinación con el salvado All Seasons de la propia marca, un consorcio microbiano muy estable que acidifica rápidamente incluso cargas exigentes con carne, queso o restos cocinados. El único peaje ergonómico es su tapa a presión: sella de maravilla contra olores y moscas, pero resulta más rígida de destapar que las tapas con bisagra o pestañas laterales de los modelos europeos.",
+      "queryES": "SCD Probiotics All Seasons Bokashi",
+      "queryUS": "SCD Probiotics All Seasons Bokashi"
+    },
+    {
+      "name": "Skaza Bokashi Organko 1",
+      "badge": "Más Cómodo de Abrir",
+      "bestFor": "Hogares en España y Europa que buscan apertura diaria rápida y packs dobles",
+      "capacity": "16 litros",
+      "method": "Fermentación anaeróbica con grifo",
+      "cycleTime": "14 días de sellado",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Volumen de 16 L en plástico reciclado europeo",
+        "Tapa con tirador ancho mucho más suave de abrir diariamente",
+        "Incluye pisón, colador, vaso medidor y 1 kg de salvado"
+      ],
+      "pros": [
+        "Ergonomía diaria superior en la apertura de tapa",
+        "Fácil de encontrar en packs de 2 unidades a buen precio en Amazon.es",
+        "Apto para lavavajillas entre ciclos"
+      ],
+      "cons": [
+        "3 litros menos de capacidad que el SCD Probiotics",
+        "La tapa no es tan estanca si se golpea o se vuelca el cubo"
+      ],
+      "analysis": "El Skaza Bokashi Organko 1 es el equivalente europeo más directo al SCD Probiotics. Aunque pierde 3 litros de volumen frente al cubo de 5 galones estadounidense, su tapa se abre y cierra con un gesto mucho más suave cuando estás cocinando con las manos ocupadas, y suele venderse en packs dobles muy rentables en Europa.",
+      "queryES": "Skaza Bokashi Organko 1",
+      "queryUS": "Skaza Bokashi Organko 1"
+    },
+    {
+      "name": "Hozelock Bokashi 16L",
+      "badge": "Alternativa Europea",
+      "bestFor": "Quienes buscan un cubo de 16 litros con marca británica tradicional y cierre de goma",
+      "capacity": "16 litros",
+      "method": "Fermentación anaeróbica doméstica",
+      "cycleTime": "14 días de curado",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Capacidad de 16 litros con asa metálica o plástica de transporte",
+        "Grifo inferior robusto y bandeja separadora",
+        "Tapa con junta elástica de sellado"
+      ],
+      "pros": [
+        "Buena disponibilidad en Amazon.es y centros de jardinería",
+        "Cierre más hermético que tapas simples sin junta",
+        "Incluye accesorios completos de inicio"
+      ],
+      "cons": [
+        "El grifo sobresale bastante y requiere cuidado al mover el cubo",
+        "Menor capacidad que el SCD Probiotics de 19 L"
+      ],
+      "analysis": "El Hozelock Bokashi 16L ofrece una alternativa sólida en el catálogo europeo con una tapa dotada de buen sellado y un conjunto de accesorios muy completo para iniciarse desde el primer día.",
+      "queryES": "Hozelock Bokashi 16L",
+      "queryUS": "Hozelock Bokashi composter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ergonomia-tapa-a-presion-y-capacidad-19l",
+      "heading": "Tapa a presión de 5 galones: hermeticidad total frente a comodidad diaria",
+      "level": 2,
+      "paragraphs": [
+        "La cubeta de 19 litros del SCD Probiotics All Seasons utiliza una tapa circular con labio de presión profundo, heredada de los cubos alimentarios industriales. Una vez encajada todo alrededor, el cierre es prácticamente hermético: no escapa ni el más mínimo olor ácido aunque tengas el cubo dentro de un armario cálido de cocina junto a sobras de pescado.",
+        "El reverso de esa hermeticidad es que abrir la tapa varias veces al día requiere tirar con firmeza del borde. Un truco muy usado por quienes tienen este modelo es acumular los restos de todo el día en un pequeño bol sobre la encimera y abrir el cubo SCD Probiotics una sola vez por la noche para vaciarlo, espolvorear salvado y compactar."
+      ],
+      "bullets": [
+        "19 litros útiles: aguanta 2-3 semanas de restos en una familia de 3-4 personas.",
+        "Altura aprox. 38 cm y diámetro 30 cm: cabe bajo la mayoría de fregaderos.",
+        "Soporta sin deformarse el peso de un cubo lleno (15-17 kg) al transportarlo al jardín."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Durante las primeras semanas, deja la tapa ligeramente apoyada o presiona solo tres cuartos del perímetro si te cuesta abrirla a diario, y séllala al 100 % cuando el cubo esté lleno para los 14 días de fermentación."
+      }
+    },
+    {
+      "id": "salvado-oficial-scd-probiotics-y-grifo",
+      "heading": "Rendimiento del salvado All Seasons y mantenimiento del grifo",
+      "level": 2,
+      "paragraphs": [
+        "El kit incluye una bolsa de salvado Bokashi formulado por SCD Probiotics, un fabricante especializado en probióticos agrícolas. Su salvado de trigo inoculado con lactobacilos, levaduras y bacterias fototróficas tiene una vida útil larga y arranca la fermentación con rapidez incluso en cocinas frescas.",
+        "En la parte baja, el grifo de plástico permite drenar el lixiviado ácido cada 3 o 5 días. Al ser un cubo alto de 19 litros, la presión de la masa superior ayuda a escurrir bien el líquido hacia el fondo; recuerda diluir ese té de bokashi al 1:100 en agua antes de regar plantas, o verterlo puro por el desagüe para ayudar a disolver grasas."
+      ]
+    },
+    {
+      "id": "necesidad-de-segundo-cubo-y-entierro",
+      "heading": "Por qué conviene planificar el segundo cubo de rotación",
+      "level": 2,
+      "paragraphs": [
+        "Como cualquier sistema Bokashi real, cuando llenas los 19 litros del SCD Probiotics necesitas dejarlo cerrado 14 días para que complete la fermentación ácida antes de enterrarlo en el jardín o mezclarlo en tu compostador. Si solo tienes un cubo, durante esas dos semanas no tendrás dónde fermentar los restos nuevos de la cocina.",
+        "Si vives en EE. UU. o América, comprar el pack doble de SCD Probiotics o combinar un cubo oficial con un cubo estándar de 5 galones con tapa hermética como reserva de llenado te permite mantener un flujo continuo todo el año."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: cuándo elegir el SCD Probiotics All Seasons Bokashi",
+    "paragraphs": [
+      "El SCD Probiotics All Seasons Bokashi es la mejor compra si resides en Estados Unidos o Latinoamérica (Amazon.com), cocinas en familia para 3 a 5 personas y buscas un cubo grande de 19 litros, barato por litro y extremadamente hermético para guardar bajo el fregadero o en el garaje.",
+      "Si vives en España o Europa, los gastos de importación suelen encarecerlo frente al Skaza Bokashi Organko 1 o el Hozelock de 16 litros, que ofrecen apertura diaria más suave y recambios locales inmediatos. Y si quieres un cubo pequeño y decorativo para dejarlo a la vista sobre la encimera, el Plastia Urbalive de 10,7 L o el Skaza Organko 2 encajarán mejor en tu cocina."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto dura una bolsa de salvado Bokashi con el cubo de 19 litros?",
+      "answer": "Una bolsa estándar de 1 kg (2,2 lb) suele rendir para llenar aproximadamente 2 a 3 cubos completos de 19 litros, aplicando una o dos cucharadas soperas por cada capa de 3-4 cm de residuos."
+    },
+    {
+      "question": "¿Puedo usar el SCD Probiotics All Seasons sin abrir el grifo si no quiero líquido?",
+      "answer": "No es recomendable dejar acumular líquido por encima de la rejilla interna durante semanas, porque empapa el fondo y provoca mal olor agrio. Si no quieres usar el líquido en plantas, vacíalo igualmente cada 4-5 días por el desagüe del fregadero."
+    },
+    {
+      "question": "¿Sirve este cubo para dejarlo en un balcón exterior al sol?",
+      "answer": "Puedes tenerlo en un balcón o garaje cubierto, pero siempre a la sombra. El sol directo calienta el interior por encima de 40 °C, mata las bacterias beneficiosas y genera presión de gases en la tapa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadoras-bokashi-cocina",
+    "mejores-cubos-compost-encimera-filtro-carbon",
+    "skaza-bokashi-organko-2-opiniones",
+    "hozelock-bokashi-kitchen-composter-16l"
+  ]
+}

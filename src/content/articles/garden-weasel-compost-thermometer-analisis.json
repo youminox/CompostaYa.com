@@ -1,0 +1,216 @@
+{
+  "id": 89,
+  "slug": "garden-weasel-compost-thermometer-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "termometros-medidores-compost",
+  "title": "Garden Weasel Termómetro de Compost: Análisis y Precisión",
+  "metaDescription": "Revisamos el termómetro analógico de vástago largo Garden Weasel: lectura rápida en grados Celsius y Fahrenheit, sellado anti-vaho y precio.",
+  "primaryKeyword": "garden weasel termometro compost",
+  "secondaryKeywords": [
+    "garden weasel termometro opiniones",
+    "termometro compost 50 cm",
+    "garden weasel amazon",
+    "termometro pila abono"
+  ],
+  "searchIntentSummary": "Reseña comercial del modelo Garden Weasel Compost Thermometer.",
+  "amazonBrandsModels": [
+    "Garden Weasel Compost Thermometer",
+    "REOTEMP Backyard 20\"",
+    "Taylor Compost Thermometer"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Vástago 50 cm (20\")",
+    "methodOrPhase": "Bimetálico Analógico",
+    "cycleOrTemp": "0–95 °C / 30–200 °F"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-12",
+  "publishedAt": "2027-01-12",
+  "updatedAt": "2027-01-12",
+  "readTime": "7 min de lectura",
+  "wordCount": 1390,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Garden Weasel Compost Thermometer es un termómetro bimetálico de 50 cm de longitud diseñado para medir la temperatura real del núcleo de la pila sin usar pilas ni electrónica delicada. Destaca por su esfera grande de lectura rápida con zonas de color (activo y caliente) y un precio contenido, aunque su vástago es algo más fino que el de modelos profesionales como el REOTEMP Backyard.",
+  "comparisonTable": {
+    "caption": "Garden Weasel frente a sus rivales directos de vástago de 50 cm",
+    "headers": [
+      "Modelo",
+      "Longitud de sonda",
+      "Grosor y rigidez",
+      "Escala de lectura",
+      "Sellado y calibración"
+    ],
+    "rows": [
+      [
+        "Garden Weasel Compost Thermometer",
+        "50 cm (20\")",
+        "Acero inoxidable estándar (4–5 mm)",
+        "Dual °F y °C con zonas de color",
+        "Sellado básico, sin tornillo recalibrador"
+      ],
+      [
+        "REOTEMP Backyard 20\"",
+        "50 cm (20\")",
+        "Acero inoxidable grueso (6,35 mm)",
+        "°F o °C con zonas codificadas",
+        "Hermético anti-vaho + recalibrable"
+      ],
+      [
+        "Taylor Compost Thermometer",
+        "50 cm (20\")",
+        "Acero inoxidable medio",
+        "Principalmente °F (o dual según lote)",
+        "Sellado estándar de esfera"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Garden Weasel Compost Thermometer",
+      "badge": "Mejor Opción Calidad-Precio",
+      "bestFor": "Compostadores domésticos de 300 a 650 L y pilas de jardín medianas",
+      "capacity": "Vástago de 50 cm (20 pulgadas) con esfera de 5 cm de diámetro",
+      "method": "Sensor bimetálico mecánico sin baterías",
+      "cycleTime": "Estabilización térmica en 30–60 segundos",
+      "priceRange": "€€",
+      "keySpecs": [
+        "Vástago largo de acero inoxidable resistente a la corrosión húmeda",
+        "Esfera con código cromático para identificar fases mesófila y termófila",
+        "Lectura dual en grados Fahrenheit y Celsius"
+      ],
+      "pros": [
+        "Longitud de 50 cm suficiente para alcanzar el centro térmico de compostadores estándar",
+        "No requiere pilas ni mantenimiento electrónico",
+        "Precio más accesible que la gama profesional REOTEMP"
+      ],
+      "cons": [
+        "Vástago más delgado que puede doblarse si lo fuerzas contra ramas gruesas",
+        "Sin tornillo trasero de recalibración manual"
+      ],
+      "analysis": "El Garden Weasel Compost Thermometer cumple con lo que la mayoría de compostadores domésticos necesitan: saber de un vistazo en menos de un minuto si el corazón de la pila está inactivo, trabajando en fase mesófila o alcanzando los 55 °C necesarios para higienizar semillas de malas hierbas. Su varilla de 50 cm penetra con facilidad en compostadores tipo Graf, Keter o pilas de malla de un metro cúbico. Al contar con esfera codificada por colores, no hace falta memorizar tablas para interpretar si conviene voltear la pila o añadir material verde. El punto que exige cuidado es la inserción: al tener un diámetro de varilla algo más fino que el REOTEMP Heavy Duty, conviene empujarlo recto desde la parte superior sin hacer palanca lateral si topas con una rama dura o hueso de fruta.",
+      "queryES": "Garden Weasel termometro compost",
+      "queryUS": "Garden Weasel Compost Thermometer"
+    },
+    {
+      "name": "REOTEMP Backyard 20\"",
+      "badge": "Referencia Profesional Indestructible",
+      "bestFor": "Pilas densas con ramas trituradas, clima lluvioso y uso intensivo",
+      "capacity": "Vástago de 50 cm (20\") y grosor de 1/4 de pulgada (6,35 mm)",
+      "method": "Bimetálico de grado industrial hermético",
+      "cycleTime": "Lectura estable en 30–45 segundos",
+      "priceRange": "€€€",
+      "keySpecs": [
+        "Cabezal sellado herméticamente para evitar condensación interna bajo lluvia",
+        "Tornillo trasero de calibración en agua con hielo (0 °C)",
+        "Varilla de 6,35 mm difícil de doblar incluso en pilas compactas"
+      ],
+      "pros": [
+        "Construcción notablemente más robusta y duradera a la intemperie",
+        "Cristal que no se empaña si lo dejas clavado permanentemente en la pila",
+        "Incluye guía de compostaje básica y calibración ajustable"
+      ],
+      "cons": [
+        "Precio superior al Garden Weasel",
+        "Algunas versiones se venden solo en escala Fahrenheit (verificar antes de comprar)"
+      ],
+      "analysis": "El REOTEMP Backyard de 20 pulgadas es el estándar de oro frente al que se miden todos los termómetros de compost. La diferencia física se nota nada más sostener ambos: el vástago de 6,35 mm del REOTEMP transmite solidez absoluta y soporta empuje en pilas densas de estiércol o restos leñosos sin flexar. Además, su sellado hermético evita que entre humedad tras meses clavado bajo la lluvia, un problema frecuente en modelos más baratos cuyo cristal acaba empañado. Si vas a dejar el termómetro pinchado de forma permanente en el jardín, el REOTEMP compensa el sobrecoste; si solo lo pinchas una vez por semana y lo guardas bajo techo, el Garden Weasel hace el mismo trabajo por menos dinero.",
+      "queryES": "REOTEMP termometro compost 50 cm",
+      "queryUS": "REOTEMP Backyard Compost Thermometer 20 inch"
+    },
+    {
+      "name": "Taylor Compost Thermometer",
+      "badge": "Alternativa Clásica Económica",
+      "bestFor": "Usuarios que buscan un termómetro sencillo para uso ocasional",
+      "capacity": "Vástago de 50 cm",
+      "method": "Sensor bimetálico analógico",
+      "cycleTime": "45–60 segundos",
+      "priceRange": "€",
+      "keySpecs": [
+        "Esfera metálica clásica de fácil lectura",
+        "Rango térmico adaptado al compostaje doméstico",
+        "Peso ligero para guardar en caja de herramientas"
+      ],
+      "pros": [
+        "Precio económico y disponibilidad habitual en Amazon",
+        "Precisión correcta dentro de ±2 °C para control doméstico"
+      ],
+      "cons": [
+        "Muchas unidades muestran solo grados Fahrenheit o números Celsius muy pequeños",
+        "Menor resistencia a golpes laterales en la esfera"
+      ],
+      "analysis": "Taylor es un fabricante histórico de termómetros domésticos y su modelo de 50 cm para compost ofrece una alternativa funcional cuando buscas gastar lo mínimo. Mide con precisión suficiente para distinguir una pila fría de una pila termófila, pero su diseño es menos específico que el de Garden Weasel o REOTEMP: en varios lotes comercializados en Amazon, la escala principal viene en Fahrenheit y la lectura en Celsius resulta diminuta, lo que obliga a hacer conversiones mentales en España o Latinoamérica. Para uso esporádico cumple, aunque el Garden Weasel resulta más cómodo visualmente.",
+      "queryES": "Taylor termometro compost 50 cm",
+      "queryUS": "Taylor Compost Thermometer 20 inch"
+    }
+  ],
+  "sections": [
+    {
+      "id": "precision-y-tiempo-de-respuesta",
+      "heading": "Precisión real, lectura dual y tiempo de respuesta en la pila",
+      "level": 2,
+      "paragraphs": [
+        "En el compostaje doméstico no necesitas precisión de laboratorio a la décima de grado: basta con un margen de ±1,5 °C para saber en qué fase biológica se encuentra tu pila. En pruebas prácticas, el Garden Weasel marca con fiabilidad la transición clave entre la fase mesófila (20–40 °C), la zona activa óptima (45–60 °C) y la zona de alerta por sobrecalentamiento (más de 68 °C, donde mueren bacterias beneficiosas).",
+        "Al ser un instrumento bimetálico, el sensor real se encuentra en los últimos 5 a 8 centímetros de la punta. Por eso conviene esperar entre 30 y 60 segundos tras clavarlo hasta que la aguja deje de subir y se estabilice. La esfera combina grados Celsius y Fahrenheit junto a franjas de color intuitivas, evitando errores de interpretación."
+      ],
+      "bullets": [
+        "Zona fría/estable (10–25 °C): pila recién iniciada, seca o compost ya maduro.",
+        "Zona activa mesófila (25–45 °C): descomposición moderada ideal para vermicompostaje (máx. 30 °C) o pilas pequeñas.",
+        "Zona termófila (45–65 °C): máxima velocidad, higienización de semillas y patógenos."
+      ],
+      "callout": {
+        "label": "Consejo de Medición",
+        "text": "Clava siempre el termómetro hasta el centro geométrico de la pila y haz dos lecturas en ángulos distintos; la temperatura a 10 cm del borde puede ser 15 °C inferior a la del núcleo."
+      }
+    },
+    {
+      "id": "cuidados-para-no-doblar-el-vastago",
+      "heading": "Cómo cuidar el vástago de 50 cm para que dure años",
+      "level": 2,
+      "paragraphs": [
+        "La causa número uno de rotura en termómetros de compost de gama media no es la corrosión, sino doblar la varilla al clavarla o al usarla como palanca para mover restos. Si notas resistencia dura al empujar el Garden Weasel, no fuerces hacia abajo: retíralo unos centímetros, cambia ligeramente el ángulo para esquivar la rama o piedra y vuelve a presionar.",
+        "Otro detalle práctico es evitar dejarlo clavado permanentemente si tu compostador está bajo sol directo o lluvia intensa todo el año. Aunque la carcasa está sellada, los cambios bruscos de temperatura entre el día y la noche pueden generar algo de vaho interno con el paso de las temporadas. Guardarlo limpio en un rincón seco del cobertizo tras medir alarga su vida útil indefinidamente."
+      ]
+    },
+    {
+      "id": "como-interpretar-la-curva-termica",
+      "heading": "Cómo usar las lecturas del termómetro para saber cuándo voltear",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de la foto fija de un día, un termómetro de compost sirve para leer la curva térmica de tu pila. Cuando cargas un compostador equilibrado, la temperatura sube rápido en 48–72 horas hasta rondar los 50–60 °C, se mantiene ahí varios días y empieza a descender poco a poco conforme las bacterias consumen el oxígeno del núcleo.",
+        "Cuando la aguja cae por debajo de 40 °C habiendo todavía restos sin descomponer, es la señal exacta para voltear o airear la pila: en 24 horas volverás a ver un repunte térmico. Cuando volteas y la temperatura ya no vuelve a subir (quedándose cerca de la temperatura ambiente), significa que la fase activa ha terminado y el compost entra en maduración."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "¿Garden Weasel o REOTEMP? Cómo elegir tu termómetro de compost",
+    "paragraphs": [
+      "El Garden Weasel Compost Thermometer es la compra más sensata si tienes un compostador de jardín estándar (300–600 L), una pila de hojas o un tambor giratorio grande y buscas un instrumento fiable sin gastar el doble en un modelo industrial. Su longitud de 50 cm llega justo al centro de casi cualquier cajón doméstico y su lectura en Celsius/Fahrenheit evita confusiones.",
+      "Solo merece la pena pagar el extra del REOTEMP Backyard 20\" si planeas dejar el termómetro pinchado a la intemperie de forma permanente bajo la lluvia, o si trabajas con pilas abiertas muy densas llenas de restos de poda gruesos donde una varilla más gruesa de 6,35 mm aporta mayor margen de seguridad frente a torceduras."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El vástago de 50 cm sirve para un compostador giratorio?",
+      "answer": "En tambores grandes (más de 160 L por cámara) sí llega al centro sin problemas. En tambores compactos de menos de 100 L debes clavarlo solo hasta la mitad del diámetro para no tocar la pared opuesta."
+    },
+    {
+      "question": "¿Cómo puedo comprobar si mi termómetro Garden Weasel sigue bien calibrado?",
+      "answer": "Llena un vaso con agua fría y abundante hielo picado, remueve 30 segundos e introduce la punta de la sonda: debería marcar muy cerca de 0 °C (32 °F)."
+    },
+    {
+      "question": "¿Sirve este termómetro para controlar una vermicompostadora?",
+      "answer": "Sí, aunque el vástago de 50 cm es más largo de lo necesario para bandejas planas; en vermicompostadoras conviene vigilar que el lecho no supere nunca los 28–30 °C."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termometros-medidores-humedad-compost",
+    "reotemp-termometro-compost-acero-inoxidable",
+    "por-que-mi-compost-huele-mal-solucion-rapida",
+    "como-eliminar-mosquitas-de-la-fruta-en-el-compost"
+  ]
+}

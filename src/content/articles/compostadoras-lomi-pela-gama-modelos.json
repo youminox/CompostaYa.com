@@ -1,0 +1,217 @@
+{
+  "id": 235,
+  "slug": "compostadoras-lomi-pela-gama-modelos",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "compostadoras-electricas",
+  "title": "Compostadoras Lomi (Pela): Comparativa de Modelos y Accesorios",
+  "metaDescription": "Analizamos toda la gama Lomi de Pela: Classic vs Bloom/Lomi 2, LomiPods, filtros recargables y qué modelo comprar según el tamaño de tu hogar.",
+  "primaryKeyword": "compostadoras lomi pela",
+  "secondaryKeywords": [
+    "marca lomi compostadora",
+    "pela lomi modelos",
+    "lomi classic vs bloom",
+    "accesorios lomi amazon"
+  ],
+  "searchIntentSummary": "Guía comercial completa de marca Lomi (Pela).",
+  "amazonBrandsModels": [
+    "Pela Lomi Classic",
+    "Pela Lomi 2",
+    "Pela Lomi Carbon Refill"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "3 litros por ciclo",
+    "methodOrPhase": "Deshidratación térmica + triturado",
+    "cycleOrTemp": "3,5 a 20 horas por ciclo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-26",
+  "publishedAt": "2027-03-26",
+  "updatedAt": "2027-03-26",
+  "readTime": "7 min de lectura",
+  "wordCount": 1503,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Dentro del catálogo de Pela, la Lomi 2 (también comercializada como Bloom) es la compra más recomendable frente a la Lomi Classic original porque incorpora modo Eco-Express más rápido, tapa transparente desmontable apta para lavavajillas, mejor gestión de olores y conectividad opcional para seguimiento de ciclos. Ambas comparten capacidad de 3 litros y utilizan los mismos recambios de carbón activado.",
+  "comparisonTable": {
+    "caption": "Comparativa de modelos y consumibles oficiales Pela Lomi disponibles en Amazon",
+    "headers": [
+      "Modelo / Accesorio",
+      "Capacidad",
+      "Modos de ciclo",
+      "Diferencia clave",
+      "Perfil recomendado"
+    ],
+    "rows": [
+      [
+        "Pela Lomi Classic",
+        "3 litros",
+        "Eco-Express, Bioplastic, Grow",
+        "Tapa opaca fija; primera generación",
+        "Ofertas con descuento fuerte en Amazon"
+      ],
+      [
+        "Pela Lomi 2 / Bloom",
+        "3 litros",
+        "Eco-Express, Grow, Lomi Approved",
+        "Tapa lavable, sensores mejorados, app opcional",
+        "Compra principal para uso diario en cocina"
+      ],
+      [
+        "Pela Lomi Carbon Refill",
+        "90 ciclos (2 packs)",
+        "Filtro superior + trasero",
+        "Bolsas de carbón activado sin carcasa rígida",
+        "Mantenimiento trimestral sin olores"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pela Lomi 2",
+      "badge": "Modelo Recomendado",
+      "bestFor": "Cocinas urbanas de 1 a 4 personas que quieren máxima limpieza y ciclos rápidos",
+      "capacity": "3 litros (cubeta antiadherente extraíble)",
+      "method": "Calor controlado, ventilación con carbón y molienda mecánica",
+      "cycleTime": "3,5 - 5 h (Eco-Express) / 16 - 20 h (Grow)",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Tapa superior transparente con pieza interior desmontable apta para lavavajillas",
+        "Tres modos de operación optimizados con control térmico mejorado",
+        "Compartimentos rellenables de carbón activado integrados en el cuerpo"
+      ],
+      "pros": [
+        "Reduce el volumen de restos de cocina hasta en un 80-85% en una noche",
+        "Más silenciosa y fácil de limpiar que la primera generación Classic",
+        "Cubeta de aluminio fundido con recubrimiento cerámico que no retiene pegotes"
+      ],
+      "cons": [
+        "Precio elevado frente a alternativas como Airthereal o FoodCycler básicos",
+        "El resultado es un pre-compost seco que conviene mezclar con tierra antes de abonar"
+      ],
+      "analysis": "La Pela Lomi 2 (presentada en algunos mercados como Lomi Bloom) corrige los pequeños inconvenientes de la primera generación y consolida a la marca como la más refinada para encimera. La mejora más agradecida en el día a día es la tapa interior desmontable: en las deshidratadoras térmicas el vapor condensa partículas en la parte superior de la tapa, y poder soltar esa pieza para meterla al lavavajillas ahorra mucho frotado manual. Sus 3 litros de cubeta rinden bien para una familia media haciendo un ciclo cada uno o dos días. Aunque incluye conectividad Bluetooth/Wi-Fi para registrar kilos desviados del vertedero y recordar cambios de filtro, funciona perfectamente con un solo toque de botón sin depender del móvil.",
+      "queryES": "Pela Lomi 2 compostadora electrica",
+      "queryUS": "Pela Lomi 2 Bloom kitchen composter"
+    },
+    {
+      "name": "Pela Lomi Classic",
+      "badge": "Alternativa en Oferta",
+      "bestFor": "Quienes encuentran liquidación o rebaja importante respecto a Lomi 2",
+      "capacity": "3 litros",
+      "method": "Deshidratación térmica + trituración",
+      "cycleTime": "4 h (Express) / 16-20 h (Grow)",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Un único botón central de selección de ciclo",
+        "Modo específico para bioplásticos certificados Lomi Approved",
+        "Misma cubeta cerámica de 3 litros que Lomi 2"
+      ],
+      "pros": [
+        "Sencillez total de manejo sin aplicaciones ni menús complejos",
+        "Compatible con los mismos filtros y LomiPods que Lomi 2",
+        "Suele aparecer con descuentos atractivos frente a la versión nueva"
+      ],
+      "cons": [
+        "Tapa opaca más incómoda de limpiar por dentro",
+        "Algo menos eficiente en tiempos de secado en cargas muy acuosas"
+      ],
+      "analysis": "La Pela Lomi Classic fue el equipo que popularizó las compostadoras eléctricas de encimera a nivel mundial. A nivel mecánico y de capacidad comparte el mismo corazón de 3 litros y las mismas cuchillas robustas que su sucesora, capaces de triturar cáscaras de huevo, mazorcas cortadas y peladuras duras. Su principal diferencia está en la tapa sólida opaca —que no permite ver el interior durante el proceso y exige limpiarse a mano con un paño húmedo— y en una gestión electrónica menos refinada que la Lomi 2. Si la ves en Amazon al mismo precio que la Lomi 2, ve a por la Lomi 2 sin dudarlo; solo merece la pena si la encuentras con una rebaja superior al 25-30%.",
+      "queryES": "Pela Lomi Classic compostadora",
+      "queryUS": "Pela Lomi Classic food composter"
+    },
+    {
+      "name": "Pela Lomi Carbon Refill",
+      "badge": "Mantenimiento",
+      "bestFor": "Mantener cualquier Lomi libre de olores durante 3 a 6 meses",
+      "capacity": "Pack de 2 recambios (90 ciclos)",
+      "method": "Carbón activado de coco en bolsa rellenable",
+      "cycleTime": "Cambio cada 45 ciclos",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Dosis medida para cámara trasera y cilindro superior de Lomi",
+        "Sin carcasas plásticas desechables",
+        "Retiene compuestos azufrados y humedad residual"
+      ],
+      "pros": [
+        "Cambio rápido en menos de un minuto sin manchar la encimera",
+        "Ajustado a la densidad exacta que requiere el ventilador de Lomi"
+      ],
+      "cons": [
+        "Coste superior por gramo frente a pellets de 4 mm a granel",
+        "Si procesas mucho ajo o pescado conviene cambiarlo antes"
+      ],
+      "analysis": "El kit oficial de recambio de carbón para Lomi está diseñado para evitar plásticos de un solo uso: en lugar de tirar cartuchos rígidos enteros como otras marcas, abres las dos cámaras de tu Lomi, vacías el carbón saturado en el jardín y viertes el contenido de la bolsa nueva. Es la opción más cómoda para no complicarte pesando pellets, aunque una vez agotados los primeros packs muchos usuarios pasan a rellenar esas mismas cámaras con pellets de carbón activado de 4 mm a granel.",
+      "queryES": "Pela Lomi recambio filtros carbon",
+      "queryUS": "Pela Lomi carbon filter refill"
+    }
+  ],
+  "sections": [
+    {
+      "id": "modos-de-funcionamiento-lomi",
+      "heading": "Eco-Express vs Grow vs Lomi Approved: qué hace cada modo",
+      "level": 2,
+      "paragraphs": [
+        "Todas las Lomi ofrecen tres programas diferenciados que cambian la temperatura máxima y la duración del ciclo. El modo Eco-Express (3,5 a 5 horas) calienta más rápido para deshidratar y reducir el volumen al máximo, ideal si vas a tirar el resultado al contenedor marrón o a un compostador exterior.",
+        "El modo Grow (16 a 20 horas) trabaja a menor temperatura durante más tiempo para preservar los microorganismos de las pastillas LomiPods y evitar quemar nutrientes, entregando un polvo más suave apto para mezclar en tierra de jardín. Por último, el modo Lomi Approved dura unas 6-8 horas y está calibrado para ablandar envases certificados de bioplástico de la propia marca."
+      ],
+      "bullets": [
+        "Nunca metas envases de plástico convencional ni bolsas 'biodegradables' sin sello Lomi Approved.",
+        "Mezcla siempre un poco de papel de cocina o posos de café si la carga es 100% fruta acuosa.",
+        "Deja enfriar la cubeta 15 minutos tras finalizar el ciclo antes de manipular el contenido."
+      ]
+    },
+    {
+      "id": "lo-que-sale-de-lomi-es-compost-real",
+      "heading": "¿Lo que produce Lomi es compost maduro o pre-compost?",
+      "level": 2,
+      "paragraphs": [
+        "Conviene ser honestos desde el punto de vista agronómico: en 4 horas ninguna máquina puede realizar un compostaje biológico completo con hongos y lombrices. Lo que sale de Lomi es materia orgánica deshidratada, esterilizada por calor y finamente triturada (pre-compost o enmienda seca).",
+        "Si lo aplicas directamente en la superficie de una maceta húmeda y te pasas de dosis, volverá a hidratarse y puede desarrollar moho blanco superficial en dos días. La forma correcta de usarlo en plantas es mezclarlo en proporción 1:10 con tierra de maceta o añadirlo a un compostador exterior donde se estabilice por completo."
+      ],
+      "callout": {
+        "label": "Dato Práctico",
+        "text": "Si mezclas 1 parte de polvo de Lomi con 10 partes de sustrato viejo de macetas y lo dejas reposar 2 semanas húmedo, obtienes una tierra renovada excelente sin quemar raíces."
+      }
+    },
+    {
+      "id": "que-puedes-y-no-puedes-meter-en-lomi",
+      "heading": "Alimentos permitidos y prohibidos para no dañar las cuchillas",
+      "level": 2,
+      "paragraphs": [
+        "Lomi digiere sin problemas restos de frutas, verduras, cáscaras de huevo, posos de café con filtro de papel, pan duro, pasta, arroz y pequeños restos de pollo o pescado sin espinas grandes.",
+        "Debes evitar por completo huesos duros de vaca o cerdo, carozos grandes de aguacate o melocotón, aceites líquidos de fritura y grandes cantidades de alimentos azucarados (como mermeladas o miel), porque el azúcar carameliza con el calor y puede bloquear el eje de la cuchilla."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu Lomi y ahorrar en su mantenimiento",
+    "paragraphs": [
+      "Si estás entre la Lomi Classic y la Lomi 2, prioriza la Lomi 2 salvo que encuentres una oferta de liquidación muy agresiva en la Classic. La tapa desmontable lavable en lavavajillas y la mejora en el control de olores marcan una gran diferencia cuando la usas cuatro veces por semana.",
+      "Evalúa también tu presupuesto operativo: además del precio inicial de la máquina, gastarás unos 0,10 a 0,18 € de electricidad por ciclo y necesitarás carbón activado cada 3 meses. Puedes mantener la garantía comprando recambios oficiales durante el primer año y pasar después a pellets de carbón de 4 mm a granel.",
+      "Por último, recuerda que una cubeta de 3 litros es ideal para hogares de 1 a 4 personas; si sois cinco o más y cocináis todo en fresco a diario, es posible que tengas que lanzar dos ciclos al día o considerar modelos de mayor cubeta como el Vitamix FoodCycler Eco 5."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Hace mucho ruido la Lomi en la cocina por la noche?",
+      "answer": "Su nivel sonoro ronda los 45 a 55 dB (similar a un lavavajillas moderno o un ventilador suave), con algún chasquido breve cuando tritura cáscaras duras. En cocinas separadas del dormitorio apenas se nota."
+    },
+    {
+      "question": "¿Se puede lavar la cubeta de Lomi en el lavavajillas?",
+      "answer": "Sí, tanto la cubeta metálica con recubrimiento cerámico como la tapa interior desmontable de la Lomi 2 son aptas para el lavavajillas, aunque muchos usuarios solo la enjuagan con agua tibia."
+    },
+    {
+      "question": "¿Cuánto cuesta en electricidad usar Lomi todos los días?",
+      "answer": "El modo Eco-Express consume alrededor de 0,6 kWh por ciclo (menos de 0,15 € de media). Usándola a diario supone entre 3 y 5 euros al mes en la factura eléctrica."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadoras-electricas-cocina",
+    "pela-lomi-compostadora-electrica-opiniones",
+    "reencle-prime-compostador-microbiano-analisis",
+    "mejores-compostadoras-domesticas-casa-piso-jardin"
+  ]
+}

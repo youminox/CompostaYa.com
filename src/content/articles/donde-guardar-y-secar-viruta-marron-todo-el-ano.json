@@ -1,0 +1,175 @@
+{
+  "id": 224,
+  "slug": "donde-guardar-y-secar-viruta-marron-todo-el-ano",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "biotrituradoras-trituradoras",
+  "title": "Cómo Almacenar Hojas y Viruta Seca para Tener Carbono Todo el Año",
+  "metaDescription": "El secreto de los compostadores expertos: crear en otoño tu reserva seca de carbono para cubrir restos húmedos de cocina durante primavera y verano.",
+  "primaryKeyword": "almacenar material marron compost",
+  "secondaryKeywords": [
+    "reserva hojas secas compost",
+    "guardar viruta madera jardin",
+    "falta material marron verano"
+  ],
+  "searchIntentSummary": "Guía de planificación estacional de insumos marrones.",
+  "amazonBrandsModels": [
+    "VIVOSUN Bolsas Compostaje PE",
+    "Geobin 246 Gal"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Ratio 2:1 o 3:1 (marrón/verde)",
+    "methodOrPhase": "Almacenamiento seco de carbono",
+    "cycleOrTemp": "Reserva estacional 12 meses"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-20",
+  "publishedAt": "2027-03-20",
+  "updatedAt": "2027-03-20",
+  "readTime": "5 min de lectura",
+  "wordCount": 1081,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El secreto para evitar malos olores y mosquitas en verano es crear en otoño una reserva seca de hojas trituradas, paja o viruta de madera sin tratar. Guárdala en sacos transpirables de jardín o en un recinto abierto bajo techo con humedad inferior al 15% para evitar que se pudra antes de usarla como cobertura sobre los restos húmedos de cocina.",
+  "comparisonTable": {
+    "caption": "Opciones de almacenamiento de material marrón según espacio y nivel de humedad",
+    "headers": [
+      "Sistema de almacenaje",
+      "Ventilación",
+      "Protección frente a lluvia",
+      "Duración del material seco"
+    ],
+    "rows": [
+      [
+        "Sacos de polipropileno tejido (sacos jardín)",
+        "Media-Alta",
+        "Media (requiere techado o lona)",
+        "12 meses sin enmohecer"
+      ],
+      [
+        "Recinto Geobin o jaula de malla",
+        "Muy Alta",
+        "Baja (necesita tapa o plástico superior)",
+        "Ideal para hoja seca o mantillo"
+      ],
+      [
+        "Cubos plásticos herméticos con tapa",
+        "Nula",
+        "Total",
+        "Solo si el material entra 100% seco"
+      ],
+      [
+        "Bolsas de basura cerradas al sol",
+        "Nula",
+        "Total",
+        "Riesgo alto de condensación y moho"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Geobin 246 Gal",
+      "badge": "Gran Capacidad",
+      "bestFor": "Almacenar grandes volúmenes de hojas secas y viruta triturada en otoño",
+      "capacity": "Hasta 930 litros (ajustable)",
+      "method": "Recinto cilíndrico ventilado de polipropileno reciclado",
+      "cycleTime": "Reserva continua todo el año",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Lámina perforada extensible hasta 1 metro de diámetro",
+        "Montaje en 2 minutos con llaves de bloqueo incluidas",
+        "Ligero y plegable cuando se vacía en verano"
+      ],
+      "pros": [
+        "Ventilación perimetral que evita fermentaciones no deseadas",
+        "Coste muy bajo por litro almacenado"
+      ],
+      "cons": [
+        "No incluye tapa impermeable; conviene cubrirlo con una lona en zonas lluviosas",
+        "Requiere un rincón de 1 m² en el jardín"
+      ],
+      "analysis": "El Geobin de 246 galones es la herramienta más práctica para montar un banco de carbono en menos de cinco minutos cada otoño. En lugar de llenar veinte bolsas de plástico que acaban rompiéndose con el sol, puedes enrollar esta malla rígida perforada junto a la valla y volcar ahí las hojas secas pasadas por la biotrituradora o el cortacésped. Si colocas encima un trozo de lona sujeto con pinzas, tendrás viruta y hojarasca seca disponible desde abril hasta septiembre para equilibrar los restos de sandía, tomate y césped fresco.",
+      "queryES": "Geobin compostador extensible hojas",
+      "queryUS": "Geobin 246 gallon composter bin"
+    }
+  ],
+  "sections": [
+    {
+      "id": "desequilibrio-estacional-del-compostaje",
+      "heading": "Por qué siempre falta material marrón en primavera y verano",
+      "level": 2,
+      "paragraphs": [
+        "La naturaleza concentra la caída de hojas ricas en carbono entre octubre y diciembre, justo cuando los días son más cortos y menos restos de fruta fresca salen de la cocina. En cambio, entre mayo y septiembre se dispara el consumo de melón, sandía, ensaladas y los cortes semanales de césped verde, todos ellos ricos en nitrógeno y agua.",
+        "Quien no guarda reserva en otoño se ve obligado en julio a improvisar con cajas de cartón o a sufrir compostadores encharcados que atraen mosquitas del vinagre. Reservar entre dos y tres sacos grandes de material marrón por cada compostador doméstico resuelve el desequilibrio durante todo el año."
+      ]
+    },
+    {
+      "id": "secado-previo-de-hojas-y-viruta",
+      "heading": "Cómo secar hojas y madera triturada antes de guardarlas",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente es embolsar hojas húmedas recogidas tras la lluvia. Si almacenas material marrón con más de un 25% de humedad en un espacio cerrado, se compactará, perderá aire y empezará a descomponerse lentamente antes de tiempo, formando bloques apelmazados difíciles de repartir.",
+        "Extiende las hojas o la viruta recién triturada sobre una lona al sol durante una tarde ventosa antes de guardarlas. Si las trituras previamente con una biotrituradora o pasando el cortacésped con recogedor por encima, reducirás su volumen a una cuarta parte y multiplicarás su capacidad de absorción futura."
+      ],
+      "bullets": [
+        "Prueba del puño: al apretar la viruta o las hojas deben crujir y soltarse solas, nunca quedar pegadas.",
+        "Evita hojas de nogal negro en exceso si vas a usar el compost para huerto sensible.",
+        "Mezcla viruta de poda seca con hojas secas para que el aire siga circulando dentro del saco."
+      ]
+    },
+    {
+      "id": "mejores-lugares-para-almacenar-carbono",
+      "heading": "Dónde guardar tu reserva sin que ocupe espacio ni crie bichos",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas un cobertizo enorme para almacenar carbono. Un par de sacos tejidos de jardín de 120 o 272 litros caben perfectamente bajo el alero de un porche, detrás de la caseta de herramientas o junto al muro norte de la vivienda, siempre elevados sobre un palé o unas losas para que no absorban humedad del suelo.",
+        "Si vives en un piso con terraza pequeña y usas vermicompostador o tambor compacto, puedes guardar en un cubo con tapa bajo el banco del balcón una reserva de cartón ya triturado, serrín de madera sin barnizar o fibra de coco prensada en ladrillos, que apenas ocupa espacio hasta que se hidrata."
+      ],
+      "callout": {
+        "label": "Dato Práctico",
+        "text": "Un bloque prensado de fibra de coco de 650 gramos ocupa menos que un libro y, al hidratarse o desmenuzarse en seco, sustituye a casi 8 litros de hojarasca en balcones urbanos."
+      }
+    },
+    {
+      "id": "que-materiales-marrones-se-conservan-mejor",
+      "heading": "Qué materiales marrones aguantan un año entero intactos",
+      "level": 2,
+      "paragraphs": [
+        "La viruta gruesa de ramas trituradas y la paja limpia se conservan prácticamente inalteradas durante más de 18 meses si no les llueve encima. Las hojas secas de roble, plátano de sombra y haya también resisten muy bien gracias a su alto contenido en lignina.",
+        "En cambio, las hojas muy finas de frutales o los restos de césped seco pueden compactarse si se humedecen ligeramente con la condensación nocturna. Para evitarlo, intercala capas de ramita seca o cartón ondulado troceado dentro de los sacos de almacenamiento."
+      ]
+    },
+    {
+      "id": "uso-diario-de-la-reserva-en-primavera",
+      "heading": "Cómo dosificar la reserva seca sobre restos de cocina",
+      "level": 2,
+      "paragraphs": [
+        "Ten siempre un cubo pequeño o una pala junto al compostador para cubrir cada aporte de cocina con una capa de 3 a 5 centímetros de tu reserva seca. Esa manta de carbono actúa como biofiltro físico: atrapa los olores ascendentes, impide que las moscas pongan huevos en la fruta y absorbe el exceso de jugo.",
+        "Con esta rutina sencilla mantendrás la relación carbono-nitrógeno cerca del rango óptimo de 25:1 a 30:1 incluso en plena ola de calor veraniega."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar viruta de carpintería como reserva de carbono?",
+      "answer": "Sí, siempre que proceda de madera natural maciza sin barnices, pinturas, colas ni tableros aglomerados o MDF. Úsala en capas finas mezclada con hojas para que no se apelmace."
+    },
+    {
+      "question": "¿Qué hago si las hojas almacenadas empiezan a hacer mantillo solas?",
+      "answer": "No es un problema grave: simplemente se están convirtiendo en mantillo de hojas (leaf mold), un excelente acondicionador de suelo. Úsalas igualmente como material marrón o resérvalas para acolchado."
+    },
+    {
+      "question": "¿Cuántos litros de material marrón necesito guardar para todo el año?",
+      "answer": "Para un hogar de 2 a 4 personas con compostador de jardín, reservar entre 250 y 400 litros de hoja triturada o viruta seca en otoño suele cubrir sin apuros toda la primavera y el verano."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-biotrituradoras-jardin-ramas-compost",
+    "bosch-axt-25-tc-biotrituradora-turbina",
+    "makita-ud2500-biotrituradora-electrica-analisis",
+    "einhell-gc-rs-2540-rodillo-silenciosa"
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "id": 71,
+  "slug": "bosch-axt-25-d-biotrituradora-rodillo",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "biotrituradoras-trituradoras",
+  "title": "Bosch AXT 25 D: Análisis de la Biotrituradora de Rodillo",
+  "metaDescription": "Revisamos la Bosch AXT 25 D: fresa de rodillo silenciosa (89 dB), arrastre automático de ramas de 40 mm y si compensa frente a la AXT 25 TC.",
+  "primaryKeyword": "bosch axt 25 d",
+  "secondaryKeywords": [
+    "bosch axt 25 d opiniones",
+    "biotrituradora rodillo bosch",
+    "axt 25 d amazon",
+    "bosch 25d ramas secas"
+  ],
+  "searchIntentSummary": "Reseña comercial del modelo Bosch AXT 25 D.",
+  "amazonBrandsModels": [
+    "Bosch AXT 25 D",
+    "Bosch AXT 25 TC",
+    "Makita UD2500"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "53 Litros / 40 mm Ø",
+    "methodOrPhase": "Rodillo fresador silencioso",
+    "cycleOrTemp": "2500 W (~175 kg/h)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-03",
+  "publishedAt": "2027-01-03",
+  "updatedAt": "2027-01-03",
+  "readTime": "7 min de lectura",
+  "wordCount": 1355,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Bosch AXT 25 D es la versión de rodillo fresador silencioso de la gama de 2500 W de Bosch. Ofrece una construcción igual de robusta que la AXT 25 TC, cajón rígido de 53 litros y tolva desmontable compacta, pero reduce su diámetro máximo a 40 mm y está optimizada principalmente para ramas leñosas y poda seca. Es una compra excelente si tu jardín tiene sobre todo árboles y setos secos y quieres ahorrar respecto al modelo Turbine-Cut.",
+  "comparisonTable": {
+    "caption": "Bosch AXT 25 D frente a Bosch AXT 25 TC y Makita UD2500",
+    "headers": [
+      "Modelo",
+      "Sistema de corte",
+      "Diámetro máx.",
+      "Cajón colector",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Bosch AXT 25 D",
+        "Rodillo fresador",
+        "40 mm",
+        "53 litros",
+        "Ramas secas y madera dura"
+      ],
+      [
+        "Bosch AXT 25 TC",
+        "Turbina cónica",
+        "45 mm",
+        "53 litros",
+        "Poda verde blanda + madera dura"
+      ],
+      [
+        "Makita UD2500",
+        "Rodillo dentado",
+        "45 mm",
+        "67 litros",
+        "Ramas mixtas y fácil limpieza"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch AXT 25 D",
+      "badge": "Modelo Analizado",
+      "bestFor": "Jardines con poda leñosa de árboles frutales, rosales y ramas secas",
+      "capacity": "53 litros (caja colectora rígida con bloqueo de seguridad)",
+      "method": "Rodillo fresador de acero templado a bajas revoluciones",
+      "cycleTime": "Hasta 175 kg/h de rendimiento",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Motor de 2500 W de alto par con protección térmica y marcha atrás",
+        "Corte por aplastamiento y cizalla hasta 40 mm de grosor",
+        "Tolva extraíble que se guarda dentro del cajón (67 cm de altura total)"
+      ],
+      "pros": [
+        "Funcionamiento muy silencioso (89 dB de potencia acústica) apto para urbanizaciones",
+        "Autoarrastre cómodo: la rama entra sola sin tener que empujar",
+        "Más económica que la Bosch AXT 25 TC manteniendo idéntico chasis y calidad"
+      ],
+      "cons": [
+        "Se atasca con más facilidad si metes mucha hoja verde blanda sin intercalar madera",
+        "Caudal máximo inferior al de la turbina (175 kg/h frente a 230 kg/h)"
+      ],
+      "analysis": "La Bosch AXT 25 D demuestra por qué el rodillo fresador sigue siendo el sistema favorito en zonas residenciales. Al girar a unas 40 revoluciones por minuto, no emite el chillido agudo de las trituradoras de cuchillas rápidas; produce un zumbido grave y el crujido sordo de la madera al partirse contra la contraplaca de aluminio. Para quien hace compost o acolchado (mulching) con restos de poda de frutales, olivos, almendros o setos leñosos, el resultado es ideal: trozos aplastados y fibrosos de 2 a 3 cm que dejan pasar el aire dentro del compostador sin apelmazarse. Además, hereda toda la ergonomía de Bosch: el cajón de 53 litros incorpora sensor magnético de seguridad (la máquina no arranca si el cajón no está encajado) y la tolva se pliega dentro del propio cajón para guardarla bajo una mesa de trabajo.",
+      "queryES": "Bosch AXT 25 D biotrituradora",
+      "queryUS": "Bosch AXT 25 D shredder"
+    },
+    {
+      "name": "Bosch AXT 25 TC",
+      "badge": "Hermana Superior",
+      "bestFor": "Quienes trituran mucha poda verde fresca con hojas y brotes tiernos",
+      "capacity": "53 litros",
+      "method": "Turbine-Cut (turbina cónica)",
+      "cycleTime": "Hasta 230 kg/h (hasta 45 mm)",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Sistema de turbina que corta fibras verdes sin enrollarlas",
+        "Capacidad ampliada a 45 mm de diámetro",
+        "Mismo diseño desmontable de 67 cm que la AXT 25 D"
+      ],
+      "pros": [
+        "Prácticamente inmune a atascos con setos verdes recién cortados",
+        "Mayor velocidad de triturado"
+      ],
+      "cons": [
+        "Precio habitualmente entre 60 y 100 euros superior al de la AXT 25 D"
+      ],
+      "analysis": "La AXT 25 TC comparte chasis, motor de 2500 W y cajón de 53 L con la AXT 25 D, pero sustituye el rodillo por su turbina patentada. Si tu jardín genera montañas de poda verde y blanda todo el año, merece pagar la diferencia; si podas sobre todo madera, no la necesitas.",
+      "queryES": "Bosch AXT 25 TC biotrituradora",
+      "queryUS": "Bosch AXT 25 TC shredder"
+    },
+    {
+      "name": "Makita UD2500",
+      "badge": "Rival Calidad-Precio",
+      "bestFor": "Quienes buscan un rodillo más barato con cajón de 67 litros",
+      "capacity": "67 litros",
+      "method": "Rodillo dentado de 2500 W",
+      "cycleTime": "Hasta 45 mm de diámetro",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Panel frontal abatible sin herramientas para desatasco inmediato",
+        "Cajón translúcido de 67 litros",
+        "Ruedas grandes de transporte"
+      ],
+      "pros": [
+        "Suele costar menos que la Bosch AXT 25 D con mayor cajón colector"
+      ],
+      "cons": [
+        "No se desmonta la tolva dentro de la caja, por lo que ocupa más espacio guardada"
+      ],
+      "analysis": "La Makita UD2500 es la alternativa más seria en rodillo frente a la Bosch AXT 25 D. Es algo más voluminosa para guardar en un trastero pequeño, pero ofrece mayor capacidad de cajón y un acceso frontal muy cómodo si se atasca.",
+      "queryES": "Makita UD2500 biotrituradora",
+      "queryUS": "Makita UD2500 shredder"
+    }
+  ],
+  "sections": [
+    {
+      "id": "axt-25-d-vs-axt-25-tc",
+      "heading": "Bosch AXT 25 D vs AXT 25 TC: la diferencia real está en el tipo de poda",
+      "level": 2,
+      "paragraphs": [
+        "Sobre el papel ambos modelos parecen gemelos: pesan alrededor de 31 kg, comparten el motor de 2500 W, la caja de 53 litros y la tolva de carga rápida. La única diferencia mecánica está en la cámara de corte: la D monta un rodillo fresador clásico y la TC monta una turbina cónica.",
+        "¿Qué implica esto en el jardín? Si podas en invierno o dejas secar las ramas unos días antes de triturar, la AXT 25 D las devora con total suavidad y el material sale ligeramente machacado, lo que facilita la colonización por hongos y bacterias en el compostador. En cambio, si quieres triturar el mismo día que cortas brotes verdes de hiedra, laurel o seto tierno, la D te obligará a alternar ramas secas para no taponar la salida."
+      ],
+      "table": {
+        "headers": [
+          "Aspecto",
+          "Bosch AXT 25 D",
+          "Bosch AXT 25 TC"
+        ],
+        "rows": [
+          [
+            "Diámetro máx. de rama",
+            "40 mm",
+            "45 mm"
+          ],
+          [
+            "Caudal de trabajo",
+            "~175 kg/h",
+            "~230 kg/h"
+          ],
+          [
+            "Poda leñosa y seca",
+            "Sobresaliente",
+            "Sobresaliente"
+          ],
+          [
+            "Hojas verdes y brotes tiernos",
+            "Requiere alternar seco",
+            "Sobresaliente directo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ajuste-contraplaca-y-uso-seguro",
+      "heading": "Ajuste de la contraplaca y consejos para evitar atascos",
+      "level": 2,
+      "paragraphs": [
+        "En el lateral derecho de la AXT 25 D encontrarás el pomo graduado de ajuste de la contraplaca. Si notas que las ramillas finas salen unidas como una cadena de salchichas sin trocear, enciende la máquina en vacío y gira el pomo suavemente hasta oír un leve raspado metálico; luego afloja un cuarto de vuelta.",
+        "Para alargar la vida del motor, evita usar alargadores eléctricos finos o enrollados: un motor de 2500 W necesita cable de al menos 1,5 mm² (idealmente 2,5 mm²) completamente desenrollado para no sufrir caídas de tensión durante picos de esfuerzo."
+      ],
+      "callout": {
+        "label": "Uso en Compostaje",
+        "text": "Las astillas de la AXT 25 D son perfectas como material marrón estructurante: mezcla 1 parte de estas astillas por cada 2 partes de restos húmedos de cocina o césped."
+      }
+    },
+    {
+      "id": "almacenamiento-y-ergonomia",
+      "heading": "Almacenamiento compacto de 67 cm y transporte",
+      "level": 2,
+      "paragraphs": [
+        "Una de las grandes ventajas de la serie AXT de Bosch frente a Makita o Einhell es su capacidad de plegado. Aflojando dos pomos grandes en el cuello de la tolva, todo el embudo superior se invierte y encaja dentro del cajón de 53 litros.",
+        "Con sus 31,3 kg resulta estable al trabajar sin volcar cuando metes ramas largas, y sus ruedas traseras permiten moverla por caminos de grava o césped corto con comodidad."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: cuándo elegir la Bosch AXT 25 D",
+    "paragraphs": [
+      "La Bosch AXT 25 D es la compra más racional si buscas la calidad de construcción, el silencio y el almacenamiento compacto de Bosch, pero tu jardín genera sobre todo ramas de poda de árboles, arbustos leñosos o restos que puedes dejar secar un par de días antes de triturar.",
+      "Si el precio entre la D y la TC se reduce a menos de 40 euros en una oferta puntual de Amazon, quédate con la TC por su mayor polivalencia en verde. Si la diferencia es de 80-100 euros, la AXT 25 D te dará exactamente el mismo servicio en madera ahorrándote un buen pico."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Bosch AXT 25 D sirve para hacer acolchado (mulching) además de compost?",
+      "answer": "Sí. Las astillas que produce tienen un tamaño ideal de 2 a 3 cm para cubrir parterres alrededor de arbustos y frutales, reteniendo la humedad del suelo y frenando malas hierbas."
+    },
+    {
+      "question": "¿Qué diámetro máximo real tritura sin forzar el motor?",
+      "answer": "En madera blanda o fresca llega a 40 mm sin problemas; en maderas muy duras y secas (como encina, olivo o almendro curado) conviene mantenerse por debajo de 32-35 mm."
+    },
+    {
+      "question": "¿Hace falta afilar el rodillo fresador?",
+      "answer": "El rodillo de acero templado dura varios años de uso doméstico sin afilado. Cuando baja la calidad del corte, normalmente basta con reajustar la contraplaca de aluminio lateral."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-biotrituradoras-jardin-ramas-compost",
+    "bosch-axt-25-tc-biotrituradora-turbina",
+    "makita-ud2500-biotrituradora-electrica-analisis",
+    "einhell-gc-rs-2540-rodillo-silenciosa"
+  ]
+}

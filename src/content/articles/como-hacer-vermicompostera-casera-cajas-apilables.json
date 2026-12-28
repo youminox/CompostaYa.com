@@ -1,0 +1,203 @@
+{
+  "id": 204,
+  "slug": "como-hacer-vermicompostera-casera-cajas-apilables",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "vermicompostadoras-lombrices",
+  "title": "Cómo Hacer una Vermicompostera Casera con 3 Cajas Paso a Paso",
+  "metaDescription": "Planos de perforación (broca 4–6 mm), drenaje inferior, malla anti-mosquitas y comparativa real de coste y durabilidad frente a modelos comerciales.",
+  "primaryKeyword": "como hacer vermicompostera casera",
+  "secondaryKeywords": [
+    "compostera lombrices con baldes",
+    "vermicompostador diy casero",
+    "agujeros cajas lombrices"
+  ],
+  "searchIntentSummary": "Guía DIY de alta tendencia en Google Trends Latinoamérica.",
+  "amazonBrandsModels": [
+    "WormBox Modular 4 Bandejas",
+    "Bloque Fibra de Coco sin Sales"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "3 cajas de 20–30 L",
+    "methodOrPhase": "Flujo vertical ascendente",
+    "cycleOrTemp": "15–25 °C en interior"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-10",
+  "publishedAt": "2027-03-10",
+  "updatedAt": "2027-03-10",
+  "readTime": "6 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para construir una vermicompostera casera funcional necesitas tres cajas opacas apilables de 20 a 30 litros (polipropileno PP5): la inferior recoge el lixiviado sin agujeros en la base, mientras que las dos superiores llevan entre 40 y 60 perforaciones de 5–6 mm en el suelo para que migren las lombrices y orificios de 3–4 mm bajo el borde superior para ventilación.",
+  "comparisonTable": {
+    "caption": "Comparativa de coste y rendimiento: vermicompostera casera DIY vs modelo comercial",
+    "headers": [
+      "Factor",
+      "DIY con 3 cajas plásticas",
+      "Modelo comercial (ej. WormBox / Urbalive)"
+    ],
+    "rows": [
+      [
+        "Inversión inicial",
+        "20 – 35 €/$ (cajas + grifo + malla)",
+        "85 – 140 €/$ completo"
+      ],
+      [
+        "Drenaje de lixiviados",
+        "Manual o con grifo instalado",
+        "Grifo integrado con rampa interna anti-ahogo"
+      ],
+      [
+        "Control de fugas y mosquitas",
+        "Requiere malla fina pegada en ventilación",
+        "Encaje hermético calibrado de fábrica"
+      ],
+      [
+        "Estética en cocina o salón",
+        "Aspecto de caja de almacenamiento",
+        "Diseño mobiliario integrado"
+      ],
+      [
+        "Vida útil estimada",
+        "3–5 años (el plástico fino se agrieta)",
+        "8–12 años (PP grueso estabilizado)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "WormBox Modular 4 Bandejas",
+      "badge": "Alternativa Comercial Modular",
+      "bestFor": "Quienes prefieren evitar bricolaje y asegurar encaje sin fugas de lombrices",
+      "capacity": "64 litros totales (4 bandejas de 16 L)",
+      "method": "Vermicompostaje vertical con grifo de drenaje",
+      "cycleTime": "3 meses para cosechar la primera bandeja",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Polipropileno reciclado de pared gruesa opaca",
+        "Grifo inferior con depósito colector y rampa de rescate",
+        "Ampliable hasta 5 bandejas según crezca la colonia"
+      ],
+      "pros": [
+        "Encaje milimétrico entre bandejas que impide la salida de mosquitas",
+        "Ruedas opcionales y colores neutros aptos para balcón o cocina",
+        "Incluye bloques de fibra de coco en muchos packs iniciales"
+      ],
+      "cons": [
+        "Inversión inicial triple respecto a tres cajas de ferretería",
+        "El grifo requiere limpieza ocasional si pasa humus fino"
+      ],
+      "analysis": "Si comparas el tiempo y el coste real de buscar cajas opacas resistentes, comprar brocas, instalar un grifo estanco y pegar malla mosquitera, el WormBox Modular de 4 bandejas representa el punto de partida más equilibrado dentro de los equipos comerciales. Sus bandejas están diseñadas con una ligera holgura interna para que las lombrices suban de piso sin quedar atrapadas, y la bandeja base incluye una pequeña isla o rampa inclinada para que ninguna lombriz que caiga al colector de lixiviados muera ahogada, un fallo habitual en las versiones caseras con cubos.",
+      "queryES": "WormBox vermicompostador modular",
+      "queryUS": "WormBox modular worm composter"
+    },
+    {
+      "name": "Bloque Fibra de Coco sin Sales",
+      "badge": "Cama Inicial Esencial",
+      "bestFor": "Crear el lecho esponjoso inicial en vermicomposteras caseras o comerciales",
+      "capacity": "Ladrillo de 650 g (rinde 8–9 litros hidratado)",
+      "method": "Sustrato inerte pH neutro lavado en agua dulce",
+      "cycleTime": "Hidratación en 15 minutos",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Conductividad eléctrica baja (<0,5 mS/cm) apta para lombrices",
+        "Retiene hasta 8 veces su peso en agua sin encharcarse",
+        "Libre de semillas de malas hierbas y patógenos"
+      ],
+      "pros": [
+        "Evita el estrés osmótico de las lombrices el primer día",
+        "Aporta estructura aireada perfecta al mezclarse con cartón",
+        "Ocupa mínimo espacio almacenado en seco"
+      ],
+      "cons": [
+        "No aporta nutrientes por sí sola (hay que añadir restos tras 48 h)",
+        "Algunos bloques baratos sin lavar contienen exceso de sal marina"
+      ],
+      "analysis": "El error número uno al estrenar una vermicompostera casera es meter las lombrices directamente sobre restos de fruta cruda o tierra de maceta pesada. Un bloque de fibra de coco lavada y baja en sales se hidrata en un cubo con 3 litros de agua tibia y genera en quince minutos unos 8 litros de lecho mullido, neutro y aireado. Mezclado al 50 % con tiras de cartón húmedo, ofrece el refugio perfecto para que las Eisenia fetida se aclimaten sin intentar escapar por las paredes.",
+      "queryES": "bloque fibra de coco sin sales sustrato",
+      "queryUS": "organic coco coir brick low EC"
+    }
+  ],
+  "sections": [
+    {
+      "id": "materiales-y-eleccion-de-las-cajas",
+      "heading": "Elección correcta de las cajas o baldes (material y opacidad)",
+      "level": 2,
+      "paragraphs": [
+        "Las lombrices rojas californianas (Eisenia fetida) son fotofóbicas: la luz directa las paraliza y las obliga a enterrarse. Por ese motivo debes descartar cajas de ordenación transparentes o translúcidas y elegir tres contenedores opacos de color negro, gris, verde oscuro o azul intenso, preferiblemente de polipropileno (código de reciclaje PP5) apto para uso alimentario.",
+        "El tamaño ideal por caja oscila entre 20 y 30 litros con una altura moderada de 20 a 25 cm. Si utilizas cubos muy altos y estrechos, el peso del compost comprimirá el fondo, reducirá el oxígeno y generará malos olores. Asegúrate además de que las cajas encajen dejando al menos 12–15 cm de espacio útil dentro de cada nivel cuando estén apiladas, o coloca cuatro tacos de PVC en las esquinas inferiores de la bandeja superior para que no aplaste el contenido de la de abajo."
+      ],
+      "bullets": [
+        "3 cajas o cubos opacos iguales (mínimo 20 L cada uno) + 1 tapa ajustada.",
+        "Taladro con brocas para madera o metal de 3–4 mm y 5–6 mm.",
+        "Tela mosquitera fina o fieltro transpirable + pistola de silicona caliente.",
+        "Opcional: 1 grifo de plástico de 1/2 pulgada con junta de goma para la caja base."
+      ]
+    },
+    {
+      "id": "plano-de-perforacion-paso-a-paso",
+      "heading": "Plano exacto de perforación: base, laterales y tapa",
+      "level": 2,
+      "paragraphs": [
+        "La caja número 1 (la inferior) actúa como colector de lixiviados y nunca lleva agujeros en el suelo. Si deseas vaciar el líquido cómodamente, perfora un orificio a 2 cm del fondo en un lateral e instala un grifo con junta de goma; si prefieres simplicidad total, simplemente inclina la caja cada dos semanas para vaciarla.",
+        "En las cajas 2 y 3 (bandejas de trabajo) realiza entre 45 y 60 agujeros en la base usando una broca de 5 a 6 mm repartidos en cuadrícula cada 4–5 cm. Ese diámetro permite que las lombrices suban y bajen con libertad pero retiene el sustrato compacto. Después, taladra una hilera de 15 a 20 agujeros de 3–4 mm en los cuatro laterales, a 2 cm por debajo del borde superior, para garantizar ventilación cruzada."
+      ],
+      "callout": {
+        "label": "Evita Rajaduras",
+        "text": "Al taladrar plástico frío, apoya la caja sobre un trozo de madera de desecho y presiona muy suave sin forzar la broca; si aprietas demasiado rápido, el polipropileno puede agrietarse."
+      }
+    },
+    {
+      "id": "malla-antimosquitas-y-rampa-de-rescate",
+      "heading": "Malla anti-mosquitas y rampa de rescate en el colector",
+      "level": 2,
+      "paragraphs": [
+        "Los orificios de ventilación laterales son la puerta de entrada favorita para la mosquita de la fruta (Drosophila). Para bloquearla sin cortar el flujo de aire, pega por la cara interna tiras de malla mosquitera de fibra de vidrio o tela de organza sobre toda la línea de agujeros superiores.",
+        "Un truco que marca la diferencia en las vermicomposteras caseras es colocar dos ladrillos pequeños, tapas de plástico invertidas o un trozo de malla rígida en el fondo de la caja colectora (caja 1) junto con un puñado de fibra de coco húmeda. Así, cualquier lombriz exploradora que descienda por los agujeros de drenaje tendrá una superficie seca donde trepar y volver a subir, evitando ahogarse si se acumula líquido."
+      ]
+    },
+    {
+      "id": "puesta-en-marcha-y-aclimatacion",
+      "heading": "Puesta en marcha: cama inicial y primera semana",
+      "level": 2,
+      "paragraphs": [
+        "Coloca la caja 2 sobre la caja colectora y prepara una cama de 8 a 10 cm de altura mezclando fibra de coco hidratada (o sustrato universal sin fertilizantes químicos) con tiras de cartón corrugado humedecidas y un puñado de hojas secas. La humedad debe ser la de una esponja escurrida.",
+        "Introduce entre 250 y 500 gramos de lombrices rojas (aproximadamente 500 a 1.000 ejemplares) en el centro y déjalas tapadas en un lugar fresco (15 a 25 °C) durante 48 horas sin añadir comida. Pasado ese tiempo, entierra pequeños trozos de peladura de fruta o verdura en una esquina y espera a que los consuman antes de volver a alimentar."
+      ]
+    },
+    {
+      "id": "coste-real-y-cuando-pasar-a-comercial",
+      "heading": "Cuándo compensa el DIY frente a una vermicompostera comercial",
+      "level": 2,
+      "paragraphs": [
+        "Construir una vermicompostera casera resulta excelente para aprender el ciclo biológico de las lombrices con una inversión mínima de 20 a 35 euros, especialmente si ya tienes taladro y cajas recicladas en casa. También funciona muy bien en terrazas cubiertas, garajes o huertos donde la estética pasa a segundo plano.",
+        "Sin embargo, si piensas colocarla dentro de la cocina o en un lavadero abierto, los modelos comerciales amortizan su precio desde el primer semestre gracias a tapas con cierre ajustado anti-olores, plásticos de pared gruesa que no se deforman con el peso del humus húmedo y sistemas de drenaje libres de goteos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿De qué tamaño deben ser los agujeros entre bandejas?",
+      "answer": "Entre 5 y 6 mm de diámetro es la medida óptima en el fondo de las bandejas de trabajo: las lombrices adultas pasan sin esfuerzo cuando migran hacia arriba en busca de comida fresca, mientras que el compost húmedo no se desmorona hacia abajo."
+    },
+    {
+      "question": "¿Cuántas bandejas necesito realmente para empezar?",
+      "answer": "Con dos bandejas de trabajo y una base colectora (3 cajas en total) es suficiente para un hogar de 1 a 3 personas. Durante los primeros dos meses solo usarás una bandeja de trabajo; cuando esté llena a dos tercios, apilas la segunda encima con comida fresca para que suban."
+    },
+    {
+      "question": "¿Por qué las lombrices intentan salirse por la tapa los primeros días?",
+      "answer": "Es una reacción habitual durante las primeras 48–72 horas de mudanza por el cambio de entorno, o bien señal de exceso de humedad, falta de oxígeno o acidez por exceso de comida. Deja una luz encendida encima sin tapa un par de horas para que se entierren y añade cartón seco picado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-vermicompostadoras-domesticas-lombrices",
+    "plastia-urbalive-vermicompostador-analisis",
+    "worm-factory-360-vermicompostadora-bandejas",
+    "urban-worm-bag-version-2-analisis"
+  ]
+}

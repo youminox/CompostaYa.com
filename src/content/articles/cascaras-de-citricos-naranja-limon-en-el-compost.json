@@ -1,0 +1,187 @@
+{
+  "id": 138,
+  "slug": "cascaras-de-citricos-naranja-limon-en-el-compost",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "compostadores-jardin",
+  "title": "Cáscaras de Cítricos en el Compost: ¿Mito o Realidad?",
+  "metaDescription": "Desmontamos el mito del pH: en compostaje aeróbico de jardín sí puedes añadir naranja y limón troceados, pero en vermicomposteras hay que limitarlos.",
+  "primaryKeyword": "cascaras de citricos en el compost",
+  "secondaryKeywords": [
+    "poner naranja limon compost",
+    "limoneno en compostaje",
+    "citricos y lombrices"
+  ],
+  "searchIntentSummary": "Guía específica sobre cítricos (alta consulta en Google).",
+  "amazonBrandsModels": [
+    "Graf Garantia Thermo-King 400L",
+    "Skaza Bokashi Organko 2"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Máx. 20 % en jardín / <5 % lombrices",
+    "methodOrPhase": "Troceado + Equilibrio marrón",
+    "cycleOrTemp": "Limoneno degradado en 2–4 semanas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-05",
+  "publishedAt": "2027-02-05",
+  "updatedAt": "2027-02-05",
+  "readTime": "6 min de lectura",
+  "wordCount": 1201,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí puedes echar cáscaras de naranja, limón, mandarina o pomelo en un compostador de jardín o en un cubo Bokashi sin acidificar el resultado final: los ácidos cítricos se metabolizan rápidamente y el compost maduro termina siempre cerca de pH neutro. La única restricción real es en vermicomposteras con lombrices, donde el limoneno irrita su piel y conviene limitarlas a menos del 5 %.",
+  "comparisonTable": {
+    "caption": "Tolerancia a los cítricos según el método de compostaje",
+    "headers": [
+      "Sistema de compostaje",
+      "¿Se pueden echar cítricos?",
+      "Dosis máxima segura",
+      "Precaución técnica"
+    ],
+    "rows": [
+      [
+        "Compostador térmico de jardín",
+        "Sí, sin problema",
+        "Hasta 20–25 % del volumen",
+        "Trocear las pieles y mezclar con hojas secas o cartón"
+      ],
+      [
+        "Cubo Bokashi anaeróbico",
+        "Sí, excelente",
+        "Hasta 30–40 % del cubo",
+        "Prensar bien y añadir salvado inoculado encima"
+      ],
+      [
+        "Vermicompostera (lombrices)",
+        "Con mucha moderación",
+        "Máximo 5 % (puñado ocasional)",
+        "Solo en una esquina, bien troceados y con polvo de calcio"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Graf Garantia Thermo-King 400L",
+      "badge": "Degradación Térmica Rápida",
+      "bestFor": "Descomponer cáscaras gruesas de naranja y restos de cocina durante todo el año",
+      "capacity": "400 litros",
+      "method": "Compostaje termófilo aislado en paredes Thermolen",
+      "cycleTime": "2 a 4 meses en temporada activa",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Paredes aislantes de espuma estructural Thermolen que retienen el calor",
+        "Sistema de ventilación lateral oculto que evita malos olores",
+        "Tapa con posición verano/invierno para regular aireación"
+      ],
+      "pros": [
+        "Alcanza 50–60 °C con facilidad, degradando aceites esenciales y pieles cerosas rápido",
+        "Muy duradero y resistente al viento y heladas"
+      ],
+      "cons": [
+        "Requiere espacio exterior sobre tierra"
+      ],
+      "analysis": "En un compostador térmico bien aislado como el Graf Garantia Thermo-King 400L, las cáscaras de cítricos desaparecen mucho antes de lo que la gente cree. Gracias al calor interno que conservan sus paredes de Thermolen, los hongos saprófitos (como Penicillium y Trichoderma) y las bacterias termófilas rompen el d-limoneno de la piel de naranja en apenas dos o tres semanas, integrando la fibra en el compost sin dejar acidez residual.",
+      "queryES": "Graf Thermo-King 400L compostador",
+      "queryUS": "Graf Thermo-King 400L Composter"
+    },
+    {
+      "name": "Skaza Bokashi Organko 2",
+      "badge": "Ideal en Piso para Cítricos",
+      "bestFor": "Hogares urbanos que consumen mucho zumo de naranja y limón y no tienen jardín",
+      "capacity": "9,6 litros",
+      "method": "Fermentación anaeróbica ácida con salvado EM",
+      "cycleTime": "14 días de fermentado",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Entorno ácido natural donde los cítricos fermentan sin problema",
+        "Cierre hermético que bloquea olores y mosquitas",
+        "Grifo inferior para recoger el té fermentado"
+      ],
+      "pros": [
+        "No hay límite práctico de cítricos en la mezcla diaria",
+        "Ablanda las pieles duras para que desaparezcan rápido al enterrarlas en tierra"
+      ],
+      "cons": [
+        "Necesita fase posterior en tierra o macetón"
+      ],
+      "analysis": "Si cada mañana exprimes varias naranjas en un piso y te preocupa saturar tu vermicompostera, el Skaza Bokashi Organko 2 es la solución perfecta. El método Bokashi trabaja precisamente en pH ácido, por lo que las pieles de cítricos no solo son bienvenidas, sino que se reblandecen por completo en 14 días para integrarse luego en tierra de macetas.",
+      "queryES": "Skaza Bokashi Organko 2",
+      "queryUS": "Skaza Bokashi Organko 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "desmontando-el-mito-del-ph-acido-en-el-compost",
+      "heading": "Por qué las cáscaras de cítricos NO vuelven ácido tu compost final",
+      "level": 2,
+      "paragraphs": [
+        "El mito más repetido en jardinería dice que si echas naranjas o limones al compostador obtendrás un abono ácido que quemará tus plantas. Químicamente, esto es falso en el compostaje aeróbico de jardín. Aunque el jugo de limón tiene un pH cercano a 2,3, el ácido cítrico es una molécula orgánica débil que las bacterias y hongos consumen como fuente rápida de energía en cuestión de días.",
+        "Durante las primeras semanas de compostaje, casi cualquier pila pasa por una breve fase ácida (pH 5,0–5,5) antes de que los microorganismos liberen amonio y estabilicen el compost maduro en un rango neutro de 6,8 a 7,5. De hecho, los suelos calcáreos típicos de gran parte de España agradecen ese aporte orgánico."
+      ]
+    },
+    {
+      "id": "el-verdadero-problema-limoneno-y-tratamientos-superficiales",
+      "heading": "El verdadero freno: el d-limoneno y las ceras de la piel",
+      "level": 2,
+      "paragraphs": [
+        "Si las cáscaras de naranja tardan más en descomponerse que una hoja de lechuga, no es por el pH, sino por dos barreras físicas y químicas: su piel esponjosa es rica en d-limoneno (un aceite esencial con efecto antimicrobiano natural) y, en la fruta de supermercado, suele llevar una fina capa de cera protectora y fungicidas poscosecha en superficie.",
+        "En un compostador de jardín grande, esas concentraciones se diluyen rápidamente al mezclarse con hojas secas, césped y restos de verdura, y los microorganismos terminan degradando el limoneno sin afectar la calidad agronómica del compost maduro."
+      ]
+    },
+    {
+      "id": "por-que-limitarlos-en-vermicomposteras-con-lombrices",
+      "heading": "Por qué sí debes limitarlos en vermicomposteras con lombrices",
+      "level": 2,
+      "paragraphs": [
+        "Donde el mito tiene una base real es en la lombricultura doméstica. Las lombrices Eisenia fetida respiran a través de una piel fina y húmeda; tanto la acidez inicial de la pulpa fresca como el aceite esencial d-limoneno de la cáscara actúan como irritantes cutáneos directos.",
+        "Si vuelcas medio kilo de pieles de naranja exprimidas en una bandeja de vermicompostaje, las lombrices huirán hacia la tapa o evitarán esa zona durante semanas hasta que los mohos verdes (Penicillium) descompongan la cáscara. Si quieres echar algún resto puntual, trocéalo muy fino, déjalo secar un día al aire y entiérralo en una sola esquina acompañado de harina de cáscara de huevo."
+      ],
+      "callout": {
+        "label": "Regla Práctica",
+        "text": "Si tienes vermicompostera y tomas zumo de naranja a diario, reserva las cáscaras para un cubo Bokashi o llévalas al contenedor marrón municipal; tus lombrices te lo agradecerán trabajando el doble de rápido."
+      }
+    },
+    {
+      "id": "como-preparar-los-citricos-para-que-desaparezcan-rapido",
+      "heading": "Cómo preparar las cáscaras para que se descompongan en semanas",
+      "level": 2,
+      "paragraphs": [
+        "El tamaño de partícula es determinante. Una mitad de naranja exprimida entera forma una cazoleta que retiene agua estancada y tarda meses en deshacerse. Si cortas cada cáscara en 4 o 6 tiras con un cuchillo o tijera de cocina, multiplicas los bordes por donde entran los hongos y las bacterias.",
+        "Además, las cáscaras de cítricos cuentan como material húmedo/verde (relación C:N aproximada de 20:1 a 25:1). Cada vez que añadas un cubo con muchas pieles de naranja o mandarina, mézclalo con un volumen equivalente de hojas secas, serrín o cartón troceado para mantener la aireación."
+      ]
+    },
+    {
+      "id": "que-pasa-con-los-fungicidas-de-citricos-no-ecologicos",
+      "heading": "¿Afectan los conservantes de la fruta convencional al compost?",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios se preguntan si las ceras o fungicidas habituales en cítricos convencionales (como imazalil o tiabendazol) contaminan el huerto. En dosis domésticas mezcladas dentro de un compostador de jardín de 300–400 litros, los estudios de compostaje muestran que la actividad microbiana termófila degrada casi por completo estos residuos orgánicos durante los 3–6 meses de maduración.",
+        "Aun así, si prefieres minimizar al máximo cualquier traza en un sustrato para semilleros delicados, basta con lavar las naranjas con agua tibia antes de exprimirlas o priorizar cítricos ecológicos sin ceras."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo echar naranjas enteras podridas o con moho verde al compostador de jardín?",
+      "answer": "Sí, sin ningún problema. De hecho, ese moho verde azulado (Penicillium) ya ha empezado a romper la piel cerosa y acelerará su integración en el compostador exterior. Evita echarlas en la vermicompostera."
+    },
+    {
+      "question": "¿Los cítricos en el compost atraen más moscas o roedores?",
+      "answer": "Si quedan expuestos arriba en verano, la pulpa dulce puede atraer mosquitas de la fruta. Entiérralos siempre bajo 5–10 cm de hojas secas, serrín o compost viejo."
+    },
+    {
+      "question": "¿Puedo usar compost hecho con cáscaras de naranja en todo tipo de plantas?",
+      "answer": "Sí. Una vez maduro (oscuro, frío y con olor a tierra de bosque), su pH será prácticamente neutro (6,8–7,5) y será seguro para tomates, lechugas, rosales y macetas de interior."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadores-jardin-exterior",
+    "graf-garantia-thermo-king-compostador-termico",
+    "keter-mega-composter-650l-analisis",
+    "prosperplast-compogreen-380l-analisis"
+  ]
+}

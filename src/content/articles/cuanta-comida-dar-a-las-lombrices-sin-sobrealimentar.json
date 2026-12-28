@@ -1,0 +1,195 @@
+{
+  "id": 76,
+  "slug": "cuanta-comida-dar-a-las-lombrices-sin-sobrealimentar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "vermicompostadoras-lombrices",
+  "title": "Cuánta Comida Dar a las Lombrices al Día sin Sobrealimentar",
+  "metaDescription": "Regla del peso corporal (50% al día en condiciones óptimas), cómo empezar la primera semana con 250–500 lombrices y señales de exceso de comida.",
+  "primaryKeyword": "cuanta comida dar a las lombrices",
+  "secondaryKeywords": [
+    "dosis comida lombrices",
+    "cada cuanto alimentar vermicompostera",
+    "sobrealimentacion humus"
+  ],
+  "searchIntentSummary": "Guía cuantitativa de alimentación en vermicompostaje.",
+  "amazonBrandsModels": [
+    "Worm Factory 360",
+    "Urban Worm Bag Version 2"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "25 - 50 % de su peso/día",
+    "methodOrPhase": "Alimentación Progresiva",
+    "cycleOrTemp": "15 - 25 °C (pH 6,5 - 7,5)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-05",
+  "publishedAt": "2027-01-05",
+  "updatedAt": "2027-01-05",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una lombriz roja californiana (Eisenia fetida) consume entre el 25 % y el 50 % de su propio peso al día en condiciones ideales (18-24 °C y 75 % de humedad). Si empiezas con 500 gramos de lombrices (unas 1.000 unidades), la dosis segura real es de 150 a 250 gramos de restos al día (1 a 1,5 kg por semana), subiendo gradualmente a medida que la colonia se reproduce cada 90 días.",
+  "comparisonTable": {
+    "caption": "Dosis diaria y semanal recomendada según el peso inicial de tu colonia",
+    "headers": [
+      "Población inicial",
+      "Peso aprox. lombrices",
+      "Ración semana 1-2",
+      "Ración estable (mes 2+)"
+    ],
+    "rows": [
+      [
+        "250 - 300 lombrices",
+        "125 - 150 g",
+        "35 - 50 g/día (300 g/sem)",
+        "75 - 100 g/día (600 g/sem)"
+      ],
+      [
+        "500 lombrices",
+        "250 g",
+        "60 - 80 g/día (500 g/sem)",
+        "125 - 150 g/día (1 kg/sem)"
+      ],
+      [
+        "1.000 lombrices",
+        "500 g",
+        "125 - 150 g/día (1 kg/sem)",
+        "250 g/día (1,75 kg/sem)"
+      ],
+      [
+        "2.000 lombrices (madura)",
+        "1.000 g",
+        "250 - 350 g/día",
+        "400 - 500 g/día (3 kg/sem)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Worm Factory 360",
+      "badge": "Torre Escalable",
+      "bestFor": "Ajustar el espacio de alimentación añadiendo bandejas según crece la colonia",
+      "capacity": "4 a 8 bandejas apilables",
+      "method": "Flujo vertical ascendente",
+      "cycleTime": "Procesa 1,5 - 2,5 kg/semana en colonia madura",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Bandejas de 45 x 45 cm que permiten alimentar por esquinas",
+        "Base con escalera de rescate y grifo inferior",
+        "Plástico reciclado grueso de larga duración"
+      ],
+      "pros": [
+        "Fácil controlar si queda comida sin digerir antes de añadir más"
+      ],
+      "cons": [
+        "Si sobrealimentas en la bandeja superior, el líquido ácido gotea a las inferiores"
+      ],
+      "analysis": "La Worm Factory 360 facilita la alimentación por zonas: puedes enterrar los restos en una esquina distinta cada 3 días y comprobar visualmente qué esquina sigue intacta antes de volver a alimentar.",
+      "queryES": "Worm Factory 360 vermicompostera",
+      "queryUS": "Worm Factory 360 worm composter"
+    },
+    {
+      "name": "Urban Worm Bag Version 2",
+      "badge": "Gran Superficie",
+      "bestFor": "Hogares con mayor volumen de restos que buscan flujo continuo sin bandejas",
+      "capacity": "Más de 100 litros de volumen útil",
+      "method": "Bolsa textil transpirable de flujo continuo",
+      "cycleTime": "Hasta 3 - 4 kg semanales con 2 kg de lombrices",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Tejido técnico transpirable que evapora el exceso de humedad por las paredes",
+        "Estructura metálica robusta con cremallera inferior de cosecha",
+        "Gran superficie superior (70 x 70 cm) que evita calentamiento por fermentación"
+      ],
+      "pros": [
+        "Mucho más tolerante ante pequeños excesos de comida gracias a su gran ventilación"
+      ],
+      "cons": [
+        "Ocupa más espacio en suelo que una torre estrecha"
+      ],
+      "analysis": "Cuando una familia genera más de 2 kg de restos semanales, la Urban Worm Bag ofrece una superficie amplia donde las lombrices tienen zonas frescas de escape si una esquina se calienta ligeramente.",
+      "queryES": "Urban Worm Bag Version 2",
+      "queryUS": "Urban Worm Bag Version 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-del-peso-corporal-y-primera-semana",
+      "heading": "La regla del 50 % y por qué la primera semana debes dar la mitad",
+      "level": 2,
+      "paragraphs": [
+        "En libros y fichas técnicas suele repetirse que una lombriz roja come su propio peso cada día. Ese dato solo se cumple en criaderos industriales con purines precompostados a 22 °C constantes. En una vermicompostera doméstica con restos crudos de cocina, las lombrices no muerden la fruta dura directamente: esperan a que bacterias y hongos la ablanden durante 3 a 5 días, por lo que su consumo real ronda entre el 25 % y el 50 % de su peso diario.",
+        "Además, durante los primeros 7 a 10 días tras instalarlas, las lombrices están estresadas por el transporte y explorando el lecho nuevo. En esa primera semana dales solo un cuarto de la ración teórica (unos 100-150 g de restos blandos y picados cada 3 días si tienes 500 lombrices)."
+      ]
+    },
+    {
+      "id": "metodo-de-alimentacion-por-bolsillos",
+      "heading": "El método de los bolsillos (cómo saber si ya tienen hambre)",
+      "level": 2,
+      "paragraphs": [
+        "En lugar de esparcir restos por toda la superficie cada día, divide mentalmente la bandeja en cuatro cuadrantes (como un reloj). El lunes entierra la ración en el cuadrante 1 y tápala con 3 cm de lecho o cartón húmedo. El jueves revisa el cuadrante 1 antes de echar comida en el cuadrante 2.",
+        "Si el cuadrante 1 sigue prácticamente intacto y sin apenas lombrices alrededor, NO añadas más comida todavía: espera otros 3 días. Solo vuelve a alimentar cuando quede menos del 20 % de la tanda anterior."
+      ],
+      "bullets": [
+        "Pica siempre los restos en trozos de 2-3 cm (o congélalos y descongélalos antes)",
+        "Añade un puñado de cartón rasgado o papel sin tintas con cada ración húmeda",
+        "Mantén una capa de 5 cm de lecho protector siempre encima"
+      ]
+    },
+    {
+      "id": "senales-de-sobrealimentacion",
+      "heading": "5 señales inequívocas de que estás sobrealimentando",
+      "level": 2,
+      "paragraphs": [
+        "Sobrealimentar es la causa número uno de fracaso en vermicompostaje doméstico. Cuando se acumula más comida de la que las lombrices digieren, las bacterias anaeróbicas toman el control, la temperatura sube por encima de 30 °C y el pH cae por acidez.",
+        "Vigila estos síntomas tempranos: olor agrio o a podrido al levantar la tapa, aparición masiva de mosquitas de la fruta (Drosophila), calor perceptible al tocar el sustrato con la mano, lombrices trepando por las paredes hacia la tapa intentando huir, o exceso de líquido goteando hacia la base."
+      ],
+      "callout": {
+        "label": "Plan de Rescate por Exceso",
+        "text": "Si sobrealimentaste y huele mal: 1) Retira con pala la comida intacta que sobre. 2) Mezcla abundante cartón seco picado para absorber humedad. 3) Espolvorea una cucharadita de cáscara de huevo molida para subir el pH y deja sin alimentar 7 días."
+      }
+    },
+    {
+      "id": "como-crece-la-poblacion",
+      "heading": "Cómo se multiplica tu colonia y cuándo subir la dosis",
+      "level": 2,
+      "paragraphs": [
+        "Las lombrices rojas californianas autorregulan su población según el espacio disponible y la comida. En condiciones estables de humedad y temperatura, una población inicial de 500 lombrices puede duplicarse aproximadamente cada 90 días mediante cocones (pequeños huevos amarillentos del tamaño de un grano de arroz).",
+        "A los 3-4 meses notarás que un bolsillo de comida desaparece en 48 horas en lugar de una semana: esa es la señal natural para ir aumentando la ración semanal."
+      ]
+    },
+    {
+      "id": "que-hacer-si-generas-mas-basura",
+      "heading": "Qué hacer si tu cocina produce más restos de los que comen",
+      "level": 2,
+      "paragraphs": [
+        "No fuerces la vermicompostera echando todo lo que sobra si la colonia aún es joven. Guarda el excedente en un táper en el congelador (además, al descongelarse las paredes celulares se rompen y las lombrices lo devoran el doble de rápido) o combina la torre con un cubo Bokashi o compostador exterior."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto tiempo aguantan las lombrices sin comer si me voy de vacaciones?",
+      "answer": "Si dejas una buena ración enterrada (equivalente a 1 semana), abundante cartón húmedo y el lecho bien hidratado en un lugar fresco a la sombra, aguantan perfectamente 3 a 4 semanas sin atención."
+    },
+    {
+      "question": "¿Es mejor alimentar todos los días un poco o una vez por semana?",
+      "answer": "Alimentar 1 o 2 veces por semana en bolsillos enterrados molesta menos a las lombrices que abrir y remover la bandeja todos los días."
+    },
+    {
+      "question": "¿Por qué hay bolitas blancas o ácaros pequeños cuando echo mucha comida?",
+      "answer": "Son ácaros descomponedores inofensivos que proliferan cuando hay exceso de humedad, acidez y comida sin digerir. Basta con espaciar las comidas y añadir cartón seco."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-vermicompostadoras-domesticas-lombrices",
+    "plastia-urbalive-vermicompostador-analisis",
+    "worm-factory-360-vermicompostadora-bandejas",
+    "urban-worm-bag-version-2-analisis"
+  ]
+}

@@ -1,0 +1,276 @@
+{
+  "id": 18,
+  "slug": "mejores-termometros-medidores-humedad-compost",
+  "type": "transactional",
+  "transactionalSubtype": "top-ranking",
+  "cluster": "termometros-medidores-compost",
+  "title": "Mejores Termómetros y Medidores de Humedad/pH para Compost",
+  "metaDescription": "Ranking de instrumentos precisos para controlar la fase termófila (55–65 °C), humedad y pH: REOTEMP, Garden Weasel, XLUX T10, Sonkir y Bluelab.",
+  "primaryKeyword": "mejores termometros y medidores compost",
+  "secondaryKeywords": [
+    "termometro compost amazon",
+    "medidor humedad compost",
+    "medidor ph abono organico",
+    "herramientas control compostaje"
+  ],
+  "searchIntentSummary": "Ranking pilar comercial de termómetros y medidores para compostaje.",
+  "amazonBrandsModels": [
+    "REOTEMP Backyard 20\"",
+    "REOTEMP Moisture Meter",
+    "XLUX T10",
+    "Bluelab Soil pH Pen",
+    "Sonkir 3-in-1"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Sondas 20 - 50 cm",
+    "methodOrPhase": "Temp. / Humedad / pH",
+    "cycleOrTemp": "Fase termófila 55-65 °C"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "8 min de lectura",
+  "wordCount": 1728,
+  "requiresImage": true,
+  "image": "/images/articles/mejores-termometros-medidores-humedad-compost.webp",
+  "imageAlt": "Termómetro largo de acero inoxidable y medidor de humedad insertados en una pila oscura de compost humeante",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "Para controlar con precisión la fase termófila (55–65 °C) y evitar que la pila se apague o huela mal, el REOTEMP Backyard 20\" es el termómetro de vástago largo más fiable del mercado. Si quieres vigilar también la humedad sin abrir el compostador, el REOTEMP Moisture Meter o el XLUX T10 ofrecen lecturas rápidas, mientras que el Bluelab Soil pH Pen es la referencia para medir la acidez real del humus terminado.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores termómetros y medidores para compost en Amazon",
+    "headers": [
+      "Modelo",
+      "Qué mide",
+      "Longitud de sonda",
+      "Precisión / Uso",
+      "Nivel de precio"
+    ],
+    "rows": [
+      [
+        "REOTEMP Backyard 20\"",
+        "Temperatura (0–93 °C)",
+        "50 cm (20\")",
+        "Profesional / Dial hermético",
+        "€€ / $$"
+      ],
+      [
+        "REOTEMP Moisture Meter",
+        "Humedad profunda",
+        "61 cm (24\")",
+        "Escala 1-10 calibrable",
+        "€€€ / $$$"
+      ],
+      [
+        "XLUX T10",
+        "Humedad superficial/media",
+        "17,5 cm",
+        "Sencillo sin pilas",
+        "€ / $"
+      ],
+      [
+        "Bluelab Soil pH Pen",
+        "pH y temperatura",
+        "Sonda directa",
+        "Alta precisión ±0,1 pH",
+        "€€€ / $$$"
+      ],
+      [
+        "Sonkir 3-in-1",
+        "Humedad, pH y luz",
+        "18 cm",
+        "Orientativo básico",
+        "€ / $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "REOTEMP Backyard 20\"",
+      "badge": "Ganador Temperatura",
+      "bestFor": "Compostadores de jardín (300–800 L) y pilas domésticas",
+      "capacity": "Vástago de 50 cm (20 pulgadas) x 6,35 mm grosor",
+      "method": "Termómetro bimetálico analógico hermético",
+      "cycleTime": "Lectura estabilizada en 30–60 segundos",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Acero inoxidable 304 resistente a la corrosión ácida",
+        "Esfera sellada antiempañamiento con zonas Steady / Active / Hot",
+        "Rango de 0 a 200 °F (o versión Celsius equivalente hasta 93 °C)"
+      ],
+      "pros": [
+        "Esfera hermética que no acumula condensación tras lluvias",
+        "Vástago grueso que no se dobla al pinchar compost denso",
+        "Guía de temperaturas impresa para saber cuándo voltear"
+      ],
+      "cons": [
+        "Solo mide temperatura; requiere valorar la humedad aparte",
+        "La versión más común en Amazon muestra escala en Fahrenheit (fácil de leer por zonas)"
+      ],
+      "analysis": "El REOTEMP Backyard 20\" es el estándar de referencia entre aficionados serios y proyectos escolares de compostaje. A diferencia de los termómetros de cocina cortos o las sondas chinas económicas a las que les entra vapor en la esfera a la tercera semana, este modelo viene sellado herméticamente y montado sobre un vástago de acero inoxidable de 6,35 mm de diámetro que alcanza el núcleo real de la pila sin doblarse. La lectura por códigos de color (Steady 27–38 °C, Active 38–54 °C y Hot 54–71 °C) permite saber de un vistazo si los microorganismos están multiplicándose o si toca aportar nitrógeno y voltear.",
+      "queryES": "REOTEMP termometro compost",
+      "queryUS": "REOTEMP Backyard Compost Thermometer"
+    },
+    {
+      "name": "REOTEMP Moisture Meter",
+      "badge": "Mejor Humedad Profunda",
+      "bestFor": "Comprobar humedad en el centro de pilas grandes sin excavar",
+      "capacity": "Sonda larga de 61 cm (24 pulgadas)",
+      "method": "Medidor de conductividad eléctrica en punta",
+      "cycleTime": "Lectura instantánea con botón",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Escala analógica del 1 al 10 con rueda de calibración",
+        "Sensor ubicado exclusivamente en la punta para lecturas por capas",
+        "Alimentado por pila estándar de 9 V"
+      ],
+      "pros": [
+        "Llega hasta el corazón del compostador donde los medidores cortos no alcanzan",
+        "Se puede calibrar con tu propio compost al 50 % de humedad ideal",
+        "Construcción muy sólida en aluminio y acero inoxidable"
+      ],
+      "cons": [
+        "Precio elevado para un medidor dedicado solo a humedad",
+        "Requiere limpiar la punta tras cada uso para evitar lecturas erróneas"
+      ],
+      "analysis": "Mantener la humedad entre el 45 % y el 60 % es tan importante como la temperatura, pero en compostadores cerrados cuesta saber si el centro está seco mientras la superficie parece húmeda. El REOTEMP Moisture Meter resuelve esto con una sonda de 61 cm que mide únicamente en su extremo inferior y permite calibrar el punto exacto de 'esponja escurrida' girando un dial. Es una herramienta pensada para quien busca compostaje rápido en 6–8 semanas sin estar abriendo y removiendo la pila cada dos días.",
+      "queryES": "REOTEMP medidor humedad compost",
+      "queryUS": "REOTEMP Compost Moisture Meter"
+    },
+    {
+      "name": "XLUX T10",
+      "badge": "Mejor Calidad-Precio Humedad",
+      "bestFor": "Vermicompostadoras, macetas y capas superiores de compost",
+      "capacity": "Sonda de 17,5 cm",
+      "method": "Medidor analógico bimetálico sin pilas",
+      "cycleTime": "Lectura inmediata",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "No requiere baterías ni calibración compleja",
+        "Escala clara de 1 a 10 dividida en seco, húmedo y mojado",
+        "Punta única fina que daña menos las raíces en macetas"
+      ],
+      "pros": [
+        "Muy económico y fiable como referencia rápida",
+        "Tamaño ideal para bandejas de vermicompostaje con lombrices",
+        "Fácil de leer con números grandes"
+      ],
+      "cons": [
+        "Demasiado corto para medir el núcleo de un compostador de 400 L",
+        "No debe dejarse clavado de forma permanente"
+      ],
+      "analysis": "El XLUX T10 es un clásico en jardinería doméstica y lombricultura. Aunque sus 17,5 cm se quedan cortos para una pila de jardín de un metro cúbico, encaja perfectamente en vermicompostadoras de bandejas (donde el sustrato tiene entre 10 y 18 cm de espesor) y en las capas superiores de compostadores pequeños. Funciona sin pilas mediante diferencia de potencial entre metales, ofreciendo una lectura orientativa inmediata para saber si debes pulverizar agua o añadir cartón seco.",
+      "queryES": "XLUX T10 medidor humedad suelo",
+      "queryUS": "XLUX Soil Moisture Meter T10"
+    },
+    {
+      "name": "Bluelab Soil pH Pen",
+      "badge": "Precisión Laboratorio pH",
+      "bestFor": "Medir pH real en compost maduro, humus de lombriz y sustratos",
+      "capacity": "Sonda integrada resistente al agua",
+      "method": "Electrodo de pH con unión doble y compensación térmica",
+      "cycleTime": "Lectura digital estabilizada en 20–40 segundos",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Resolución de 0,1 pH y precisión de ±0,1 pH",
+        "Totalmente impermeable y con indicador de calibración exitosa",
+        "Mide directamente en sustrato húmedo o en suspensión acuosa"
+      ],
+      "pros": [
+        "Precisión incomparable frente a los medidores analógicos de agujas",
+        "Permite detectar acidez excesiva en Bokashi o compost inmaduro",
+        "Electrodo protegido con capuchón de solución hidratante"
+      ],
+      "cons": [
+        "Requiere líquidos de calibración (pH 4.0 y 7.0) y solución KCl de almacenaje",
+        "Inversión alta pensada para usuarios exigentes o huertos productivos"
+      ],
+      "analysis": "Si alguna vez has comprado un medidor analógico barato de tres agujas y has visto que marca siempre pH 7 en cualquier tierra, entenderás por qué existe el Bluelab Soil pH Pen. Este lápiz digital utiliza un electrodo real de vidrio protegido por una funda perforada diseñada para pinchar directamente en compost húmedo o humus de lombriz. Comprobar que tu compost terminado se sitúa entre pH 6,5 y 7,8 garantiza que no acidificarás ni bloquearás nutrientes al aplicarlo en semilleros o plantas delicadas.",
+      "queryES": "Bluelab Soil pH Pen",
+      "queryUS": "Bluelab Soil pH Pen"
+    },
+    {
+      "name": "Sonkir 3-in-1",
+      "badge": "Básico Multiusos",
+      "bestFor": "Uso ocasional en macetas y control orientativo de humedad",
+      "capacity": "Doble sonda de 18 cm",
+      "method": "Analógico sin pilas (humedad, pH y luz)",
+      "cycleTime": "Lectura instantánea",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Tres funciones en un solo cuerpo ligero",
+        "No necesita baterías",
+        "Muy asequible en Amazon.es y Amazon.com"
+      ],
+      "pros": [
+        "Precio mínimo para iniciarse sin gastar mucho",
+        "Útil para detectar zonas muy secas en la superficie"
+      ],
+      "cons": [
+        "La escala de pH es muy imprecisa en compost rico en sales",
+        "Sondas finas que se doblan si topan con ramas o piedras"
+      ],
+      "analysis": "El Sonkir 3-in-1 es uno de los medidores más vendidos en Amazon por su precio reducido. Conviene ser claros: su sensor de humedad cumple para saber si una bandeja de lombrices o una capa superficial está seca o encharcada, pero su función de pH apenas reacciona con precisión en compost orgánico. Tómalo como un apoyo rápido de humedad y no como un instrumento de laboratorio.",
+      "queryES": "Sonkir medidor suelo 3 en 1",
+      "queryUS": "Sonkir Soil pH Meter 3-in-1"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-medir-temperatura-compost",
+      "heading": "Qué te dice la temperatura sobre la salud de tu compost",
+      "level": 2,
+      "paragraphs": [
+        "El termómetro es los ojos del compostador: sin abrir ni remover la pila te indica qué familia de microorganismos domina el proceso. Entre 20 °C y 40 °C trabajan bacterias mesófilas y hongos que descomponen azúcares simples; es una fase activa pero lenta que no elimina semillas de malas hierbas.",
+        "Cuando el centro supera los 55 °C (fase termófila), entran en acción bacterias termófilas como Bacillus y actinomicetos. Mantener la pila entre 55 °C y 65 °C durante al menos 3 días consecutivos higieniza el compost destruyendo patógenos y semillas adventicias. Si supera los 70 °C conviene voltear de inmediato para evitar que el calor mate a la propia flora beneficiosa."
+      ],
+      "bullets": [
+        "Menos de 25 °C: pila apagada por falta de nitrógeno, falta de agua o volumen insuficiente.",
+        "40 °C – 54 °C: actividad media estable, ideal para vermicompostaje previo o maduración.",
+        "55 °C – 65 °C: zona óptima de compostaje caliente e higienización.",
+        "Más de 70 °C: riesgo de sobrecalentamiento y pérdida de nitrógeno en forma de amoníaco."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Introduce siempre el termómetro en diagonal hasta el centro geométrico de la pila y espera al menos 45 segundos antes de anotar la lectura."
+      }
+    },
+    {
+      "id": "control-humedad-y-ph",
+      "heading": "Control de humedad (45–60 %) y pH en compost y vermicompost",
+      "level": 2,
+      "paragraphs": [
+        "Los microorganismos viven en la fina película de agua que recubre las partículas orgánicas. Por debajo del 40 % de humedad la actividad biológica se detiene casi por completo; por encima del 65 % el agua desplaza el aire, aparece fermentación anaeróbica y el compostador empieza a oler a huevo podrido.",
+        "Respecto al pH, un compost sano comienza ligeramente ácido (5,5–6,5) durante los primeros días por la producción de ácidos orgánicos, y se estabiliza en torno a la neutralidad (6,8–7,8) al madurar. Medir el pH resulta especialmente útil si incorporas mucho sustrato de pino, posos de café o restos fermentados en Bokashi."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: qué medidores necesitas realmente",
+    "paragraphs": [
+      "Si estás montando tu equipo desde cero, empieza por un termómetro de vástago largo (mínimo 45–50 cm) de acero inoxidable sellado como el REOTEMP Backyard 20\". Es la única herramienta que no puedes sustituir de forma fiable con el tacto, porque la superficie del compostador suele estar fría incluso cuando el corazón arde a 60 °C.",
+      "Para la humedad, la 'prueba del puño' (apretar un puñado y comprobar que brilla sin gotear) funciona muy bien cuando volteas la pila, aunque un medidor largo agiliza la tarea en compostadores profundos. Reserva la compra de un pH-metro digital profesional como el Bluelab únicamente si cultivas plantas acidófilas, preparas sustratos de semillero o trabajas con compost Bokashi."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué longitud de termómetro necesito para un compostador de 400 litros?",
+      "answer": "Necesitas un vástago de al menos 45 a 50 cm (18 a 20 pulgadas) para alcanzar el centro térmico real de un compostador doméstico de 300 a 600 litros."
+    },
+    {
+      "question": "¿Puedo dejar el termómetro clavado todo el tiempo en la pila?",
+      "answer": "Los modelos herméticos de acero inoxidable como REOTEMP toleran quedarse clavados semanas, aunque retirarlos tras medir y limpiar la punta alarga la vida de la junta y evita golpes accidentales al voltear."
+    },
+    {
+      "question": "¿Son fiables los medidores analógicos baratos de pH para compost?",
+      "answer": "Para humedad ofrecen una referencia aceptable, pero para pH suelen ser muy imprecisos en materia orgánica rica en sales. Si necesitas un dato real de acidez, conviene usar un pH-metro digital calibrable o tiras reactivas con agua destilada."
+    }
+  ],
+  "relatedSlugs": [
+    "reotemp-termometro-compost-acero-inoxidable",
+    "por-que-mi-compost-huele-mal-solucion-rapida",
+    "como-eliminar-mosquitas-de-la-fruta-en-el-compost",
+    "temperatura-ideal-del-compost-como-medirla"
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "id": 262,
+  "slug": "merece-la-pena-compostadora-electrica-amortizacion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "compostadoras-electricas",
+  "title": "¿Merece la Pena una Compostadora Eléctrica? Análisis Honesto",
+  "metaDescription": "Calculamos costes iniciales, filtros, luz, ahorro de tiempo e impacto ambiental frente a Bokashi y contenedor marrón para decidir con datos reales.",
+  "primaryKeyword": "vale la pena compostadora electrica",
+  "secondaryKeywords": [
+    "rentabilidad compostadora electrica",
+    "pros y contras reciclador comida",
+    "cuando comprar lomi o reencle"
+  ],
+  "searchIntentSummary": "Guía informativa de evaluación coste-beneficio.",
+  "amazonBrandsModels": [
+    "Pela Lomi Classic",
+    "Skaza Bokashi Organko 2"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "2 a 14 L de cámara (reducción 80-90 %)",
+    "methodOrPhase": "Deshidratación térmica vs fermentación/microbiana",
+    "cycleOrTemp": "4-24 h (eléctrica) vs 14 días (Bokashi)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-08",
+  "publishedAt": "2027-04-08",
+  "updatedAt": "2027-04-08",
+  "readTime": "6 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una compostadora eléctrica de encimera no se amortiza económicamente solo vendiendo o ahorrando sacos de sustrato: su coste inicial (250-550 €) más electricidad y filtros de carbón supera con creces el precio del abono comercial. Sin embargo, sí merece la pena por comodidad extrema si vives en un piso sin terraza ni contenedor marrón cercano y quieres reducir en un 85 % el volumen y los olores de tu basura orgánica en pocas horas.",
+  "comparisonTable": {
+    "caption": "Coste total a 3 años y rendimiento real: Compostadora Eléctrica vs Bokashi vs Contenedor Marrón",
+    "headers": [
+      "Concepto (estimación 3 años)",
+      "Deshidratadora eléctrica (ej. Lomi)",
+      "Compostador microbiano (ej. Reencle)",
+      "Sistema Bokashi doble (ej. Skaza)"
+    ],
+    "rows": [
+      [
+        "Inversión inicial",
+        "300 - 450 €",
+        "480 - 550 €",
+        "55 - 85 €"
+      ],
+      [
+        "Consumo eléctrico (3 años)",
+        "~75 - 120 € (0,6-1,0 kWh/ciclo)",
+        "~110 - 150 € (funcionamiento 24/7)",
+        "0 €"
+      ],
+      [
+        "Consumibles (filtros / salvado)",
+        "120 - 180 € (carbón activo)",
+        "90 - 130 € (filtros + sustrato base)",
+        "60 - 90 € (salvado EM)"
+      ],
+      [
+        "Coste total a 3 años",
+        "495 - 750 €",
+        "680 - 830 €",
+        "115 - 175 €"
+      ],
+      [
+        "Producto final obtenido",
+        "Enmienda seca estéril (pre-compost)",
+        "Compost vivo rico en microbios",
+        "Pre-compost ácido + té de Bokashi"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pela Lomi Classic",
+      "badge": "Referente Deshidratadora",
+      "bestFor": "Pisos urbanos sin espacio exterior que priorizan rapidez y cero olores",
+      "capacity": "3 litros",
+      "method": "Calor + trituración + aireación",
+      "cycleTime": "4 a 20 horas según modo",
+      "priceRange": "€€€",
+      "keySpecs": [
+        "Reduce hasta un 80 % el volumen de restos vegetales en una noche",
+        "Doble cartucho recargable de carbón activado para retener olores",
+        "Tres modos de trabajo: Express, Eco-Express y Lomi Approved"
+      ],
+      "pros": [
+        "Elimina por completo moscas de la fruta y bolsas que gotean en casa",
+        "Muy fácil de integrar en una encimera estándar de cocina",
+        "El resultado seco puede guardarse meses en un tarro sin estropearse"
+      ],
+      "cons": [
+        "El coste de filtros y electricidad es elevado frente a métodos pasivos",
+        "Lo que produce en modo rápido es materia seca molida, no humus maduro"
+      ],
+      "analysis": "La Pela Lomi Classic representa el estándar de las compostadoras eléctricas rápidas de encimera. En un ciclo nocturno transforma peladuras, posos de café y restos blandos en un polvo seco e inodoro muy fácil de almacenar o mezclar con tierra. Su punto fuerte es la comodidad absoluta para quien vive en un piso pequeño y detesta sacar bolsas orgánicas cada dos días. Eso sí, conviene tener claro que por sí sola no fabrica humus vivo como una lombriz o una pila de jardín: si echas ese polvo directamente en exceso sobre una maceta pequeña sin mezclarlo antes con tierra viva, puede fermentar o generar moho superficial al regar.",
+      "queryES": "Pela Lomi compostadora electrica",
+      "queryUS": "Pela Lomi Classic"
+    },
+    {
+      "name": "Skaza Bokashi Organko 2",
+      "badge": "Alternativa Económica",
+      "bestFor": "Quienes quieren compostar en cocina sin gastar electricidad ni comprar filtros",
+      "capacity": "9,6 litros",
+      "method": "Fermentación anaeróbica con salvado",
+      "cycleTime": "14 días de reposo",
+      "priceRange": "€€",
+      "keySpecs": [
+        "Consumo eléctrico nulo y cero repuestos de carbón activado",
+        "Cubeta interior extraíble y grifo integrado para abono líquido",
+        "Admite restos cocinados y pequeñas porciones que una pila normal rechaza"
+      ],
+      "pros": [
+        "Cuesta una quinta parte que una máquina eléctrica y no se avería",
+        "Conserva intactos los nutrientes y microorganismos beneficiosos",
+        "Aporta fertilizante líquido diluible gratuito cada semana"
+      ],
+      "cons": [
+        "Necesitas dónde enterrar el fermentado (macetón grande, jardín o contenedor)",
+        "Requiere un espacio para dos cubos si quieres rotación continua"
+      ],
+      "analysis": "Frente a cualquier electrodoméstico de 400 euros, el Skaza Bokashi Organko 2 demuestra por qué la fermentación anaeróbica sigue siendo la alternativa más rentable en interiores. No consume vatios, no tiene motores que puedan atascarse con huesos de aguacate ni requiere cambiar cartuchos de carbón cada tres meses. Su único coste recurrente es el salvado inoculado, que cuesta apenas unos euros al trimestre. A cambio, te exige tolerar un ligero olor a encurtido al abrir la tapa y tener una salida final para el material fermentado, ya sea enterrándolo en jardineras profundas, pasándolo a una vermicompostadora o depositándolo en el contenedor orgánico.",
+      "queryES": "Skaza Bokashi Organko 2",
+      "queryUS": "Skaza Bokashi Organko 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "desglose-real-inversion-electricidad-filtros",
+      "heading": "Desglose real de costes: máquina, electricidad y filtros de carbón",
+      "level": 2,
+      "paragraphs": [
+        "Quien busca si merece la pena una compostadora eléctrica suele fijarse solo en el precio de compra, pero los consumibles mandan a medio plazo. Una deshidratadora térmica de 3 litros consume entre 0,6 y 1,0 kWh por ciclo de secado y trituración. Si la pones cuatro veces por semana, supone unos 150-200 kWh al año, es decir, entre 25 y 40 euros anuales según tu tarifa eléctrica.",
+        "A eso hay que sumar el carbón activado para evitar olores durante el horneado a 70-120 °C. Dependiendo de la marca, cada recambio cuesta entre 20 y 35 euros y dura unos tres meses, lo que añade entre 80 y 120 euros anuales si usas cartuchos originales (aunque algunas marcas permiten rellenar el depósito con carbón granular a granel para ahorrar más de la mitad)."
+      ],
+      "bullets": [
+        "Ahorro en sacos de abono: un hogar medio apenas ahorra 15-25 € al año en sustrato.",
+        "Retorno financiero puro: negativo; no se compra para ahorrar dinero, sino tiempo y espacio.",
+        "Truco de ahorro: usar carbón activo granular a granel en los modelos con cartucho recargable."
+      ]
+    },
+    {
+      "id": "deshidratadora-rapida-vs-compostador-microbiano",
+      "heading": "Deshidratadora térmica vs compostador microbiano continuo",
+      "level": 2,
+      "paragraphs": [
+        "No todas las máquinas eléctricas funcionan igual. Las deshidratadoras rápidas (Lomi, Airthereal, Vitamix FoodCycler) calientan, ventilan y muelen los restos en 4 a 12 horas. El resultado es materia orgánica seca, estable y estéril: un excelente pre-compost que reduce el peso un 85 %, pero que necesita mezclarse con tierra húmeda para que los microorganismos del suelo lo conviertan en nutrientes asimilables.",
+        "Por otro lado, los compostadores microbianos continuos (como Reencle Prime) mantienen una cama de bacterias termófilas activas a unos 40-50 °C durante las 24 horas. Consumen electricidad de forma continua pero permiten ir echando restos a diario sin esperar a terminar un ciclo, entregando un abono biológicamente activo mucho más parecido al compost tradicional."
+      ]
+    },
+    {
+      "id": "impacto-ambiental-luz-frente-a-vertedero",
+      "heading": "Balance ambiental: ¿compensa el gasto eléctrico frente al vertedero?",
+      "level": 2,
+      "paragraphs": [
+        "Desde el punto de vista climático, tirar restos de comida al contenedor gris para que acaben en un vertedero genera gas metano, cuyo potencial de calentamiento es decenas de veces superior al del CO₂. Deshidratar residuos con electricidad reduce drásticamente ese metano si la energía proviene de fuentes renovables y evita camiones recolectando agua (recuerda que la fruta y verdura son un 80 % agua).",
+        "Sin embargo, si en tu municipio ya existe recogida selectiva de contenedor marrón o tienes espacio para un compostador pasivo de jardín, la opción eléctrica pierde ventaja ecológica frente a métodos que consumen cero kilovatios."
+      ],
+      "callout": {
+        "label": "Regla Práctica",
+        "text": "Si tienes jardín o terraza amplia, un compostador pasivo o vermicompostador de 60-120 € supera en calidad de humus y huella ecológica a cualquier aparato enchufado."
+      }
+    },
+    {
+      "id": "cuando-si-merece-la-pena-comprarla",
+      "heading": "Cinco perfiles donde una compostadora eléctrica sí es una gran compra",
+      "level": 2,
+      "paragraphs": [
+        "A pesar de no ser un chollo financiero, hay situaciones concretas donde la satisfacción de uso es altísima. El caso más claro es el de viviendas urbanas sin balcón, sin recogida orgánica municipal y con problemas recurrentes de mosquitas de la fruta o mal olor en el cubo de basura tradicional.",
+        "También funciona muy bien para personas con movilidad reducida que no pueden cargar bolsas pesadas de orgánico ni voltear un tambor en el jardín, así como para aficionados a las plantas de interior que quieren transformar sus restos en un polvo seco inodoro para ir mezclándolo poco a poco en sus macetas o en el compostador comunitario del fin de semana."
+      ],
+      "bullets": [
+        "Vives en piso sin contenedor marrón en tu calle.",
+        "Generas pocos restos al día pero odias el olor y los insectos en verano.",
+        "Tienes una huerta de fin de semana y quieres transportar los restos secos sin peso ni líquidos."
+      ]
+    },
+    {
+      "id": "errores-que-encarecen-el-uso",
+      "heading": "Errores que estropean la máquina y disparan el gasto",
+      "level": 2,
+      "paragraphs": [
+        "La vida útil de una compostadora eléctrica depende de lo que metas en su cubeta. Introducir huesos duros de ternera, conchas de mejillón o huesos de aguacate enteros suele atascar o dañar los engranajes de las cuchillas, provocando averías fuera de garantía que arruinan cualquier cálculo de amortización.",
+        "Del mismo modo, saturar la cubeta con salsas muy aceitosas o líquidos sin papel absorbente pega el residuo al recubrimiento antiadherente y fuerza las resistencias térmicas. Tratarla con sentido común —troceando tallos fibrosos y escurriendo caldos— alarga su vida útil por encima de los cinco años."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto sube la factura de la luz por usar una compostadora eléctrica?",
+      "answer": "Usando una deshidratadora de encimera 4 veces por semana (unos 0,8 kWh por ciclo), el gasto eléctrico ronda entre 2 y 3,5 euros al mes según la tarifa contratada."
+    },
+    {
+      "question": "¿Puedo echar directamente en mis macetas el polvo que sale de la máquina?",
+      "answer": "No conviene echarlo puro en superficie ni en dosis altas. Debes mezclarlo con tierra vegetal en una proporción máxima de 1 parte de residuo seco por 10 partes de sustrato para evitar que fermente al regar y queme raíces jóvenes."
+    },
+    {
+      "question": "¿Qué dura más, una compostadora eléctrica o una vermicompostadora?",
+      "answer": "Una vermicompostadora o un cubo Bokashi de plástico grueso no tienen motores, resistencias ni placas electrónicas, por lo que pueden durar más de 10 o 15 años sin averías."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadoras-electricas-cocina",
+    "pela-lomi-compostadora-electrica-opiniones",
+    "reencle-prime-compostador-microbiano-analisis",
+    "mejores-compostadoras-domesticas-casa-piso-jardin"
+  ]
+}

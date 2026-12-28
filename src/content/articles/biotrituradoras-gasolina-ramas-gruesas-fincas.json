@@ -1,0 +1,217 @@
+{
+  "id": 215,
+  "slug": "biotrituradoras-gasolina-ramas-gruesas-fincas",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "biotrituradoras-trituradoras",
+  "title": "Biotrituradoras de Gasolina (+50 mm) para Fincas y Parcelas",
+  "metaDescription": "Guía de compra de astilladoras de gasolina de 6,5 a 15 CV en Amazon para podas leñosas gruesas de frutales y grandes volúmenes de compostaje.",
+  "primaryKeyword": "biotrituradora gasolina ramas gruesas",
+  "secondaryKeywords": [
+    "astilladora gasolina 7cv",
+    "biotrituradora ramas 80mm",
+    "trituradora poda finca",
+    "garland chipper gasolina"
+  ],
+  "searchIntentSummary": "Guía comercial por motorización a gasolina para parcelas grandes.",
+  "amazonBrandsModels": [
+    "Garland Chipper 790 QG",
+    "Forest Master FM6DD",
+    "GeoTech Bio-Shredder"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Ramas de 50 a 100 mm",
+    "methodOrPhase": "Motor 4T de 6,5 a 15 CV",
+    "cycleOrTemp": "Astilla rápida para pila"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-16",
+  "publishedAt": "2027-03-16",
+  "updatedAt": "2027-03-16",
+  "readTime": "8 min de lectura",
+  "wordCount": 1390,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando tienes una finca de más de 1.000 m² o podas frutales con ramas de 50 a 100 mm lejos de un enchufe, las biotrituradoras eléctricas de 2.500 W se quedan cortas. El Garland Chipper 790 QG (6,5 CV) es la opción equilibrada para parcelas medianas-grandes hasta 50 mm, el Forest Master FM6DD destaca por su doble tolva compacta hasta 50 mm y los modelos GeoTech Bio-Shredder de 7 a 15 CV dominan las podas gruesas de hasta 80–100 mm.",
+  "comparisonTable": {
+    "caption": "Comparativa de biotrituradoras de gasolina para ramas gruesas en fincas y parcelas",
+    "headers": [
+      "Modelo",
+      "Motor / Potencia",
+      "Diámetro máx. rama",
+      "Sistema de corte",
+      "Peso aprox."
+    ],
+    "rows": [
+      [
+        "Garland Chipper 790 QG",
+        "4 tiempos 196 cc (6,5 CV)",
+        "50 mm",
+        "Disco volante con 2 cuchillas + martillos",
+        "70 kg"
+      ],
+      [
+        "Forest Master FM6DD",
+        "4 tiempos 208 cc (6 CV)",
+        "50 mm",
+        "Tambor doble cuchilla reversible",
+        "40 kg"
+      ],
+      [
+        "GeoTech Bio-Shredder (7–15 CV)",
+        "4T Loncin / Ducar (212–420 cc)",
+        "60 a 100 mm según versión",
+        "Tambor rotativo profesional / tolva alta",
+        "85–175 kg"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Garland Chipper 790 QG",
+      "badge": "Más Popular en España",
+      "bestFor": "Fincas de 1.000 a 3.000 m² con setos, frutales y necesidad de repuestos locales",
+      "capacity": "Ramas de hasta 50 mm de diámetro",
+      "method": "Motor 4T de 196 cc con doble tolva (ramas y hojas)",
+      "cycleTime": "Tritura un remolque de poda en 20–30 min",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Motor de 4 tiempos de 196 cc (aprox. 6,5 CV) con arranque manual",
+        "Doble entrada: tolva superior para broza/hojas y conducto lateral para ramas",
+        "Ruedas neumáticas grandes para moverla por terreno irregular"
+      ],
+      "pros": [
+        "Excelente disponibilidad de cuchillas y servicio técnico en España",
+        "La tolva combinada de martillos desmenuza bien poda blanda y setos",
+        "No dependes de alargadores eléctricos en ningún rincón de la parcela"
+      ],
+      "cons": [
+        "Peso de unos 70 kg que exige dos personas para subirla a un remolque",
+        "Nivel sonoro alto (>100 dB): obligatorio usar protección auditiva"
+      ],
+      "analysis": "La Garland Chipper 790 QG es una de las astilladoras de gasolina más equilibradas para el propietario de parcela que necesita autonomía total sin dar el salto a máquinas agrícolas de dos toneladas. Su motor de 4 tiempos y 196 cc mueve un volante con cuchillas de acero templado para troncos de hasta 50 mm en el conducto lateral, mientras la tolva superior alimenta un juego de martillos pensado para ramitas finas, hojas secas y restos fibrosos de huerto. Esa doble alimentación resulta muy práctica cuando podas un olivo o un seto de ciprés, porque la madera gruesa genera astilla limpia para acolchar y la broza fina sale triturada lista para equilibrar nitrógeno en el compostador. Sus ruedas neumáticas permiten desplazarla por tierra labrada hasta el pie mismo del árbol.",
+      "queryES": "Garland Chipper 790 QG biotrituradora gasolina",
+      "queryUS": "Garland Chipper 790 QG wood chipper"
+    },
+    {
+      "name": "Forest Master FM6DD",
+      "badge": "Compacta y Ligera (40 kg)",
+      "bestFor": "Parcelas con pendientes o escalones donde una máquina de 100 kg no entra",
+      "capacity": "Ramas de hasta 50 mm",
+      "method": "Tambor de corte directo con cuchillas reversibles",
+      "cycleTime": "Muy rápida en madera verde recién podada",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Motor de 6 CV (208 cc) con transmisión directa de alto par",
+        "Cuchillas de acero endurecido reversibles (doble vida útil)",
+        "Diseño compacto de 40 kg fácil de guardar en un cobertizo pequeño"
+      ],
+      "pros": [
+        "Casi la mitad de peso que otras astilladoras de gasolina de 50 mm",
+        "Autoalimentación eficaz al tragar ramas rectas recién cortadas",
+        "Cabe en el maletero de muchos coches familiares o furgonetas"
+      ],
+      "cons": [
+        "Al ser ligera, vibra más si fuerzas ramas secas nudosas al límite de 50 mm",
+        "Sin tolva separada para hojas sueltas (todo entra por la boca principal)"
+      ],
+      "analysis": "La Forest Master FM6DD demuestra que no hace falta mover una máquina de 90 kilos para tener potencia real de gasolina en el jardín. Con sus 40 kg de peso y un centro de gravedad bajo, una sola persona puede maniobrarla por senderos estrechos de huerto, bancales en terraza o cuestas donde las astilladoras grandes son ingobernables. Su tambor de corte directo con cuchillas reversibles traga ramas verdes de hasta 50 mm con muy buena velocidad de autoarrastre, expulsando una astilla uniforme excelente tanto para compostaje caliente como para caminos de huerto. Es importante respetar los 50 mm en madera fresca y no forzar maderas secas durísimas (como encina o almendro curado), donde conviene bajar el diámetro máximo a 35–40 mm.",
+      "queryES": "Forest Master FM6DD biotrituradora gasolina",
+      "queryUS": "Forest Master FM6DD petrol wood chipper"
+    },
+    {
+      "name": "GeoTech Bio-Shredder",
+      "badge": "Máxima Potencia (60–100 mm)",
+      "bestFor": "Fincas grandes, olivares, frutales adultos y volumen profesional de poda",
+      "capacity": "60 a 100 mm según motorización (7 a 15 CV)",
+      "method": "Tambor profesional con descarga alta orientable",
+      "cycleTime": "Rendimiento intensivo de 3 a 6 m³/hora",
+      "priceRange": "€€€€ / $$$$",
+      "keySpecs": [
+        "Motores Loncin o Ducar de 212 cc (7 CV) hasta 420 cc (15 CV)",
+        "Chimenea de expulsión elevada para llenar remolques o pilas directamente",
+        "Transmisión por doble correa trapezoidal que protege el cigüeñal ante atascos"
+      ],
+      "pros": [
+        "Astillado rápido de ramas gruesas de 70–85 mm sin ahogarse",
+        "Transmisión por correa que evita daños graves si entra una piedra",
+        "Chimenea alta que proyecta la astilla directo al compostador o carretilla"
+      ],
+      "cons": [
+        "Inversión alta y peso elevado (85 a 175 kg)",
+        "Requiere mantenimiento periódico de tensión de correas y engrase"
+      ],
+      "analysis": "Cuando tu finca supera los 3.000 m² y cada invierno acumulas montañas de poda gruesa de frutales, encinas o coníferas de 6 a 9 cm de diámetro, una máquina de 6 CV se queda justa. La gama GeoTech Bio-Shredder (especialmente los modelos de tambor de 7 a 15 CV con transmisión por correas) está construida como maquinaria semiprofesional: si una rama nudosa bloquea el tambor, las correas patinan absorbiendo el golpe en lugar de doblar el eje del motor. Además, su tubo de descarga elevado permite apuntar directamente hacia el remolque o sobre la pila de compost sin tener que palear la astilla del suelo después. Es la elección lógica si produces varios metros cúbicos de acolchado y material marrón cada temporada.",
+      "queryES": "GeoTech biotrituradora gasolina",
+      "queryUS": "GeoTech petrol wood chipper shredder"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-necesitas-gasolina-en-lugar-de-electrica",
+      "heading": "Cuándo compensa dar el salto a gasolina frente a una eléctrica de 2.500 W",
+      "level": 2,
+      "paragraphs": [
+        "Una biotrituradora eléctrica de turbina (como Bosch AXT 25 TC o Makita UD2500) es silenciosa y perfecta para jardines de hasta 600 m² con ramas de 35–40 mm cerca de un enchufe. Sin embargo, si tienes que tirar 60 metros de cable por una parcela rústica o enfrentarte a podas de invierno con ramas de 50 a 80 mm, el motor eléctrico se queda sin par y activa el protector térmico cada quince minutos.",
+        "Las máquinas de gasolina multiplican por dos o tres la velocidad de triturado, admiten ramas laterales con menos recorte previo y trabajan en cualquier punto de la finca. A cambio, exigen mantenimiento de motor de 4 tiempos (aceite SAE 10W-30, bujía, filtro de aire) y producen un ruido fuerte que obliga a usar cascos de protección."
+      ],
+      "bullets": [
+        "Usa gasolina sin plomo 95 fresca (la gasolina envejecida >3 meses atasca el carburador).",
+        "Revisa el nivel de aceite antes del primer arranque: muchas máquinas llegan sin aceite de fábrica.",
+        "Equipa siempre gafas cerradas, guantes ceñidos (nunca sueltos) y orejeras."
+      ]
+    },
+    {
+      "id": "cuidado-de-cuchillas-madera-verde-vs-seca",
+      "heading": "Madera verde recién podada frente a leña seca: secreto de rendimiento",
+      "level": 2,
+      "paragraphs": [
+        "Incluso en máquinas potentes de 7 a 15 CV, triturar madera recién cortada es mucho más rápido y suave para las cuchillas que triturar ramas que llevan seis meses secándose al sol. La madera seca de almendro, olivo o encina se vuelve extremadamente dura y desafila el acero en una sola tarde.",
+        "Además, la madera verde recién astillada conserva savia y azúcares naturales (C:N aproximado de 60:1 a 80:1), lo que hace que prenda temperatura termófila mucho antes en tu compostador si la mezclas con césped o estiércol."
+      ],
+      "callout": {
+        "label": "Seguridad Crítica",
+        "text": "Nunca introduzcas las manos ni palos cortos para empujar una rama en la tolva; usa siempre un empujador de plástico blando o una rama larga y gruesa, y no uses ropa holgada que pueda engancharse."
+      }
+    },
+    {
+      "id": "como-compostar-astilla-de-biotrituradora",
+      "heading": "Cómo compostar grandes cantidades de astilla sin bloquear el nitrógeno",
+      "level": 2,
+      "paragraphs": [
+        "La astilla de madera gruesa aporta estructura y aireación excepcionales, pero tiene mucho carbono (C:N 100:1 a 300:1). Si amontonas un metro cúbico de astilla sola, tardará más de un año en degradarse y robará nitrógeno temporalmente si la mezclas cruda con la tierra del huerto.",
+        "Para transformarla en compost en 3 a 5 meses, mézclala al 50 % en volumen con material muy rico en nitrógeno (césped fresco, estiércol de gallina o caballo, restos verdes de huerto) y asegúrate de regar bien el montón, ya que la madera astillada absorbe mucha agua al principio."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir la potencia exacta para tu parcela",
+    "paragraphs": [
+      "Ajusta la compra al diámetro real de tus podas habituales, no a un tronco puntual de 10 cm que puedes cortar con motosierra para la chimenea. Para el 80 % de fincas particulares con frutales jóvenes, setos y rosales (ramas hasta 45–50 mm), la Garland Chipper 790 QG o la ligera Forest Master FM6DD resuelven el trabajo sin ocupar un garaje entero.",
+      "Solo da el salto a una GeoTech de 7 a 15 CV si gestionas podas anuales de gran volumen con ramas de 60–90 mm o si buscas chimenea alta para cargar directamente remolques y pilas grandes de compost."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo triturar hojas de palmera o hiedra en una biotrituradora de gasolina?",
+      "answer": "Las hojas de palmera y enredaderas muy fibrosas tienden a enrollarse en los ejes de las máquinas de tambor simple. Para ese tipo de material fibroso rinden mejor los sistemas con tolva superior de martillos flotantes (como la Garland 790 QG) mezclando siempre ramas secas entre medias."
+    },
+    {
+      "question": "¿Cada cuántas horas hay que afilar o girar las cuchillas?",
+      "answer": "En madera limpia y verde las cuchillas aguantan entre 15 y 25 horas de trabajo antes de perder filo. Si trituras ramas arrastradas por tierra con barro o piedrecitas, el filo cae en menos de 3 horas. Las cuchillas reversibles te permiten darles la vuelta para duplicar la autonomía antes de afilar."
+    },
+    {
+      "question": "¿Se puede usar la astilla de pino o ciprés directamente en el compostador?",
+      "answer": "Sí, aunque contiene resinas que ralentizan ligeramente la fase inicial. Mezclada en proporción menor al 30 % con hojas, césped y restos de cocina, o dejada envejecer en pila húmeda durante 4–6 meses, produce un compost excelente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-biotrituradoras-jardin-ramas-compost",
+    "bosch-axt-25-tc-biotrituradora-turbina",
+    "makita-ud2500-biotrituradora-electrica-analisis",
+    "einhell-gc-rs-2540-rodillo-silenciosa"
+  ]
+}

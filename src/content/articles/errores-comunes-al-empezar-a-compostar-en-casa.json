@@ -1,0 +1,195 @@
+{
+  "id": 297,
+  "slug": "errores-comunes-al-empezar-a-compostar-en-casa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "compostadores-jardin",
+  "title": "Los 10 Errores Más Comunes al Empezar a Compostar y Soluciones",
+  "metaDescription": "Desde elegir un compostador demasiado pequeño hasta olvidar la capa marrón de cobertura o colocarlo a pleno sol abrasador: cómo corregir cada fallo.",
+  "primaryKeyword": "errores comunes al hacer compost",
+  "secondaryKeywords": [
+    "fallos compostaje principiantes",
+    "por que falla mi composta",
+    "consejos empezar compostaje"
+  ],
+  "searchIntentSummary": "Guía de prevención de errores para principiantes.",
+  "amazonBrandsModels": [
+    "Graf Garantia Thermo-King 400L",
+    "REOTEMP Backyard 20\""
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "10 fallos críticos",
+    "methodOrPhase": "Diagnóstico y ajuste",
+    "cycleOrTemp": "Humedad 50–60% / C:N 30:1"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-26",
+  "publishedAt": "2027-04-26",
+  "updatedAt": "2027-04-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 1128,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La mayoría de los fracasos al empezar a compostar se deben a tres causas concretas: exceso de restos verdes sin material marrón seco (que provoca mal olor a podrido), falta de agua en verano (que detiene el proceso) y contenedores demasiado pequeños o colocados sobre cemento sin drenaje ni lombrices.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido de síntomas en tu compostador y solución inmediata",
+    "headers": [
+      "Síntoma observado",
+      "Error de origen",
+      "Solución práctica"
+    ],
+    "rows": [
+      [
+        "Olor a amoniaco o huevo podrido",
+        "Exceso de verde/agua y falta de aire",
+        "Mezclar cartón u hojas secas y voltear"
+      ],
+      [
+        "Pila fría y restos intactos tras meses",
+        "Demasiado seco o falta de nitrógeno",
+        "Regar moderadamente y añadir césped o café"
+      ],
+      [
+        "Nube de mosquitas de la fruta",
+        "Fruta expuesta en superficie",
+        "Tapar siempre con 5 cm de hojas o tierra"
+      ],
+      [
+        "Hormigas dentro del contenedor",
+        "Sustrato demasiado seco",
+        "Regar bien y remover la capa superior"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Graf Garantia Thermo-King 400L",
+      "badge": "Evita Fallos Térmicos",
+      "bestFor": "Principiantes que quieren un contenedor estable que no pierda calor ni se deforme",
+      "capacity": "400 litros",
+      "method": "Compostaje térmico aislado",
+      "cycleTime": "3 a 5 meses",
+      "priceRange": "€€",
+      "keySpecs": [
+        "Volumen adecuado (400 L) para superar el tamaño mínimo activo",
+        "Paredes aislantes de Thermolen que protegen frente a cambios bruscos",
+        "Tapa con regulación de ventilación verano/invierno"
+      ],
+      "pros": [
+        "Facilita alcanzar temperatura activa sin complicarse con técnicas avanzadas",
+        "Evita que la lluvia encharque la pila y lave los nutrientes"
+      ],
+      "cons": [
+        "No incluye base anti-roedores de serie",
+        "Sigue necesitando equilibrio entre materia seca y húmeda"
+      ],
+      "analysis": "Uno de los errores iniciales más caros es comprar un compostador demasiado pequeño o de plástico endeble que se abre al primer mes. El Graf Garantia Thermo-King 400L ofrece el punto de partida más fiable para un jardín doméstico: sus 400 litros dan masa crítica suficiente para arrancar, mientras que su aislamiento de Thermolen perdona pequeños desajustes climáticos durante otoño y primavera.",
+      "queryES": "Graf Garantia Thermo-King 400L",
+      "queryUS": "Graf Thermo-King 400L composter"
+    },
+    {
+      "name": "REOTEMP Backyard 20\"",
+      "badge": "Diagnóstico Preciso",
+      "bestFor": "Saber al instante si la pila está fría, activa o demasiado caliente sin adivinar",
+      "capacity": "Sonda de 50 cm",
+      "method": "Termómetro analógico de núcleo",
+      "cycleTime": "Lectura en 30 segundos",
+      "priceRange": "€€",
+      "keySpecs": [
+        "Vástago largo de acero inoxidable de 50 cm que llega al centro real",
+        "Esfera con zonas de color fáciles de interpretar",
+        "Hermético para dejar clavado o usar en revisiones semanales"
+      ],
+      "pros": [
+        "Elimina las dudas sobre si tu mezcla está funcionando de verdad",
+        "Ayuda a detectar cuándo toca voltear o añadir más nitrógeno"
+      ],
+      "cons": [
+        "En pilas muy pequeñas de menos de 200 L no logra calentar lo suficiente",
+        "Conviene limpiarlo tras cada medición"
+      ],
+      "analysis": "Muchos principiantes abandonan porque abren la tapa a las dos semanas, ven las peladuras igual y piensan que el compostador no funciona. Clavar el REOTEMP Backyard 20\" hasta el corazón de la pila te muestra la realidad objetiva en segundos: si marca 45–60 °C, las bacterias están trabajando a pleno rendimiento aunque por fuera no lo parezca; si marca igual que el aire ambiente, sabes que falta agua o materia verde.",
+      "queryES": "REOTEMP termometro compost 50 cm",
+      "queryUS": "REOTEMP Backyard Compost Thermometer 20 inch"
+    }
+  ],
+  "sections": [
+    {
+      "id": "errores-1-a-3-ubicacion-y-tamano",
+      "heading": "Errores 1 al 3: tamaño mínimo, cemento debajo y sol abrasador",
+      "level": 2,
+      "paragraphs": [
+        "El primer error ocurre antes incluso de echar la primera peladura: comprar un compostador de jardín minúsculo (150–200 L) pensando que ocupará menos. Un volumen tan bajo disipa el calor y la humedad demasiado rápido. El segundo fallo es colocarlo sobre baldosas u hormigón: sin contacto directo con la tierra, el exceso de líquido se estanca en el fondo y las lombrices del suelo no pueden entrar.",
+        "El tercer error típico es situar un cajón negro a pleno sol de verano en climas cálidos. A 40 °C ambientales, el interior se cuece y se seca en días, matando a los microorganismos beneficiosos. Busca siempre un rincón nivelado sobre tierra o césped en semisombra."
+      ],
+      "bullets": [
+        "Error 1: Elegir menos de 350 litros para compostaje de jardín.",
+        "Error 2: Instalarlo sobre suelo pavimentado sin drenaje.",
+        "Error 3: Exponerlo a pleno sol de julio y agosto."
+      ]
+    },
+    {
+      "id": "errores-4-a-6-equilibrio-verde-marron",
+      "heading": "Errores 4 al 6: exceso de cocina, césped apelmazado y piezas gigantes",
+      "level": 2,
+      "paragraphs": [
+        "El cuarto error es el campeón absoluto de los malos olores: tirar solo restos húmedos de cocina (nitrógeno) sin añadir nunca hojas secas, paja o cartón (carbono). El quinto es volcar de golpe tres cestos de césped recién cortado: la hierba se aplasta formando una torta impermeable y apestosa en 48 horas.",
+        "El sexto fallo consiste en meter ramas largas, tronchos de col enteros o cáscaras de sandía sin trocear. Una pieza entera tarda seis meses en deshacerse, mientras que picada en trozos de 3–4 cm desaparece en tres semanas."
+      ]
+    },
+    {
+      "id": "errores-7-y-8-agua-y-oxigeno",
+      "heading": "Errores 7 y 8: olvidarse de regar o no airear jamás",
+      "level": 2,
+      "paragraphs": [
+        "El séptimo error es pensar que la tapa protege del sol y nunca hace falta añadir agua. Si al apretar un puñado del centro de la pila no notas humedad fresca ni suelta una gota, los microbios entran en pausa y aparecen hormigas buscando refugio seco.",
+        "El octavo error es llenar el contenedor durante meses sin introducir oxígeno ni una sola vez. Aunque hagas compostaje lento, clavar una barra aireadora cada dos o tres semanas evita que las capas inferiores se compacten bajo el peso del material nuevo."
+      ],
+      "callout": {
+        "label": "Prueba de Humedad",
+        "text": "Tu compost debe parecerse al tacto a una esponja recién escurrida (50–60 % de humedad): ni chorreando agua ni polvoriento."
+      }
+    },
+    {
+      "id": "errores-9-y-10-plagas-y-cosecha-prematura",
+      "heading": "Errores 9 y 10: comida prohibida y usar compost inmaduro",
+      "level": 2,
+      "paragraphs": [
+        "El noveno fallo es echar restos de carne, pescado, queso o huesos en un compostador doméstico abierto: atraen ratas, cucarachas y larvas de mosca verde. Si quieres reciclar comida cocinada, utiliza un cubo Bokashi fermentado antes de enterrarlo.",
+        "El décimo error ocurre al final por impaciencia: sacar compost que todavía huele ligeramente agrio o tiene restos reconocibles y echarlo en macetas o semilleros. El compost inmaduro consume oxígeno y nitrógeno del sustrato al terminar de descomponerse, pudiendo amarillear o frenar el crecimiento de tus plántulas."
+      ]
+    },
+    {
+      "id": "checklist-para-empezar-con-buen-pie",
+      "heading": "Checklist rápido para no cometer ninguno desde el día uno",
+      "level": 2,
+      "paragraphs": [
+        "Antes de empezar, prepara junto al compostador un saco o bidón con hojas secas, viruta sin tratar o cartón rasgado. Coloca una cama de ramas finas en el fondo del contenedor, cubre cada carga verde con materia marrón y revisa la humedad cada diez días en verano.",
+        "Con estos cuatro hábitos sencillos evitarás el 95 % de los problemas de principiante y obtendrás tu primer abono oscuro, suelto y con olor a bosque sin complicaciones."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es malo que aparezcan cochinillas, tijeretas o larvas de mosca soldado negra?",
+      "answer": "No, las cochinillas y las larvas de mosca soldado negra (Hermetia illucens) son descomponedores excelentes que aceleran muchísimo el proceso y no son plaga doméstica."
+    },
+    {
+      "question": "¿Por qué mi compostador huele a amoniaco después de cortar el césped?",
+      "answer": "El olor a amoniaco indica un exceso claro de nitrógeno frente al carbono. Mezcla de inmediato cartón troceado o hojas secas en proporción 2:1 y airea bien la mezcla."
+    },
+    {
+      "question": "¿Cuánto tiempo debo esperar para usar el compost en semilleros?",
+      "answer": "Asegúrate de que esté frío, oscuro, sin olor ácido y tamizado fino. Si dudas de su madurez, haz una prueba rápida sembrando 10 semillas de berro o rábano en un vaso con ese compost: si germinan bien en 4 días, está listo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadores-jardin-exterior",
+    "graf-garantia-thermo-king-compostador-termico",
+    "keter-mega-composter-650l-analisis",
+    "prosperplast-compogreen-380l-analisis"
+  ]
+}

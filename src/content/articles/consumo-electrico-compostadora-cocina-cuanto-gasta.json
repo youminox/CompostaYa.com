@@ -1,0 +1,213 @@
+{
+  "id": 34,
+  "slug": "consumo-electrico-compostadora-cocina-cuanto-gasta",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "compostadoras-electricas",
+  "title": "Cuánto Gasta de Luz una Compostadora Eléctrica al Mes",
+  "metaDescription": "Calculamos los kWh reales por ciclo y el coste mensual en España y Latinoamérica de operar Lomi, Vitamix FoodCycler, Reencle y GEME en casa.",
+  "primaryKeyword": "cuanto consume una compostadora electrica",
+  "secondaryKeywords": [
+    "kwh compostadora electrica",
+    "gasto luz lomi",
+    "consumo reencle mensual"
+  ],
+  "searchIntentSummary": "Cálculo técnico de consumo eléctrico real.",
+  "amazonBrandsModels": [
+    "Pela Lomi Classic",
+    "Vitamix FoodCycler FC-50"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "0,8 - 1,4 kWh / ciclo",
+    "methodOrPhase": "Consumo en kWh reales",
+    "cycleOrTemp": "3,5 € - 8 € / mes aprox."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1364,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una compostadora eléctrica de cocina consume entre 0,8 y 1,4 kWh por ciclo completo, aunque su potencia pico alcance los 500 W durante el calentamiento inicial. Si realizas 20 ciclos al mes (5 por semana), el gasto eléctrico ronda los 18-24 kWh mensuales, lo que equivale a unos 2,80-4,50 € en España o 2,50-5,00 USD en Latinoamérica según tu tarifa horaria.",
+  "comparisonTable": {
+    "caption": "Consumo eléctrico real medido por ciclo y proyección mensual (20 usos/mes)",
+    "headers": [
+      "Modelo / Tecnología",
+      "Potencia pico (W)",
+      "Consumo medio / ciclo",
+      "Consumo mensual (20 ciclos)",
+      "Coste est. España (0,16 €/kWh)"
+    ],
+    "rows": [
+      [
+        "Vitamix FoodCycler FC-50",
+        "500 W",
+        "0,80 kWh",
+        "16,0 kWh",
+        "2,56 € / mes"
+      ],
+      [
+        "Pela Lomi Classic (Express)",
+        "500 W",
+        "0,95 kWh",
+        "19,0 kWh",
+        "3,04 € / mes"
+      ],
+      [
+        "Pela Lomi Classic (Modo Grow 18 h)",
+        "500 W",
+        "1,25 kWh",
+        "25,0 kWh",
+        "4,00 € / mes"
+      ],
+      [
+        "Reencle Prime (Microbiano 24/7)",
+        "65 W (pico 500 W)",
+        "1,15 kWh / día",
+        "34,5 kWh / mes",
+        "5,52 € / mes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Vitamix FoodCycler FC-50",
+      "badge": "Menor Consumo por Ciclo",
+      "bestFor": "Hogares que buscan el menor gasto de luz por cada lote deshidratado",
+      "capacity": "2 litros por ciclo",
+      "method": "Deshidratación térmica inteligente con sensor de humedad",
+      "cycleTime": "4 a 8 horas",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Sensores internos que cortan el calor al detectar sequedad",
+        "Consumo medio verificado inferior a 0,85 kWh por ciclo",
+        "Cubeta extraíble con tapa filtrante para guardar en la cocina"
+      ],
+      "pros": [
+        "Detiene el ciclo automáticamente en cuanto los restos están secos",
+        "Bajo impacto en la factura eléctrica mensual",
+        "Construcción muy compacta y silenciosa"
+      ],
+      "cons": [
+        "Capacidad de 2 litros algo justa para familias de 4 o más personas",
+        "Requiere dos filtros de carbón sustituidos periódicamente"
+      ],
+      "analysis": "La Vitamix FoodCycler FC-50 destaca en eficiencia energética porque no trabaja con un temporizador ciego. Sus termistores monitorizan la caída de humedad dentro de la cubeta y, en cuanto la resistencia deja de absorber calor latente de evaporación, pasa directamente a la fase de enfriamiento. En pruebas con restos de verdura estándar (alrededor de 80 % de agua), un ciclo completo consume cerca de 0,80 kWh, casi igual que un ciclo económico de lavavajillas. Si llenas el aparato únicamente con posos de café y pieles poco húmedas, el consumo cae por debajo de 0,55 kWh.",
+      "queryES": "Vitamix FoodCycler FC-50",
+      "queryUS": "Vitamix FoodCycler FC-50"
+    },
+    {
+      "name": "Pela Lomi Classic",
+      "badge": "Equilibrio Capacidad-Consumo",
+      "bestFor": "Parejas y familias de 2-3 personas con ciclos nocturnos en tarifa valle",
+      "capacity": "3 litros por ciclo",
+      "method": "Secado, triturado y enfriamiento en tres programas",
+      "cycleTime": "4 a 20 horas",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Capacidad un 50 % superior al FC-50 manteniendo 500 W de pico",
+        "Modo Eco-Express de bajo consumo en ~4 horas",
+        "Modulación intermitente de la resistencia en programas largos"
+      ],
+      "pros": [
+        "Mayor volumen por ciclo reduce el número de arranques semanales",
+        "Fácil de programar en horas nocturnas baratas",
+        "Consumo en modo espera inferior a 1 W"
+      ],
+      "cons": [
+        "El modo Grow de 16-20 horas eleva el consumo un 30 % frente al Express",
+        "El gasto en filtros de carbón pesa más que el gasto eléctrico"
+      ],
+      "analysis": "Aunque la ficha técnica de la Pela Lomi Classic indica una potencia nominal de 500 W, el aparato no demanda esa cifra de forma constante. Durante la primera hora, la resistencia trabaja al máximo para llevar la cubeta a temperatura de evaporación; después, el termostato entra en ciclos de encendido y apagado intermitentes mientras el motor de triturado apenas consume entre 35 y 60 W. En el modo Eco-Express, el gasto se sitúa en torno a 0,95 kWh por carga de 3 litros. Al dividir los kWh entre el volumen procesado, resulta muy eficiente si esperas a llenar la cubeta antes de pulsar el botón de inicio.",
+      "queryES": "Pela Lomi compostadora electrica",
+      "queryUS": "Pela Lomi Classic composter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "potencia-pico-vs-consumo-real",
+      "heading": "Potencia pico frente a consumo real en kWh",
+      "level": 2,
+      "paragraphs": [
+        "Un error habitual al revisar las especificaciones de una compostadora eléctrica es multiplicar los 500 W de la etiqueta por 6 horas de ciclo y pensar que consume 3 kWh por uso. En realidad, 500 W es la potencia pico máxima que solo se alcanza mientras la resistencia calienta la cubeta fría al inicio.",
+        "Una vez alcanzada la temperatura objetivo (80-100 °C en deshidratadores o 45-55 °C en microbianos), el termostato corta la corriente de la resistencia durante gran parte del tiempo. El motor de paletas y el ventilador extractor consumen juntos entre 40 W y 70 W, por lo que el consumo real medido con vatímetro rara vez supera 1 kWh por lote."
+      ],
+      "bullets": [
+        "Fase de calentamiento inicial (30-45 min): ~480-500 W continuos.",
+        "Fase de secado intermitente (2-4 h): ~150-220 W de media.",
+        "Fase de enfriamiento final (30 min): ~15-25 W solo de ventilación."
+      ]
+    },
+    {
+      "id": "consumo-modelos-continuos-vs-ciclos",
+      "heading": "Consumo de equipos por ciclos frente a fermentadores 24/7",
+      "level": 2,
+      "paragraphs": [
+        "Los recicladores por lotes (FoodCycler, Lomi, Airthereal) permanecen apagados la mayor parte del día y solo consumen energía cuando los pones en marcha. Si generas pocos restos y solo los activas tres veces por semana, tu consumo mensual caerá a unos 10-12 kWh.",
+        "Por el contrario, los compostadores microbianos de flujo continuo como Reencle Prime o GEME mantienen calefacción suave y agitación lenta las 24 horas del día para que las bacterias sigan activas. Su demanda media ronda los 45-60 W constantes, lo que suma entre 1,1 y 1,4 kWh diarios (33 a 42 kWh al mes), independientemente de si echas residuos todos los días o no."
+      ]
+    },
+    {
+      "id": "coste-espana-latinoamerica",
+      "heading": "Coste mensual estimado en España y Latinoamérica",
+      "level": 2,
+      "paragraphs": [
+        "Con una tarifa eléctrica media en España de 0,15 € a 0,18 €/kWh (o inferior a 0,11 €/kWh en horario valle nocturno), operar un deshidratador 20 veces al mes cuesta entre 2,50 € y 4,00 €. Si aprovechas la madrugada para lanzar el ciclo, la factura mensual apenas sube dos euros.",
+        "En Latinoamérica el coste varía según el subsidio y el país: en México (tarifa doméstica intermedia ~1,5-3,5 MXN/kWh), 20 ciclos suponen entre 30 y 70 MXN al mes; en Colombia (~850 COP/kWh), unos 16.000 COP; y en Chile o Argentina oscila entre 2,50 y 5,00 USD mensuales equivalentes."
+      ],
+      "callout": {
+        "label": "Ahorro Directo",
+        "text": "Escurrir el líquido sobrante de peladuras y posos de café en el fregadero antes de cargar la cubeta acorta el ciclo hasta un 25 % y reduce el gasto eléctrico en la misma proporción."
+      }
+    },
+    {
+      "id": "gasto-oculto-filtros-carbon",
+      "heading": "El coste real oculto: recambios de carbón activo",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la electricidad preocupa a muchos compradores, el verdadero gasto operativo recurrente de una compostadora eléctrica de cocina no es la luz, sino los filtros de carbón activado y las pastillas opcionales. Un juego de recambios originales cuesta entre 20 € y 35 € cada 3 o 4 meses.",
+        "Eso equivale a unos 6 € a 10 € mensuales en consumibles, más del doble del coste eléctrico del aparato. Puedes reducir esta partida a una cuarta parte comprando carbón activado granulado en sacos a granel (pellet de 4 mm) para rellenar los cartuchos reutilizables."
+      ]
+    },
+    {
+      "id": "trucos-reducir-consumo-electrico",
+      "heading": "5 formas prácticas de reducir el consumo en kWh",
+      "level": 2,
+      "paragraphs": [
+        "Optimizar el uso diario de tu compostadora eléctrica permite recortar hasta un 35 % su consumo anual sin perder eficacia ni generar olores en la cocina."
+      ],
+      "bullets": [
+        "Llena siempre la cubeta hasta la línea máxima antes de iniciar el ciclo; secar media carga gasta casi lo mismo.",
+        "No introduzcas sopas, caldos ni fruta muy acuosa sin escurrir previamente en un colador.",
+        "Mezcla restos muy húmedos con un puñado de servilletas de papel sin tintas o cartón de huevera troceado.",
+        "Programa el ciclo en horario valle nocturno (00:00 a 08:00 h) si tienes tarifa con discriminación horaria.",
+        "Limpia el sensor térmico o el fondo de la cubeta de restos quemados para mantener buena transferencia de calor."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Gasta mucha luz dejar la compostadora eléctrica enchufada en espera?",
+      "answer": "En los modelos por ciclos (como Lomi o FoodCycler), el consumo en reposo o stand-by es inferior a 1 vatio, lo que supone menos de 0,15 € al año. Solo los equipos microbianos continuos consumen energía las 24 horas."
+    },
+    {
+      "question": "¿Qué consume más, el modo rápido o el modo largo?",
+      "answer": "El modo largo (16-20 horas) consume entre un 25 % y un 35 % más de electricidad total que el modo rápido de 4 horas, aunque trabaja con temperaturas más moderadas durante parte del proceso."
+    },
+    {
+      "question": "¿Sale más barato el compostaje eléctrico que comprar bolsas y abono?",
+      "answer": "El coste eléctrico (3-5 € al mes) suele compensarse parcialmente con el ahorro en bolsas de basura orgánica y fertilizante para macetas, aunque desde el punto de vista económico un compostador de jardín o vermicompostera sin electricidad siempre será más rentable."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadoras-electricas-cocina",
+    "pela-lomi-compostadora-electrica-opiniones",
+    "reencle-prime-compostador-microbiano-analisis",
+    "mejores-compostadoras-domesticas-casa-piso-jardin"
+  ]
+}

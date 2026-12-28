@@ -1,0 +1,198 @@
+{
+  "id": 230,
+  "slug": "compostaje-en-piso-sin-balcon-mejores-metodos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "compostadoras-electricas",
+  "title": "Cómo Hacer Compost en un Piso sin Balcón ni Terraza",
+  "metaDescription": "Los 3 métodos probados para reciclar materia orgánica dentro de un apartamento urbano sin olores ni mosquitas: eléctrica, Bokashi y vermicompostaje.",
+  "primaryKeyword": "compostar en piso sin balcon",
+  "secondaryKeywords": [
+    "compostaje apartamento interior",
+    "hacer abono en departamento pequeno",
+    "reciclar organicos sin jardin"
+  ],
+  "searchIntentSummary": "Guía pilar informativa de compostaje en viviendas sin exterior.",
+  "amazonBrandsModels": [
+    "Skaza Bokashi Organko 2",
+    "Plastia Urbalive Worm Farm"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "0,5 m² de espacio interior",
+    "methodOrPhase": "Eléctrica, Bokashi o Lombrices",
+    "cycleOrTemp": "Cero olores en vivienda"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-23",
+  "publishedAt": "2027-03-23",
+  "updatedAt": "2027-03-23",
+  "readTime": "5 min de lectura",
+  "wordCount": 1194,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí puedes compostar dentro de un piso sin balcón ni terraza utilizando uno de estos tres métodos limpios de interior: una compostadora eléctrica de encimera (reduce el volumen un 85% en horas), un cubo hermético Bokashi bajo el fregadero o un vermicompostador de diseño como Plastia Urbalive. La clave para evitar olores y mosquitas es elegir el método según qué haces después con el abono.",
+  "comparisonTable": {
+    "caption": "Comparativa de los 3 métodos viables para compostar en un apartamento sin balcón",
+    "headers": [
+      "Método de interior",
+      "Espacio necesario",
+      "Admite carne y cocinados",
+      "Qué obtienes al final",
+      "Mantenimiento clave"
+    ],
+    "rows": [
+      [
+        "Compostadora eléctrica (Lomi / FoodCycler)",
+        "30 x 35 cm en encimera",
+        "Sí (huesos blandos y restos)",
+        "Polvo seco inodoro (pre-compost)",
+        "Cambiar carbón activado cada 3 meses"
+      ],
+      [
+        "Vermicompostador (Plastia Urbalive)",
+        "50 x 38 cm en rincón o cocina",
+        "No (solo vegetal crudo)",
+        "Humus de lombriz listo para macetas",
+        "Equilibrar con cartón seco"
+      ],
+      [
+        "Cubo Bokashi hermético",
+        "25 x 30 cm bajo fregadero",
+        "Sí (todo tipo de comida)",
+        "Pre-compost ácido + té fertilizante",
+        "Espolvorear salvado y enterrar después"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Plastia Urbalive Worm Farm",
+      "badge": "Abono Listo en Casa",
+      "bestFor": "Pisos con plantas de interior que buscan humus puro sin gastar electricidad",
+      "capacity": "2 bandejas apilables (ampliable)",
+      "method": "Vermicompostaje vertical con Eisenia fetida",
+      "cycleTime": "10 a 12 semanas por bandeja",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Diseño estético con patas de madera pensado para estar a la vista",
+        "Cero consumo eléctrico y cero ruido",
+        "Grifo inferior para drenar fertilizante líquido diluible"
+      ],
+      "pros": [
+        "Produce directamente el mejor abono sólido para plantas de interior",
+        "Sin olores cuando se mantiene la proporción de cartón troceado"
+      ],
+      "cons": [
+        "No admite restos de carne, pescado, salsas ni exceso de cebolla",
+        "Requiere un mínimo cuidado con la humedad en verano"
+      ],
+      "analysis": "Para apartamentos sin balcón pero con buenas plantas de interior, el vermicompostador Plastia Urbalive es la opción más autosuficiente. Al funcionar por biología pura en bandejas cerradas y ventiladas, no hace ruido, no consume vatios y convierte peladuras de fruta, restos de ensalada y posos de café en humus oscuro sin necesidad de enterrarlo en ningún jardín.",
+      "queryES": "Plastia Urbalive vermicompostador",
+      "queryUS": "Plastia Urbalive worm farm"
+    },
+    {
+      "name": "Skaza Bokashi Organko 2",
+      "badge": "Bajo Fregadero",
+      "bestFor": "Cocinas pequeñas que buscan fermentar todo tipo de restos sin olores",
+      "capacity": "9,6 litros",
+      "method": "Fermentación anaeróbica con salvado EM",
+      "cycleTime": "14 días de fermentación cerrada",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Cabe dentro de un mueble bajo el fregadero",
+        "Sello hermético que bloquea la entrada de mosquitas",
+        "Grifo inferior para extraer lixiviado semanal"
+      ],
+      "pros": [
+        "Admite restos cocinados, queso, pan y cítricos sin pudrirse",
+        "Ocupa muy poco espacio visual en la cocina"
+      ],
+      "cons": [
+        "Si no tienes plantas ni huerto comunitario, necesitas dónde entregar el fermentado",
+        "Requiere comprar salvado Bokashi periódicamente"
+      ],
+      "analysis": "El Skaza Bokashi Organko 2 es perfecto si tu prioridad es eliminar los olores del cubo de orgánica en un piso pequeño. Al fermentar en ausencia de oxígeno, bloquea por completo la aparición de moscas de la fruta. Eso sí, al vivir sin balcón debes planificar el destino final de la masa fermentada cada 15 días (por ejemplo, una maceta grande de tierra en el salón o un punto de compostaje comunitario del barrio).",
+      "queryES": "Skaza Bokashi Organko 2",
+      "queryUS": "Skaza Bokashi Organko 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "el-mito-del-olor-en-pisos-pequenos",
+      "heading": "Por qué un compostador de interior bien elegido no huele mal",
+      "level": 2,
+      "paragraphs": [
+        "El miedo número uno al plantearse compostar dentro de un apartamento sin balcón es convertir la cocina en un foco de mal olor o mosquitas del vinagre. Ese problema ocurre únicamente cuando los restos se pudren sin oxígeno en un cubo abierto convencional.",
+        "Los tres sistemas diseñados para interior atacan ese fallo de raíz: las compostadoras eléctricas secan y filtran el vapor con carbón activado; el Bokashi sella el cubo herméticamente y acidifica la mezcla con bacterias lácticas; y el vermicompostador procesa los restos tan rápido mediante lombrices y aireación pasiva que el aroma interior es simplemente el de tierra húmeda de bosque."
+      ]
+    },
+    {
+      "id": "metodo-1-compostadora-electrica",
+      "heading": "Opción 1: Compostadora eléctrica de encimera (cero bichos)",
+      "level": 2,
+      "paragraphs": [
+        "Equipos como Pela Lomi, Vitamix FoodCycler o Reencle Prime ocupan lo mismo que una panificadora y transforman 2 a 3 litros de restos de comida en un puñado de polvo seco e inerte en cuestión de horas. Es la solución más cómoda si no quieres tratar con lombrices ni insectos.",
+        "El material seco resultante no ocupa espacio, no atrae plagas y puede guardarse en un tarro durante meses hasta que lo mezcles al 10% en tus macetas, lo regales a un familiar con jardín o lo entregues en un huerto urbano."
+      ]
+    },
+    {
+      "id": "metodo-2-vermicompostaje-interior",
+      "heading": "Opción 2: Vermicompostaje silencioso en salón o pasillo",
+      "level": 2,
+      "paragraphs": [
+        "Las lombrices rojas californianas (Eisenia fetida) prefieren precisamente las temperaturas estables de un piso (entre 18 °C y 24 °C) antes que el calor extremo de un balcón en agosto. Un vermicompostador bien gestionado cabe en la esquina del lavadero o junto a una librería.",
+        "Para garantizar cero mosquitas en casa, entierra siempre los restos frescos bajo una capa de 3 cm de cartón de huevera humedecido o fibra de coco y coloca una manta de cáñamo transpirable encima de la bandeja superior."
+      ],
+      "bullets": [
+        "Corta las peladuras en trozos de 2-3 cm para que desaparezcan en pocos días.",
+        "Si ves agua en el fondo de la bandeja de trabajo, añade papel de periódico o cartón seco sin tinta.",
+        "Congela 24 horas las pieles de plátano o fruta muy madura antes de echarlas para eliminar huevos de mosca."
+      ]
+    },
+    {
+      "id": "metodo-3-bokashi-sin-jardin",
+      "heading": "Opción 3: Cubo Bokashi con fábrica de tierra en maceta grande",
+      "level": 2,
+      "paragraphs": [
+        "Mucha gente descarta el Bokashi por no tener jardín donde enterrar la masa fermentada cada dos semanas. Sin embargo, puedes montar una 'fábrica de tierra' dentro de un cajón plástico cerrado con tapa o en una maceta profunda de 40 litros junto a una ventana.",
+        "Solo tienes que mezclar una parte del fermentado Bokashi con dos partes de sustrato usado de macetas viejas, cubrir con 5 cm de tierra limpia arriba y esperar tres semanas. Las bacterias del suelo neutralizan la acidez y transforman los restos en tierra fértil sin olores."
+      ],
+      "callout": {
+        "label": "Dato Clave",
+        "text": "Si tu edificio o barrio cuenta con compostadores comunitarios o huertos urbanos, pregunta si aceptan restos pre-fermentados de Bokashi: suelen agradecerlos porque no atraen ratas."
+      }
+    },
+    {
+      "id": "como-elegir-segun-tu-vivienda",
+      "heading": "Cuál elegir según tu presupuesto y tiempo disponible",
+      "level": 2,
+      "paragraphs": [
+        "Si buscas pulsar un botón y olvidarte con cero contacto biológico, invierte en una compostadora eléctrica de encimera sabiendo que tendrás gasto periódico en electricidad y carbón activado.",
+        "Si prefieres gasto cero en luz y tienes una colección de plantas de interior que agradecerán humus vivo, el vermicompostador es el campeón indiscutible. Y si cocinas de todo y apenas tienes espacio fuera de un mueble bajo el fregadero, empieza con un cubo Bokashi."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se salen las lombrices por la noche si tengo el vermicompostador dentro de casa?",
+      "answer": "No, si el interior tiene humedad equilibrada (sin encharcamiento) y comida vegetal adecuada. Además, las lombrices huyen de la luz y buscan permanecer enterradas en el sustrato."
+    },
+    {
+      "question": "¿Cuánto gasta de luz una compostadora eléctrica en un piso?",
+      "answer": "Un ciclo completo de deshidratación y triturado consume entre 0,5 y 0,9 kWh, lo que equivale aproximadamente a unos 0,10 € a 0,20 € por ciclo dependiendo de tu tarifa eléctrica."
+    },
+    {
+      "question": "¿Qué hago con el humus si tengo pocas macetas en el piso?",
+      "answer": "Puedes guardarlo en bolsas transpirables durante meses sin que pierda propiedades, usarlo para renovar el sustrato cada primavera o regalarlo en bolsas a vecinos, colegios o huertos cercanos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadoras-electricas-cocina",
+    "pela-lomi-compostadora-electrica-opiniones",
+    "reencle-prime-compostador-microbiano-analisis",
+    "mejores-compostadoras-domesticas-casa-piso-jardin"
+  ]
+}

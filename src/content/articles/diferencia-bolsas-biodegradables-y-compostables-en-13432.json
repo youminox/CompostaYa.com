@@ -1,0 +1,201 @@
+{
+  "id": 158,
+  "slug": "diferencia-bolsas-biodegradables-y-compostables-en-13432",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bokashi-cubos-cocina",
+  "title": "Bolsas Biodegradables vs Compostables (EN 13432 y OK Home)",
+  "metaDescription": "Cómo leer los sellos oficiales para evitar bolsas oxodegradables que generan microplásticos en tu compost o en el contenedor marrón municipal.",
+  "primaryKeyword": "diferencia biodegradable y compostable",
+  "secondaryKeywords": [
+    "norma en 13432 bolsas",
+    "sello ok compost home",
+    "plastico oxodegradable peligro"
+  ],
+  "searchIntentSummary": "Guía educativa de certificaciones de envases y bolsas.",
+  "amazonBrandsModels": [
+    "BioBag Bolsas Compostables 10L",
+    "UNNI Bolsas Compostables 100%"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "EN 13432 (> 58 °C) vs OK Home (< 30 °C)",
+    "methodOrPhase": "Certificación real sin microplásticos",
+    "cycleOrTemp": "Degradación 90 % en 12 semanas (EN 13432)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-15",
+  "publishedAt": "2027-02-15",
+  "updatedAt": "2027-02-15",
+  "readTime": "6 min de lectura",
+  "wordCount": 1000,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Todo material compostable es biodegradable, pero no todo lo biodegradable es compostable. Una bolsa simplemente 'biodegradable' u 'oxodegradable' puede tardar décadas en desaparecer o fragmentarse en microplásticos tóxicos. Solo las bolsas certificadas bajo la norma EN 13432 (industrial) u OK Compost Home (doméstica) se transforman en agua, CO2 y biomasa sin dejar residuos.",
+  "comparisonTable": {
+    "caption": "Diferencias técnicas entre bolsas oxodegradables, compostables EN 13432 y OK Compost Home",
+    "headers": [
+      "Tipo de bolsa / Sello",
+      "Materia prima",
+      "¿Dónde se degrada?",
+      "¿Deja microplásticos?",
+      "Apta para contenedor marrón"
+    ],
+    "rows": [
+      [
+        "Compostable EN 13432 / ASTM D6400",
+        "Almidón vegetal (maíz, patata) o biopolímeros certificados",
+        "Planta industrial (> 58 °C en 12 semanas)",
+        "No (se convierte en agua, CO2 y humus)",
+        "Sí (obligatoria)"
+      ],
+      [
+        "OK Compost HOME (TÜV Austria)",
+        "Biopolímeros diseñados para baja temperatura",
+        "Compostador de jardín doméstico (20-30 °C) y planta",
+        "No",
+        "Sí"
+      ],
+      [
+        "Etiqueta genérica 'Biodegradable' sin norma",
+        "Variable (a menudo mezcla con plástico fósil)",
+        "No garantizado en plazos útiles",
+        "Riesgo alto",
+        "No recomendada sin sello oficial"
+      ],
+      [
+        "Oxodegradable / Oxo-biodegradable",
+        "Polietileno convencional + sales metálicas",
+        "Se fragmenta con luz y calor, no se composta",
+        "Sí (genera miles de microplásticos)",
+        "Prohibida (contaminante)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "BioBag Bolsas Compostables 10L",
+      "badge": "Certificación Europea EN 13432",
+      "bestFor": "Cubos de encimera para el contenedor marrón municipal en España y Europa",
+      "capacity": "10 litros por bolsa",
+      "method": "Película transpirable Mater-Bi",
+      "cycleTime": "Degradación en 10 a 45 días en compostaje activo",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Certificada bajo norma EN 13432 y sello OK Compost",
+        "Libre de polietileno y aditivos oxodegradables",
+        "Material microporoso que permite evaporar humedad"
+      ],
+      "pros": [
+        "Reduce condensación y mal olor en la cocina",
+        "Aceptada en todas las plantas de compostaje municipal",
+        "Resistencia probada frente a restos húmedos durante varios días"
+      ],
+      "cons": [
+        "Precio superior al de las bolsas de plástico gris",
+        "No debe llenarse con líquidos calientes"
+      ],
+      "analysis": "BioBag es una de las marcas más veteranas y fiables en Europa cuando buscas bolsas compostables reales con trazabilidad completa. Al estar fabricadas con materia prima vegetal Mater-Bi y contar con el sello EN 13432 impreso en cada unidad, garantizan al operador de la planta municipal y a tu propio jardín que no contienen polietileno oculto. Su transpirabilidad es una ventaja práctica clara frente a bolsas más cerradas: el vapor de agua sale ligeramente, evitando el charco maloliente en el fondo del cubo.",
+      "queryES": "BioBag bolsas compostables 10 litros EN 13432",
+      "queryUS": "BioBag Compostable Bags 2.6 Gallon"
+    },
+    {
+      "name": "UNNI Bolsas Compostables 100%",
+      "badge": "Doble Certificación EN 13432 + BPI",
+      "bestFor": "Cubos pequeños de 5 a 10 litros en América y Europa que buscan buen precio por rollo",
+      "capacity": "10 litros (2,6 galones)",
+      "method": "Almidón vegetal certificado",
+      "cycleTime": "45 a 90 días en compostaje",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Certificaciones BPI (ASTM D6400) y OK Compost Home en formatos específicos",
+        "Espesor de 0,7 mil resistente a desgarros",
+        "Sin olor a plástico ni tintas tóxicas"
+      ],
+      "pros": [
+        "Excelente relación cantidad-precio en packs múltiples",
+        "Cuentan con certificación real verificable en base de datos BPI/TÜV",
+        "Fondo sellado en estrella para soportar peso húmedo"
+      ],
+      "cons": [
+        "Menos transpirables que BioBag, por lo que conviene escurrir líquidos",
+        "Caducan si se almacenan más de un año en sitios húmedos y calurosos"
+      ],
+      "analysis": "Las bolsas UNNI de 2,6 galones (10 litros) son una alternativa muy popular en Amazon gracias a su doble respaldo de certificación estadounidense (BPI) y europea (TÜV Austria OK Compost). Tienen un tacto algo más grueso y elástico que otras bolsas económicas de almidón, soportando bien el peso de peladuras de patata o posos de café sin romperse al sacarlas del cubo.",
+      "queryES": "UNNI bolsas compostables 10 litros",
+      "queryUS": "UNNI 100% Compostable Trash Bags 2.6 Gallon"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-biodegradable-no-significa-compostable",
+      "heading": "Por qué 'biodegradable' es un término ambiguo que induce a error",
+      "level": 2,
+      "paragraphs": [
+        "Casi cualquier material orgánico —e incluso ciertos plásticos modificados— puede anunciarse como 'biodegradable' porque la palabra no fija un plazo ni unas condiciones concretas. Un tronco de madera tarda 20 años en biodegradarse, y un envase con aditivos químicos puede tardar décadas sin integrarse en el suelo.",
+        "El término 'compostable', en cambio, está estrictamente regulado: exige que el material se desintegre físicamente, se biodegrade químicamente en un plazo acotado (normalmente 12 semanas en planta) y no deje metales pesados ni ecotoxicidad en el humus resultante, permitiendo germinar plantas sin daños."
+      ]
+    },
+    {
+      "id": "peligro-de-las-bolsas-oxodegradables",
+      "heading": "El engaño del plástico oxodegradable y los microplásticos",
+      "level": 2,
+      "paragraphs": [
+        "Durante años se vendieron bolsas verdes etiquetadas como '100 % degradables' u 'oxo-biodegradables'. En realidad son polietileno convencional derivado del petróleo al que se añaden sales metálicas pro-oxidantes. Con el sol y el oxígeno, la bolsa se rompe en miles de escamas invisibles, pero no desaparece: se convierte en microplásticos persistentes.",
+        "Por este motivo, la Unión Europea prohibió los plásticos oxodegradables y las plantas de compostaje los rechazan de plano."
+      ],
+      "callout": {
+        "label": "Cómo detectarlas al instante",
+        "text": "Si en la caja de bolsas solo pone 'Biodegradable' o 'Eco-friendly' sin ningún número de norma (EN 13432 o ASTM D6400) ni logotipo oficial de TÜV Austria o BPI, no la uses para orgánica ni la metas en tu compostador."
+      }
+    },
+    {
+      "id": "norma-en-13432-frente-a-ok-compost-home",
+      "heading": "EN 13432 (industrial) frente a OK Compost Home (jardín)",
+      "level": 2,
+      "paragraphs": [
+        "La norma europea EN 13432 certifica que la bolsa es apta para plantas industriales de compostaje (como las que reciben el contenedor marrón), donde la masa alcanza 58 a 70 °C con volteo mecánico y aireación forzada.",
+        "Si tu objetivo es meter la bolsa directamente en tu compostador casero de jardín o vermicompostador de lombrices —que trabajan a temperatura ambiente entre 15 y 35 °C—, busca el sello 'OK Compost HOME'. Garantiza que la película se deshace sin necesitar calor industrial."
+      ]
+    },
+    {
+      "id": "como-almacenar-bolsas-compostables-sin-que-caduquen",
+      "heading": "Caducidad y almacenaje: por qué las bolsas compostables se debilitan con el tiempo",
+      "level": 2,
+      "paragraphs": [
+        "Al estar hechas de polímeros vegetales sensibles a la humedad y al calor, las bolsas compostables tienen vida útil limitada. Si guardas un paquete de reserva debajo del fregadero junto a tuberías calientes o en un garaje húmedo durante dos años, notarás que se vuelven quebradizas y se rasgan al abrirlas.",
+        "Compra rollos para un consumo de 6 a 12 meses y guárdalos en un cajón fresco, seco y alejado de la luz solar directa."
+      ]
+    },
+    {
+      "id": "consejos-para-que-no-goteen-en-el-cubo-de-cocina",
+      "heading": "Trucos para usar bolsas compostables sin que se rompan por humedad",
+      "level": 2,
+      "paragraphs": [
+        "La transpirabilidad que evita malos olores también hace que el fondo pierda resistencia si acumula caldo o posos empapados durante cinco días. Coloca una servilleta de papel usada en la base de la bolsa nueva, escurre los restos en el colador del fregadero antes de tirarlos y vacía el cubo cada 2 o 3 días en verano."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo tirar bolsas compostables al contenedor amarillo de envases?",
+      "answer": "No. Las bolsas compostables contaminan el reciclaje de polietileno y PET del contenedor amarillo. Deben ir al contenedor marrón de orgánica (o al gris si tu municipio aún no tiene quinto contenedor)."
+    },
+    {
+      "question": "¿Las bolsas de fruta compostables del supermercado sirven para el cubo de orgánica?",
+      "answer": "Sí, casi todas las que entregan los supermercados españoles cumplen la norma EN 13432 (llevan el sello impreso) y son perfectas para reutilizar en el cubo de cocina."
+    },
+    {
+      "question": "¿Cuánto tarda en degradarse una bolsa EN 13432 si la entierro en el jardín?",
+      "answer": "En tierra fría sin compostaje caliente puede tardar de 6 meses a más de un año. Para compostador doméstico, prioriza bolsas con sello OK Compost Home o trocéalas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadoras-bokashi-cocina",
+    "mejores-cubos-compost-encimera-filtro-carbon",
+    "skaza-bokashi-organko-2-opiniones",
+    "hozelock-bokashi-kitchen-composter-16l"
+  ]
+}

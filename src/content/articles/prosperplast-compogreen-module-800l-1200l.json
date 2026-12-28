@@ -1,0 +1,217 @@
+{
+  "id": 113,
+  "slug": "prosperplast-compogreen-module-800l-1200l",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "compostadores-jardin",
+  "title": "Prosperplast Compogreen Module 800L y 1200L: Análisis",
+  "metaDescription": "¿Necesitas varios compartimentos en tu parcela? Analizamos el sistema modular de 2 y 3 cuerpos Prosperplast (800L–1600L) para grandes podas.",
+  "primaryKeyword": "prosperplast compogreen module 800l",
+  "secondaryKeywords": [
+    "compogreen module 800l",
+    "compogreen 1200l opiniones",
+    "compostador modular 3 camaras",
+    "compostador 1000 litros"
+  ],
+  "searchIntentSummary": "Reseña comercial del sistema modular Prosperplast Module.",
+  "amazonBrandsModels": [
+    "Prosperplast Compogreen Module 800L",
+    "AL-KO Jumbo 800",
+    "Graf Garantia Thermo-King 900L"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "800 L / 1200 L / 1600 L",
+    "methodOrPhase": "Sistema modular multicámara en suelo",
+    "cycleOrTemp": "Rotación continua (3-6 meses)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-24",
+  "publishedAt": "2027-01-24",
+  "updatedAt": "2027-01-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1454,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Prosperplast Compogreen Module (800 L en 2 módulos o 1.200 L en 3 módulos) es la solución más económica en Amazon para organizar el compostaje por fases en parcelas medianas y grandes. Aunque sus paredes de polipropileno son más delgadas y menos aislantes que las del Graf Thermo-King 900L o el AL-KO Jumbo 800, su diseño multicámara facilita voltear y madurar lotes sin mezclar restos frescos.",
+  "comparisonTable": {
+    "caption": "Comparativa de compostadores de gran volumen: Prosperplast Module vs AL-KO Jumbo y Graf Thermo-King",
+    "headers": [
+      "Modelo",
+      "Capacidad",
+      "Configuración",
+      "Espesor / Aislamiento",
+      "Mejor uso"
+    ],
+    "rows": [
+      [
+        "Prosperplast Compogreen Module",
+        "800 L / 1.200 L",
+        "2 o 3 módulos conectados",
+        "Polipropileno estándar ligero",
+        "Presupuesto ajustado y flujo por fases"
+      ],
+      [
+        "AL-KO Jumbo 800",
+        "800 L",
+        "Cuerpo octogonal único ancho",
+        "Plástico reciclado robusto",
+        "Grandes volúmenes de césped y hojas"
+      ],
+      [
+        "Graf Garantia Thermo-King 900L",
+        "900 L",
+        "Cuerpo único térmico",
+        "Thermolen aislante de doble pared",
+        "Climas fríos y máxima durabilidad"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Prosperplast Compogreen Module 800L",
+      "badge": "Mejor Multicámara Económico",
+      "bestFor": "Huertos y jardines de 400 a 1.500 m² que quieren separar compost fresco de compost en maduración",
+      "capacity": "800 L (2 módulos) / 1.200 L (3 módulos) / 1.600 L",
+      "method": "Compostaje estático aeróbico en serie de compartimentos",
+      "cycleTime": "3 a 6 meses con traspaso entre cámaras",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Estructura modular ampliable de 2, 3 o 4 cuerpos de 400 L cada uno",
+        "Tapas superiores independientes con pestillo de cierre",
+        "Compuertas inferiores deslizantes en cada módulo para extracción"
+      ],
+      "pros": [
+        "Coste por litro imbatible frente a arcones térmicos de una pieza",
+        "Permite llenar un módulo mientras el otro madura sin contaminarse",
+        "Montaje rápido por encaje de clips sin necesidad de tornillería compleja"
+      ],
+      "cons": [
+        "Paredes plásticas algo finas que pueden flexar si no se apoya sobre suelo nivelado",
+        "Aislamiento térmico básico en zonas con heladas severas",
+        "Sin malla antiroedores en la base (conviene añadirla aparte)"
+      ],
+      "analysis": "El Prosperplast Compogreen Module resuelve un problema habitual en parcelas grandes: cuando tienes un solo arcón de 800 o 900 litros, siempre terminas echando restos frescos encima del compost que lleva meses madurando. Al dividir el volumen en dos módulos de 400 litros (800 L totales) o tres módulos (1.200 L), puedes dedicar la primera cámara al acopio diario, la segunda al curado activo y la tercera a almacenar compost ya maduro listo para el huerto. Su punto débil es la ligereza de sus paneles: funciona muy bien si se monta sobre tierra nivelada y se fijan las estacas o se refuerzan las esquinas con bridas si vives en zona ventosa. Para clima mediterráneo o templado, su relación entre capacidad modular y precio es difícil de superar.",
+      "queryES": "Prosperplast Compogreen Module 800L",
+      "queryUS": "Prosperplast Compogreen 800L"
+    },
+    {
+      "name": "AL-KO Jumbo 800",
+      "badge": "Gran Boca Única",
+      "bestFor": "Quienes prefieren un solo arcón ancho para vaciar carretillas enteras de hojas y césped",
+      "capacity": "800 litros",
+      "method": "Compostador estático octogonal de gran base",
+      "cycleTime": "3 a 5 meses",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Formato octogonal estable de gran diámetro superior",
+        "Ranuras de ventilación integradas en todos los paneles",
+        "Tapas divididas para carga cómoda"
+      ],
+      "pros": [
+        "Más fácil de remover con aireador o horca al no tener paredes divisorias estrechas",
+        "Plástico más grueso y rígido que la gama básica de Prosperplast",
+        "Buena estabilidad frente al viento por su geometría ancha"
+      ],
+      "cons": [
+        "Un solo compartimento: mezcla restos nuevos con antiguos",
+        "Ocupa una huella circular amplia en el jardín"
+      ],
+      "analysis": "El AL-KO Jumbo 800 apuesta por una cámara única de gran anchura en lugar de módulos estrechos. Si tu prioridad es volcar bolsas de cortacésped y hojas de otoño con rapidez y poder meter una pala ancha para remover, su formato octogonal resulta más cómodo que un módulo estrecho, aunque pierdas la separación por fases del Compogreen Module.",
+      "queryES": "AL-KO Jumbo 800 compostador",
+      "queryUS": "AL-KO Jumbo 800 composter"
+    },
+    {
+      "name": "Graf Garantia Thermo-King 900L",
+      "badge": "Mejor Aislamiento",
+      "bestFor": "Jardines grandes en zonas frías que buscan compostaje rápido y máxima vida útil",
+      "capacity": "900 litros",
+      "method": "Compostaje termófilo en arcón de pared aislante",
+      "cycleTime": "2,5 a 4 meses",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Fabricado en Thermolen espumado resistente a heladas y rayos UV",
+        "Sistema de bloqueo Easy-Lock resistente al viento",
+        "Dos compuertas frontales amplias y tapa con posición verano/invierno"
+      ],
+      "pros": [
+        "Mantiene el calor del núcleo mucho mejor que cualquier panel fino",
+        "Rigidez estructural sobresaliente que no se deforma con los años",
+        "Base opcional antiroedores disponible a medida"
+      ],
+      "cons": [
+        "Precio dos o tres veces superior al Prosperplast Compogreen 800L",
+        "Cámara única sin separación interna de lotes"
+      ],
+      "analysis": "El Graf Garantia Thermo-King 900L es el referente en calidad constructiva dentro de los compostadores cercanos al metro cúbico. Si vives en zonas de inviernos duros o buscas un arcón para 15 años sin que las pestañas se agrieten al sol, la inversión extra en Thermolen se nota desde el primer montaje.",
+      "queryES": "Graf Garantia Thermo King 900L",
+      "queryUS": "Graf Thermo King 900L"
+    }
+  ],
+  "sections": [
+    {
+      "id": "flujo-de-trabajo-800l-vs-1200l",
+      "heading": "Cómo organizar el flujo de trabajo en 2 módulos (800L) o 3 módulos (1200L)",
+      "level": 2,
+      "paragraphs": [
+        "La ventaja real del sistema Compogreen Module no es solo sumar litros, sino trabajar en rotación como hacen los compostadores profesionales de tres cajones de madera. Con la versión de 800 litros (dos módulos), llenas la cámara 1 durante 2 o 3 meses hasta el borde. Cuando está llena, pasas a alimentar la cámara 2 y dejas la primera en reposo y maduración sin tocarla, salvo algún riego si el verano es seco.",
+        "Con la versión de 1.200 litros (tres módulos), añades un paso intermedio muy eficiente: la cámara 1 recibe los aportes diarios, tras 6-8 semanas volteas su contenido hacia la cámara 2 (aireándolo por completo en el traspaso) y la cámara 3 actúa como almacén de compost maduro listo para tamizar y repartir en el huerto."
+      ],
+      "bullets": [
+        "800 L (2 módulos): suficiente para parcelas de 300 a 800 m² con huerto familiar.",
+        "1.200 L (3 módulos): ideal para 800 a 2.000 m² o jardines con muchos árboles caducifolios.",
+        "1.600 L (4 módulos): recomendado para fincas grandes o uso compartido entre vecinos."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Antes de montar los módulos sobre la tierra, coloca una malla metálica galvanizada continua debajo de toda la huella; evitarás que topillos o ratas excaven galerías entre un módulo y otro."
+      }
+    },
+    {
+      "id": "montaje-rigidez-y-resistencia-al-viento",
+      "heading": "Montaje por encaje, rigidez real y refuerzos recomendados",
+      "level": 2,
+      "paragraphs": [
+        "Prosperplast utiliza un sistema de paneles ligeros que se ensamblan mediante ranuras y clips plásticos sin herramientas. El montaje completo de 2 o 3 cuerpos lleva menos de media hora, aunque conviene hacerlo en un día templado para que el plástico sea más flexible y las pestañas encajen sin romperse.",
+        "Debido a su menor espesor frente a marcas alemanas como Graf, si instalas el Compogreen Module en una zona muy expuesta al viento o con terreno irregular, las tapas superiores pueden abrirse o los paneles centrales abombarse ligeramente cuando el módulo está lleno. Un truco sencillo y barato consiste en pasar una brida de nylon negra resistente a rayos UV en las esquinas superiores y colocar un pequeño ladrillo o gancho elástico sobre las tapas en días de temporal."
+      ]
+    },
+    {
+      "id": "ventilacion-y-cosecha-por-compuertas",
+      "heading": "Ventilación lateral y cosecha por las trampillas inferiores",
+      "level": 2,
+      "paragraphs": [
+        "Cada módulo incorpora pequeñas hendiduras de aireación en las paredes y una trampilla deslizante en la base para sacar el compost maduro. En la práctica, las trampillas inferiores son útiles para extraer pequeñas paladas para macetas, pero cuando necesites vaciar un módulo entero para preparar los bancales de primavera, lo más rápido y cómodo es desenganchar la pared frontal o levantar el cuerpo ligero vacío tras traspasar la capa superior."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo elegir Prosperplast Compogreen Module frente a rivales de gran volumen",
+    "paragraphs": [
+      "El Prosperplast Compogreen Module de 800L o 1200L es la compra más inteligente si tienes un jardín mediano o grande, quieres trabajar con rotación real de lotes en varias cámaras y buscas la máxima capacidad posible gastando poco presupuesto. Por lo que cuesta un solo compostador térmico de 400 litros de gama alta, aquí obtienes tres compartimentos conectados de 1.200 litros totales.",
+      "Por el contrario, si vives en una zona de montaña con inviernos muy fríos y vientos fuertes, o prefieres un plástico grueso de alta rigidez que aguante golpes de carretilla y durará quince años intacto, te compensará invertir en el Graf Garantia Thermo-King 900L o en el AL-KO Jumbo 800."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los módulos del Prosperplast Compogreen están abiertos entre sí o separados?",
+      "answer": "Cada módulo tiene sus propias paredes laterales divisorias perforadas para ventilación, por lo que los residuos de un compartimento no se mezclan con el siguiente, manteniendo los lotes separados."
+    },
+    {
+      "question": "¿Se pueden comprar módulos extra más adelante para ampliar de 800L a 1200L?",
+      "answer": "En la mayoría de distribuidores se venden los kits cerrados de 800L (2 módulos), 1200L (3 módulos) y 1600L (4 módulos), siendo más económico comprar el tamaño definitivo desde el inicio."
+    },
+    {
+      "question": "¿Incluye suelo o base plástica el Compogreen Module?",
+      "answer": "No incluye suelo plástico, ya que está diseñado para apoyar directamente sobre tierra o césped y permitir la entrada de lombrices, bacterias y el drenaje natural del exceso de agua."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadores-jardin-exterior",
+    "graf-garantia-thermo-king-compostador-termico",
+    "keter-mega-composter-650l-analisis",
+    "prosperplast-compogreen-380l-analisis"
+  ]
+}

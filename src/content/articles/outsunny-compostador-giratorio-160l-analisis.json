@@ -1,0 +1,218 @@
+{
+  "id": 127,
+  "slug": "outsunny-compostador-giratorio-160l-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "compostadores-giratorios",
+  "title": "Outsunny Compostador Giratorio 160L: Análisis Calidad-Precio",
+  "metaDescription": "Analizamos el tambor rotativo Outsunny 160L en Amazon España: estructura de acero lacado, 2 compartimentos, ventilación y fallos habituales a vigilar.",
+  "primaryKeyword": "outsunny compostador giratorio 160l",
+  "secondaryKeywords": [
+    "outsunny 160l opiniones",
+    "compostador outsunny amazon",
+    "compostador giratorio barato espana",
+    "outsunny doble camara"
+  ],
+  "searchIntentSummary": "Análisis comercial del modelo Outsunny 160L.",
+  "amazonBrandsModels": [
+    "Outsunny Compostador Giratorio 160L",
+    "Vounot Compostador Giratorio 160L",
+    "FCMP Outdoor IM4000"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "160 litros (2 x 80 L)",
+    "methodOrPhase": "Tambor rotativo doble cámara",
+    "cycleOrTemp": "Compost listo en 4–8 semanas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-31",
+  "publishedAt": "2027-01-31",
+  "updatedAt": "2027-01-31",
+  "readTime": "7 min de lectura",
+  "wordCount": 1573,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Outsunny Compostador Giratorio de 160 litros es una de las opciones más económicas en Amazon España para compostar en terrazas, patios pavimentados o jardines pequeños sin contacto con el suelo. Su doble cámara permite llenar un lado mientras madura el otro, aunque sus paneles plásticos delgados y tornillería básica exigen un montaje cuidadoso y evitar sobrecargarlo de barro húmedo.",
+  "comparisonTable": {
+    "caption": "Comparativa de tambores rotativos de doble cámara (~140–160 L)",
+    "headers": [
+      "Modelo",
+      "Capacidad real",
+      "Material del tambor",
+      "Sistema de cierre",
+      "Altura libre inferior",
+      "Posicionamiento"
+    ],
+    "rows": [
+      [
+        "Outsunny Compostador Giratorio 160L",
+        "160 L (2 x 80 L)",
+        "Polipropileno (PP) multipanel",
+        "Puertas correderas con pestillo",
+        "~28 cm (cubo bajo)",
+        "Económico / Calidad-Precio ES"
+      ],
+      [
+        "Vounot Compostador Giratorio 160L",
+        "160 L (2 x 80 L)",
+        "PP reciclado con ranuras",
+        "Puertas correderas",
+        "~28 cm",
+        "Económico directo (gemelo)"
+      ],
+      [
+        "FCMP Outdoor IM4000",
+        "140 L (37 galones)",
+        "PP reciclado UV grueso",
+        "Puertas deslizantes reforzadas",
+        "~35 cm",
+        "Gama media-alta duradera"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Outsunny Compostador Giratorio 160L",
+      "badge": "Mejor Calidad-Precio ES",
+      "bestFor": "Hogares de 2 a 4 personas con patio, huerto urbano o jardín pequeño",
+      "capacity": "160 litros divididos en dos cámaras de 80 L",
+      "method": "Rotación manual sobre eje de acero con aletas mezcladoras internas",
+      "cycleTime": "4 a 8 semanas en temporada cálida",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Estructura tubular de acero con recubrimiento en polvo anticorrosión",
+        "Dos puertas correderas independientes (azul/naranja o negro según lote)",
+        "Orificios laterales de ventilación regulables y hendiduras de agarre"
+      ],
+      "pros": [
+        "Doble cámara real que permite compostaje continuo sin mezclar restos frescos con compost maduro",
+        "Mantiene a raya roedores, perros y evita cavar hoyos en el jardín",
+        "Precio muy competitivo frente a marcas canadienses o suecas"
+      ],
+      "cons": [
+        "Montaje lento con decenas de tornillos y tuercas (45–60 minutos)",
+        "Las puertas correderas pueden atascarse si queda fibra atrapada en la guía"
+      ],
+      "analysis": "El Outsunny 160L representa la puerta de entrada más popular al compostaje giratorio en España. Su diseño octogonal multipanel con aletas interiores rompe los grumos cada vez que giras el tambor cinco o seis vueltas cada dos días, acelerando la aireación sin necesidad de meter una horca ni hacer esfuerzo lumbar. Al estar dividido en dos cámaras de 80 litros mediante un panel central, llenas el lado izquierdo durante un mes; cuando está al 75 % de su capacidad, cierras esa compuerta para que madure sin interrupciones y empiezas a llenar el lado derecho. Sus puntos débiles propios del segmento económico son la rigidez moderada de las patas cuando el tambor supera los 50 kilos de material muy mojado y la posible oxidación de los tornillos si queda expuesto a lluvia constante sin protección. Aplicando una fina capa de grasa o vaselina en las guías de las puertas y protegiendo la tornillería, cumple con solvencia durante años.",
+      "queryES": "Outsunny compostador giratorio 160L",
+      "queryUS": "Outsunny Dual Chamber Tumbling Composter 42 Gallon"
+    },
+    {
+      "name": "Vounot Compostador Giratorio 160L",
+      "badge": "Alternativa Gemela",
+      "bestFor": "Quienes buscan exactamente el mismo formato según oferta puntual en Amazon",
+      "capacity": "160 litros (2 x 80 L)",
+      "method": "Tambor rotativo doble cámara",
+      "cycleTime": "4 a 8 semanas",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Dimensiones exteriores prácticamente idénticas (71 x 65 x 96 cm)",
+        "Chasis metálico en A con barras estabilizadoras",
+        "Aireación mediante rejillas laterales"
+      ],
+      "pros": [
+        "Misma versatilidad de doble cámara que el Outsunny",
+        "Suele incluir guantes de jardín en algunos packs promocionales"
+      ],
+      "cons": [
+        "Mismos puntos críticos en el montaje multipanel y ajuste de puertas",
+        "Instrucciones visuales algo escuetas"
+      ],
+      "analysis": "El Vounot 160L comparte prácticamente la misma arquitectura industrial que el Outsunny 160L, con ligeras variaciones en el color de las puertas y el diseño de las rejillas de ventilación. Ambos ofrecen un volumen neto idóneo para familias de 2 a 4 personas. La decisión entre Outsunny y Vounot suele reducirse al precio del día y al stock disponible en Amazon España: si encuentras uno 15 € más barato que el otro, la experiencia de compostaje será equivalente.",
+      "queryES": "Vounot compostador giratorio 160L",
+      "queryUS": "dual chamber compost tumbler 42 gallon"
+    },
+    {
+      "name": "FCMP Outdoor IM4000",
+      "badge": "Mayor Durabilidad",
+      "bestFor": "Jardines expuestos al sol intenso que priorizan plástico grueso de larga vida",
+      "capacity": "140 litros (37 galones)",
+      "method": "Rotación manual con panel divisor",
+      "cycleTime": "4 a 6 semanas",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Plástico 100 % reciclado posconsumo con inhibidores UV de alta resistencia",
+        "Estructura de acero galvanizado más rígida bajo carga",
+        "Fabricación norteamericana con repuestos disponibles"
+      ],
+      "pros": [
+        "Los paneles plásticos no se deforman ni se vuelven quebradizos tras varios veranos al sol",
+        "Puertas correderas más robustas y mejor selladas frente a la lluvia"
+      ],
+      "cons": [
+        "Capacidad ligeramente inferior (140 L frente a 160 L)",
+        "Precio notablemente más alto en Europa por importación"
+      ],
+      "analysis": "El FCMP Outdoor IM4000 es el referente de gama media-alta frente al Outsunny 160L. Aunque pierde 20 litros de volumen total, compensa con paneles de polipropileno bastante más gruesos y un tratamiento ultravioleta superior que soporta inviernos con heladas y veranos de 40 °C sin agrietarse. Si tu compostador va a estar a pleno sol todo el año y buscas una inversión para 8–10 años, el IM4000 justifica el sobreprecio; si lo vas a ubicar bajo un porche o en semisombra, el Outsunny 160L ofrece mucho mejor retorno por euro.",
+      "queryES": "FCMP Outdoor IM4000 compostador",
+      "queryUS": "FCMP Outdoor IM4000 Tumbling Composter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "montaje-y-trucos-para-evitar-fallos",
+      "heading": "Montaje del Outsunny 160L: trucos para que quede rígido y estanco",
+      "level": 2,
+      "paragraphs": [
+        "El Outsunny 160L llega desmontado en una caja plana con paneles octogonales que se atornillan entre sí. Dedica unos 50 minutos con calma y, si dispones de un atornillador eléctrico con limitador de par suave, ahorrarás mucho esfuerzo en la muñeca. No aprietes los tornillos de los paneles al máximo hasta haber encajado todo el cilindro; así evitarás tensiones que luego impidan deslizar las puertas.",
+        "Un detalle importante durante el ensamblaje es revisar las arandelas y el sentido del tabique divisor central. Si lo montas en una terraza con baldosas, coloca una bandeja plana o un cartón grueso debajo durante los primeros meses, ya que cuando llueve fuerte o añades mucha fruta húmeda pueden caer gotas oscuras de lixiviado por las rendijas inferiores."
+      ],
+      "bullets": [
+        "No llenes cada cámara más allá del 75 % de su volumen: necesita espacio vacío para que el material caiga y se mezcle al girar.",
+        "Aplica una gota de aceite o vaselina en los carriles plásticos de las puertas cada 3 meses."
+      ]
+    },
+    {
+      "id": "rendimiento-termico-y-control-de-bolas-de-compost",
+      "heading": "Rendimiento térmico y cómo evitar las 'bolas de barro' al girar",
+      "level": 2,
+      "paragraphs": [
+        "En un tambor de 80 litros por cámara, no esperes alcanzar los 65 °C de un compostador de jardín de 600 litros durante todo el invierno: la masa crítica es menor y pierde calor rápido por las paredes. En primavera y verano sí alcanza con facilidad entre 40 y 55 °C durante los primeros días tras un llenado equilibrado.",
+        "El problema clásico de cualquier compostador giratorio ocurre cuando echas restos de cocina muy húmedos y césped sin suficiente material marrón seco: al girar el tambor, la mezcla se compacta en bolas densas y pegajosas del tamaño de una pelota de tenis cuyo interior se vuelve anaeróbico. Para evitarlo, añade siempre el doble de volumen de material estructurante seco (cartón rasgado, viruta de madera sin tratar, hojas secas o fibra de coco) por cada cubo de restos frescos."
+      ],
+      "callout": {
+        "label": "Consejo de Vaciado",
+        "text": "La altura libre bajo el tambor Outsunny es de unos 28 cm. No cabe una carretilla estándar debajo: utiliza una caja baja de plástico o una lona extendida en el suelo para recoger el compost sin derramarlo."
+      }
+    },
+    {
+      "id": "durabilidad-al-exterior-y-mantenimiento",
+      "heading": "Durabilidad al sol y mantenimiento de la estructura metálica",
+      "level": 2,
+      "paragraphs": [
+        "El acero lacado de las patas aguanta bien en patios cubiertos o jardines secos, pero en zonas costeras o climas muy lluviosos los puntos de unión de los tornillos pueden mostrar óxido superficial tras el segundo invierno. Un repaso anual con spray protector o pintura antioxidante en las cabezas de los tornillos alarga la vida del bastidor.",
+        "En verano, si vives en zonas del sur de España o Latinoamérica con radiación intensa, evita dejar el tambor negro a pleno sol de tarde. Las paredes oscuras pueden recalentar el interior por encima de 65 °C y resecar el compost en 48 horas, deteniendo la actividad microbiana."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "¿Merece la pena comprar el Outsunny Compostador Giratorio 160L?",
+    "paragraphs": [
+      "El Outsunny 160L es una compra muy acertada para hogares de 2 a 4 personas que tienen un patio, terraza grande o jardín pequeño y quieren hacer compost limpio, rápido y sin roedores gastando lo mínimo posible. La doble cámara marca una gran diferencia práctica frente a los tambores de un solo compartimento, porque nunca te obliga a detener los aportes de cocina mientras esperas a que madure el lote anterior.",
+      "No es el modelo adecuado si tienes una parcela grande con mucho césped y restos de poda (para eso necesitas un compostador estático de suelo de 400 a 800 litros) ni si buscas un plástico ultragrueso de grado profesional para soportar 10 años bajo sol extremo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto peso soporta el tambor giratorio Outsunny 160L?",
+      "answer": "Aunque tiene 160 litros de volumen total, no conviene superar los 35–40 kg por cámara para girar el eje con comodidad y no forzar las patas metálicas. Llenar cada compartimento hasta un 70–75 % con mezcla esponjosa es el punto óptimo."
+    },
+    {
+      "question": "¿Puedo poner lombrices dentro de un compostador giratorio?",
+      "answer": "No es recomendable. Al girar el tambor, las lombrices sufren golpes y estrés, y en verano el tambor elevado puede superar los 35 °C y matarlas. Si quieres usar lombrices, elige una vermicompostera estática."
+    },
+    {
+      "question": "¿Cada cuántos días hay que girar el tambor?",
+      "answer": "En la cámara que estás llenando, basta con dar 4 o 5 vueltas cada 2 o 3 días para mezclar los restos nuevos con el material seco. En la cámara que está madurando, gíralo solo una vez por semana."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadores-giratorios-tambor",
+    "fcmp-outdoor-im4000-compostador-giratorio",
+    "joraform-jora-jk125-compostador-termico-giratorio",
+    "vivosun-compostador-giratorio-160l-analisis"
+  ]
+}

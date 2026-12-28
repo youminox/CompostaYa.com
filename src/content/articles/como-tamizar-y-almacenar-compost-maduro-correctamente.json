@@ -1,0 +1,194 @@
+{
+  "id": 286,
+  "slug": "como-tamizar-y-almacenar-compost-maduro-correctamente",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-aceleradores-compost",
+  "title": "Cómo Tamizar y Almacenar el Compost Maduro sin Perder Calidad",
+  "metaDescription": "Tamaño de malla según el uso (3 mm semilleros, 6 mm césped, 12 mm huerta), qué hacer con los restos gruesos rechazados y conservación en sacos.",
+  "primaryKeyword": "como tamizar y guardar compost",
+  "secondaryKeywords": [
+    "cernir composta casera",
+    "guardar abono organico meses",
+    "reutilizar gruesos del tamiz"
+  ],
+  "searchIntentSummary": "Guía práctica de acabado profesional del compost.",
+  "amazonBrandsModels": [
+    "Garland Rotary Soil Sieve",
+    "VIVOSUN Bolsas Compostaje PE"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Malla 3–12 mm",
+    "methodOrPhase": "Cribado y curado",
+    "cycleOrTemp": "Humedad 35–45%"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-20",
+  "publishedAt": "2027-04-20",
+  "updatedAt": "2027-04-20",
+  "readTime": "6 min de lectura",
+  "wordCount": 1169,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Tamizar el compost maduro separa los fragmentos leñosos sin descomponer y deja un abono fino listo según su destino: malla de 3–4 mm para semilleros, 6–8 mm para césped y macetas, y 12 mm para huerto. Para conservarlo meses sin matar su microbiología, guárdalo en sacos transpirables a la sombra con 35–45 % de humedad.",
+  "comparisonTable": {
+    "caption": "Guía de luz de malla recomendada según la aplicación agronómica del compost",
+    "headers": [
+      "Luz de malla",
+      "Textura obtenida",
+      "Uso principal",
+      "Rendimiento de cribado"
+    ],
+    "rows": [
+      [
+        "3–4 mm",
+        "Polvo fino tipo mantillo",
+        "Semilleros, bandejas alveolares y té de compost",
+        "Lento (requiere compost bien seco)"
+      ],
+      [
+        "6–8 mm",
+        "Gránulo fino homogéneo",
+        "Recebo de césped y mezcla de macetas",
+        "Equilibrado y rápido"
+      ],
+      [
+        "10–12 mm",
+        "Compost suelto con fibra corta",
+        "Bancales de huerta y frutales",
+        "Muy rápido incluso ligeramente húmedo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Garland Rotary Soil Sieve",
+      "badge": "Tamiz Más Práctico",
+      "bestFor": "Cernir grandes cantidades de compost sin cansar los brazos agitando",
+      "capacity": "Tambor rotatorio 40 cm",
+      "method": "Cribado mecánico con manivela",
+      "cycleTime": "20 litros en 3 minutos",
+      "priceRange": "€€",
+      "keySpecs": [
+        "Tambor de malla metálica reemplazable con manivela lateral",
+        "Se apoya directamente sobre la carretilla estándar de jardín",
+        "Plegable para guardar en poco espacio en el cobertizo"
+      ],
+      "pros": [
+        "Reduce a la mitad el esfuerzo frente a los tamices planos manuales",
+        "Separa piedras, ramitas y huesos de fruta con gran limpieza"
+      ],
+      "cons": [
+        "Si el compost está muy mojado (más del 55 % de humedad), tiende a apelmazar la malla",
+        "No incluye varios pasos de malla intercambiables en el kit básico"
+      ],
+      "analysis": "El Garland Rotary Soil Sieve transforma la tarea más pesada de la cosecha en un proceso fluido. Al colocarlo encima de una carretilla y girar la manivela, las paletas internas deshacen los terrones blandos de compost maduro contra la malla mientras los restos duros ruedan hasta caer por la boca opuesta. Es especialmente útil cuando vacías compostadores de 400 a 800 litros y necesitas cernir varias carretillas en una sola mañana sin sufrir dolor de muñecas ni espalda.",
+      "queryES": "Garland Rotary Soil Sieve tamiz compost",
+      "queryUS": "Garland Rotary Soil Sieve"
+    },
+    {
+      "name": "VIVOSUN Bolsas Compostaje PE",
+      "badge": "Almacenamiento Transpirable",
+      "bestFor": "Guardar compost maduro o curar tandas fuera del compostador principal",
+      "capacity": "130 litros por saco",
+      "method": "Saco de polietileno tejido transpirable",
+      "cycleTime": "Conservación 6–12 meses",
+      "priceRange": "€",
+      "keySpecs": [
+        "Polietileno tejido resistente al desgarro y radiación UV",
+        "Asas reforzadas y ventana inferior o tapa enrollable",
+        "Permite intercambio gaseoso mínimo evitando condensación estancada"
+      ],
+      "pros": [
+        "Ocupan poquísimo espacio vacías y aguantan varias temporadas",
+        "Evitan la asfixia anaeróbica típica de las bolsas de basura cerradas"
+      ],
+      "cons": [
+        "No deben dejarse a pleno sol de agosto si quieres conservar humedad microbiana",
+        "Conviene colocarlos sobre palé o grava para evitar pudrición del fondo"
+      ],
+      "analysis": "Las bolsas VIVOSUN de polietileno tejido ofrecen una solución ordenada y limpia para almacenar el compost ya tamizado cuando el huerto está ocupado con cultivos de verano y todavía no puedes esparcirlo. A diferencia de los sacos de plástico herméticos que atrapan condensación y generan mal olor en pocas semanas, su tejido permite respirar a las bacterias aeróbicas residuales mientras protege el abono del lavado por lluvias intensas.",
+      "queryES": "VIVOSUN bolsas compostaje jardin",
+      "queryUS": "VIVOSUN compost bags"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-esta-listo-compost-para-tamizar",
+      "heading": "Cómo saber si el compost está listo antes de pasarlo por la criba",
+      "level": 2,
+      "paragraphs": [
+        "Intentar tamizar compost a medio hacer es frustrante: los restos fibrosos húmedos obstruyen la malla en segundos y forman bolas pastosas. Antes de cernir, comprueba que el material tenga un color marrón oscuro uniforme, olor fresco a tierra de bosque húmeda y temperatura ambiente, señal de que la fase termófila ha concluido.",
+        "El truco de campo más eficaz consiste en airear o extender el compost cosechado bajo un cobertizo o lona durante 24 a 48 horas antes de tamizarlo. Cuando la humedad baja del 55 % habitual de fermentación hasta alrededor del 40 %, el compost se vuelve suelto, granuloso y atraviesa la malla con un simple movimiento."
+      ],
+      "bullets": [
+        "Color negro o chocolate oscuro sin restos reconocibles de cocina.",
+        "Olor limpio a mantillo forestal, nunca a amoniaco ni vinagre.",
+        "Temperatura igual a la del aire exterior."
+      ]
+    },
+    {
+      "id": "elegir-tamano-malla-segun-uso",
+      "heading": "Qué tamaño de malla elegir: 3 mm, 6 mm o 12 mm",
+      "level": 2,
+      "paragraphs": [
+        "No existe una única malla universal; el tamaño del orificio depende directamente de dónde vayas a aplicar el abono. Para semilleros delicados, césped recién resembrado o preparación de té de compost aireado, necesitas una textura fina de 3 a 6 mm que no entierre ni aplaste semillas diminutas.",
+        "En cambio, para bancales de huerta, parterres de arbustos o árboles frutales, usar una malla de 3 mm es perder el tiempo. Una criba de 10 a 12 mm retiene únicamente piedras, huesos de aguacate, cáscaras enteras y ramas gruesas, dejando pasar toda la fibra orgánica beneficiosa que mejora la estructura esponjosa del suelo."
+      ]
+    },
+    {
+      "id": "que-hacer-con-gruesos-rechazados",
+      "heading": "Qué hacer con el rechazo grueso que queda sobre el tamiz",
+      "level": 2,
+      "paragraphs": [
+        "El material leñoso que no atraviesa la malla nunca debe tirarse a la basura: es oro biológico para el siguiente ciclo de compostaje. Esos trozos de corteza, astillas y tallos duros están ya colonizados por hongos ligninolíticos y bacterias beneficiosas que acelerarán la nueva pila desde el primer día.",
+        "Devuelve todo el rechazo al fondo del compostador vacío o mézclalo entre las capas nuevas de residuos frescos de cocina. Además de actuar como inóculo microbiano gratuito, su rigidez física crea pequeños canales de aire que evitan que el nuevo compost se apelmace."
+      ],
+      "callout": {
+        "label": "Consejo de Huerta",
+        "text": "También puedes usar los gruesos del tamiz de 10–12 mm como acolchado superficial (mulching) alrededor de rosales, setos y frutales."
+      }
+    },
+    {
+      "id": "errores-al-almacenar-compost-maduro",
+      "heading": "Errores que degradan el compost guardado durante meses",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más destructivo al almacenar compost es dejarlo destapado a la intemperie bajo lluvias intensas: el agua percola a través del montón y lava los nitratos, el potasio soluble y los ácidos húmicos, dejando un residuo pobre. El segundo error opuesto es secarlo por completo al sol abrasador, lo que esteriliza gran parte de la flora microbiana.",
+        "Tampoco conviene cerrarlo herméticamente en bidones estancos o bolsas de plástico gruesas sin ventilación cuando todavía conserva un 45 % de humedad. Sin oxígeno disponible, la actividad residual pasa a anaeróbica y el abono desarrolla compuestos volátiles que pueden dañar raíces jóvenes al trasplantar."
+      ]
+    },
+    {
+      "id": "metodo-optimo-conservacion-en-sacos",
+      "heading": "Cómo conservarlo de 6 a 12 meses manteniendo su vida microbiana",
+      "level": 2,
+      "paragraphs": [
+        "El almacenamiento ideal combina oscuridad, sombra fresca y respiración controlada. Guarda el compost tamizado en sacos tejidos de polipropileno, arpillera o contenedores con tapa perforada, situados sobre un palé de madera para evitar que absorban agua del suelo.",
+        "Si el periodo de almacenamiento supera los tres meses en verano, revisa un saco al tacto cada cuatro o cinco semanas. Si notas que la capa superior se ha quedado completamente polvorienta y seca, humedece ligeramente con un pulverizador y cierra la boca del saco sin sellarla al vacío."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es obligatorio tamizar el compost antes de echarlo al huerto?",
+      "answer": "No es obligatorio para bancales de huerta ya establecidos: puedes aplicarlo sin cernir como acolchado superficial. Sin embargo, tamizar sí es muy recomendable para semilleros, macetas de interior y recebo de césped."
+    },
+    {
+      "question": "¿Cuánto tiempo aguanta el compost almacenado sin perder propiedades?",
+      "answer": "Bien guardado a la sombra, en sacos transpirables y con un 35–45 % de humedad, conserva su calidad estructural y carga microbiana activa durante 6 a 12 meses sin problemas."
+    },
+    {
+      "question": "¿Por qué salen mosquitas o brotes de semillas al almacenar compost?",
+      "answer": "Si brotan semillas o aparecen insectos dentro del saco, significa que el compost no alcanzó suficiente temperatura en el centro o aún le faltaban unas semanas de maduración. Déjalo curar un mes más en pila antes de embolsarlo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-aireadores-tamices-aceleradores-compost",
+    "como-hacer-te-de-compost-aireado-aact",
+    "diferencia-te-de-compost-extracto-y-lixiviado",
+    "purin-de-ortigas-casero-receta-y-dilucion"
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "id": 264,
+  "slug": "hojas-de-nogal-eucalipto-y-laurel-en-el-compost",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "compostadores-jardin",
+  "title": "Hojas de Nogal, Eucalipto y Laurel: Alelopatía y Tiempos",
+  "metaDescription": "La juglona del nogal y los aceites del eucalipto inhiben semillas si están frescos, pero se degradan completamente tras 6 meses de compostaje caliente.",
+  "primaryKeyword": "compostar hojas nogal eucalipto",
+  "secondaryKeywords": [
+    "juglona nogal compost",
+    "hojas eucalipto abono",
+    "plantas alelopaticas compost"
+  ],
+  "searchIntentSummary": "Guía botánica de hojas difíciles en jardines.",
+  "amazonBrandsModels": [
+    "REOTEMP Backyard 20\"",
+    "AL-KO Jumbo 800"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Máx. 15-20 % del volumen total",
+    "methodOrPhase": "Compostaje termófilo aeróbico",
+    "cycleOrTemp": "55-65 °C y 4 a 6 meses de curado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-09",
+  "publishedAt": "2027-04-09",
+  "updatedAt": "2027-04-09",
+  "readTime": "5 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí puedes compostar hojas de nogal negro o común, eucalipto y laurel, pero nunca debes usarlas frescas como acolchado directo en el huerto. Contienen compuestos alelopáticos (como la juglona o el eucaliptol) y ceras gruesas que frenan la germinación y la actividad bacteriana. Tritúralas, mézclalas por debajo del 20 % del volumen y somételas a compostaje caliente (55-65 °C) durante al menos 4 a 6 meses para neutralizarlas por completo.",
+  "comparisonTable": {
+    "caption": "Compuestos inhibidores, comportamiento en pila y tiempo seguro de compostaje",
+    "headers": [
+      "Especie vegetal",
+      "Compuesto principal",
+      "Riesgo en fresco",
+      "Tiempo recomendado de curado"
+    ],
+    "rows": [
+      [
+        "Nogal (Juglans nigra / regia)",
+        "Juglona (hidrojuglona)",
+        "Tóxico para tomates, patatas, pimientos y manzanos",
+        "6 meses (o 12 meses en pila fría)"
+      ],
+      [
+        "Eucalipto (Eucalyptus spp.)",
+        "Aceites esenciales (1,8-cineol) y taninos",
+        "Inhibe germinación y repele agua por cutícula cerosa",
+        "6 a 9 meses bien triturado"
+      ],
+      [
+        "Laurel común / Laurel cerezo",
+        "Ácido cianhídrico (trazas) y ceras foliares",
+        "Descomposición muy lenta si la hoja está entera",
+        "4 a 6 meses picado o pasado por cortacésped"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "REOTEMP Backyard 20\"",
+      "badge": "Control Térmico",
+      "bestFor": "Verificar que la pila alcanza los 55-65 °C necesarios para degradar la juglona",
+      "capacity": "Vástago de 50 cm (20 pulgadas)",
+      "method": "Termómetro bimetálico de lectura analógica",
+      "cycleTime": "Lectura en 30-45 segundos",
+      "priceRange": "€€",
+      "keySpecs": [
+        "Acero inoxidable de grado 304 resistente a humedad continua",
+        "Esfera hermética con zonas de temperatura marcadas (Steady / Active / Hot)",
+        "Punta reforzada para penetrar pilas densas de hojas trituradas"
+      ],
+      "pros": [
+        "Imprescindible para confirmar que el compostaje caliente está activo",
+        "Sin pilas ni electrónica sensible al agua de lluvia",
+        "Lectura clara a distancia gracias al dial de gran tamaño"
+      ],
+      "cons": [
+        "El vástago de 50 cm requiere cuidado al clavarlo en pilas con ramas gruesas",
+        "Precio superior al de sondas genéricas cortas"
+      ],
+      "analysis": "Cuando compostas hojas problemáticas como el nogal o el eucalipto, no basta con esperar al calendario: necesitas confirmar que el núcleo de la pila alcanza fase termófila por encima de 55 °C. El REOTEMP Backyard de 50 cm llega justo al centro de un compostador doméstico estándar y permite saber en segundos si la actividad microbiana está degradando eficazmente los aceites esenciales y la juglona o si la pila se ha quedado fría y requiere más nitrógeno y humedad.",
+      "queryES": "REOTEMP termometro compost 50 cm",
+      "queryUS": "REOTEMP Backyard Compost Thermometer 20 Inch"
+    },
+    {
+      "name": "AL-KO Jumbo 800",
+      "badge": "Gran Volumen",
+      "bestFor": "Parcelas con árboles grandes donde se acumulan muchos sacos de hoja cada otoño",
+      "capacity": "800 litros",
+      "method": "Compostaje estático aeróbico de gran masa",
+      "cycleTime": "4 a 8 meses según mezcla",
+      "priceRange": "€€€",
+      "keySpecs": [
+        "Geometría hexagonal de 800 litros que retiene el calor interno",
+        "Paredes gruesas de plástico reciclado resistentes a heladas",
+        "Dos amplias trampillas inferiores para extraer compost maduro"
+      ],
+      "pros": [
+        "Su gran masa térmica facilita mantener temperaturas altas en invierno",
+        "Permite diluir hojas difíciles con césped y restos de cocina sin saturar",
+        "Montaje sólido sin herramientas complejas"
+      ],
+      "cons": [
+        "Ocupa bastante espacio en el jardín (más de 1,2 m de diámetro)",
+        "No incluye malla antiroedores en la base"
+      ],
+      "analysis": "Uno de los mayores problemas al compostar hojas de nogal o eucalipto en compostadores pequeños de 200 o 300 litros es que no hay volumen suficiente para mantener el calor ni para diluirlas por debajo del 20 %. El AL-KO Jumbo 800 resuelve ambos obstáculos de golpe: su capacidad de 800 litros permite alternar capas de hojas picadas con abundante césped fresco o estiércol, generando la masa crítica necesaria para que el compostaje caliente trabaje durante semanas.",
+      "queryES": "AL-KO Jumbo 800 compostador",
+      "queryUS": "AL-KO Jumbo 800 composter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-la-alelopatia-y-por-que-importa",
+      "heading": "Qué es la alelopatía y cómo afecta a tu huerto",
+      "level": 2,
+      "paragraphs": [
+        "La alelopatía es una estrategia química natural mediante la cual ciertos árboles liberan sustancias a través de sus hojas, cortezas y raíces para impedir que otras plantas compitan por agua y luz bajo su copa. El ejemplo más estudiado es la juglona del nogal, especialmente concentrada en el nogal negro (Juglans nigra) y, en menor medida, en el nogal europeo (Juglans regia).",
+        "Si esparces hojas frescas de nogal directamente sobre bancales de solanáceas (tomates, pimientos, berenjenas o patatas), la juglona provoca marchitamiento rápido y muerte radicular. Algo similar ocurre con los aceites esenciales del eucalipto, que frenan la germinación de semillas pequeñas."
+      ],
+      "bullets": [
+        "La juglona afecta sobre todo a tomates, patatas, pimientos, azaleas y manzanos.",
+        "El eucalipto combina compuestos terpénicos con una hoja coriácea muy hidrófoba.",
+        "El laurel cerezo (Prunus laurocerasus) libera trazas cianogénicas al triturarse."
+      ]
+    },
+    {
+      "id": "como-degradan-los-microbios-estas-toxinas",
+      "heading": "Cómo degradan las bacterias y hongos la juglona y los aceites",
+      "level": 2,
+      "paragraphs": [
+        "La buena noticia biológica es que la juglona y el eucaliptol no son metales pesados persistentes: son moléculas orgánicas de carbono que diversas bacterias del suelo (como Pseudomonas) y hongos saprófitos utilizan como fuente de energía cuando hay oxígeno y humedad.",
+        "En un compostador bien aireado que alcance entre 55 y 65 °C, la degradación se acelera exponencialmente. En ensayos de compostaje doméstico, la toxicidad de la juglona desaparece en unas 4 a 6 semanas de fase activa, aunque por seguridad sanitaria y maduración completa conviene esperar de 4 a 6 meses antes de llevar ese abono al huerto."
+      ]
+    },
+    {
+      "id": "regla-del-triturado-y-porcentaje-maximo",
+      "heading": "Triturado previo y regla del 20 % máximo en la mezcla",
+      "level": 2,
+      "paragraphs": [
+        "Tanto el laurel como el eucalipto tienen una cutícula cerosa muy gruesa diseñada para no perder agua. Si echas estas hojas enteras al compostador, se apilan unas sobre otras formando láminas impermeables que bloquean el paso del oxígeno y tardan más de un año en deshacerse.",
+        "Pásalas primero por un cortacésped con cesta o por una biotrituradora para romper la cera superficial. Además, nunca llenes el compostador solo con ellas: mantenlas por debajo del 15-20 % del volumen total y compénsalas con abundante material verde rico en nitrógeno (césped, posos de café, restos de cocina)."
+      ],
+      "callout": {
+        "label": "Prueba del Berro",
+        "text": "Antes de usar un compost con mucho nogal o eucalipto en semilleros, haz el test del berro: siembra 10 semillas de berro o rábano sobre una muestra húmeda en un tarro; si germinan más del 80 % en 5 días, el compost es totalmente seguro."
+      }
+    },
+    {
+      "id": "alternativa-pila-separada-de-mantillo-de-hojas",
+      "heading": "Alternativa práctica: el mantillo de hojas en pila separada",
+      "level": 2,
+      "paragraphs": [
+        "Si en otoño recoges decenas de bolsas de hojas de nogal o eucalipto y no quieres arriesgar tu compostador principal de cocina, crea una pila secundaria exclusiva con malla metálica o sacos negros perforados y húmedos.",
+        "En esa pila fría dominarán los hongos en lugar de las bacterias. Aunque tardará entre 9 y 12 meses en convertirse en mantillo oscuro y desmenuzable, transcurrido ese tiempo habrá perdido su efecto alelopático y tendrás un acondicionador de suelo extraordinario para arbustos y parterres."
+      ]
+    },
+    {
+      "id": "uso-en-vermicompostadoras-precaución",
+      "heading": "¿Se pueden echar hojas de eucalipto o nogal a las lombrices?",
+      "level": 2,
+      "paragraphs": [
+        "En una vermicompostadora doméstica de bandejas conviene evitarlas en fresco. El espacio es reducido, no hay fase termófila caliente y los aceites esenciales del eucalipto o los fenoles del nogal resultan irritantes para la piel sensible de la lombriz roja californiana (Eisenia fetida).",
+        "Si quieres usarlas como lecho de carbono para tus lombrices, asegúrate de que procedan de una pila ya pre-compostada o de mantillo viejo de al menos seis meses de antigüedad."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El compost con hojas de eucalipto acidifica demasiado la tierra del huerto?",
+      "answer": "Al principio los taninos pueden bajar ligeramente el pH, pero una vez completado el compostaje y la maduración de 6 meses, el humus resultante tiende hacia un pH neutro (entre 6,5 y 7,2) apto para casi cualquier cultivo."
+    },
+    {
+      "question": "¿Puedo usar hojas de nogal secas directamente como acolchado en caminos?",
+      "answer": "En senderos de grava o bajo árboles adultos tolerantes no suele dar problema, pero evita colocarlas cerca de tomateras, pimientos, fresas o semilleros hasta que no hayan pasado por el compostador."
+    },
+    {
+      "question": "¿Cómo sé si el laurel que tengo en el jardín es laurel comestible o laurel cerezo?",
+      "answer": "El laurel noble (Laurus nobilis) tiene hojas algo onduladas y un aroma culinario intenso al frotarlas; el laurel cerezo (Prunus laurocerasus) tiene hojas más grandes, brillantes y carnosas y huele ligeramente a almendra amarga al romperse. Ambos deben triturarse antes de compostar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadores-jardin-exterior",
+    "graf-garantia-thermo-king-compostador-termico",
+    "keter-mega-composter-650l-analisis",
+    "prosperplast-compogreen-380l-analisis"
+  ]
+}

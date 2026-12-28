@@ -1,0 +1,202 @@
+{
+  "id": 214,
+  "slug": "cuanto-reduce-volumen-basura-compostadora-electrica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "compostadoras-electricas",
+  "title": "¿De Verdad Reducen un 80-90% la Basura Orgánica las Eléctricas?",
+  "metaDescription": "Desglose real por peso y volumen del agua evaporada en frutas, verduras y sobras de cocina, y cuánto ahorras en bolsas y bajadas al contenedor.",
+  "primaryKeyword": "cuanto reduce basura compostadora electrica",
+  "secondaryKeywords": [
+    "reduccion peso residuos organicos",
+    "ahorro basura compostaje electrico",
+    "cuanto abono sale de 1 kg"
+  ],
+  "searchIntentSummary": "Análisis cuantitativo del rendimiento de reducción de volumen.",
+  "amazonBrandsModels": [
+    "Vitamix FoodCycler Eco 5",
+    "Mill Food Recycler"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "75–88 % reducción volumen",
+    "methodOrPhase": "Evaporación y trituración",
+    "cycleOrTemp": "1 kg fresco → 150–250 g seco"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-15",
+  "publishedAt": "2027-03-15",
+  "updatedAt": "2027-03-15",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí, las compostadoras eléctricas deshidratadoras reducen realmente entre un 75 % y un 90 % el volumen y el peso de la basura orgánica doméstica, pero no por magia biológica sino por pura física: entre el 70 % y el 85 % del peso de frutas, verduras y sobras cocinadas es agua. Al evaporar esa humedad y triturar la fibra restante, 1 kg de restos frescos se convierte en 150 a 250 gramos de polvo seco e inodoro.",
+  "comparisonTable": {
+    "caption": "Reducción real estimada por tipo de residuo doméstico en una compostadora eléctrica",
+    "headers": [
+      "Tipo de residuo de cocina",
+      "Contenido de agua aprox.",
+      "Reducción real en peso",
+      "Peso final tras ciclo (por 1 kg)"
+    ],
+    "rows": [
+      [
+        "Frutas y verduras acuosas (sandía, lechuga, tomate)",
+        "88 – 94 %",
+        "85 – 90 %",
+        "100 – 150 g de polvo fino"
+      ],
+      [
+        "Peladuras mixtas (patata, zanahoria, manzana, café)",
+        "75 – 82 %",
+        "75 – 80 %",
+        "200 – 250 g de granulado"
+      ],
+      [
+        "Pan duro, pasta, arroz y restos cocinados",
+        "40 – 60 %",
+        "45 – 60 %",
+        "400 – 550 g de harina densa"
+      ],
+      [
+        "Cáscaras de huevo y huesos pequeños de pollo",
+        "5 – 15 %",
+        "10 – 20 % (solo volumen)",
+        "800 – 900 g triturados"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Vitamix FoodCycler Eco 5",
+      "badge": "Alto Volumen (5 L)",
+      "bestFor": "Familias que quieren reducir al mínimo las bajadas al contenedor con un ciclo nocturno",
+      "capacity": "5 litros por tanda",
+      "method": "Deshidratación térmica + molienda en granulado seco",
+      "cycleTime": "4 a 9 horas",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Reduce 5 litros de restos sueltos a unos 500–700 ml de granulado",
+        "Filtro de carbón activo rellenable económico",
+        "Sensor automático que adapta la duración al nivel de humedad"
+      ],
+      "pros": [
+        "Ahorra decenas de bolsas de basura orgánica cada trimestre",
+        "El sensor corta el ciclo en cuanto la carga está seca para no gastar luz extra",
+        "Producto final estable que puedes guardar meses en un tarro sin olor"
+      ],
+      "cons": [
+        "Si cargas solo pan o huesos, la reducción en peso es menor al 80 %",
+        "El residuo seco necesita mezclarse con tierra para terminar de compostar"
+      ],
+      "analysis": "El Vitamix FoodCycler Eco 5 ilustra perfectamente cómo funciona la reducción de volumen en el hogar real. Una cubeta llena hasta el borde con restos de ensalada, cáscaras de naranja, posos de café y pieles de patata pesa alrededor de 1,8 a 2,2 kg y ocupa 5 litros completos. Tras seis horas de ciclo automático nocturno, al abrir la tapa solo queda un vaso grande (unos 300–400 gramos) de material seco y desmenuzado que no atrae moscas ni gotea en la bolsa.",
+      "queryES": "Vitamix FoodCycler Eco 5",
+      "queryUS": "Vitamix FoodCycler Eco 5"
+    },
+    {
+      "name": "Mill Food Recycler",
+      "badge": "Gran Capacidad Continua",
+      "bestFor": "Hogares grandes que buscan acumular semanas de residuos secos en una sola cubeta",
+      "capacity": "Cubeta grande de ~10–12 L de material seco acumulado",
+      "method": "Secado y molienda automática nocturna por adición continua",
+      "cycleTime": "Ciclo automático cada noche",
+      "priceRange": "€€€€ / $$$$",
+      "keySpecs": [
+        "Permite añadir restos frescos cada día sobre lo ya deshidratado",
+        "Reduce semanas de basura orgánica de una familia a un cubo ligero",
+        "Control conectado y bloqueo de olores con filtración continua"
+      ],
+      "pros": [
+        "Puedes pasar 3 o 4 semanas sin vaciar la cubeta",
+        "Elimina por completo los líquidos lixiviados de la cocina",
+        "Ideal para cocinas amplias con alto volumen de restos diarios"
+      ],
+      "cons": [
+        "Precio y tamaño de suelo mucho mayores que una unidad de encimera",
+        "Disponibilidad principalmente enfocada al mercado norteamericano"
+      ],
+      "analysis": "El Mill Food Recycler lleva el concepto de reducción de volumen al formato de cubo de suelo continuo. Cada noche deshidrata y muele lo que hayas echado durante el día sobre el material ya seco de días anteriores, compactando el residuo orgánico de casi un mes entero de una familia en unos pocos kilos de granulado seco sin olor.",
+      "queryES": "Mill Food Recycler compostadora",
+      "queryUS": "Mill Food Recycler"
+    }
+  ],
+  "sections": [
+    {
+      "id": "de-donde-sale-ese-80-90-por-ciento-de-reduccion",
+      "heading": "La física detrás del 80-90 %: agua evaporada más aire eliminado",
+      "level": 2,
+      "paragraphs": [
+        "Cuando tiras peladuras de fruta, tallos de brócoli o restos de ensalada en una bolsa normal, casi todo lo que estás cargando hasta el contenedor es agua atrapada dentro de células vegetales y aire entre los trozos sueltos. Una sandía es un 92 % agua; una patata, un 79 %; y los posos de café recién hechos, alrededor de un 65 %.",
+        "Las compostadoras eléctricas deshidratadoras calientan la cubeta entre 70 °C y 120 °C con ventilación forzada para evaporar esa agua a través del filtro de carbón activo. Al mismo tiempo, sus cuchillas rompen las fibras secas convirtiendo hojas voluminosas y cáscaras huecas en un polvo denso. La suma de ambos efectos explica por qué el volumen cae entre un 75 % y un 90 % en una sola noche."
+      ],
+      "bullets": [
+        "Reducción por evaporación de agua: 70–85 % del peso original.",
+        "Reducción adicional por compactación mecánica: elimina los huecos de aire.",
+        "Excepción: si metes mucha pasta seca, pan o cáscaras de huevo, la reducción será del 30–50 %."
+      ]
+    },
+    {
+      "id": "impacto-real-en-bolsas-y-bajadas-al-contenedor",
+      "heading": "Cuánto ahorras en bolsas, olores y bajadas semanales a la calle",
+      "level": 2,
+      "paragraphs": [
+        "En un hogar medio de 3 personas se generan entre 1,5 y 2,5 kg de residuos orgánicos al día (unos 12–15 kg semanales). Sin compostadora, eso obliga a bajar el cubo cada 2 días para evitar líquidos en el fondo de la bolsa, mosquitas y malos olores, consumiendo entre 15 y 20 bolsas al mes.",
+        "Con una compostadora eléctrica de encimera, esos 15 kg semanales de basura húmeda se transforman en apenas 2,5–3 kg de material seco que puedes guardar en un bote hermético o usar en el jardín sin prisa. La basura general que queda en casa (envases y resto) pasa a ser completamente seca e inodora."
+      ],
+      "callout": {
+        "label": "Dato Práctico",
+        "text": "Si tienes jardín pero no quieres olores junto a la cocina, pasar los restos de carne o fruta muy húmeda por la eléctrica y echar el polvo seco resultante al compostador exterior reduce los roedores a cero."
+      }
+    },
+    {
+      "id": "por-que-las-microbianas-reducen-volumen-de-otra-forma",
+      "heading": "Deshidratadoras frente a compostadoras microbianas (Reencle / GEME)",
+      "level": 2,
+      "paragraphs": [
+        "Las máquinas microbianas como Reencle Prime o GEME también reducen alrededor de un 80–85 % del volumen inicial, pero mediante un mecanismo doble: evaporación suave de humedad a 45–55 °C más digestión biológica real por bacterias que liberan parte del carbono en forma de CO2 respiratorio.",
+        "La diferencia práctica es que en una microbiana el lecho húmedo permanece siempre activo dentro de la máquina y solo sacas el excedente cuando sube de nivel cada varias semanas, mientras que en una deshidratadora vacías el polvo seco al terminar cada ciclo."
+      ]
+    },
+    {
+      "id": "cuanto-cuesta-en-electricidad-reducir-ese-volumen",
+      "heading": "El coste oculto: electricidad y filtros frente a comodidad",
+      "level": 2,
+      "paragraphs": [
+        "Evaporar un litro de agua requiere energía térmica. Un ciclo completo de 5 horas en una deshidratadora doméstica consume entre 0,8 y 1,2 kWh. Con una tarifa eléctrica estándar europea o americana, eso supone entre 0,15 y 0,30 euros/dólares por ciclo, más el recambio periódico de carbón activo.",
+        "Por tanto, una compostadora eléctrica no es una herramienta de ahorro económico neto frente a un compostador gratuito de jardín, sino una inversión en higiene urbana, ausencia de olores en pisos sin terraza y reducción drástica de volumen de basura."
+      ]
+    },
+    {
+      "id": "como-aprovechar-el-polvo-seco-resultante",
+      "heading": "Qué hacer con el 15–20 % de granulado seco que queda",
+      "level": 2,
+      "paragraphs": [
+        "Ese 15–20 % restante concentra todos los minerales, proteínas y fibra vegetal del alimento original. Si tienes macetas o huerto, mézclalo siempre al 10 % con tierra o sustrato húmedo (nunca en capa gruesa pura encima) y espera dos semanas antes de plantar semillas para que los hongos y bacterias del suelo lo estabilicen.",
+        "Si no tienes plantas en casa, ese granulado seco pesa tan poco y ocupa tan poco espacio que puedes entregarlo en el contenedor marrón municipal o regalarlo en bolsas a un huerto urbano cercano."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿De 1 kilo de restos de fruta cuánto abono seco sale exactamente?",
+      "answer": "De 1 kg de restos mixtos de cocina (fruta, verdura y posos de café) suelen quedar entre 150 y 250 gramos de material seco granulado tras un ciclo estándar de deshidratación y molienda."
+    },
+    {
+      "question": "¿Por qué a veces mi compostadora eléctrica reduce menos del 70 %?",
+      "answer": "Ocurre cuando la carga contiene poca agua de origen: por ejemplo, mucho pan duro, arroz cocido, cáscaras de huevo, huesos o restos muy fibrosos. Cuanta más fruta y verdura fresca tenga la cubeta, mayor será el porcentaje de reducción."
+    },
+    {
+      "question": "¿El residuo que sale tras reducir el volumen es compost maduro listo para usar?",
+      "answer": "En las deshidratadoras térmicas (FoodCycler, Lomi, Sage), es biomasa orgánica seca y estable, no compost biológicamente maduro. Conviene mezclarlo con tierra (1 parte por 9 de sustrato) para que los microorganismos completen su transformación sin generar moho."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadoras-electricas-cocina",
+    "pela-lomi-compostadora-electrica-opiniones",
+    "reencle-prime-compostador-microbiano-analisis",
+    "mejores-compostadoras-domesticas-casa-piso-jardin"
+  ]
+}

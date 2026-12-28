@@ -1,0 +1,212 @@
+{
+  "id": 259,
+  "slug": "worm-factory-360-vs-vermihut-plus",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "vermicompostadoras-lombrices",
+  "title": "Worm Factory 360 vs VermiHut Plus: Comparativa de Torres",
+  "metaDescription": "Comparamos las dos torres apilables más valoradas de Amazon: ventilación, bandeja colectora, calidad de encaje, accesorios incluidos y precio final.",
+  "primaryKeyword": "worm factory 360 vs vermihut",
+  "secondaryKeywords": [
+    "worm factory o vermihut",
+    "comparativa torres lombrices",
+    "vermihut vs worm factory 360",
+    "mejor torre bandejas"
+  ],
+  "searchIntentSummary": "Comparativa directa Worm Factory 360 vs VermiHut Plus.",
+  "amazonBrandsModels": [
+    "Worm Factory 360",
+    "VermiHut Plus 5-Tray"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "4 bandejas vs 5 bandejas",
+    "methodOrPhase": "Migración vertical en torre",
+    "cycleOrTemp": "2–3 kg restos/semana"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-07",
+  "publishedAt": "2027-04-07",
+  "updatedAt": "2027-04-07",
+  "readTime": "7 min de lectura",
+  "wordCount": 1330,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Worm Factory 360 y VermiHut Plus son casi idénticas en concepto y huella, pero se diferencian en capacidad inicial, ventilación y precio: VermiHut Plus 5-Tray incluye 5 bandejas de serie y un diseño de tapa con rejilla anti-mosquitas más ventilado por un precio habitualmente inferior; Worm Factory 360 trae 4 bandejas de serie (ampliables a 6), un plástico reciclado muy grueso y un kit de inicio más completo con termómetro y accesorios.",
+  "comparisonTable": {
+    "caption": "Comparativa cara a cara: Worm Factory 360 vs VermiHut Plus 5-Tray",
+    "headers": [
+      "Parámetro",
+      "Worm Factory 360",
+      "VermiHut Plus 5-Tray",
+      "Ventaja"
+    ],
+    "rows": [
+      [
+        "Bandejas incluidas de serie",
+        "4 bandejas (ampliable a 6)",
+        "5 bandejas de serie",
+        "VermiHut Plus"
+      ],
+      [
+        "Dimensiones de huella",
+        "~41 x 41 cm (cuadrada)",
+        "~41 x 41 cm (cuadrada)",
+        "Empate"
+      ],
+      [
+        "Ventilación y anti-mosquitas",
+        "Tapa termo-ventilada",
+        "Rejilla superior V-board + manta coco",
+        "VermiHut Plus"
+      ],
+      [
+        "Rampa de rescate en base",
+        "Escalera de goma/plástico",
+        "Protector anti-ahogo en base",
+        "Empate"
+      ],
+      [
+        "Accesorios de arranque",
+        "Termómetro, rastrillo, pala, fibra coco",
+        "Manta coco, bloque coco, raspador, vaso",
+        "Worm Factory 360"
+      ],
+      [
+        "Precio habitual en Amazon",
+        "€€€ / $$$",
+        "€€ / $$",
+        "VermiHut Plus"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Worm Factory 360",
+      "badge": "Clásico robusto",
+      "bestFor": "Usuarios que valoran plástico grueso reciclado, buena guía de inicio y ampliación futura",
+      "capacity": "4 bandejas de trabajo (ampliable hasta 6 con bandejas extra)",
+      "method": "Migración vertical en torre cuadrada con grifo inferior",
+      "cycleTime": "Cosecha de humus cada 2–3 meses",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Estructura cuadrada de ~41 x 41 cm fabricada en EE. UU. con plástico reciclado",
+        "Incluye termómetro analógico de suelo, rastrillo de mano, pala y cama inicial",
+        "Base con escalerilla integrada para que las lombrices suban del colector"
+      ],
+      "pros": [
+        "Plástico muy sólido que encaja firme sin deformarse con los años",
+        "Kit de accesorios completo ideal si es tu primer vermicompostador",
+        "Gran disponibilidad de bandejas de ampliación individuales"
+      ],
+      "cons": [
+        "Trae 4 bandejas frente a las 5 del VermiHut por un precio mayor",
+        "La tapa ajusta más cerrada: si riegas demasiado puede condensar agua dentro"
+      ],
+      "analysis": "La Worm Factory 360 lleva años siendo la torre cuadrada de referencia en Amazon por la solidez de su plástico y la claridad de su manual de arranque. Sus cuatro bandejas iniciales cubren sin problemas los restos vegetales de un hogar de 2 a 4 personas, y su formato cuadrado de 41 cm de lado permite encajarla en cualquier rincón del lavadero, balcón o despensa. Un detalle práctico muy logrado es su base colectora con rampa texturizada y los accesorios incluidos (especialmente el pequeño termómetro y el rastrillo), que evitan tener que comprar herramientas aparte el primer día. Su único freno frente a VermiHut es el precio: pagas marca y grosor de material.",
+      "queryES": "Worm Factory 360 vermicompostador",
+      "queryUS": "Worm Factory 360 Worm Composter"
+    },
+    {
+      "name": "VermiHut Plus 5-Tray",
+      "badge": "Mejor relación precio-bandejas",
+      "bestFor": "Quienes buscan máxima capacidad inicial (5 bandejas) y mejor ventilación por menos dinero",
+      "capacity": "5 bandejas de trabajo incluidas de serie",
+      "method": "Migración vertical con placa V-board anti-condensación",
+      "cycleTime": "Cosecha cada 2–3 meses con mayor margen de rotación",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "5 bandejas apilables incluidas en la caja sin comprar extras",
+        "Tapa con diseño ventilado + placa V-board que frena mosquitas y condensación",
+        "Malla protectora en la base para impedir que las lombrices caigan al líquido"
+      ],
+      "pros": [
+        "Una bandeja extra de serie respecto a Worm Factory 360 a menor precio",
+        "Mejor flujo de aire superior: reduce drásticamente el exceso de humedad y olor",
+        "La manta de fibra de coco incluida ayuda a mantener la oscuridad y humedad"
+      ],
+      "cons": [
+        "El plástico de las bandejas es ligeramente más fino que el de Worm Factory",
+        "La columna con las 5 bandejas llenas pesa bastante al levantar la superior"
+      ],
+      "analysis": "El VermiHut Plus 5-Tray aprendió de los puntos mejorables de la Worm Factory clásica y los resolvió a un precio más competitivo. Incorporar 5 bandejas desde el primer día te da mucho más margen cuando una bandeja tarda en madurar en invierno: puedes seguir alimentando arriba sin prisas por cosechar abajo. Además, su sistema de ventilación bajo la tapa (combinado con la manta de fibra de coco) evita que el vapor se condense en gotas que chorrean por las paredes, reduciendo el riesgo de fugas de lombrices en días húmedos. Aunque el plástico es un punto menos rígido que el de Worm Factory 360, cumple sobradamente si lo apoyas en una superficie plana.",
+      "queryES": "VermiHut Plus 5 bandejas vermicompostador",
+      "queryUS": "VermiHut Plus 5-Tray Worm Compost Bin"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ventilacion-y-condensacion-el-punto-clave",
+      "heading": "Ventilación y condensación: por qué importa tanto en pisos",
+      "level": 2,
+      "paragraphs": [
+        "En las torres apilables de plástico, el problema más común entre principiantes no es el frío ni el hambre de las lombrices, sino el exceso de condensación en las paredes interiores. Cuando las paredes gotean agua, las lombrices creen que está lloviendo fuera y trepan hacia la tapa intentando migrar.",
+        "VermiHut Plus incorpora una rejilla de ventilación más abierta bajo la tapa junto a una manta de fibra de coco que absorbe ese exceso de vapor. En la Worm Factory 360, la tapa es más hermética; para lograr el mismo resultado basta con colocar dos capas de cartón corrugado húmedo sobre la comida y no regar nunca de más."
+      ],
+      "bullets": [
+        "VermiHut Plus: mejor ventilación pasiva en climas húmedos.",
+        "Worm Factory 360: mejor retención de humedad en climas muy secos."
+      ]
+    },
+    {
+      "id": "cuatro-vs-cinco-bandejas-en-el-uso-real",
+      "heading": "4 bandejas vs 5 bandejas: ¿realmente se nota esa bandeja extra?",
+      "level": 2,
+      "paragraphs": [
+        "Una bandeja cuadrada de 41 x 41 cm llena de humus húmedo pesa entre 7 y 9 kg. Cuando trabajas con 3 bandejas es muy fácil; con 4 sigue siendo cómodo; con 5 llenas, la torre supera los 35–40 kg y conviene apoyar bien los pies al levantar las superiores para cosechar la de abajo.",
+        "Sin embargo, en un hogar de 3 o 4 personas que cocina mucha verdura, tener 5 bandejas en el VermiHut Plus permite dejar la bandeja inferior madurando dos semanas extra para que prácticamente todas las lombrices migren hacia arriba, entregando un humus mucho más limpio y sin lombrices perdidas."
+      ]
+    },
+    {
+      "id": "calidad-de-encaje-grifo-y-proteccion-base",
+      "heading": "Encaje de bandejas, grifo de lixiviado y rescate de lombrices",
+      "level": 2,
+      "paragraphs": [
+        "Ambos modelos incluyen grifo de plástico en la bandeja colectora inferior. El truco profesional en ambos es dejar el grifo abierto permanentemente con una jarra o botella debajo: así nunca se forma un charco estancado en el fondo aunque añadas restos muy acuosos como sandía o lechuga.",
+        "Para evitar que las lombrices juveniles caigan al colector por los agujeros de drenaje, Worm Factory incluye una escalerilla plástica en el fondo y VermiHut añade una malla protectora física sobre el colector. La malla de VermiHut suele ser algo más eficaz para que las crías pequeñas ni siquiera bajen."
+      ],
+      "callout": {
+        "label": "Consejo de cosecha",
+        "text": "Antes de recoger la bandeja inferior, destápala al sol o bajo una lámpara 15 minutos: las lombrices que queden huirán hacia abajo o hacia la bandeja superior y podrás recoger el humus limpio."
+      }
+    },
+    {
+      "id": "veredicto-cual-elegir-en-amazon",
+      "heading": "Veredicto directo: Worm Factory 360 vs VermiHut Plus",
+      "level": 2,
+      "paragraphs": [
+        "Si comparamos precio, bandejas incluidas y control de condensación, VermiHut Plus 5-Tray ofrece hoy mejor valor por tu dinero: pagas menos y te llevas 5 bandejas de serie con una ventilación muy bien resuelta para interiores.",
+        "Worm Factory 360 sigue siendo una compra excelente si encuentras una buena oferta en Amazon, valoras un plástico reciclado más grueso y prefieres recibir en la misma caja el termómetro de sonda y las herramientas pequeñas de manejo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo decidir entre Worm Factory 360 y VermiHut Plus",
+    "paragraphs": [
+      "Las dos torres son excelentes y comparten casi exactamente las mismas medidas en planta (unos 41 x 41 cm), por lo que caben en el mismo hueco de tu balcón, lavadero o cocina. La decisión se reduce a dos factores: presupuesto y nivel de humedad ambiental de tu casa.",
+      "Elige VermiHut Plus 5-Tray si quieres gastar menos, tener 5 bandejas desde el primer día y vives en una zona húmeda donde la ventilación extra bajo la tapa ayuda a evitar mosquitas y fugas de lombrices. Elige Worm Factory 360 si prefieres el plástico más grueso del mercado, buscas un kit con termómetro incluido para aprender desde cero o planeas ampliarla en el futuro hasta 6 bandejas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las bandejas de Worm Factory 360 y VermiHut Plus son intercambiables?",
+      "answer": "Aunque tienen medidas exteriores muy parecidas (~41 x 41 cm), los encajes y pestañas de las esquinas cambian ligeramente de molde, por lo que no encajan herméticamente entre marcas distintas."
+    },
+    {
+      "question": "¿Cuántas lombrices necesito para empezar en cualquiera de estas torres?",
+      "answer": "Lo ideal es empezar con 500 gramos (unas 1.000 lombrices Eisenia fetida) en la primera bandeja. Si empiezas con 1 kg (2.000 lombrices), podrás activar la segunda bandeja mucho antes."
+    },
+    {
+      "question": "¿Se pueden dejar en el exterior todo el año?",
+      "answer": "Solo a la sombra total y protegidas de lluvia directa y heladas. Si en verano pasas de 32 °C o en invierno bajas de 4 °C, deberás mover la torre a un porche, garaje o interior."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-vermicompostadoras-domesticas-lombrices",
+    "plastia-urbalive-vermicompostador-analisis",
+    "worm-factory-360-vermicompostadora-bandejas",
+    "urban-worm-bag-version-2-analisis"
+  ]
+}

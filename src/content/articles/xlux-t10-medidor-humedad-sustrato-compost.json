@@ -1,0 +1,222 @@
+{
+  "id": 105,
+  "slug": "xlux-t10-medidor-humedad-sustrato-compost",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "termometros-medidores-compost",
+  "title": "XLUX T10 Sonda de Humedad sin Pilas: Análisis para Compost",
+  "metaDescription": "Probamos el medidor analógico XLUX T10: precisión en vermicomposteras y macetas, cero baterías, cuidado de la punta de cobre y límites de uso.",
+  "primaryKeyword": "xlux t10 medidor humedad",
+  "secondaryKeywords": [
+    "xlux t10 opiniones",
+    "xlux medidor humedad amazon",
+    "sonda humedad vermicompostera",
+    "medidor humedad sin pilas"
+  ],
+  "searchIntentSummary": "Reseña comercial del modelo XLUX T10.",
+  "amazonBrandsModels": [
+    "XLUX T10",
+    "Sonkir 3-in-1",
+    "REOTEMP Garden and Compost Moisture Meter"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Sonda de 17-19 cm",
+    "methodOrPhase": "Higrómetro galvánico sin pilas",
+    "cycleOrTemp": "Lectura instantánea (1-10)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-20",
+  "publishedAt": "2027-01-20",
+  "updatedAt": "2027-01-20",
+  "readTime": "7 min de lectura",
+  "wordCount": 1640,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El XLUX T10 es un medidor de humedad analógico sin pilas muy fiable para controlar bandejas de vermicompostaje y macetas grandes gracias a su sonda única poco invasiva. Sin embargo, sus 17 cm de alcance resultan cortos para pilas profundas de jardín, donde conviene elegir el REOTEMP Garden and Compost Moisture Meter de varilla larga.",
+  "comparisonTable": {
+    "caption": "Comparativa: XLUX T10 frente a Sonkir 3-in-1 y REOTEMP Moisture Meter",
+    "headers": [
+      "Modelo",
+      "Longitud de sonda",
+      "Funciones",
+      "Alimentación",
+      "Mejor uso"
+    ],
+    "rows": [
+      [
+        "XLUX T10",
+        "17-19 cm (sonda única)",
+        "Solo humedad (escala 1-10)",
+        "Sin pilas (célula galvánica)",
+        "Vermicomposteras de bandejas y macetas"
+      ],
+      [
+        "Sonkir 3-in-1",
+        "18-20 cm (doble sonda)",
+        "Humedad, pH y luz",
+        "Sin pilas",
+        "Jardinería básica (pH poco preciso)"
+      ],
+      [
+        "REOTEMP Moisture Meter",
+        "38 cm (15 pulgadas)",
+        "Humedad calibrada para compost",
+        "Pila AAA (1 unidad)",
+        "Pilas de compost exterior y tambor"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "XLUX T10",
+      "badge": "Mejor para Vermicompost",
+      "bestFor": "Controlar la humedad en bandejas de lombrices, macetas y semilleros profundos",
+      "capacity": "Escala analógica 1-10 (Seco / Húmedo / Mojado)",
+      "method": "Medición por conductividad galvánica con punta de cobre y cuerpo metálico",
+      "cycleTime": "Lectura en 2 segundos",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Sonda única delgada que no daña raíces ni lombrices al clavarse",
+        "No requiere pilas ni calibración digital previa",
+        "Dial superior amplio de lectura inmediata con códigos de color"
+      ],
+      "pros": [
+        "Precio muy económico y cero mantenimiento de baterías",
+        "Más preciso y duradero en lectura de humedad que los modelos baratos 3 en 1",
+        "Tamaño perfecto para profundizar en bandejas de vermicompostera (12-18 cm)"
+      ],
+      "cons": [
+        "Sonda demasiado corta para alcanzar el núcleo de un compostador de 400 L",
+        "No mide temperatura ni pH real",
+        "La punta se oxida o pierde lectura si la dejas clavada de forma permanente"
+      ],
+      "analysis": "El XLUX T10 destaca frente a decenas de sondas clónicas de Amazon por una razón sencilla: hace una sola cosa y la hace sin interferencias. Al contar con una sola varilla metálica con punta de cobre en lugar de dos sondas paralelas (como los típicos modelos 3 en 1), penetra con facilidad en el humus compacto o en la fibra de coco de una vermicompostera sin arrastrar grumos ni romper raíces. Su principio de funcionamiento es galvánico: la diferencia de potencial entre los dos metales de la sonda en contacto con la humedad del sustrato mueve la aguja sin necesitar ninguna pila. En vermicomposteras de bandejas (donde el espesor de trabajo ronda los 15 cm y las lombrices necesitan entre un 70 % y un 80 % de humedad), te permite detectar en segundos si la bandeja inferior se está secando o si está cerca del encharcamiento antes de que aparezca olor anaeróbico.",
+      "queryES": "XLUX T10 medidor humedad",
+      "queryUS": "XLUX T10 soil moisture meter"
+    },
+    {
+      "name": "Sonkir 3-in-1",
+      "badge": "Multiuso Económico",
+      "bestFor": "Quienes buscan también un indicador orientativo de luz en macetas de interior",
+      "capacity": "Humedad (1-10), Luz (0-2000), pH (3,5-8)",
+      "method": "Doble varilla metálica analógica sin pilas",
+      "cycleTime": "Lectura instantánea con selector frontal",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Doble sonda de aluminio y cobre",
+        "Interruptor deslizante para alternar entre humedad, luz y pH",
+        "Funcionamiento sin baterías"
+      ],
+      "pros": [
+        "Muy barato y fácil de encontrar en packs de dos unidades",
+        "La función de humedad cumple aceptablemente en sustratos sueltos"
+      ],
+      "cons": [
+        "La doble sonda cuesta más de clavar en compost denso o con ramas",
+        "La lectura de pH en suelo o compost suele marcar casi siempre 7 por falta de contacto húmedo real"
+      ],
+      "analysis": "El Sonkir 3-in-1 es probablemente la sonda más vendida en jardinería doméstica por ofrecer tres mediciones al precio de una. Sin embargo, en compostaje sus funciones extra aportan poco valor: la medición de luz no sirve dentro de un compostador cerrado y la escala de pH por varilla seca ofrece lecturas muy erráticas si la comparas con tiras reactivas o un pH-metro digital en suspensión acuosa. Para medir solo humedad, la varilla única del XLUX T10 es más cómoda y resistente a doblarse.",
+      "queryES": "Sonkir medidor humedad 3 en 1",
+      "queryUS": "Sonkir 3-in-1 soil meter"
+    },
+    {
+      "name": "REOTEMP Garden and Compost Moisture Meter",
+      "badge": "Mejor para Pilas Grandes",
+      "bestFor": "Compostadores exteriores de 300 a 900 litros y pilas de jardín",
+      "capacity": "Escala 0-10 con calibración ajustable",
+      "method": "Sonda larga de 38 cm con sensor en la punta",
+      "cycleTime": "Lectura en 3 segundos",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Varilla de acero resistente de 38 cm (15 pulgadas)",
+        "Rueda de recalibración para ajustarse a mezclas ricas en sales o compost",
+        "Funciona con 1 pila AAA estándar"
+      ],
+      "pros": [
+        "Llega hasta el corazón real de un compostador de jardín o tambor",
+        "Permite calibrar el punto de referencia según la conductividad de tu compost",
+        "Construcción robusta diseñada específicamente para uso en pilas orgánicas"
+      ],
+      "cons": [
+        "Cuesta varias veces más que el XLUX T10",
+        "Requiere pila AAA para operar"
+      ],
+      "analysis": "Si tu necesidad no está en una vermicompostera de interior sino en un compostador exterior grande, el XLUX T10 se queda corto en alcance físico. El REOTEMP Moisture Meter resuelve ese límite con una varilla de 38 cm que alcanza el centro térmico de la pila y con un dial ajustable: como el compost maduro tiene alta concentración de sales minerales que alteran la conductividad, poder recalibrar la sonda evita lecturas falsas de exceso de agua.",
+      "queryES": "REOTEMP Moisture Meter compost",
+      "queryUS": "REOTEMP Garden and Compost Moisture Meter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-interpretar-el-xlux-t10-en-compost",
+      "heading": "Cómo interpretar la escala del XLUX T10 en vermicomposteras y compost",
+      "level": 2,
+      "paragraphs": [
+        "El dial del XLUX T10 divide la lectura del 1 al 10 en tres zonas: rojo (seco, 1-3), verde (húmedo óptimo para plantas, 4-7) y azul (muy mojado, 8-10). Es importante entender que esta escala está diseñada pensando en raíces de plantas ornamentales, donde un sustrato en zona azul suele indicar exceso de riego.",
+        "En una vermicompostera con lombriz roja californiana (Eisenia fetida), las necesidades de agua son mayores: las lombrices respiran a través de la piel y necesitan una humedad del sustrato entre el 70 % y el 80 % (similar a una esponja escurrida). En el XLUX T10, ese rango óptimo se sitúa entre los valores 6,5 y 8 (el límite superior del verde y el inicio del azul). Si la aguja cae por debajo de 5, las lombrices dejan de reproducirse y tienden a migrar hacia la bandeja inferior."
+      ],
+      "bullets": [
+        "Valores 1 a 4 en vermicompostera: peligro de desecación; pulveriza agua sin cloro.",
+        "Valores 6,5 a 8: rango ideal de trabajo y reproducción para lombrices.",
+        "Valores 9 a 10 constantes: exceso de lixiviado; añade cartón troceado o fibra de coco."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Comprueba la lectura en tres puntos distintos de la bandeja (centro y dos esquinas), porque la humedad cerca de las paredes perforadas se evapora antes que en el núcleo."
+      }
+    },
+    {
+      "id": "errores-frecuentes-que-estropean-la-sonda",
+      "heading": "Cuidados de la punta de cobre y errores que falsean la medición",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno con el XLUX T10 es dejarlo clavado permanentemente en el cubo o maceta como si fuera un adorno. La humedad continua y los ácidos húmicos del compost corroen rápidamente el recubrimiento de la punta metálica, formando una capa aislante de óxido que bloquea la corriente galvánica y deja la aguja clavada en cero.",
+        "Otro fallo habitual ocurre al intentar medir un montón de hojas secas o cartón suelto: si no hay contacto físico húmedo alrededor de la punta, la aguja no se moverá aunque abajo haya agua acumulada. Clava la sonda con firmeza, espera dos segundos, anota el valor, sácala y límpiala con un paño seco tras cada uso. Si notas que la aguja pierde sensibilidad tras meses de uso, pasa suavemente una lija muy fina o un estropajo verde seco por los últimos dos centímetros de la punta."
+      ],
+      "bullets": [
+        "No la uses en agua pura ni líquidos puros (no está diseñada para inmersión líquida).",
+        "Evita forzar la varilla contra huesos, ramas gruesas o piedras.",
+        "Limpia y seca la sonda inmediatamente después de cada medición."
+      ]
+    },
+    {
+      "id": "limites-del-xlux-t10-en-compostadores-de-jardin",
+      "heading": "Por qué no sustituye a un termómetro ni sirve para pilas de 400 litros",
+      "level": 2,
+      "paragraphs": [
+        "Aunque su precio bajo tienta a comprarlo para todo tipo de compostaje, conviene tener claros sus límites. Con 17 a 19 cm de varilla útil, el XLUX T10 solo evalúa la capa superficial de un compostador exterior de jardín, que suele ser la zona más seca por evaporación. Además, en compostaje caliente necesitas vigilar la temperatura del núcleo (entre 50 y 65 °C) con un termómetro bimetálico de varilla larga de 40-50 cm.",
+        "Por tanto, el XLUX T10 brilla en espacios contenidos: vermicomposteras de pisos, semilleros, huertos urbanos en mesas de cultivo de 20 cm de profundidad y macetas de interior donde el exceso de riego suele pudrir las raíces antes de notarse en la superficie."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: cuándo comprar el XLUX T10",
+    "paragraphs": [
+      "Compra el XLUX T10 si practicas vermicompostaje en casa o cuidas muchas macetas grandes y quieres una herramienta sencilla, sin pilas y fiable para evitar tanto el resecamiento como el encharcamiento en los primeros 18 centímetros de profundidad. Por su bajo coste, se amortiza rápidamente evitando errores que suelen costar una colonia de lombrices o plantas de interior.",
+      "Si en cambio gestionas un compostador exterior de 300 a 900 litros o un tambor giratorio, combina un termómetro de varilla larga (como el REOTEMP de 50 cm) con la prueba manual del puño, o da el salto al REOTEMP Moisture Meter de 38 cm si quieres una lectura instrumental profunda."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El XLUX T10 necesita pilas o calibración previa?",
+      "answer": "No necesita pilas ni baterías. Genera una pequeña corriente eléctrica por reacción galvánica entre sus dos metales en contacto con la humedad del sustrato y está listo para usarse nada más sacarlo del envase."
+    },
+    {
+      "question": "¿Sirve para medir humedad en fibra de coco o sustrato muy esponjoso?",
+      "answer": "Sí, pero debes presionar ligeramente el sustrato alrededor de la varilla al clavarla para asegurar buen contacto físico, ya que en materiales muy aireados las bolsas de aire pueden dar una lectura ligeramente inferior a la real."
+    },
+    {
+      "question": "¿Puedo medir la temperatura del compost con el XLUX T10?",
+      "answer": "No, este modelo mide exclusivamente humedad relativa del sustrato. Para controlar la fase termófila de un compostador de jardín necesitarás un termómetro específico de compostaje con varilla de acero inoxidable de 40 a 50 cm."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termometros-medidores-humedad-compost",
+    "reotemp-termometro-compost-acero-inoxidable",
+    "por-que-mi-compost-huele-mal-solucion-rapida",
+    "como-eliminar-mosquitas-de-la-fruta-en-el-compost"
+  ]
+}

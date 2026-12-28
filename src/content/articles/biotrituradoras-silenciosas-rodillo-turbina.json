@@ -1,0 +1,255 @@
+{
+  "id": 167,
+  "slug": "biotrituradoras-silenciosas-rodillo-turbina",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "biotrituradoras-trituradoras",
+  "title": "Biotrituradoras Silenciosas de Rodillo y Turbina: Top Modelos",
+  "metaDescription": "Por qué las biotrituradoras de rodillo o turbina son ideales para zonas residenciales: menos ruido, auto-arrastre de ramas y viruta óptima para compost.",
+  "primaryKeyword": "biotrituradora silenciosa de rodillo",
+  "secondaryKeywords": [
+    "biotrituradora bajo ruido",
+    "rodillo vs cuchillas compost",
+    "trituradora ramas silenciosa",
+    "biotrituradora vecindario"
+  ],
+  "searchIntentSummary": "Guía comercial por tecnología de corte silencioso.",
+  "amazonBrandsModels": [
+    "Bosch AXT 25 TC",
+    "Bosch AXT 25 D",
+    "Makita UD2500",
+    "Black+Decker BEGAS5800"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Ramas hasta 45 mm",
+    "methodOrPhase": "Rodillo / Turbina (< 92 dB)",
+    "cycleOrTemp": "2.500 W con auto-arrastre"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-20",
+  "publishedAt": "2027-02-20",
+  "updatedAt": "2027-02-20",
+  "readTime": "8 min de lectura",
+  "wordCount": 1460,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las biotrituradoras silenciosas de rodillo dentado o turbina trabajan a bajas revoluciones (40 a 60 rpm) aplastando y cortando las ramas por presión en lugar de golpearlas a 3.000 rpm como las de cuchillas. Esto reduce el ruido ambiental en torno a 10–15 dB reales, incorpora auto-arrastre automático de la rama y produce una viruta fibrosa ideal para acelerar el compostaje y airear la pila.",
+  "comparisonTable": {
+    "caption": "Comparativa de las mejores biotrituradoras silenciosas de rodillo y turbina",
+    "headers": [
+      "Modelo",
+      "Sistema de corte",
+      "Diámetro máx.",
+      "Potencia",
+      "Nivel sonoro",
+      "Cajón colector"
+    ],
+    "rows": [
+      [
+        "Bosch AXT 25 TC",
+        "Turbine-Cut (turbina cónica)",
+        "45 mm",
+        "2.500 W",
+        "90 dB(A)",
+        "53 litros"
+      ],
+      [
+        "Bosch AXT 25 D",
+        "Rodillo de fresado",
+        "40 mm",
+        "2.500 W",
+        "89 dB(A)",
+        "53 litros"
+      ],
+      [
+        "Makita UD2500",
+        "Rodillo dentado + placa",
+        "45 mm",
+        "2.500 W",
+        "93 dB(A)",
+        "67 litros"
+      ],
+      [
+        "Black+Decker BEGAS5800",
+        "Rodillo silencioso",
+        "45 mm",
+        "2.800 W",
+        "92 dB(A)",
+        "45 litros"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch AXT 25 TC",
+      "badge": "Ganadora Absoluta (Turbina)",
+      "bestFor": "Jardines variados que mezclan podas leñosas secas con restos verdes y hojas",
+      "capacity": "Ramas hasta 45 mm / 230 kg/h",
+      "method": "Sistema Turbine-Cut",
+      "cycleTime": "Auto-arrastre continuo",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Turbina cónica patentada que no se atasca con hojas húmedas ni ramas verdes",
+        "Cajón colector rígido de 53 L con interruptor de seguridad integrado",
+        "Tolva desmontable que reduce un 30 % la altura al guardarla en el garaje"
+      ],
+      "pros": [
+        "Maneja tanto madera dura de 45 mm como setos tiernos sin embozarse",
+        "Sonido grave y moderado soportable en urbanizaciones de adosados",
+        "Tolva superior amplia que traga ramificaciones laterales"
+      ],
+      "cons": [
+        "Precio notablemente superior a las trituradoras de rodillo básico",
+        "Pesa 30,5 kg (aunque sus ruedas grandes facilitan moverla)"
+      ],
+      "analysis": "La Bosch AXT 25 TC es la referencia indiscutible en biotrituradoras silenciosas porque resuelve el punto débil histórico de los modelos de rodillo: el atasco con brotes verdes y hojas blandas. Su sistema Turbine-Cut sustituye el cilindro recto por una turbina cónica helicoidal con varias cuchillas templadas que giran a bajas revoluciones. Al introducir una rama con hojas, la turbina la atrapa por sí sola, la corta en trozos fibrosos de 2 a 3 cm y la empuja limpiamente hacia el cajón de 53 litros. Para quienes compostan todo el año, esa viruta ligeramente astillada ofrece una estructura porosa excelente que evita la compactación anaerobia cuando se mezcla con césped o restos de cocina.",
+      "queryES": "Bosch AXT 25 TC biotrituradora",
+      "queryUS": "Bosch AXT 25 TC Shredder"
+    },
+    {
+      "name": "Bosch AXT 25 D",
+      "badge": "Mejor para Madera Dura y Leña",
+      "bestFor": "Podas de frutales, rosales y setos leñosos con poca proporción de hoja tierna",
+      "capacity": "Ramas hasta 40 mm / 175 kg/h",
+      "method": "Rodillo de fresado silencioso",
+      "cycleTime": "Auto-arrastre lento",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Rodillo de acero endurecido a 41 rpm de altísimo par de torsión",
+        "Nivel acústico real de 89 dB(A), el más discreto de su categoría",
+        "Función de giro inverso automático si entra una rama demasiado gruesa"
+      ],
+      "pros": [
+        "Aplasta la madera facilitando una descomposición rapidísima en el compost",
+        "Muy silenciosa y con vibración mínima",
+        "Tolva plegable en el cajón para almacenaje compacto"
+      ],
+      "cons": [
+        "Límite de 40 mm frente a los 45 mm de la TC y la Makita",
+        "Si metes muchas ramas verdes con savia, pueden salir unidas en ristra"
+      ],
+      "analysis": "La Bosch AXT 25 D comparte chasis, motor de 2.500 W y cajón de 53 litros con su hermana TC, pero monta un rodillo de fresado tradicional en lugar de la turbina cónica. En madera seca o ramas de poda invernal de hasta 40 mm, su funcionamiento es todavía más silencioso y aplasta las fibras leñosas dejándolas desflecadas, justo lo que buscan los hongos basidiomicetos del compost. Sin embargo, al trabajar con podas primaverales muy tiernas o enredaderas, la placa de contrapresión puede dejar tiras sin cortar por completo si no está perfectamente ajustada. Es la compra inteligente si podas principalmente árboles y arbustos leñosos y quieres ahorrar frente a la versión TC.",
+      "queryES": "Bosch AXT 25 D biotrituradora",
+      "queryUS": "Bosch AXT 25 D Shredder"
+    },
+    {
+      "name": "Makita UD2500",
+      "badge": "Mayor Depósito y Relación Calidad-Precio",
+      "bestFor": "Parcelas medianas que buscan 45 mm de corte y cajón gigante por menos presupuesto",
+      "capacity": "Ramas hasta 45 mm",
+      "method": "Rodillo dentado con contraplaca",
+      "cycleTime": "Auto-arrastre con botón de reversa",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Cajón colector transparente lateral de 67 litros (el mayor del grupo)",
+        "Sistema de bloqueo automático si el depósito no está encajado",
+        "Ruedas grandes y asas ergonómicas integradas en el cuerpo"
+      ],
+      "pros": [
+        "Capacidad de corte de 45 mm a un precio muy competitivo frente a Bosch",
+        "Depósito de 67 L con visor para ver cuándo vaciar",
+        "Panel de control sencillo con inversión de giro instantánea"
+      ],
+      "cons": [
+        "La boca de la tolva es algo estrecha para ramas muy abiertas",
+        "Requiere ajustar la contraplaca de aluminio con llave Allen periódicamente"
+      ],
+      "analysis": "La Makita UD2500 ofrece especificaciones muy serias en la gama media: motor de 2.500 W, capacidad de triturado hasta 45 mm y un enorme cajón de 67 litros que reduce los paseos hasta el compostador. Su rodillo dentado gira a unas 40 rpm y arrastra las ramas con fuerza constante sin producir el chillido agudo de las máquinas de disco de cuchillas. El ajuste de la contraplaca de presión se realiza desde un dial lateral con llave hexagonal para compensar el desgaste con los años. Aunque su tolva de entrada es algo más estrecha que la de Bosch y exige recortar bifurcaciones grandes, en relación potencia-capacidad-precio es una de las favoritas en Amazon.",
+      "queryES": "Makita UD2500 biotrituradora",
+      "queryUS": "Makita UD2500 Electric Shredder"
+    },
+    {
+      "name": "Black+Decker BEGAS5800",
+      "badge": "Más Potencia Bruta Económica",
+      "bestFor": "Uso estacional en jardines domésticos buscando motor de 2.800 W a bajo coste",
+      "capacity": "Ramas hasta 45 mm",
+      "method": "Rodillo de engranaje silencioso",
+      "cycleTime": "Auto-arrastre estándar",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Motor de 2.800 W de alto par para ramas duras ocasionales",
+        "Cajón integrado de 45 litros con marco metálico tubular",
+        "Incluye empujador plástico para restos cortos"
+      ],
+      "pros": [
+        "Motor de 2.800 W a precio inferior que Makita y Bosch",
+        "Buen rendimiento con ramas rectas de poda invernal",
+        "Fácil desmontaje de la tolva para limpiar atascos"
+      ],
+      "cons": [
+        "Cajón de 45 L que se llena rápido en podas grandes",
+        "Plásticos del chasis algo menos robustos que en gama azul de Makita o Bosch"
+      ],
+      "analysis": "La Black+Decker BEGAS5800 apunta directamente a quien necesita triturar ramas dos o tres veces al año sin invertir lo que cuesta una Bosch AXT. Su motor de 2.800 W mueve un rodillo silencioso capaz de morder ramas de hasta 45 mm con solvencia, incorporando marcha atrás en caso de bloqueo. El punto de compromiso aparece en la ergonomía y los acabados: su depósito de 45 litros exige vaciados más frecuentes y la boca de entrada resulta algo estrecha para setos frondosos. Aun así, para generar material marrón estructurante para un compostador de 300 a 600 litros, cumple sobradamente.",
+      "queryES": "Black+Decker BEGAS5800 biotrituradora",
+      "queryUS": "Black Decker BEGAS5800 Shredder"
+    }
+  ],
+  "sections": [
+    {
+      "id": "rodillo-y-turbina-vs-cuchillas-ruido-y-viruta",
+      "heading": "Rodillo y turbina frente a cuchillas: ruido real y calidad para compost",
+      "level": 2,
+      "paragraphs": [
+        "Las biotrituradoras económicas de cuchillas giratorias funcionan como una batidora gigante a 2.800–4.000 rpm: superan con facilidad los 105 dB(A), obligan a usar orejeras de obra y lanzan astillas secas a gran velocidad. En zonas residenciales o adosados, encender una máquina de cuchillas un sábado por la mañana garantiza problemas con los vecinos.",
+        "Las máquinas de rodillo dentado o turbina trabajan entre 40 y 60 revoluciones por minuto. En lugar de golpear la madera, la muerden y la aplastan contra una contraplaca metálica. El sonido baja a unos 89–93 dB(A) de tono grave, absorben la rama solas sin que tengas que empujar y rompen las fibras vegetales dejando microfisuras que permiten a los hongos y bacterias del compost colonizar la madera el doble de rápido."
+      ],
+      "bullets": [
+        "Auto-arrastre real: introduces la rama y puedes ir preparando la siguiente mientras la máquina trabaja.",
+        "Tamaño ideal de viruta (2–4 cm): crea cámaras de aire en la pila sin apelmazarse."
+      ]
+    },
+    {
+      "id": "como-evitar-atascos-con-ramas-verdes-y-hojas",
+      "heading": "Cómo evitar atascos al triturar podas verdes y hojas húmedas",
+      "level": 2,
+      "paragraphs": [
+        "El único punto delicado de los sistemas de rodillo recto (como la Bosch AXT 25 D o la Makita UD2500) es meter grandes cantidades de ramas tiernas con muchas hojas húmedas seguidas: la savia y la fibra verde tienden a envolver el rodillo o salir en tiras largas unidas por la corteza.",
+        "Para evitarlo, aplica dos reglas simples: deja secar la poda verde al sol durante 48 horas antes de triturarla, o alterna una rama seca y rígida cada dos ramas tiernas para que limpie los dientes del rodillo. Si trituras setos muy frondosos recién cortados con frecuencia, una tecnología de turbina cónica como la Bosch AXT 25 TC te ahorrará el 90 % de los bloqueos."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Ajusta la contraplaca lateral únicamente hasta oír un roce metálico muy suave al girar el rodillo; apretarla en exceso desgasta el aluminio y frena el motor."
+      }
+    },
+    {
+      "id": "mantenimiento-basico-tras-cada-poda",
+      "heading": "Mantenimiento esencial después de cada jornada de triturado",
+      "level": 2,
+      "paragraphs": [
+        "Al terminar de triturar, pasa un par de ramas completamente secas para arrastrar restos húmedos de savia fuera del engranaje. Desenchufa siempre la máquina, vacía el cajón colector y cepilla las ranuras de ventilación del motor eléctrico.",
+        "Si vas a guardarla durante varios meses en invierno, rocía una gota de aceite ligero anticorrosión sobre el rodillo o la turbina de acero para evitar que la humedad ambiental oxide los filos de corte."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: qué biotrituradora silenciosa elegir según tu jardín",
+    "paragraphs": [
+      "Antes de decidirte, evalúa qué tipo de poda generas realmente. Si tu jardín tiene árboles frutales, rosales y arbustos de madera firme (ramas de 15 a 40 mm), cualquier modelo de rodillo silencioso como la Makita UD2500 o la Bosch AXT 25 D te dará un rendimiento sobresaliente y un nivel sonoro mínimo.",
+      "En cambio, si cortas setos de ciprés, laurel o enredaderas verdes llenas de hojas blandas, merece la pena estirar el presupuesto hasta la Bosch AXT 25 TC con sistema de turbina cónica, ya que evita que las hojas se enrollen. Revisa también la capacidad del cajón colector (entre 45 y 67 litros) y el peso total (~27 a 31 kg) si tienes escalones entre el trastero y el jardín."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirven las biotrituradoras de rodillo para triturar solo hojas secas de otoño?",
+      "answer": "No son la herramienta ideal para montones sueltos de hojas secas: las hojas pasan enteras entre los dientes del rodillo sin romperse. Para hojas sueltas funciona mejor un aspirador-triturador de jardín o el cortacésped."
+    },
+    {
+      "question": "¿Qué ocurre si meto una rama con un clavo o una piedra?",
+      "answer": "El sensor de sobrecarga detendrá el motor y bloqueará el rodillo para proteger la transmisión. Podrás usar el botón de marcha atrás para extraer el objeto, aunque los dientes de acero pueden sufrir mellas."
+    },
+    {
+      "question": "¿La viruta que sale sirve directamente como acolchado (mulch) o va al compost?",
+      "answer": "Sirve para ambos usos. Como acolchado sobre parterres retiene humedad y frena malas hierbas; mezclada al 30-40 % con restos de cocina en el compostador aporta el carbono y la aireación perfectos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-biotrituradoras-jardin-ramas-compost",
+    "bosch-axt-25-tc-biotrituradora-turbina",
+    "makita-ud2500-biotrituradora-electrica-analisis",
+    "einhell-gc-rs-2540-rodillo-silenciosa"
+  ]
+}

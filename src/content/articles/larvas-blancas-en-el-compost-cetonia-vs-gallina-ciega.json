@@ -1,0 +1,175 @@
+{
+  "id": 226,
+  "slug": "larvas-blancas-en-el-compost-cetonia-vs-gallina-ciega",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termometros-medidores-compost",
+  "title": "Larvas Blancas en el Compost: Cetonia (Buena) vs Gallina Ciega",
+  "metaDescription": "Guía visual descriptiva en 3 rasgos (patas, cabeza y forma de desplazarse boca arriba) para distinguir la beneficiosa Cetonia aurata del escarabajo dañino.",
+  "primaryKeyword": "larvas blancas grandes en el compost",
+  "secondaryKeywords": [
+    "gusano blanco gordo compost",
+    "identificar larva cetonia",
+    "melolontha gallina ciega huerto"
+  ],
+  "searchIntentSummary": "Guía de entomología práctica de altísima búsqueda en jardines.",
+  "amazonBrandsModels": [
+    "Garland Rotary Soil Sieve",
+    "Graf Garantia Thermo-King 400L"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "3 rasgos morfológicos clave",
+    "methodOrPhase": "Entomología del compostaje",
+    "cycleOrTemp": "Cetonia = aliada saprófita"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-21",
+  "publishedAt": "2027-03-21",
+  "updatedAt": "2027-03-21",
+  "readTime": "5 min de lectura",
+  "wordCount": 1071,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si encuentras gusanos blancos gruesos y curvados en tu compostador, casi siempre son larvas de Cetonia aurata (escarabajo de las flores), grandes aliadas que devoran madera y celulosa muerta sin tocar raíces vivas. Para distinguirlas de la dañina gallina ciega (Melolontha), ponlas sobre una superficie plana: la Cetonia tiene cabeza pequeña, patas cortas y repta boca arriba.",
+  "comparisonTable": {
+    "caption": "Tabla rápida para distinguir en 10 segundos la larva de Cetonia frente a la Gallina Ciega",
+    "headers": [
+      "Rasgo anatómico o de conducta",
+      "Cetonia aurata (Beneficiosa)",
+      "Gallina ciega / Melolontha (Plaga de raíces)"
+    ],
+    "rows": [
+      [
+        "Tamaño de la cabeza",
+        "Muy pequeña respecto al cuerpo",
+        "Grande, ancha y de color marrón-naranja vivo"
+      ],
+      [
+        "Longitud de las patas",
+        "Muy cortas (casi inútiles para andar)",
+        "Largas y bien articuladas, visibles al frente"
+      ],
+      [
+        "Forma del abdomen (cola)",
+        "Gruesa y abultada, más ancha que la cabeza",
+        "Similar o ligeramente más fina hacia atrás"
+      ],
+      [
+        "Cómo se desplaza en el suelo",
+        "Se da la vuelta y repta boca arriba",
+        "Camina de lado o usando sus patas delanteras"
+      ],
+      [
+        "Dieta principal",
+        "Madera podrida, hojas y restos muertos",
+        "Raíces vivas de césped, rosales y huerto"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Garland Rotary Soil Sieve",
+      "badge": "Separador Rápido",
+      "bestFor": "Tamizar el compost maduro y separar larvas de Cetonia antes de abonar macetas",
+      "capacity": "Tambor de 40 cm de diámetro",
+      "method": "Tamizado rotatorio por gravedad",
+      "cycleTime": "Cribado de 50 L en menos de 10 minutos",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Malla de acero galvanizado resistente a grumos húmedos",
+        "Manivela giratoria que evita sacudir tamices pesados a mano",
+        "Compatible con carretillas estándar de jardín"
+      ],
+      "pros": [
+        "Separa en segundos las larvas gordas y restos gruesos sin dañarlas",
+        "Permite devolver las Cetonia vivas al compostador nuevo para que sigan trabajando"
+      ],
+      "cons": [
+        "Requiere un espacio donde apoyar o sujetar el bastidor sobre la carretilla",
+        "El compost muy empapado debe orearse un día antes de cribar"
+      ],
+      "analysis": "Cuando vacías un compostador de jardín tras seis meses, es muy habitual encontrar decenas de larvas de Cetonia entre el humus oscuro. Aunque son inofensivas para las raíces, no conviene enterrar gusanos de 3 centímetros dentro de macetas pequeñas de terraza porque al convertirse en escarabajo adulto removerán el sustrato. El tamiz rotatorio Garland resuelve el cribado sin esfuerzo de muñeca: giras la manivela y el compost fino cae limpio a la carretilla mientras las larvas ilesas y los palitos sin descomponer quedan en el tambor listos para volver al compostador.",
+      "queryES": "Garland tamiz rotatorio compost",
+      "queryUS": "Garland rotary soil sieve composter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-aparecen-en-el-compostador",
+      "heading": "Por qué el compostador atrae tanto a los escarabajos Cetonia",
+      "level": 2,
+      "paragraphs": [
+        "Las hembras de Cetonia aurata (el escarabajo verde metálico que ves en verano sobre rosas y saúcos) buscan madera en descomposición y hojarasca húmeda para poner sus huevos. Un compostador de jardín lleno de restos vegetales ricos en celulosa es el equivalente a un hotel cinco estrellas para sus crías.",
+        "Lejos de ser un problema, su presencia indica que tu compost no tiene exceso de químicos ni temperaturas extremas letales, y que el material ha entrado en una fase rica en fibra vegetal lista para ser fragmentada."
+      ]
+    },
+    {
+      "id": "prueba-de-la-mesa-para-identificarlas",
+      "heading": "La prueba de la superficie plana: el truco infalible en 5 segundos",
+      "level": 2,
+      "paragraphs": [
+        "A simple vista, tanto la larva de Cetonia como la de Melolontha (gallina ciega) son gusanos blancos en forma de C con un extremo trasero oscuro. Sin embargo, su comportamiento motor es completamente opuesto y no deja lugar a dudas.",
+        "Coloca la larva sobre una losa, una pala plana o la palma de la mano. Si la larva se estira, apoya el lomo contra el suelo y avanza reptando boca arriba con movimientos ondulatorios, es 100% Cetonia aurata. Sus patas son tan cortas que no le sirven para caminar. Si por el contrario intenta clavarse de costado o camina ayudándose de seis patas largas junto a una cabeza grande y anaranjada, estás ante una gallina ciega."
+      ],
+      "bullets": [
+        "Cabeza diminuta + culo gordo + repta boca arriba = Cetonia (buena).",
+        "Cabeza ancha naranja + patas largas + cuerpo uniforme = Gallina ciega (dañina).",
+        "Si hay duda, observa el entorno: la Cetonia vive en el compost; la gallina ciega suele aparecer cavando bajo césped o raíces vivas."
+      ]
+    },
+    {
+      "id": "que-hacen-las-cetonia-dentro-del-compost",
+      "heading": "El papel acelerador de la Cetonia en la descomposición",
+      "level": 2,
+      "paragraphs": [
+        "Cada larva de Cetonia actúa como una pequeña biotrituradora biológica. Ingiere trozos duros de tallos, hojas secas y cartón que las lombrices rojas todavía no pueden tragar, los pasa por su tracto digestivo cargado de bacterias simbiontes y excreta bolitas oscuras de compost pre-digerido.",
+        "Estudios prácticos de compostaje doméstico muestran que una población saludable de estas larvas puede acelerar hasta en un 30% la maduración de pilas frías ricas en material leñoso."
+      ],
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "Nunca aplastes las larvas de Cetonia al remover el compost. Si las encuentras al tamizar, recógelas en un cubo y devuélvelas a la parte superior de tu pila fresca."
+      }
+    },
+    {
+      "id": "que-hacer-si-son-gallinas-ciegas",
+      "heading": "Qué hacer si realmente encuentras gallinas ciegas",
+      "level": 2,
+      "paragraphs": [
+        "Es raro que la Melolontha melolontha críe dentro de un compostador caliente bien gestionado, porque prefiere suelos compactos con raíces de gramíneas vivas. Aun así, si al añadir cepellones de césped arrancados del jardín introduces larvas de gallina ciega, sí conviene retirarlas antes de esparcir el compost en el huerto.",
+        "Las aves insectívoras como mirlos y petirrojos las devoran con gusto si las dejas en un plato alejado de los bancales, evitando así que muerdan las raíces de tus lechugas, fresas o rosales."
+      ]
+    },
+    {
+      "id": "otras-larvas-frecuentes-en-compost",
+      "heading": "Otros visitantes blancos comunes: mosca soldado negra",
+      "level": 2,
+      "paragraphs": [
+        "No confundas los gusanos blancos curvos con las larvas de mosca soldado negra (Hermetia illucens), que también son muy frecuentes en verano. Estas últimas son más aplanadas, segmentadas, de color crema a gris parduzco, carecen de patas y se mueven rápido en grupo cerca de restos de fruta o proteínas.",
+        "Al igual que la Cetonia, la mosca soldado negra es totalmente inofensiva, no transmite enfermedades y devora materia orgánica a una velocidad prodigiosa."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Las larvas de Cetonia se comen las raíces de mis tomates si pasan al huerto?",
+      "answer": "No. Las larvas de Cetonia son estrictamente saprófitas: solo tienen enzimas y mandíbulas adaptadas a materia vegetal muerta y en descomposición. No atacan raíces vivas sanas."
+    },
+    {
+      "question": "¿Puedo dejar las larvas de Cetonia dentro de una maceta pequeña?",
+      "answer": "Aunque no comerán la raíz de la planta, en macetas pequeñas de interior o balcón es mejor retirarlas al tamizar porque su movimiento constante puede descalzar plántulas jóvenes y liberar aire en exceso."
+    },
+    {
+      "question": "¿El compostador térmico mata las larvas blancas?",
+      "answer": "Si el núcleo de la pila supera los 50-55 °C, las larvas migran hacia las esquinas exteriores más frescas y sobreviven sin problema, regresando al centro cuando la temperatura baja."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termometros-medidores-humedad-compost",
+    "reotemp-termometro-compost-acero-inoxidable",
+    "por-que-mi-compost-huele-mal-solucion-rapida",
+    "como-eliminar-mosquitas-de-la-fruta-en-el-compost"
+  ]
+}

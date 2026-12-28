@@ -1,0 +1,191 @@
+{
+  "id": 130,
+  "slug": "moscas-del-mantillo-sciaridae-en-compost-y-humus",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termometros-medidores-compost",
+  "title": "Mosca del Mantillo (Sciaridae) en Compost y Macetas: Control",
+  "metaDescription": "Cómo diferenciarla de la mosquita de la fruta, uso de Bacillus thuringiensis israelensis (BTI), tierra de diatomeas y reducción de riego superficial.",
+  "primaryKeyword": "mosca del mantillo en compost",
+  "secondaryKeywords": [
+    "mosquitos negros sustrato",
+    "eliminar sciaridae humus",
+    "trampas cromaticas compost"
+  ],
+  "searchIntentSummary": "Guía específica sobre mosca del sustrato/mantillo.",
+  "amazonBrandsModels": [
+    "XLUX T10",
+    "Manta Humedad Canamo Urbalive"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Larvas en primeros 3–5 cm",
+    "methodOrPhase": "BTI + Control de riego + Trampas",
+    "cycleOrTemp": "Corte de ciclo en 14–21 días"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-01",
+  "publishedAt": "2027-02-01",
+  "updatedAt": "2027-02-01",
+  "readTime": "6 min de lectura",
+  "wordCount": 1300,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La mosca del mantillo (familia Sciaridae) es un pequeño mosquito negro y delgado que aparece cuando la superficie del compost, humus o sustrato de macetas permanece constantemente encharcada. Aunque los adultos no pican, sus larvas devoran raíces tiernas. Para eliminarlas sin dañar a las lombrices, reduce la humedad superficial, coloca trampas cromáticas amarillas y aplica Bacillus thuringiensis israelensis (BTI).",
+  "comparisonTable": {
+    "caption": "Diferencias rápidas entre Mosca del Mantillo (Sciaridae) y Mosquita de la Fruta (Drosophila)",
+    "headers": [
+      "Rasgo",
+      "Mosca del Mantillo (Sciaridae)",
+      "Mosquita de la Fruta (Drosophila)"
+    ],
+    "rows": [
+      [
+        "Aspecto físico",
+        "Negra, cuerpo fino, patas largas, vuelo torpe y rasante",
+        "Marrón-dorada, cuerpo rechoncho, ojos rojos, vuelo ágil"
+      ],
+      [
+        "Dónde vive",
+        "En los primeros 3–5 cm de tierra húmeda, humus y macetas",
+        "Sobre fruta madura, vinagre y restos dulces fermentados"
+      ],
+      [
+        "Daño principal",
+        "Sus larvas blancas comen hongos y raicillas de plántulas",
+        "Inocua para plantas, pero muy molesta en la cocina"
+      ],
+      [
+        "Tratamiento clave",
+        "BTI (Bacillus thuringiensis), nematodos y secar capa superior",
+        "Trampas de vinagre, enterrar fruta y manta protectora"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "XLUX T10",
+      "badge": "Prevención de Encharcamiento",
+      "bestFor": "Evitar regar por intuición cuando la superficie parece seca pero el fondo está empapado",
+      "capacity": "Escala humedad 1–10 (sonda 17 cm)",
+      "method": "Medición directa sin pilas",
+      "cycleTime": "Lectura en 10 segundos",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Varilla de 17 cm para comprobar humedad real en profundidad",
+        "Evita el error clásico de regar macetas y vermicomposteras en exceso",
+        "Sin pilas ni calibración"
+      ],
+      "pros": [
+        "Corta de raíz la causa ambiental de la mosca del mantillo",
+        "Fácil de usar tanto en humus como en macetas de interior"
+      ],
+      "cons": [
+        "No elimina larvas existentes; es una herramienta de prevención"
+      ],
+      "analysis": "La mayoría de plagas de Sciaridae en casa nacen porque regamos guiándonos por la vista: vemos la capa superior del sustrato seca y volvemos a regar, manteniendo los primeros cinco centímetros permanentemente saturados. El XLUX T10 permite medir la humedad a 10–15 cm de profundidad antes de añadir agua. En macetas, espera a que la aguja baje a la franja 3–4 antes de regar; al dejar secar la costra superficial, los huevos de mosca del mantillo se deshidratan de forma natural.",
+      "queryES": "XLUX T10 medidor humedad",
+      "queryUS": "XLUX Soil Moisture Meter T10"
+    },
+    {
+      "name": "Manta Humedad Canamo Urbalive",
+      "badge": "Barrera Física en Vermicomposteras",
+      "bestFor": "Bloquear la puesta de huevos en la bandeja superior de las vermicompostadoras",
+      "capacity": "Adaptable a bandejas de ~40 x 30 cm",
+      "method": "Tejido natural de fibra de cáñamo transpirable",
+      "cycleTime": "Dura 2 a 4 meses hasta ser digerida",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Fibra 100 % natural biodegradable que las lombrices terminan comiendo",
+        "Mantiene la oscuridad y la humedad en el lecho sin encharcar la superficie",
+        "Impide físicamente que las moscas adultas accedan a los restos frescos"
+      ],
+      "pros": [
+        "Reduce drásticamente la presencia de mosquitos en interiores",
+        "Segura para Eisenia fetida y sin químicos sintéticos"
+      ],
+      "cons": [
+        "Con el tiempo las lombrices la degradan y hay que reponerla"
+      ],
+      "analysis": "En vermicomposteras de interior, cubrir el lecho con una manta de cáñamo como la de Urbalive crea una barrera mecánica que impide a las hembras de mosca del mantillo depositar sus huevos directamente sobre la materia orgánica húmeda. Al mismo tiempo conserva la humedad estable abajo sin necesidad de pulverizar agua a diario, y cuando se descompone se integra en el propio humus.",
+      "queryES": "manta canamo vermicompostador Urbalive",
+      "queryUS": "hemp worm blanket composter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-identificar-a-la-mosca-del-mantillo",
+      "heading": "Cómo identificar sin dudas a la mosca del mantillo (Sciaridae)",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios confunden cualquier insecto diminuto cerca de sus macetas o del compostador con la mosquita de la fruta. La mosca del mantillo (Bradysia spp. y otros géneros de la familia Sciaridae) es completamente negra o gris muy oscuro, tiene un cuerpo alargado de 2 a 4 milímetros, antenas largas y patas finas.",
+        "Su comportamiento también la delata: en lugar de volar hacia el cuenco de fruta o el vaso de vino de la cocina, camina nerviosa por encima de la tierra de las macetas y realiza vuelos cortos y torpes cerca del sustrato. Si remueves el primer centímetro de compost húmedo, verás sus larvas: gusanos diminutos de unos 4–5 mm, translúcidos y con una cabeza negra bien visible."
+      ]
+    },
+    {
+      "id": "por-que-aparece-en-compost-humus-y-macetas",
+      "heading": "Por qué aparece en vermicomposteras y al usar humus en macetas",
+      "level": 2,
+      "paragraphs": [
+        "Las hembras de Sciaridae buscan hongos microscópicos y materia orgánica húmeda en descomposición para poner entre 100 y 200 huevos. El compost joven sin terminar de curar, el humus de lombriz recién cosechado con exceso de humedad y los sustratos comerciales almacenados a la intemperie suelen contener huevos latentes.",
+        "Cuando aplicas ese humus en las macetas de interior y mantienes la superficie constantemente mojada, las larvas eclosionan en 4 días. En plantas adultas sanas causan poco daño, pero en semilleros y esquejes jóvenes pueden roer los pelos absorbentes de las raíces y abrir la puerta a hongos patógenos como Pythium."
+      ]
+    },
+    {
+      "id": "control-biologico-seguro-bti-y-nematodos",
+      "heading": "Control biológico eficaz: BTI y nematodos Steinernema feltiae",
+      "level": 2,
+      "paragraphs": [
+        "El tratamiento más limpio y selectivo para cortar una plaga de mosca del mantillo tanto en macetas como en vermicomposteras es el Bacillus thuringiensis subespecie israelensis (BTI). Esta bacteria natural produce cristales proteicos tóxicos exclusivamente para larvas de dípteros (mosquitos y moscas negras), siendo 100 % inocua para las lombrices rojas californianas, las plantas, las mascotas y las personas.",
+        "Otra alternativa biológica de alta eficacia son los nematodos entomopatógenos Steinernema feltiae, que se diluyen en el agua de riego y parasitan las larvas en el sustrato en menos de 72 horas. Ambos métodos atacan la fase larvaria, que es donde reside el verdadero foco de reproducción."
+      ],
+      "callout": {
+        "label": "Cuidado con el Aceite de Neem",
+        "text": "Aunque el aceite de neem diluido ayuda en macetas, evita empapar con él una vermicompostera activa en dosis altas; es preferible usar BTI, manta física y control de humedad para no alterar a las lombrices."
+      }
+    },
+    {
+      "id": "trampas-cromaticas-y-tierra-de-diatomeas",
+      "heading": "Trampas cromáticas amarillas y tierra de diatomeas en superficie",
+      "level": 2,
+      "paragraphs": [
+        "Mientras el BTI o la reducción de riego eliminan las larvas bajo tierra, necesitas capturar a los adultos voladores para que no sigan poniendo huevos. Las placas adhesivas amarillas clavadas en las macetas o pegadas bajo la tapa del compostador atraen a las moscas del mantillo por su color y las atrapan en horas.",
+        "En macetas de interior (no en vermicomposteras húmedas, donde pierde efecto), espolvorear una capa fina de tierra de diatomeas micronizada sobre el sustrato seco corta mecánicamente el exoesqueleto de las moscas recién emergidas. También funciona muy bien cubrir la superficie de las macetas con 1,5 cm de arena de sílice gruesa o perlita seca."
+      ]
+    },
+    {
+      "id": "protocolo-de-erradicacion-en-21-dias",
+      "heading": "Protocolo completo en 3 pasos para cortar el ciclo en 21 días",
+      "level": 2,
+      "paragraphs": [
+        "El ciclo completo de huevo a adulto dura unas 3 semanas a 22 °C, por lo que no basta con actuar un solo día. Aplica este protocolo combinado durante 21 días seguidos para erradicarlas por completo:",
+        "Primero, deja secar los 3 centímetros superiores de tus macetas o mezcla cartón seco en la bandeja superior de tu vermicompostera. Segundo, riega con BTI o aplica nematodos una vez por semana durante 3 semanas consecutivas. Tercero, mantén trampas amarillas nuevas hasta que pasen 7 días sin capturar ni un solo adulto."
+      ],
+      "bullets": [
+        "Si vas a usar compost o humus casero en semilleros de interior, tamízalo y déjalo airear unos días o solarízalo ligeramente antes de sembrar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El Bacillus thuringiensis israelensis (BTI) mata a mis lombrices?",
+      "answer": "No. El BTI actúa únicamente en el intestino alcalino específico de las larvas de mosquitos y moscas Sciaridae. Es completamente seguro para lombrices californianas (Eisenia fetida), colémbolos y ácaros beneficiosos del compost."
+    },
+    {
+      "question": "¿Sirve el vinagre de manzana para atrapar a la mosca del mantillo?",
+      "answer": "Muy poco. El vinagre atrae a la mosquita de la fruta (Drosophila), pero la mosca del mantillo apenas se siente atraída por los fermentados; responde mucho mejor a las trampas adhesivas de color amarillo."
+    },
+    {
+      "question": "¿Debo tirar el humus o el sustrato si tiene larvas de mosca del mantillo?",
+      "answer": "No hace falta tirarlo. Es un problema de manejo de humedad: reduciendo el riego superficial, añadiendo cartón seco o tratando con BTI, el humus sigue siendo perfectamente fértil y seguro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termometros-medidores-humedad-compost",
+    "reotemp-termometro-compost-acero-inoxidable",
+    "por-que-mi-compost-huele-mal-solucion-rapida",
+    "como-eliminar-mosquitas-de-la-fruta-en-el-compost"
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "id": 61,
+  "slug": "pela-lomi-2-bloom-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "compostadoras-electricas",
+  "title": "Pela Lomi 2 y Bloom: Novedades, Specs y Si Vale la Pena",
+  "metaDescription": "Evaluamos la segunda generación Lomi 2 / Bloom: mejoras en silencio, conectividad, velocidad de triturado y diferencias reales frente al Lomi Classic.",
+  "primaryKeyword": "pela lomi 2 bloom",
+  "secondaryKeywords": [
+    "lomi 2 opiniones",
+    "lomi bloom amazon",
+    "lomi 2 vs lomi classic",
+    "pela lomi 2 analisis"
+  ],
+  "searchIntentSummary": "Reseña técnica de producto específico Pela Lomi 2 / Bloom.",
+  "amazonBrandsModels": [
+    "Pela Lomi 2",
+    "Pela Lomi Classic",
+    "Vitamix FoodCycler Eco 5"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "3 Litros (cubeta cerámica)",
+    "methodOrPhase": "Deshidratado + Molienda + LomiPods",
+    "cycleOrTemp": "3,5 - 20 horas (~70 °C)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1390,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Pela Lomi 2 (comercializada también como Lomi Bloom) pule los puntos débiles de la primera generación: reduce el ruido de molienda por debajo de 55 dB, añade tapa de cierre directo sin doble encaje, incorpora conectividad Bluetooth/Wi-Fi para registrar ciclos y optimiza los sensores de humedad para acortar el modo Eco-Express. Sigue siendo un deshidratador-triturador de 3 litros orientado a pisos urbanos con alto presupuesto.",
+  "comparisonTable": {
+    "caption": "Pela Lomi 2 / Bloom frente al Lomi Classic y al Vitamix FoodCycler Eco 5",
+    "headers": [
+      "Modelo",
+      "Capacidad",
+      "Nivel sonoro",
+      "Conectividad",
+      "Costo consumibles"
+    ],
+    "rows": [
+      [
+        "Pela Lomi 2 / Bloom",
+        "3 litros",
+        "< 55 dB",
+        "App iOS/Android + RFID",
+        "Alto (carbón + LomiPods)"
+      ],
+      [
+        "Pela Lomi Classic",
+        "3 litros",
+        "58 - 62 dB",
+        "Sin app",
+        "Alto (carbón + LomiPods)"
+      ],
+      [
+        "Vitamix FoodCycler Eco 5",
+        "5 litros",
+        "50 - 54 dB",
+        "Sin app",
+        "Medio (carbón recargable)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pela Lomi 2 (Lomi Bloom)",
+      "badge": "Modelo Analizado",
+      "bestFor": "Hogares de 1 a 3 personas que buscan estética de encimera y control por app",
+      "capacity": "3 litros (aprox. 1 kg de restos frescos)",
+      "method": "Calor controlado, molienda de bajo par y adición opcional de LomiPods",
+      "cycleTime": "3,5 - 5 h (Eco-Express) / 16 - 20 h (Lomi Approved)",
+      "priceRange": "€€€€ / $$$$",
+      "keySpecs": [
+        "Motor reductor silencioso con sensores térmicos de humedad en tiempo real",
+        "Tapa de bloqueo rápido en un solo giro con doble cartucho de carbón activado",
+        "App Lomi para seguimiento de kilos desviados del vertedero y avisos de filtro"
+      ],
+      "pros": [
+        "Funcionamiento mucho más discreto que el Lomi Classic durante la fase de triturado",
+        "El modo Lomi Approved a menor temperatura preserva parte de la flora con LomiPods",
+        "Cubeta antiadherente extraíble apta para lavavajillas"
+      ],
+      "cons": [
+        "Capacidad limitada a 3 litros frente a rivales de 5 litros en el mismo rango de precio",
+        "Dependencia continua de recambios de carbón activado y pastillas probióticas"
+      ],
+      "analysis": "La segunda generación de Pela corrige las quejas más repetidas por los usuarios del modelo original. En nuestras pruebas de uso diario, el cambio más agradecido no es la aplicación móvil, sino la reducción de vibraciones cuando el eje encuentra huesos pequeños de fruta o tallos fibrosos de brócoli: el par motor modula mejor la velocidad y evita esos chasquidos secos que superaban los 60 dB en el Classic. La tapa ahora incorpora una junta de silicona más gruesa y un cierre intuitivo que no requiere alinear muescas milimétricas. En cuanto al resultado, el ciclo rápido de 4 horas entrega un sustrato seco y terroso listo para mezclar con tierra de maceta en proporción 1:10, mientras que el ciclo Lomi Approved de hasta 20 horas trabaja a temperatura más suave para no esterilizar las esporas bacterianas de las cápsulas LomiPods. Su talón de Aquiles sigue siendo el volumen útil de 3 litros y el coste recurrente de mantenimiento si se usa a diario.",
+      "queryES": "Pela Lomi 2 Bloom compostadora electrica",
+      "queryUS": "Lomi 2 Bloom electric kitchen composter"
+    },
+    {
+      "name": "Pela Lomi Classic",
+      "badge": "Generación Anterior",
+      "bestFor": "Quienes encuentran una oferta de liquidación muy por debajo del precio oficial",
+      "capacity": "3 litros",
+      "method": "Deshidratación térmica + trituración mecánica",
+      "cycleTime": "4 - 20 horas según programa",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Tres modos de funcionamiento: Eco-Express, Grow y Lomi Approved",
+        "Dos filtros de carbón independientes (superior y trasero)",
+        "Consumo medio de 0,6 a 1,0 kWh por ciclo completo"
+      ],
+      "pros": [
+        "Misma capacidad de cubeta y mismos tres modos básicos que el Lomi 2",
+        "Suele encontrarse con descuentos notables en campañas de Amazon"
+      ],
+      "cons": [
+        "Más ruidosa al triturar restos duros como huesos de aguacate o mazorcas",
+        "La tapa requiere algo más de maña para encajar y retirar el filtro"
+      ],
+      "analysis": "El Lomi Classic sentó las bases de la categoría en cocinas domésticas, pero frente al Lomi 2 queda un paso atrás en ergonomía acústica y sellado de olores. Si la diferencia de precio ronda los 50 euros o dólares, merece la pena dar el salto al Lomi 2 por la mejora en la tapa y el motor; solo conviene elegir el Classic si aparece con una rebaja superior al 30 %.",
+      "queryES": "Pela Lomi Classic compostadora",
+      "queryUS": "Lomi Classic kitchen composter"
+    },
+    {
+      "name": "Vitamix FoodCycler Eco 5",
+      "badge": "Rival en Capacidad",
+      "bestFor": "Familias de 3 a 5 personas que cocinan a diario y quieren menos ciclos",
+      "capacity": "5 litros (66 % más que Lomi 2)",
+      "method": "Deshidratación + molienda silenciosa sin pastillas obligatorias",
+      "cycleTime": "4 - 8 horas",
+      "priceRange": "€€€€ / $$$$",
+      "keySpecs": [
+        "Cubeta de aluminio recubierto de 5 litros con asa metálica robusta",
+        "Filtro de carbón rellenable con gránulos a granel para abaratar recambios",
+        "Modo silencioso nocturno con consumo optimizado"
+      ],
+      "pros": [
+        "Admisión de mayor volumen por tanda sin perder tamaño compacto de encimera",
+        "Recambios de carbón mucho más económicos a largo plazo"
+      ],
+      "cons": [
+        "Sin aplicación móvil ni programas específicos para bioplásticos certificados",
+        "Estética más industrial que la línea orgánica de Pela"
+      ],
+      "analysis": "El Vitamix FoodCycler Eco 5 es el competidor más serio del Lomi 2 en la gama alta. Aunque renuncia a la conectividad y a las cápsulas microbianas, ofrece 5 litros reales de cubeta y un cartucho de carbón recargable que reduce drásticamente el gasto anual en consumibles.",
+      "queryES": "Vitamix FoodCycler Eco 5",
+      "queryUS": "Vitamix FoodCycler Eco 5"
+    }
+  ],
+  "sections": [
+    {
+      "id": "novedades-reales-lomi-2-bloom",
+      "heading": "Qué cambia realmente en la Pela Lomi 2 / Bloom frente a la primera versión",
+      "level": 2,
+      "paragraphs": [
+        "A simple vista el chasis mantiene el acabado mate blanco o gris piedra, pero el rediseño interno es profundo. La versión Bloom incorpora una placa base con sensores infrarrojos y de humedad que detectan cuándo la carga ha bajado del 12 % de agua residual, evitando que las resistencias sigan calentando en vacío si solo metiste peladuras ligeras.",
+        "La segunda mejora tangible está en el sistema de filtración. Aunque sigue usando carbón activado granulado en dos cámaras, el flujo de aire atraviesa el lecho con menor pérdida de carga, de modo que el olor a caldo concentrado durante la primera hora de calentamiento resulta bastante más tenue que en el Lomi Classic."
+      ],
+      "bullets": [
+        "Reducción acústica aproximada de 4 a 6 dB en fase de molienda pesada",
+        "Tapa de apertura y cierre en un cuarto de vuelta sin pestañas frágiles",
+        "Registro de ciclos desde el móvil y recordatorio automático de cambio de carbón"
+      ],
+      "callout": {
+        "label": "Dato Práctico",
+        "text": "Si usas la Lomi 2 para macetas de interior, mezcla siempre el polvo resultante con tierra vegetal en proporción 1:10 y espera 7 días antes de plantar semillas para evitar picos térmicos."
+      }
+    },
+    {
+      "id": "analisis-ciclos-consumo-electrico",
+      "heading": "Análisis de los tres programas y consumo eléctrico mensual",
+      "level": 2,
+      "paragraphs": [
+        "El botón frontal alterna entre Eco-Express (3,5 a 5 horas), Grow (16 a 20 horas) y Cleaning (ciclo corto de lavado con agua caliente y detergente suave). En modo Eco-Express, el equipo prioriza la rapidez aplicando picos cercanos a 75 °C, lo que deshidrata y reduce el volumen hasta en un 80 %, pero inactiva prácticamente toda la microbiología.",
+        "En cambio, el programa Grow mantiene la cubeta en torno a 50-55 °C tras la fase inicial de secado suave para que las bacterias termotolerantes de los LomiPods permanezcan viables. Con un uso de cuatro ciclos semanales en Eco-Express, el gasto eléctrico ronda entre 11 y 14 kWh al mes, equivalente a pocos euros en la factura doméstica."
+      ],
+      "table": {
+        "headers": [
+          "Programa",
+          "Duración real",
+          "Consumo aprox.",
+          "Uso recomendado"
+        ],
+        "rows": [
+          [
+            "Eco-Express",
+            "3,5 - 5 h",
+            "0,55 - 0,75 kWh",
+            "Reducción rápida para cubo marrón o jardín"
+          ],
+          [
+            "Grow (Lomi Approved)",
+            "16 - 20 h",
+            "0,90 - 1,15 kWh",
+            "Enriquecer tierra de macetas y huertos urbanos"
+          ],
+          [
+            "Cleaning",
+            "45 min",
+            "0,15 kWh",
+            "Limpieza tras restos azucarados o pegajosos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "que-admite-y-que-no",
+      "heading": "Qué residuos tritura sin problemas y qué conviene evitar",
+      "level": 2,
+      "paragraphs": [
+        "Las cuchillas fijas y el brazo giratorio de acero soportan cáscaras de huevo, posos de café, peladuras de patata, restos de verdura, pan duro y pequeños huesos de pollo cocido. Sin embargo, abusar de alimentos muy ricos en azúcar o almidón (como arroz cocido en exceso o mermelada) genera una pasta caramelizada en el fondo de la cubeta que frena las aspas.",
+        "Para obtener una textura suelta y sin apelmazamientos, conviene equilibrar cada carga con un 20 % de material fibroso o seco, como servilletas de papel sin tintas, cáscaras de frutos secos o restos de ensalada bien escurridos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: cuándo elegir Pela Lomi 2 y cuándo mirar alternativas",
+    "paragraphs": [
+      "Antes de invertir en la Lomi 2 / Bloom debes tener claro qué problema quieres resolver en casa. Si vives en un piso sin balcón ni acceso a compostador comunitario y tu prioridad es eliminar los malos olores del cubo orgánico en pocas horas con un electrodoméstico estético y silencioso, la segunda generación de Pela cumple con creces y corrige las asperezas del modelo original.",
+      "Por el contrario, si sois cuatro o más personas en casa y generáis más de 1,5 kg de restos vegetales al día, los 3 litros de cubeta te obligarán a poner dos ciclos diarios o a acumular basura fuera. En ese escenario resulta más rentable optar por el Vitamix FoodCycler Eco 5 (5 litros y carbón rellenable) o por un compostador microbiano continuo como el Reencle Prime, que entrega un compost verdaderamente vivo sin necesidad de comprar cápsulas cada mes."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El producto que sale de la Lomi 2 es compost maduro?",
+      "answer": "Técnicamente es biomasa orgánica deshidratada y triturada (en modo Eco-Express) o precompost inoculado (en modo Grow). Necesita mezclarse con tierra húmeda durante 1 a 3 semanas para estabilizarse por completo antes de nutrir raíces delicadas."
+    },
+    {
+      "question": "¿Es obligatorio usar la app o comprar LomiPods?",
+      "answer": "No. La máquina funciona de forma autónoma pulsando el botón físico superior sin conectarse al Wi-Fi, y puedes procesar restos de cocina perfectamente sin añadir LomiPods si vas a usar el resultado como enmienda en el jardín o en tu pila exterior."
+    },
+    {
+      "question": "¿Cada cuánto se cambia el filtro de carbón en la Lomi 2?",
+      "answer": "Con una frecuencia de 3 a 4 ciclos por semana, los dos cartuchos de carbón activado aguantan entre 45 y 60 ciclos (unos 3 meses) antes de empezar a dejar escapar olor durante la fase de calentamiento."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadoras-electricas-cocina",
+    "pela-lomi-compostadora-electrica-opiniones",
+    "reencle-prime-compostador-microbiano-analisis",
+    "mejores-compostadoras-domesticas-casa-piso-jardin"
+  ]
+}

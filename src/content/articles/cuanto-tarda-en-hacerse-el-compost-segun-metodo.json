@@ -1,0 +1,209 @@
+{
+  "id": 42,
+  "slug": "cuanto-tarda-en-hacerse-el-compost-segun-metodo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "compostadores-jardin",
+  "title": "Cuánto Tarda en Hacerse el Compost: De 18 Días a 12 Meses",
+  "metaDescription": "Comparamos los plazos reales del método caliente Berkeley (18 días), tambor giratorio, termocompostador, vermicompostaje y pila en frío.",
+  "primaryKeyword": "cuanto tarda en hacerse el compost",
+  "secondaryKeywords": [
+    "tiempo de compostaje",
+    "cuanto demora la composta",
+    "acelerar tiempo compost"
+  ],
+  "searchIntentSummary": "Guía cuantitativa sobre plazos reales según método.",
+  "amazonBrandsModels": [
+    "Graf Garantia Thermo-King 400L",
+    "Jobe's Organics Compost Starter"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "18 días a 12 meses",
+    "methodOrPhase": "Según método y volteo",
+    "cycleOrTemp": "20 - 65 °C"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1303,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El compost tarda entre 18 días y 12 meses según el método elegido, la frecuencia de volteo y el tamaño de los restos. Con el método caliente Berkeley (pila de 1 m³ volteada cada 2 días a 55-65 °C) está listo en 18 días. Un compostador giratorio tarda 6 a 10 semanas; un termocompostador de jardín, 3 a 5 meses; la vermicompostera, 2 a 4 meses; y una pila en frío sin volteos, de 9 a 12 meses.",
+  "comparisonTable": {
+    "caption": "Plazos reales de compostaje según sistema, mantenimiento y volumen",
+    "headers": [
+      "Método de compostaje",
+      "Tiempo hasta cosecha",
+      "Temperatura pico",
+      "Esfuerzo / Volteo requerido"
+    ],
+    "rows": [
+      [
+        "Método caliente Berkeley (1 m³)",
+        "18 a 21 días",
+        "55 °C a 65 °C",
+        "Alto (volteo total cada 48 horas)"
+      ],
+      [
+        "Compostador giratorio doble cámara",
+        "6 a 10 semanas (tras cierre)",
+        "45 °C a 60 °C",
+        "Bajo-medio (5 vueltas 2-3 veces/sem)"
+      ],
+      [
+        "Termocompostador aislado (400 L)",
+        "3 a 5 meses",
+        "50 °C a 62 °C",
+        "Bajo (airear cada 10-15 días)"
+      ],
+      [
+        "Vermicompostera con Eisenia fetida",
+        "2 a 4 meses (primera bandeja)",
+        "15 °C a 25 °C",
+        "Mínimo (alimentar semanalmente sin volteo)"
+      ],
+      [
+        "Pila en frío / Compostador básico",
+        "9 a 12 meses",
+        "20 °C a 35 °C",
+        "Muy bajo (solo apilar y esperar)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Graf Garantia Thermo-King 400L",
+      "badge": "Acelera el Compostaje de Jardín",
+      "bestFor": "Reducir el ciclo de jardín a 3-5 meses conservando calor sin volteos diarios",
+      "capacity": "400 litros",
+      "method": "Termocompostador aislado de pared espumada",
+      "cycleTime": "3 a 5 meses",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Paredes aislantes de Thermolen que reducen la pérdida térmica nocturna",
+        "Doble trampilla inferior para cosechar el compost maduro del fondo",
+        "Ventilación regulable en tapa para verano e invierno"
+      ],
+      "pros": [
+        "Acorta a la mitad el tiempo frente a compostadores de pared fina",
+        "Mantiene actividad microbiana incluso en otoño y primavera fresca",
+        "Cosecha continua por abajo mientras sigues echando arriba"
+      ],
+      "cons": [
+        "Requiere aireación quincenal con horquilla o espiral",
+        "No incluye base antiroedores de serie (se vende aparte)"
+      ],
+      "analysis": "En un jardín doméstico normal, casi nadie tiene tiempo para voltear una pila entera de un metro cúbico cada dos días. El Graf Garantia Thermo-King 400L ofrece el mejor punto intermedio entre esfuerzo y velocidad: su aislamiento térmico en las cuatro paredes conserva el calor generado por las bacterias, permitiendo cosechar las primeras paladas de humus oscuro por la trampilla inferior a los 3-4 meses de arrancar, frente a los 9-12 meses de un cajón de madera abierto.",
+      "queryES": "Graf Garantia Thermo-King 400L",
+      "queryUS": "Graf Thermo-King 400L composter"
+    },
+    {
+      "name": "Jobe's Organics Compost Starter",
+      "badge": "Inóculo Acelerador",
+      "bestFor": "Arrancar pilas nuevas o reactivar compostadores fríos con poca flora",
+      "capacity": "Bolsa de 1,8 kg (4 lb)",
+      "method": "Aporte de cepas bacterianas y fúngicas liofilizadas",
+      "cycleTime": "Acelera el arranque inicial 1-2 semanas",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Concentrado de bacterias termófilas y mesófilas",
+        "Certificado para agricultura orgánica (OMRI)",
+        "Fácil dosificación en polvo al montar capas"
+      ],
+      "pros": [
+        "Útil en terrazas o tambores cerrados sin contacto con tierra viva",
+        "Acelera el despegue térmico en lotes con mucho cartón o serrín",
+        "Sin químicos sintéticos ni urea agresiva"
+      ],
+      "cons": [
+        "No sustituye al equilibrio C:N ni a la humedad correcta",
+        "Innecesario si ya tienes compost maduro o buena tierra de jardín"
+      ],
+      "analysis": "Cuando montas un compostador nuevo sobre cemento o en un tambor elevado, los restos tardan más en arrancar porque faltan microorganismos inoculadores. Jobe's Organics Compost Starter aporta una población densa de bacterias descomponedoras desde el día uno, recortando la fase de latencia inicial. Ten en cuenta que ningún acelerador hace magia por sí solo: si no mantienes la humedad en el 50 % y la relación C:N cerca de 30:1, las bacterias añadidas quedarán inactivas.",
+      "queryES": "acelerador de compost organico bacterias",
+      "queryUS": "Jobe's Organics Compost Starter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "metodo-berkeley-18-dias",
+      "heading": "El método caliente Berkeley: compost en 18 días",
+      "level": 2,
+      "paragraphs": [
+        "Desarrollado por la Universidad de California en Berkeley, es el sistema más rápido de compostaje biológico real. Exige reunir de una sola vez suficiente materia orgánica para formar una pila mínima de 1 m³ (aproximadamente 1 metro de ancho x 1 de largo x 1 de alto) con relación C:N exacta de 30:1 y todo troceado a menos de 3 cm.",
+        "Durante los primeros 4 días se deja reposar para que alcance 55-65 °C. A partir del día 4, se voltea la pila por completo cada 48 horas (días 4, 6, 8, 10, 12, 14 y 16) llevando siempre el material exterior hacia el centro. Al día 18 la temperatura desciende y el abono queda oscuro y listo."
+      ]
+    },
+    {
+      "id": "plazos-compostador-giratorio-y-jardin",
+      "heading": "Plazos reales en tambor giratorio y compostador de jardín",
+      "level": 2,
+      "paragraphs": [
+        "En el día a día doméstico no acumulamos un metro cúbico de restos de golpe, sino que vamos llenando el compostador semana a semana. Por eso los tiempos reales son más largos que en el laboratorio.",
+        "En un tambor giratorio de doble cámara, tardas unas 3-4 semanas en llenar un lado y, una vez cerrado, necesita entre 6 y 10 semanas de proceso más curado para madurar. En un termocompostador vertical de 300-400 litros, las capas inferiores reciben peso, calor y humedad constante, permitiendo extraer compost maduro cada 3 a 5 meses."
+      ]
+    },
+    {
+      "id": "cinco-factores-que-aceleran-o-frenan",
+      "heading": "Los 5 factores físicos que deciden la velocidad",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia entre esperar 3 meses o esperar un año entero dentro del mismo compostador depende de cinco variables controlables:"
+      ],
+      "bullets": [
+        "Tamaño de partícula: trocear restos y hojas a 2-4 cm cuadruplica la velocidad frente a piezas enteras.",
+        "Relación C:N: mantener 25:1-30:1 evita bloqueos por falta de nitrógeno o exceso de amoníaco.",
+        "Humedad del 50-60 %: por debajo del 35 % las bacterias se duermen; por encima del 70 % se pudre sin aire.",
+        "Oxigenación: airear cada 3 días (tambor) o 15 días (pila) mantiene el metabolismo aeróbico rápido.",
+        "Volumen y clima: menos de 100 litros disipa el calor rápido; el verano acelera y el invierno ralentiza."
+      ]
+    },
+    {
+      "id": "el-caso-especial-bokashi-y-electricas",
+      "heading": "Por qué las eléctricas y el Bokashi no cuentan como compostaje completo",
+      "level": 2,
+      "paragraphs": [
+        "Es habitual ver publicidad que promete «compost en 4 horas» con máquinas eléctricas o «abono en 14 días» con cubos Bokashi. Conviene matizar los plazos reales: una compostadora eléctrica deshidrata y tritura en 4-8 horas, pero ese polvo necesita luego 2 a 4 semanas enterrado en tierra húmeda para curarse sin quemar raíces.",
+        "De forma similar, el método Bokashi fermenta anaeróbicamente un cubo lleno en 14 días, pero el resultado sigue siendo materia encurtida ácida (pH ~4,0) que requiere otras 2 a 4 semanas enterrada en el suelo o mezclada en tierra antes de plantar."
+      ],
+      "callout": {
+        "label": "Dato Técnico",
+        "text": "Incluso en el compostaje más rápido, el tiempo mínimo biológico desde residuo crudo hasta humus estable libre de fitotoxinas nunca baja de 3 a 4 semanas totales."
+      }
+    },
+    {
+      "id": "como-saber-cuando-esta-listo-para-cosechar",
+      "heading": "Cómo saber con certeza que tu compost está maduro",
+      "level": 2,
+      "paragraphs": [
+        "Más importante que mirar el calendario es verificar las señales de madurez antes de aplicar el abono a tus macetas. Un compost terminado debe haber bajado a temperatura ambiente, presentar un color marrón oscuro o negro uniforme, desmenuzarse con facilidad sin formar pasta y oler exclusivamente a tierra húmeda de bosque.",
+        "Si aún dudas, haz la prueba de germinación en un vaso: mezcla 50 % de tu compost con 50 % de tierra húmeda y siembra 10 semillas de berro o rábano. Si germinan más del 85 % en 5 días con raíces blancas sanas, el compost está completamente curado."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi compostador lleva 6 meses igual y no baja de volumen?",
+      "answer": "En el 90 % de los casos se debe a falta de humedad (está seco como paja) o a un exceso de carbono (muchas hojas secas o serrín sin apenas restos verdes o agua). Riega en profundidad, añade restos verdes o posos de café y voltea."
+    },
+    {
+      "question": "¿Vale la pena comprar activadores químicos de compost?",
+      "answer": "No hace falta gastar en activadores sintéticos: un cubo de compost maduro, tierra fértil de jardín, posos de café o un poco de estiércol curado aportan millones de bacterias gratuitas igual de eficaces."
+    },
+    {
+      "question": "¿Se detiene por completo el compostaje en invierno?",
+      "answer": "Si la pila se congela por debajo de 0 °C, la actividad bacteriana se detiene temporalmente pero no muere; en cuanto suben las temperaturas en primavera o añades volumen en un termocompostador aislado, el proceso se reactiva solo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadores-jardin-exterior",
+    "graf-garantia-thermo-king-compostador-termico",
+    "keter-mega-composter-650l-analisis",
+    "prosperplast-compogreen-380l-analisis"
+  ]
+}

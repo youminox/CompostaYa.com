@@ -1,0 +1,248 @@
+{
+  "id": 245,
+  "slug": "recambios-filtros-carbon-activo-cubos-compost",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "bokashi-cubos-cocina",
+  "title": "Recambios de Filtros de Carbón Activo para Cubos de Cocina",
+  "metaDescription": "Cómo elegir el grosor y diámetro correcto (redondos, cuadrados o recortables) para renovar el filtro anti-olor de tu cubo de encimera cada 3 meses.",
+  "primaryKeyword": "filtros carbon cubo compost",
+  "secondaryKeywords": [
+    "filtro carbon cubo organico",
+    "recambio filtro epica",
+    "filtros joseph joseph compo",
+    "carbón activo anti olor cocina"
+  ],
+  "searchIntentSummary": "Guía comercial de recambios de filtros para cubos de cocina.",
+  "amazonBrandsModels": [
+    "Epica Replacement Charcoal Filters",
+    "Joseph Joseph Odour Filters",
+    "Filtros Carbon Recortables"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Grosor 5–10 mm",
+    "methodOrPhase": "Adsorción de VOC y aminas",
+    "cycleOrTemp": "Cambio cada 2–4 meses"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-31",
+  "publishedAt": "2027-03-31",
+  "updatedAt": "2027-03-31",
+  "readTime": "7 min de lectura",
+  "wordCount": 1310,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para que un recambio de filtro de carbón activo elimine de verdad los olores del cubo de cocina debe tener al menos 5 mm de grosor (ideal 8–10 mm) y encajar sin holguras en el alojamiento de la tapa. Los discos Epica de 15,8–17 cm son el estándar para cubos metálicos redondos, Joseph Joseph exige sus cartuchos rectangulares propios (tipo Compo o Stack), y las láminas recortables de 10 mm permiten adaptar cualquier cubo genérico por una fracción del precio.",
+  "comparisonTable": {
+    "caption": "Comparativa de recambios de filtros de carbón activo para cubos de compost",
+    "headers": [
+      "Modelo / Tipo",
+      "Formato y medidas",
+      "Grosor",
+      "Compatibilidad principal",
+      "Duración media"
+    ],
+    "rows": [
+      [
+        "Epica Replacement Charcoal Filters",
+        "Redondo (~16,5 cm diámetro)",
+        "~5 mm (esponja densa)",
+        "Epica, Utopia Kitchen y cubos acero 4–6 L",
+        "2–3 meses"
+      ],
+      [
+        "Joseph Joseph Odour Filters",
+        "Rectangular (cartucho propio)",
+        "~8 mm",
+        "Joseph Joseph Compo 4, Stack 4 y Totem",
+        "3 meses"
+      ],
+      [
+        "Filtros Carbon Recortables",
+        "Plancha (ej. 30 x 40 cm)",
+        "10 mm",
+        "Universal (redondos, cuadrados, ovalados)",
+        "3–4 meses por corte"
+      ],
+      [
+        "Pack Filtros Doble Capa Redondos",
+        "Redondo (~16 cm) 2 piezas",
+        "5 mm + 5 mm",
+        "Cubos acero inoxidable con doble filtro",
+        "3–4 meses"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Epica Replacement Charcoal Filters",
+      "badge": "Estándar cubos acero",
+      "bestFor": "Cubos de encimera redondos de acero inoxidable (Epica, Utopia, Simplehuman, genéricos)",
+      "capacity": "Pack habitual de 6 o 12 discos",
+      "method": "Espuma de poliuretano impregnada en carbón activo",
+      "cycleTime": "Sustitución cada 2–3 meses",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Diámetro aproximado de 16,5 cm (6,5 pulgadas) adaptable con tijeras",
+        "Estructura de poro abierto que deja respirar el cubo sin condensar agua",
+        "Stock para 1,5 a 3 años en un solo paquete"
+      ],
+      "pros": [
+        "Encaje directo sin recortes en la mayoría de cubos cilíndricos de 4,5 a 6 litros",
+        "Precio por unidad muy económico en packs de 6 o 12",
+        "No se deshilacha ni suelta polvillo negro sobre los restos"
+      ],
+      "cons": [
+        "Si tu cubo usa doble filtro (interior y exterior), necesitarás dos discos por cambio",
+        "Con restos muy húmedos en verano conviene cambiarlo a los 2 meses"
+      ],
+      "analysis": "Los discos de repuesto Epica se han convertido en la medida universal de facto para los cubos de compost de acero inoxidable con tapa abovedada. Su diámetro de unos 16,5 cm y su grosor de 5 mm equilibran dos necesidades opuestas: retener los compuestos orgánicos volátiles (como el ácido acético de la fruta o el sulfuro de las coles) y permitir que el vapor de agua salga poco a poco para evitar que las paredes internas del cubo chorreen condensación. Si tienes un cubo genérico de 15 cm, puedes recortar el borde medio centímetro con unas tijeras de cocina normales en diez segundos. Para hogares que vacían el cubo cada 2 o 3 días, un pack de 6 unidades cubre más de un año completo sin olores en la encimera.",
+      "queryES": "Epica filtros carbon cubo compost",
+      "queryUS": "Epica Replacement Charcoal Filters compost bin"
+    },
+    {
+      "name": "Joseph Joseph Odour Filters",
+      "badge": "Original marca",
+      "bestFor": "Propietarios de cubos Joseph Joseph Compo 4, Stack 4 y cubos Totem",
+      "capacity": "Pack de 2 o 4 unidades originales",
+      "method": "Carbón activo granular encapsulado / malla densa",
+      "cycleTime": "Sustitución cada 3 meses",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Dimensiones exactas para la rejilla porta-filtros de la tapa Joseph Joseph",
+        "Alta densidad de carbón activo que maximiza la adsorción",
+        "Instalación en clic en menos de 15 segundos"
+      ],
+      "pros": [
+        "Rendimiento anti-olor excelente incluso con restos de cebolla, ajo o brócoli",
+        "Ajuste perfecto en el cajetín de la tapa sin holguras laterales",
+        "No se deforma ni se cae dentro del cubo al abrir rápido"
+      ],
+      "cons": [
+        "Coste por unidad bastante más alto que los filtros redondos o recortables",
+        "Pack estándar de solo 2 unidades (cubre 6 meses)"
+      ],
+      "analysis": "Los cubos Joseph Joseph (Compo, Stack y los compartimentos orgánicos de Totem) destacan por un diseño de tapa ventilada muy eficaz, pero utilizan un cartucho de carbón rectangular propio con medidas específicas. Aunque es posible recortar láminas universales para sustituirlos, los recambios originales Joseph Joseph ofrecen una densidad de carbón activo superior a la espuma fina barata, lo que se nota especialmente si guardas restos muy olorosos durante tres o cuatro días antes de bajarlos al compostador del jardín. Su alojamiento sellado impide que el aire escape bordeando el filtro, forzando a que todo el flujo pase a través del carbón.",
+      "queryES": "Joseph Joseph filtros olor compost",
+      "queryUS": "Joseph Joseph Odour Filters food waste"
+    },
+    {
+      "name": "Filtros Carbon Recortables",
+      "badge": "Mejor calidad-precio",
+      "bestFor": "Cubos cuadrados, ovalados, modelos descatalogados o quienes buscan grosor extra",
+      "capacity": "Láminas de 30 x 40 cm o 40 x 50 cm (salen 4–8 filtros por plancha)",
+      "method": "Manta de carbón activo de 10 mm recortable",
+      "cycleTime": "Sustitución cada 3–4 meses",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Grosor de 10 mm (el doble que muchos discos genéricos)",
+        "Se corta fácilmente con tijeras usando el filtro viejo como plantilla",
+        "Válido también para campanas o areneros, con gran densidad adsorbente"
+      ],
+      "pros": [
+        "El coste por recambio baja hasta menos de 1 euro por unidad",
+        "Al tener 10 mm de espesor, satura más tarde y retiene mejor los olores fuertes",
+        "Sirve para cualquier geometría de tapa sin depender de repuestos descatalogados"
+      ],
+      "cons": [
+        "Exige 2 minutos de trabajo manual para marcar y recortar la plantilla",
+        "En tapas con ranura muy estrecha (ej. 5 mm) puede costar encajar una lámina de 10 mm"
+      ],
+      "analysis": "Comprar planchas recortables de carbón activo de 10 mm de espesor es el truco más rentable cuando tienes varios cubos o un modelo cuya marca ha dejado de vender recambios. Solo tienes que apoyar el filtro viejo encima de la manta, trazar el contorno con un rotulador blanco o tiza y cortar con tijeras. El salto de 5 mm a 10 mm de grosor se nota de inmediato en cubos que alojan pieles de cítricos, restos de café o crucíferas: la superficie interna de carbón microporoso disponible se duplica, alargando la vida útil real entre cambios. Antes de elegir este formato, mide únicamente la profundidad del soporte de tu tapa para asegurarte de que admite 10 mm.",
+      "queryES": "filtro carbon activo recortable 10mm",
+      "queryUS": "cut to fit activated carbon filter sheet 10mm"
+    },
+    {
+      "name": "Pack Filtros Doble Capa Redondos",
+      "badge": "Para cubos de doble disco",
+      "bestFor": "Cubos de encimera con doble cámara en tapa (disco redondo + disco interior pequeño)",
+      "capacity": "Pack de 8 o 12 piezas combinadas",
+      "method": "Filtración escalonada en dos etapas",
+      "cycleTime": "Sustitución cada 3–4 meses",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Combina filtro interior de retención húmeda y disco exterior de acabado",
+        "Diámetros estándar de 16 cm y 12 cm según modelo",
+        "Mantiene la tapa seca y libre de mosquitas de la fruta"
+      ],
+      "pros": [
+        "Doble barrera física que bloquea incluso el paso de Drosophila",
+        "El disco exterior dura más limpio porque el interior frena salpicaduras"
+      ],
+      "cons": [
+        "Hay que verificar los dos diámetros exactos antes de pedir"
+      ],
+      "analysis": "Muchos cubos metálicos vendidos en Amazon incorporan una tapa con dos alojamientos separados por una rejilla metálica: un filtro redondo interior más pequeño y otro exterior de 16 cm. Si solo cambias el exterior, el interior acaba saturado de humedad y moho. Este tipo de packs combinados te permite renovar ambas capas a la vez, logrando un sellado olfativo superior en cocinas cálidas.",
+      "queryES": "filtros carbon cubo compost doble capa",
+      "queryUS": "compost bin carbon filters 2 stage round"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-carbon-activo-en-cubo-cocina",
+      "heading": "Cómo adsorbe los olores el carbón activo y por qué se satura",
+      "level": 2,
+      "paragraphs": [
+        "El carbón activo no actúa como un ambientador que tapa el olor con perfume, sino mediante adsorción física: su estructura microscópica llena de nanoporos atrapa en su superficie las moléculas gaseosas que generan mal olor (ácidos orgánicos volátiles, aminas, compuestos azufrados) mientras deja pasar el aire y el vapor de agua.",
+        "Con el paso de las semanas, esos microporos se llenan tanto de moléculas olorosas como de vapor de humedad ambiental y grasa de cocina. Una vez saturado, el filtro deja de retener los gases y la encimera empieza a oler cada vez que pasas cerca. Por eso los fabricantes fijan un intervalo de cambio de 2 a 4 meses según el uso."
+      ],
+      "bullets": [
+        "No laves los filtros de carbón activo con agua y jabón: el agua obstruye los poros y elimina el carbón impregnado.",
+        "Vaciar el cubo cada 2 o 3 días alarga la vida del filtro frente a vaciarlo una vez a la semana.",
+        "Guarda los filtros de repuesto en una bolsa hermética para que no absorban olores antes de estrenarlos."
+      ]
+    },
+    {
+      "id": "como-medir-tu-tapa-antes-de-comprar",
+      "heading": "Qué medir en la tapa de tu cubo antes de pedir recambios",
+      "level": 2,
+      "paragraphs": [
+        "Un filtro demasiado pequeño deja una rendija por la que escapan tanto el olor como las mosquitas de la fruta; uno demasiado grueso impide cerrar la pestaña de plástico de la tapa. Antes de comprar, coge una regla y anota tres medidas rápidas: diámetro o largo/ancho del hueco, profundidad disponible bajo la rejilla y forma de las esquinas.",
+        "Si el filtro actual está comprimido o deformado, mide directamente la carcasa rígida de la tapa. En filtros redondos es preferible comprar 5 mm más grande y recortar el sobrante alrededor que quedarse corto."
+      ],
+      "callout": {
+        "label": "Truco anti-mosquitas",
+        "text": "Si ves mosquitas Drosophila entrando por la tapa, revisa que el filtro cubra el 100 % de los orificios de ventilación sin ninguna grieta en el borde."
+      }
+    },
+    {
+      "id": "que-hacer-con-el-filtro-usado",
+      "heading": "Dónde tirar el filtro usado: ¿va al compost o al resto?",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el carbón en sí es de origen vegetal o mineral inocuo, la mayoría de filtros de espuma negra para cubos de cocina están fabricados sobre una matriz de poliuretano sintético o fibra de poliéster impregnada. Ese soporte plástico no es biodegradable ni compostable.",
+        "Por tanto, al retirar el filtro saturado cada tres meses debes depositarlo en el contenedor de fracción resto, nunca dentro del cubo orgánico ni en el compostador del jardín (donde dejaría microplásticos negros). Solo los filtros certificados explícitamente como fibra de coco 100 % natural sin aglutinantes sintéticos pueden compostarse."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida para elegir el recambio de filtro adecuado",
+    "paragraphs": [
+      "La primera regla es identificar la geometría de tu cubo. Si tienes un cubo cilíndrico de acero inoxidable de 4 a 6 litros (Epica, Utopia Kitchen o modelos similares de Amazon), los discos estándar Epica de ~16,5 cm son la compra más cómoda porque entran directos o requieren un recorte mínimo. Si utilizas un cubo Joseph Joseph Compo, Stack o Totem, quédate con los cartuchos originales si priorizas la máxima densidad y cero complicaciones, ya que su diseño rectangular sellado aprovecha todo el flujo de aire.",
+      "Para cualquier cubo cuadrado, ovalado, de marca blanca o si simplemente quieres gastar lo mínimo por recambio, compra una lámina recortable de carbón activo de 10 mm de grosor (o 5 mm si la pestaña de tu tapa es muy justa). Con unas tijeras domésticas sacarás entre 6 y 8 filtros de una sola plancha, duplicando el espesor de los discos convencionales y logrando una barrera anti-olor más duradera durante los meses de calor."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se pueden lavar y reutilizar los filtros de carbón activo?",
+      "answer": "No es recomendable. Lavarlos con agua o detergente no libera las moléculas adsorbidas en los microporos (para reactivar el carbón hacen falta hornos industriales a más de 600 °C sin oxígeno) y además desprende el polvo de carbón de la espuma, dejándola inservible."
+    },
+    {
+      "question": "¿Cada cuánto tiempo hay que cambiar el filtro del cubo de compost?",
+      "answer": "En condiciones normales de cocina, cada 3 meses. En verano, si acumulas restos muy húmedos o de olor intenso (cebolla, brócoli, pieles de melón) durante varios días, conviene sustituirlo cada 2 meses."
+    },
+    {
+      "question": "¿Sirven los filtros de campana extractora recortados para el cubo de compost?",
+      "answer": "Solo si son filtros de manta de carbón activo específico, no los filtros blancos antigrasa de fibra acrílica. Los filtros blancos antigrasa no contienen carbón activo y no retienen ningún olor."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadoras-bokashi-cocina",
+    "mejores-cubos-compost-encimera-filtro-carbon",
+    "skaza-bokashi-organko-2-opiniones",
+    "hozelock-bokashi-kitchen-composter-16l"
+  ]
+}

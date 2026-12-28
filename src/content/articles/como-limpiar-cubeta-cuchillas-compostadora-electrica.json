@@ -1,0 +1,187 @@
+{
+  "id": 134,
+  "slug": "como-limpiar-cubeta-cuchillas-compostadora-electrica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "compostadoras-electricas",
+  "title": "Cómo Limpiar la Cubeta y Desatascar tu Compostadora Eléctrica",
+  "metaDescription": "Trucos seguros con agua tibia y vinagre para despegar restos caramelizados sin rayar el revestimiento cerámico ni dañar el eje de triturado.",
+  "primaryKeyword": "como limpiar compostadora electrica",
+  "secondaryKeywords": [
+    "desatascar lomi",
+    "limpiar cubeta foodcycler",
+    "mantenimiento compostador electrico"
+  ],
+  "searchIntentSummary": "Guía de limpieza y solución de atascos en compostadores eléctricos.",
+  "amazonBrandsModels": [
+    "Sage The Food Recycler SWR550NEU",
+    "Vitamix FoodCycler FC-50"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Agua tibia + Vinagre blanco",
+    "methodOrPhase": "Remojo 30 min / Cero estropajos",
+    "cycleOrTemp": "Mantenimiento cada 5–10 ciclos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-03",
+  "publishedAt": "2027-02-03",
+  "updatedAt": "2027-02-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 1298,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para limpiar y desatascar una compostadora eléctrica sin rayar su recubrimiento cerámico o antiadherente, nunca uses cuchillos ni estropajos metálicos. Llena la cubeta con agua tibia y un chorro de vinagre blanco o unas gotas de jabón neutro, déjala en remojo 30 minutos (o ejecuta el modo autolimpieza si lo incluye) y retira los restos reblandecidos con una espátula de silicona.",
+  "comparisonTable": {
+    "caption": "Qué usar y qué evitar según el problema en la cubeta de tu compostadora",
+    "headers": [
+      "Problema en la cubeta",
+      "Método seguro recomendado",
+      "Qué NO debes hacer jamás"
+    ],
+    "rows": [
+      [
+        "Costra caramelizada en el fondo (fruta dulce, salsas)",
+        "Remojo 30–45 min con agua caliente (60 °C) y 2 cucharadas de bicarbonato",
+        "Raspar con cuchara metálica, cuchillo o estropajo verde abrasivo"
+      ],
+      [
+        "Fibras largas enrolladas en el eje (apio, puerro, maíz)",
+        "Cortar con tijeras pequeñas tras remojo y girar a mano el acople inferior",
+        "Forzar un nuevo ciclo eléctrico con el eje bloqueado (quema el motor)"
+      ],
+      [
+        "Olor persistente a rancio tras varios ciclos",
+        "Lavado con agua tibia y vinagre blanco al 10 % + secar boca abajo",
+        "Usar lejía pura o desengrasantes cáusticos de horno"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sage The Food Recycler SWR550NEU",
+      "badge": "Fácil Limpieza en Europa",
+      "bestFor": "Usuarios en España y Europa que buscan cubeta antiadherente robusta y ciclo limpio",
+      "capacity": "2 litros útiles",
+      "method": "Deshidratación y triturado con ciclo automático",
+      "cycleTime": "4 a 6 horas",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Cubeta de aluminio fundido con revestimiento cerámico antiadherente",
+        "Tapa con doble filtro de carbón activo de fácil acceso",
+        "Funcionamiento silencioso con sensores de humedad"
+      ],
+      "pros": [
+        "El revestimiento interno desprende con mucha facilidad el polvo seco",
+        "Cubeta ligera que cabe sin problemas en el fregadero o lavavajillas"
+      ],
+      "cons": [
+        "Sus cuchillas fijas requieren remojo si metes restos muy azucarados"
+      ],
+      "analysis": "La Sage The Food Recycler SWR550NEU (equivalente europeo de Breville) cuenta con una cubeta de gran calidad térmica que distribuye el calor de forma homogénea, reduciendo los puntos calientes donde suelen quemarse los azúcares de la fruta. Aun así, tras 5 o 10 ciclos conviene darle un remojo suave con agua tibia y jabón neutro para mantener impecable la capa antiadherente y evitar que el polvo fino se apelmace bajo las palas.",
+      "queryES": "Sage Food Recycler SWR550NEU",
+      "queryUS": "Breville FoodCycler"
+    },
+    {
+      "name": "Vitamix FoodCycler FC-50",
+      "badge": "Cubeta Apta Lavavajillas",
+      "bestFor": "Hogares en América que buscan máxima fiabilidad mecánica y limpieza rápida",
+      "capacity": "2 litros (0,5 galones)",
+      "method": "Secado + Triturado por engranaje de alto par",
+      "cycleTime": "4 a 8 horas",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Cubeta extraíble con tapa independiente para guardar restos en la encimera",
+        "Recubrimiento cerámico resistente apto para lavavajillas en bandeja superior",
+        "Motor de alto par que reduce atascos con pieles duras"
+      ],
+      "pros": [
+        "Puedes tener una cubeta de repuesto mientras lavas la otra",
+        "Engranaje inferior sólido diseñado para soportar años de uso diario"
+      ],
+      "cons": [
+        "El lavado frecuente en lavavajillas con pastillas muy agresivas acorta la vida del antiadherente"
+      ],
+      "analysis": "El Vitamix FoodCycler FC-50 fue diseñado pensando en que la cubeta pase del mostrador a la máquina y de ahí al fregadero. Aunque está homologada para lavavajillas, lavarla a mano con agua tibia y esponja suave tras un remojo breve conserva el brillo cerámico mucho más tiempo, evitando que el pre-compost se pegue al fondo en ciclos futuros.",
+      "queryES": "Vitamix FoodCycler FC-50",
+      "queryUS": "Vitamix FoodCycler FC-50"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-atascan-y-se-pegan-los-restos",
+      "heading": "Por qué se atascan las cuchillas y se forma costra en el fondo",
+      "level": 2,
+      "paragraphs": [
+        "Todos los compostadores eléctricos de deshidratación —desde modelos económicos como Airthereal hasta referentes como Lomi o FoodCycler— combinan una resistencia calefactora de 450–500 W con unas palas que giran a bajas revoluciones con gran par de fuerza. Cuando metes fruta muy dulce (melón, uvas, plátano maduro, restos de mermelada) sin mezclarla con nada seco, el azúcar se funde con el calor y forma un caramelo pegajoso en la base.",
+        "El segundo motivo de bloqueo son las fibras largas y tenaces: tallos enteros de apio, hojas de alcachofa, pieles de piña enteras o hilos de mazorca de maíz se enrollan alrededor del eje central antes de secarse, frenando el giro del motor hasta que salta la protección térmica."
+      ]
+    },
+    {
+      "id": "protocolo-seguro-de-limpieza-con-agua-tibia-y-vinagre",
+      "heading": "Protocolo paso a paso para limpiar la cubeta sin dañar el revestimiento",
+      "level": 2,
+      "paragraphs": [
+        "Espera siempre a que la cubeta esté completamente fría tras terminar el ciclo; echar agua fría sobre el metal caliente puede provocar choque térmico y agrietar el recubrimiento cerámico. Extrae la cubeta del cuerpo eléctrico y vacía todo el polvo seco.",
+        "Llena la cubeta con agua tibia (unos 50–60 °C) hasta cubrir por completo las cuchillas, añade dos cucharadas de vinagre blanco de limpieza o unas gotas de lavavajillas suave y deja actuar 30 minutos. Si tu máquina tiene modo 'Clean' o autolimpieza, puedes ejecutarlo en este punto; si no, usa una espátula de silicona y un cepillo de cerdas blandas para desprender la costra sin esfuerzo."
+      ],
+      "callout": {
+        "label": "Protege el Eje Inferior",
+        "text": "Nunca sumerjas durante horas el acople metálico exterior del fondo de la cubeta en agua con sal o detergentes fuertes, y sécalo siempre con un paño antes de volver a encajar la cubeta en la base eléctrica."
+      }
+    },
+    {
+      "id": "como-desatascar-cuchillas-bloqueadas-sin-romper-el-motor",
+      "heading": "Cómo desatascar unas cuchillas bloqueadas paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Si la máquina se detiene a mitad de ciclo con un pitido de error o luz roja parpadeante, desenchúfala, espera 15 minutos a que baje la temperatura y saca la cubeta. Nunca intentes forzar un reinicio repetido con la carga bloqueada, porque podrías desgastar los engranajes internos.",
+        "Vacía la parte suelta en un bol, cubre la zona atascada con agua muy caliente durante 20 minutos para reblandecer el almidón o azúcar endurecido y usa unas tijeras de cocina para cortar las fibras enrolladas en el eje. Si el modelo tiene cuchillas desmontables (como el Airthereal R500), desenróscalas con cuidado y limpia el asiento del eje."
+      ]
+    },
+    {
+      "id": "limpieza-del-cuerpo-interior-juntas-y-filtros",
+      "heading": "Limpieza de la cámara interior, junta de la tapa y filtros",
+      "level": 2,
+      "paragraphs": [
+        "Con el uso semanal, el polvo fino de biomasa se deposita en la junta de goma de la tapa y en las rendijas de ventilación superiores. Pasa un paño ligeramente húmedo por la goma y aspira con una boquilla fina la rejilla de salida de aire cada mes para que el ventilador no se sobrecaliente.",
+        "Recuerda que el cuerpo principal contiene la resistencia y la placa electrónica: jamás lo metas bajo el grifo ni dejes caer agua en la cavidad donde encaja la cubeta."
+      ]
+    },
+    {
+      "id": "como-evitar-futuros-atascos-al-cargar-la-cubeta",
+      "heading": "Tres reglas al cargar la cubeta para olvidarte de los atascos",
+      "level": 2,
+      "paragraphs": [
+        "La prevención toma diez segundos al cocinar y te ahorra media hora de limpieza. En primer lugar, trocea siempre en piezas de máximo 3–4 centímetros cualquier tallo fibroso (apio, puerro, acelga, cáscara de plátano). En segundo lugar, no llenes la cubeta solo con fruta acuosa o dulce: mezcla siempre un poco de posos de café, papel de cocina usado o pan duro para absorber humedad y evitar el caramelo.",
+        "Por último, respeta la línea máxima (MAX) marcada en el interior de la cubeta. Llenar hasta el borde impide que las palas giren con soltura al inicio del ciclo."
+      ],
+      "bullets": [
+        "Evita huesos duros de carne, carozos de aguacate/melocotón enteros y conchas de marisco.",
+        "Añade un trozo de servilleta de papel usada si la tanda lleva mucha fruta jugosa."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo meter la cubeta de mi compostadora eléctrica en el lavavajillas?",
+      "answer": "La mayoría de cubetas de aluminio cerámico lo permiten de forma ocasional en la bandeja superior, pero el lavado manual con agua tibia y esponja suave conserva mucho mejor el revestimiento antiadherente a largo plazo."
+    },
+    {
+      "question": "¿Por qué huele a quemado o a caramelo cuando funciona?",
+      "answer": "Suele ocurrir cuando hay demasiados restos ricos en azúcar (fruta madura, salsas dulces) pegados al fondo caliente. Limpia la base tras ese ciclo y mezcla siempre restos húmedos con algo de fibra seca o posos de café."
+    },
+    {
+      "question": "¿Cada cuánto tiempo hay que limpiar la cubeta a fondo?",
+      "answer": "Si el polvo sale seco y limpio, basta con vaciarla y pasar un paño seco tras cada uso, haciendo un lavado con agua tibia y vinagre cada 5 a 10 ciclos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadoras-electricas-cocina",
+    "pela-lomi-compostadora-electrica-opiniones",
+    "reencle-prime-compostador-microbiano-analisis",
+    "mejores-compostadoras-domesticas-casa-piso-jardin"
+  ]
+}

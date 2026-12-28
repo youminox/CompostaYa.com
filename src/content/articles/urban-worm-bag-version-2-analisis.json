@@ -1,0 +1,208 @@
+{
+  "id": 28,
+  "slug": "urban-worm-bag-version-2-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "vermicompostadoras-lombrices",
+  "title": "Urban Worm Bag Version 2: Análisis del Flujo Continuo",
+  "metaDescription": "Revisamos la bolsa transpirable Urban Worm Bag V2: tela Oxford 900D que evita exceso de humedad, cosecha por cremallera inferior y capacidad familiar.",
+  "primaryKeyword": "urban worm bag version 2",
+  "secondaryKeywords": [
+    "urban worm bag opiniones",
+    "vermicompostador flujo continuo",
+    "urban worm bag v2 amazon",
+    "bolsa lombrices compost"
+  ],
+  "searchIntentSummary": "Reseña comercial del modelo Urban Worm Bag V2.",
+  "amazonBrandsModels": [
+    "Urban Worm Bag Version 2",
+    "Hungry Bin Flow-Through",
+    "Worm Factory 360"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Flujo Continuo (~140 L)",
+    "methodOrPhase": "Tela Oxford 900D Transpirable",
+    "cycleOrTemp": "Cosecha inferior continua"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1204,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Urban Worm Bag Version 2 es la mejor vermicompostadora de flujo continuo por debajo de los 150 €/$. Su tejido técnico transpirable evita el exceso de humedad y los malos olores típicos de los cubos de plástico cerrados, mientras que el cordón inferior permite cosechar humus de lombriz maduro por gravedad sin desmontar bandejas ni molestar a las Eisenia fetida.",
+  "comparisonTable": {
+    "caption": "Urban Worm Bag V2 frente a Hungry Bin y Worm Factory 360",
+    "headers": [
+      "Modelo",
+      "Sistema",
+      "Material",
+      "Cosecha de humus",
+      "Control de humedad"
+    ],
+    "rows": [
+      [
+        "Urban Worm Bag V2",
+        "Flujo continuo en bolsa",
+        "Tela Oxford 900D + acero",
+        "Por fondo con cordón",
+        "Excelente (transpirable)"
+      ],
+      [
+        "Hungry Bin Flow-Through",
+        "Flujo continuo rígido",
+        "Polipropileno grueso",
+        "Bandeja inferior abatible",
+        "Bueno (con bandeja líquidos)"
+      ],
+      [
+        "Worm Factory 360",
+        "Bandejas apilables",
+        "Plástico reciclado",
+        "Separación por bandejas",
+        "Requiere vigilar lixiviado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Urban Worm Bag Version 2",
+      "badge": "Modelo Analizado",
+      "bestFor": "Familias que quieren producir mucho humus sin levantar bandejas pesadas",
+      "capacity": "Hasta 2,5–3 kg de restos orgánicos por semana",
+      "method": "Vermicompostaje de flujo continuo vertical (CFT)",
+      "cycleTime": "Primera cosecha a los 4–6 meses; luego continua",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Tejido marino/industrial Oxford 900D resistente al desgarro y transpirable",
+        "Estructura tubular metálica elevada con tapa superior con cremallera",
+        "Salida inferior cónica con cordón de cierre reforzado en la V2"
+      ],
+      "pros": [
+        "La transpirabilidad del tejido oxigena el lecho y evita encharcamientos",
+        "No tienes que cargar bandejas de 15 kg cada vez que quieres sacar humus",
+        "Las lombrices suben hacia la comida fresca y apenas caen en la cosecha inferior"
+      ],
+      "cons": [
+        "No tiene depósito recolector de lixiviados: si riegas de más, gotea al suelo",
+        "Tarda unos 4–5 meses en llenarse antes de permitir la primera cosecha"
+      ],
+      "analysis": "La Urban Worm Bag Version 2 trasladó al hogar el principio de las mesas de flujo continuo (CFT) usadas en granjas profesionales de lombricultura. En lugar de apilar bandejas de plástico que se vuelven pesadas y a veces acumulan agua estancada en el fondo, aquí las lombrices trabajan dentro de una gran bolsa cónica suspendida en un marco de acero. El tejido Oxford 900D deja respirar el sustrato por los cuatro costados, manteniendo la temperatura y el oxígeno estables sin olor alguno. Cuando la bolsa está llena tras unos meses, abres el cordón inferior, colocas un cubo debajo y cae únicamente el humus más antiguo y compactado de la base.",
+      "queryES": "Urban Worm Bag Version 2",
+      "queryUS": "Urban Worm Bag Version 2"
+    },
+    {
+      "name": "Hungry Bin Flow-Through",
+      "badge": "Rival Rígido Premium",
+      "bestFor": "Quienes buscan flujo continuo en plástico rígido con ruedas",
+      "capacity": "Similar o superior (hasta 2 kg/día en pico)",
+      "method": "Flujo continuo cónico en contenedor rígido",
+      "cycleTime": "Primera cosecha en 3–4 meses",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Cuerpo cónico de plástico grueso con ruedas traseras",
+        "Bandeja inferior abatible con bandeja recoge-líquidos",
+        "Tapa sellada para exteriores"
+      ],
+      "pros": [
+        "Fácil de mover gracias a sus ruedas",
+        "Recoge lixiviados sin manchar el suelo"
+      ],
+      "cons": [
+        "Cuesta más del doble que la Urban Worm Bag V2",
+        "Al ser plástico cerrado, retiene más humedad si te pasas con fruta acuosa"
+      ],
+      "analysis": "El Hungry Bin es el hermano de lujo en plástico rígido del sistema de flujo continuo. Su bandeja recoge-líquidos y sus ruedas lo hacen comodísimo para terrazas pavimentadas, pero su precio duplica ampliamente al de la Urban Worm Bag V2.",
+      "queryES": "Hungry Bin vermicompostador",
+      "queryUS": "Hungry Bin Flow Through Worm Composter"
+    },
+    {
+      "name": "Worm Factory 360",
+      "badge": "Alternativa Bandejas",
+      "bestFor": "Espacios muy pequeños o terrazas estrechas",
+      "capacity": "4 a 6 bandejas apilables (~45 cm x 45 cm)",
+      "method": "Migración vertical por bandejas",
+      "cycleTime": "Cosecha cada 2–3 meses por bandeja",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Huella en suelo muy compacta",
+        "Grifo inferior para drenar lixiviados",
+        "Termómetro y accesorios incluidos en muchos packs"
+      ],
+      "pros": [
+        "Ocupa menos superficie que el marco de la Urban Worm Bag",
+        "Ideal para empezar con poca cantidad de lombrices (250–500 g)"
+      ],
+      "cons": [
+        "Levantar bandejas llenas de humus húmedo exige fuerza",
+        "Menor aireación lateral que la tela transpirable"
+      ],
+      "analysis": "La Worm Factory 360 sigue siendo una gran opción si tienes un balcón estrecho donde no cabe el marco de 70 x 70 cm de la Urban Worm Bag, o si prefieres recoger el lixiviado líquido por un grifo integrado.",
+      "queryES": "Worm Factory 360 vermicompostador",
+      "queryUS": "Worm Factory 360"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mejoras-version-2-y-puesta-en-marcha",
+      "heading": "Qué mejoró en la Version 2 y cómo iniciar el lecho paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "La primera generación de la Urban Worm Bag sufría ocasionalmente en el cierre inferior por acumulación de humedad en la cremallera. La Version 2 sustituyó el sistema por un doble cierre con cordón de alta resistencia y costuras reforzadas, además de añadir un marco de acero más estable y fácil de ensamblar.",
+        "Para arrancarla correctamente, coloca primero una lámina de cartón sin tinta sobre la abertura inferior cerrada para que el sustrato inicial no se cuele, añade 15 cm de fibra de coco hidratada mezclada con cartón húmedo desmenuzado y suelta entre 500 g y 1 kg de lombriz roja californiana (Eisenia fetida)."
+      ],
+      "bullets": [
+        "Coloca siempre una bandeja plana o alfombrilla impermeable debajo si la instalas dentro de casa o en terraza.",
+        "Aporta cartón troceado o papel de periódico en cada alimentación para mantener la humedad en el 70–80 %.",
+        "No intentes cosechar por abajo hasta que la bolsa tenga al menos 35–40 cm de altura de humus compactado."
+      ]
+    },
+    {
+      "id": "como-cosechar-por-abajo-sin-derrames",
+      "heading": "Cómo cosechar humus puro por el fondo sin ensuciar",
+      "level": 2,
+      "paragraphs": [
+        "Cuando llega el momento de cosechar tras 4 o 5 meses de alimentación continua, sitúa un cubo ancho justo bajo el cono inferior, afloja el cordón de seguridad y desabrocha la abertura. A veces el humus inferior está tan bien compactado formando un bloque que requiere dar unos toques suaves con una llana o paleta de jardín por debajo para que caiga la capa más baja.",
+        "Saca unos 5 a 8 litros de humus maduro, vuelve a apretar el cordón firme y deja que la columna descienda de forma natural durante las semanas siguientes.",
+        "Para mantener un flujo continuo saludable conviene alimentar únicamente en los 10 cm superiores, alternando restos vegetales troceados con una capa equivalente de cartón corrugado húmedo u hojas secas trituradas. De este modo evitas que se formen bolsas ácidas o fermentaciones calientes que ahuyentarían a las lombrices hacia las esquinas, manteniendo la temperatura del núcleo entre 18 °C y 25 °C durante todo el año."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Si notas que al cosechar caen algunas lombrices jóvenes, extiende el humus recién sacado en forma de cono bajo una lámpara durante 15 minutos: bajarán al centro y podrás devolverlas arriba limpias."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "¿Es la Urban Worm Bag V2 para ti?",
+    "paragraphs": [
+      "La Urban Worm Bag Version 2 es la mejor elección si buscas escalar tu producción de humus de lombriz para un huerto urbano o muchas macetas sin dejarte casi 300 € en un Hungry Bin ni sufrir dolores de espalda moviendo bandejas pesadas.",
+      "Solo asegúrate de contar con un rincón sombreado de unos 75 x 75 cm en el garaje, lavadero o terraza cubierta, ya que la tela negra absorbe calor si recibe sol directo en verano y conviene protegerla de temperaturas extremas.",
+      "Si vives en una zona con inviernos fríos por debajo de 5 °C, sitúa la bolsa dentro de casa o en un trastero templado para que las Eisenia fetida sigan activas todo el año; con una humedad del 75 % y buena aireación lateral producirás decenas de kilos de humus negro y esponjoso sin gastar un solo vatio."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántas lombrices necesito para empezar la Urban Worm Bag V2?",
+      "answer": "Lo ideal para arrancar con buen ritmo es introducir entre 500 g y 1 kg de Eisenia fetida (aprox. 1.000 a 2.000 lombrices). Con menos cantidad también funciona, pero tardará más en poblar toda la superficie."
+    },
+    {
+      "question": "¿Puedo dejar la Urban Worm Bag en el exterior bajo la lluvia?",
+      "answer": "Se recomienda colocarla bajo techo (porche, terraza cubierta o garaje) porque la cremallera superior de tela y el tejido transpirable no están pensados para recibir lluvia torrencial directa que saturaría el lecho."
+    },
+    {
+      "question": "¿Huele mal la bolsa de tela dentro de casa o en un lavadero?",
+      "answer": "No. Precisamente la gran ventaja de la tela Oxford 900D es que deja escapar el exceso de humedad y mantiene el lecho oxigenado, evitando olores anaeróbicos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-vermicompostadoras-domesticas-lombrices",
+    "plastia-urbalive-vermicompostador-analisis",
+    "worm-factory-360-vermicompostadora-bandejas",
+    "guia-lombricultura-casera-lombriz-roja-californiana"
+  ]
+}

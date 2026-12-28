@@ -1,0 +1,222 @@
+{
+  "id": 107,
+  "slug": "jobes-organics-compost-starter-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "accesorios-aceleradores-compost",
+  "title": "Jobe's Organics Compost Starter: Análisis del Activador OMRI",
+  "metaDescription": "Analizamos el acelerador biológico certificado OMRI con tecnología Biozome: cuándo acelera de verdad una pila fría y dosificación exacta por m³.",
+  "primaryKeyword": "jobes organics compost starter",
+  "secondaryKeywords": [
+    "jobes compost starter opiniones",
+    "acelerador compost ecologico",
+    "activador biologico biozome",
+    "jobes organics amazon"
+  ],
+  "searchIntentSummary": "Reseña comercial del modelo Jobe's Organics Compost Starter.",
+  "amazonBrandsModels": [
+    "Jobe's Organics Compost Starter",
+    "Dr. Earth Compost Starter",
+    "Massó Acelerador de Compost"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Envase 1,8 kg (4 lb)",
+    "methodOrPhase": "Inóculo microbiano + Nitrógeno OMRI",
+    "cycleOrTemp": "Reduce ciclo 20-35 % en pilas frías"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-21",
+  "publishedAt": "2027-01-21",
+  "updatedAt": "2027-01-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1467,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Jobe's Organics Compost Starter es un activador granular certificado OMRI para agricultura ecológica que combina microorganismos Biozome (bacterias, hongos micorrícicos y arqueas) con nitrógeno orgánico de liberación rápida. Acelera de forma notable pilas frías ricas en hojas secas o compostadores giratorios aislados del suelo, frente a alternativas como Dr. Earth o Massó.",
+  "comparisonTable": {
+    "caption": "Comparativa de aceleradores de compost: Jobe's Organics vs Dr. Earth y Massó",
+    "headers": [
+      "Producto",
+      "Formato",
+      "Certificación ecológica",
+      "Composición principal",
+      "Disponibilidad habitual"
+    ],
+    "rows": [
+      [
+        "Jobe's Organics Compost Starter",
+        "Granulado 1,8 kg (4 lb)",
+        "OMRI Listed (EE. UU.)",
+        "Harina de plumas, hueso + complejo Biozome",
+        "Amazon.com y América"
+      ],
+      [
+        "Dr. Earth Compost Starter",
+        "Polvo/gránulo 1,8 kg",
+        "OMRI Listed / TruBiotic",
+        "Probióticos, micorrizas y nitrógeno orgánico",
+        "Amazon.com y América"
+      ],
+      [
+        "Massó Acelerador de Compost",
+        "Granulado 1 kg",
+        "Apto agricultura ecológica UE",
+        "Nitrógeno orgánico y microorganismos activos",
+        "Amazon.es y Europa"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Jobe's Organics Compost Starter",
+      "badge": "Ganador OMRI",
+      "bestFor": "Compostadores giratorios sin contacto con tierra y pilas otoñales con mucha hoja seca",
+      "capacity": "Bolsa resellable de 1,8 kg (4 lb)",
+      "method": "Inoculación microbiana (Biozome) + aporte de nitrógeno 4-4-2",
+      "cycleTime": "Acelera la fase termófila en 5-10 días tras aplicación",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Certificado OMRI para cultivo orgánico sin químicos sintéticos",
+        "Complejo patentado Biozome con bacterias, hongos y arqueas extremófilas",
+        "Equilibrio NPK 4-4-2 procedente de harina de plumas y harina de hueso"
+      ],
+      "pros": [
+        "Arranca rápido compostadores giratorios elevados que no reciben microfauna del suelo",
+        "Formato granulado fácil de espolvorear capa a capa sin levantar polvo molesto",
+        "Mejora el perfil mineral final del compost gracias al fósforo y calcio orgánicos"
+      ],
+      "cons": [
+        "Su olor a harina de plumas y hueso resulta intenso al abrir la bolsa",
+        "No sustituye la humedad ni la aireación si la pila está seca o compactada"
+      ],
+      "analysis": "El Jobe's Organics Compost Starter cumple una doble función que explica su éxito en Amazon.com. Por un lado, aporta el inóculo biológico propietario Biozome, una mezcla de bacterias mesófilas, hongos descomponedores y arqueas capaces de sobrevivir en condiciones térmicas cambiantes. Por otro, incluye un fertilizante orgánico suave (NPK 4-4-2) a base de harina de plumas y hueso. Ese pequeño empuje de nitrógeno y fósforo es justo lo que necesitan los microorganismos cuando tu pila está saturada de carbono (hojas secas de otoño, paja, cartón o viruta de madera) y no logra subir de temperatura. Espolvoreado entre capas húmedas de un tambor giratorio, ayuda a superar los 45-50 °C en pocos días y reduce la presencia de restos fibrosos sin digerir al cabo de seis semanas.",
+      "queryES": "Jobes Organics Compost Starter",
+      "queryUS": "Jobe's Organics Compost Starter"
+    },
+    {
+      "name": "Dr. Earth Compost Starter",
+      "badge": "Alternativa Probiótica",
+      "bestFor": "Huertos ecológicos exigentes que buscan alta diversidad de hongos beneficiosos",
+      "capacity": "Bolsa de 1,8 kg (4 lb)",
+      "method": "Complejo TruBiotic + nutrientes orgánicos",
+      "cycleTime": "Aceleración en 7-14 días",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Certificado OMRI y libre de subproductos animales según fórmula",
+        "Contiene cepas de Bacillus y hongos micorrícicos",
+        "Apto para mezclar en pilas exteriores y tambores"
+      ],
+      "pros": [
+        "Olor más suave que los activadores ricos en harina de plumas",
+        "Excelente equilibrio para compostar restos vegetales de huerta",
+        "Bolsa con cierre hermético duradero"
+      ],
+      "cons": [
+        "Precio ligeramente superior por kilo frente a Jobe's",
+        "Menor disponibilidad fuera de Norteamérica"
+      ],
+      "analysis": "El Dr. Earth Compost Starter es el competidor directo de Jobe's en el mercado estadounidense. Su enfoque TruBiotic pone especial énfasis en bacterias del género Bacillus y hongos saprófitos que degradan lignina y celulosa. Si prefieres evitar harinas animales o te molesta el olor orgánico fuerte de Jobe's al manipularlo cerca de la cocina, Dr. Earth ofrece un rendimiento muy similar con un manejo algo más limpio.",
+      "queryES": "Dr Earth Compost Starter",
+      "queryUS": "Dr. Earth Compost Starter"
+    },
+    {
+      "name": "Massó Acelerador de Compost",
+      "badge": "Mejor en España/UE",
+      "bestFor": "Compostadores de jardín en España y Europa con exceso de poda leñosa",
+      "capacity": "Envase de 1 kg",
+      "method": "Nitrógeno orgánico y activadores biológicos",
+      "cycleTime": "Acelera el compostaje entre 4 y 6 semanas",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Formulación granulada de disolución progresiva",
+        "Autorizado para jardinería doméstica ecológica",
+        "Rinde para varios metros cúbicos de restos vegetales"
+      ],
+      "pros": [
+        "Fácil de conseguir en Amazon.es sin costes de importación",
+        "Precio económico por aplicación",
+        "Muy práctico para capas gruesas de hojas y restos de seto"
+      ],
+      "cons": [
+        "No detalla en ficha la cepa microbiana exacta como hace Biozome",
+        "Envase más pequeño (1 kg) que los sacos estadounidenses de 1,8 kg"
+      ],
+      "analysis": "Para compradores en España o Europa donde Jobe's Organics puede encarecerse por el envío internacional, el Massó Acelerador de Compost ofrece la respuesta práctica equivalente. Aporta el nitrógeno asimilable que desbloquea pilas leñosas frías y estimula la flora bacteriana autóctona del jardín a un coste muy contenido.",
+      "queryES": "Masso acelerador de compost",
+      "queryUS": "Compost accelerator organic"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-funciona-de-verdad-un-activador",
+      "heading": "Cuándo acelera de verdad una pila el Jobe's Organics Compost Starter",
+      "level": 2,
+      "paragraphs": [
+        "Un acelerador de compost no hace magia si la mezcla está seca como el papel o encharcada sin oxígeno. Donde el Jobe's Organics Compost Starter marca una diferencia medible es en dos escenarios concretos: los compostadores giratorios (tumblers) elevados del suelo, que carecen de inoculación natural de lombrices y bacterias de la tierra, y las pilas otoñales cargadas de hojas secas, serrín o restos de poda triturada.",
+        "En esos casos, la relación carbono-nitrógeno suele superar el 50:1 o 60:1, dejando a las bacterias sin suficiente nitrógeno para multiplicarse. Al espolvorear Jobe's, introduces millones de microorganismos latentes junto con nitrógeno orgánico (4 %) y fósforo (4 %) que disparan la reproducción bacteriana en cuestión de días, siempre que mantengas la humedad equivalente a una esponja escurrida."
+      ],
+      "bullets": [
+        "Ideal en tambores giratorios nuevos para arrancar el primer lote sin tierra de jardín.",
+        "Útil en pilas frías estancadas por exceso de hojas secas o cartón.",
+        "Innecesario si ya mezclas mucho césped verde, restos de cocina y tierra fértil."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Riega suavemente cada capa después de espolvorear el granulado; los microorganismos Biozome permanecen latentes en seco y solo se activan al hidratarse."
+      }
+    },
+    {
+      "id": "dosificacion-exacta-por-metro-cubico",
+      "heading": "Dosificación exacta por capas y por metro cúbico",
+      "level": 2,
+      "paragraphs": [
+        "Para aprovechar la bolsa de 1,8 kg sin desperdiciar producto, aplícalo por capas a medida que construyes o rellenas el compostador. La dosis orientativa recomendada equivale a unas 2 tazas (aproximadamente 300-350 gramos) por cada capa de 15 cm de altura en un compostador estándar de 1 metro cuadrado de base, lo que supone alrededor de 1 a 1,2 kg por metro cúbico de biomasa vegetal.",
+        "En un compostador giratorio de 140-160 litros, basta con añadir medio vaso (unos 60-80 gramos) cada vez que acumules dos cubos nuevos de restos de cocina y cartón. Mezcla con una horca o gira el tambor cinco veces tras aplicarlo para repartir los gránulos de forma homogénea en el núcleo."
+      ],
+      "bullets": [
+        "Compostador de jardín (300-400 L): 200-300 g repartidos en 3 capas húmedas.",
+        "Tambor giratorio (70-100 L por cámara): 60-80 g al iniciar el lote.",
+        "Pila de hojas de otoño (1 m³): 1 kg intercalado con riegos ligeros."
+      ]
+    },
+    {
+      "id": "alternativas-caseras-y-limites-del-producto",
+      "heading": "Alternativas caseras frente a un activador comercial certificado",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes un jardín con suelo vivo, puedes obtener un efecto parecido gratis añadiendo dos paladas de compost maduro, mantillo de bosque o tierra fértil junto con un buen puñado de ortigas frescas o posos de café. La ventaja del Jobe's Organics Compost Starter frente a esos remedios caseros es su comodidad, su estandarización microbiológica libre de semillas de malas hierbas y su certificación OMRI, que garantiza la ausencia de urea sintética o lodos contaminados.",
+        "Eso sí, nunca lo uses dentro de una vermicompostera de lombrices rojas: el aporte rápido de nitrógeno y el calentamiento inicial pueden generar picos de temperatura y amoníaco perjudiciales para las lombrices en un espacio tan reducido."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo comprar Jobe's Organics Compost Starter",
+    "paragraphs": [
+      "Compra el Jobe's Organics Compost Starter si estás en Estados Unidos o Latinoamérica con acceso a Amazon.com, utilizas un compostador giratorio elevado o acumulas grandes montones de hojas secas y ramas trituradas que tardan meses en bajar de volumen. Su mezcla de microorganismos Biozome y harina orgánica 4-4-2 aporta un impulso real y seguro para huertos ecológicos certificados.",
+      "Si vives en España, el coste de importación suele hacerlo menos competitivo frente a opciones locales como el acelerador de Massó; y si ya tienes un compostador estático bien equilibrado con restos de cocina y tierra de jardín, te bastará con vigilar la humedad y el volteo sin gastar en activadores."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Jobe's Organics Compost Starter es seguro si tengo perros en el jardín?",
+      "answer": "Al contener harina de plumas y harina de hueso, su olor puede resultar atractivo para los perros. Es recomendable mezclarlo bien dentro del compostador cerrado o enterrarlo bajo una capa de hojas o tierra para evitar que lo ingieran."
+    },
+    {
+      "question": "¿Caduca el activador si guardo la bolsa abierta de un año para otro?",
+      "answer": "Si cierras bien la bolsa resellable y la guardas en un lugar fresco y seco, los microorganismos en estado latente conservan su viabilidad durante 2 a 3 años sin problemas."
+    },
+    {
+      "question": "¿Puedo usarlo en un cubo Bokashi de cocina?",
+      "answer": "No es adecuado para Bokashi. El método Bokashi requiere bacterias anaeróbicas ácido-lácticas específicas (salvado inoculado), mientras que Jobe's está formulado para compostaje aeróbico exterior."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-aireadores-tamices-aceleradores-compost",
+    "como-hacer-te-de-compost-aireado-aact",
+    "diferencia-te-de-compost-extracto-y-lixiviado",
+    "purin-de-ortigas-casero-receta-y-dilucion"
+  ]
+}

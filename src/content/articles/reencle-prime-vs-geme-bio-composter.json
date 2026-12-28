@@ -1,0 +1,212 @@
+{
+  "id": 253,
+  "slug": "reencle-prime-vs-geme-bio-composter",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "compostadoras-electricas",
+  "title": "Reencle Prime vs GEME Bio Composter: Duelo Microbiano",
+  "metaDescription": "Comparamos los dos compostadores eléctricos microbianos de referencia: 14L vs 19L, mantenimiento de filtros, velocidad de digestión y precio real.",
+  "primaryKeyword": "reencle prime vs geme",
+  "secondaryKeywords": [
+    "geme vs reencle",
+    "reencle o geme cual elegir",
+    "comparativa compostadores microbianos",
+    "geme bio vs reencle prime"
+  ],
+  "searchIntentSummary": "Comparativa directa Reencle Prime vs GEME Bio Composter.",
+  "amazonBrandsModels": [
+    "Reencle Prime",
+    "GEME Bio Composter"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "14 L (1 kg/día) vs 19 L (2 kg/día)",
+    "methodOrPhase": "Microorganismos aeróbicos vivos",
+    "cycleOrTemp": "28 dB vs 35–40 dB"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-04",
+  "publishedAt": "2027-04-04",
+  "updatedAt": "2027-04-04",
+  "readTime": "7 min de lectura",
+  "wordCount": 1330,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Tanto Reencle Prime como GEME Bio Composter utilizan digestión aeróbica continua con microorganismos vivos (sin deshidratar ni triturar por calor), pero apuntan a hogares distintos: Reencle Prime (14 L, hasta 1 kg/día) es más compacto, más silencioso (28 dB) y más económico para 1–4 personas en pisos; GEME Bio Composter (19 L, hasta 2 kg/día) ofrece mayor volumen para familias numerosas y un filtro metálico catalítico permanente que evita comprar recambios de carbón.",
+  "comparisonTable": {
+    "caption": "Comparativa cara a cara: Reencle Prime vs GEME Bio Composter",
+    "headers": [
+      "Parámetro",
+      "Reencle Prime",
+      "GEME Bio Composter",
+      "Ventaja"
+    ],
+    "rows": [
+      [
+        "Capacidad de cámara",
+        "14 litros (~1 kg/día)",
+        "19 litros (~2 kg/día)",
+        "GEME (familias grandes)"
+      ],
+      [
+        "Tiempo de digestión",
+        "6–24 horas según resto",
+        "6–12 horas (microbiota rápida)",
+        "GEME (ligeramente más rápido)"
+      ],
+      [
+        "Nivel de ruido",
+        "28 dB (ultrasilencioso)",
+        "35–40 dB",
+        "Reencle Prime"
+      ],
+      [
+        "Filtro anti-olor",
+        "Carbón activo (cambio 6–12 meses)",
+        "Catalizador metálico permanente",
+        "GEME (cero recambios)"
+      ],
+      [
+        "Tamaño en cocina",
+        "30,5 x 33 x 46,7 cm (~9,5 kg)",
+        "32 x 45,5 x 66,5 cm (~18 kg)",
+        "Reencle (más compacto)"
+      ],
+      [
+        "Precio aproximado",
+        "€€€€ / $$$$",
+        "€€€€€ / $$$$$",
+        "Reencle Prime"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Reencle Prime",
+      "badge": "Mejor equilibrio en pisos",
+      "bestFor": "Hogares de 1 a 4 personas que buscan silencio absoluto y tamaño manejable en cocina",
+      "capacity": "14 litros (hasta 1 kg de residuos al día)",
+      "method": "Fermentación aeróbica continua con ReencleMicrobe",
+      "cycleTime": "24 horas continuas",
+      "priceRange": "€€€€ / $$$$",
+      "keySpecs": [
+        "Sensor óptico inferior para abrir la tapa con el pie sin manos",
+        "Nivel sonoro de 28 dB ideal para cocinas abiertas al salón",
+        "Peso ligero de ~9,5 kg fácil de mover para limpiar debajo"
+      ],
+      "pros": [
+        "Ocupa bastante menos espacio y pesa casi la mitad que el GEME",
+        "Más silencioso de noche y más asequible en precio de compra",
+        "El sensor de pie hace muy cómodo tirar restos con las manos sucias"
+      ],
+      "cons": [
+        "Requiere sustituir el filtro de carbón cada 6 a 12 meses",
+        "Se queda justo si una familia de 5+ personas cocina mucha verdura a diario"
+      ],
+      "analysis": "El Reencle Prime sigue siendo el punto dulce para la mayoría de cocinas europeas y apartamentos urbanos. Con 14 litros de cámara y 46,7 cm de altura, cabe bajo encimeras o en un rincón discreto sin parecer un electrodoméstico industrial. Su funcionamiento a 28 dB es prácticamente imperceptible incluso en pisos tipo loft, y el sensor de apertura con el pie añade una comodidad diaria real cuando estás pelando patatas o limpiando pescado. Aunque utiliza cartucho de carbón activo en lugar de catalizador metálico permanente, cambiarlo una vez cada 6–12 meses es rápido y mantiene un coste anual muy moderado.",
+      "queryES": "Reencle Prime compostador",
+      "queryUS": "Reencle Prime Food Waste Composter"
+    },
+    {
+      "name": "GEME Bio Composter",
+      "badge": "Mayor capacidad y sin filtros",
+      "bestFor": "Familias de 4 o más personas, cocinas amplias y quienes no quieren comprar filtros",
+      "capacity": "19 litros (hasta 2 kg de residuos al día)",
+      "method": "Digestión microbiana rápida Kobold con catalizador permanente",
+      "cycleTime": "6–12 horas en restos blandos",
+      "priceRange": "€€€€€ / $$$$$",
+      "keySpecs": [
+        "Cámara de 19 litros con doble capacidad diaria respecto a Reencle",
+        "Filtro catalítico metálico sin reemplazos periódicos",
+        "Construcción robusta de ~18 kg con apertura superior directa"
+      ],
+      "pros": [
+        "Ahorro total en filtros de carbón a largo plazo",
+        "Procesa grandes cargas diarias (hasta 2 kg) sin saturarse ni humedecerse",
+        "Digiere restos blandos con gran rapidez gracias a su aireación intensa"
+      ],
+      "cons": [
+        "Muy grande (66,5 cm de alto) y pesado (18 kg): exige hueco en el suelo",
+        "Precio de compra sensiblemente superior al Reencle Prime"
+      ],
+      "analysis": "El GEME Bio Composter nació para resolver dos puntos concretos donde los compostadores de cocina suelen quedarse cortos: el volumen familiar y el gasto en filtros. Su cámara de 19 litros duplica en la práctica la capacidad diaria de carga del Reencle Prime, soportando sin ahogarse los restos de una familia numerosa o de quienes siguen una dieta basada en vegetales frescos. Además, sustituye el carbón activo desechable por un módulo catalítico metálico de larga duración que oxida los gases olorosos sin pedir recambios cada semestre. A cambio, exige asumir un tamaño cercano al de un lavavajillas compacto de sobremesa y un desembolso inicial más alto.",
+      "queryES": "GEME Bio Composter",
+      "queryUS": "GEME Bio Composter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "capacidad-real-14l-vs-19l-en-el-dia-a-dia",
+      "heading": "Capacidad real: cuándo bastan 14 L y cuándo hacen falta 19 L",
+      "level": 2,
+      "paragraphs": [
+        "A primera vista, pasar de 14 litros (Reencle) a 19 litros (GEME) puede parecer una diferencia menor de cinco litros, pero en capacidad de procesamiento diario supone pasar de 1 kg/día a 2 kg/día. El motivo es que un reactor microbiano necesita un volumen mínimo de sustrato vivo constante para absorber la humedad de los restos nuevos.",
+        "En un hogar de 1 a 3 personas que genera unos 400–700 g de peladuras al día, el Reencle Prime va sobrado y rara vez supera la línea máxima antes de 4 o 6 semanas. En cambio, en una familia de 4 a 6 personas o en casas donde se exprimen naranjas y se preparan cremas a diario, el GEME evita que el lecho se vuelva pastoso por exceso de carga húmeda."
+      ],
+      "bullets": [
+        "Reencle Prime (14 L): óptimo hasta 1 kg/día (1–4 personas).",
+        "GEME Bio Composter (19 L): óptimo hasta 2 kg/día (4–6 personas o uso intensivo)."
+      ]
+    },
+    {
+      "id": "filtro-carbon-vs-catalizador-permanente",
+      "heading": "Mantenimiento anti-olor: carbón activo frente a catalizador metálico",
+      "level": 2,
+      "paragraphs": [
+        "Reencle utiliza un cartucho de carbón activo que adsorbe las moléculas olorosas y debe renovarse cada 6 a 12 meses según lo que eches. Es un mantenimiento sencillo, pero implica depender de la disponibilidad del repuesto de la marca a lo largo de los años.",
+        "GEME apuesta por un filtro de oxidación catalítica metálica permanente diseñado para durar toda la vida útil de la máquina sin recambios. Eso sí, el catalizador requiere trabajar a temperatura adecuada para oxidar compuestos volátiles, lo que explica en parte que el equipo sea más grande y algo más audible que el Reencle."
+      ]
+    },
+    {
+      "id": "velocidad-de-digestion-y-ruido-en-cocina",
+      "heading": "Velocidad de digestión, ruido y ergonomía en la cocina",
+      "level": 2,
+      "paragraphs": [
+        "La cepa microbiana Kobold de GEME junto a su mayor aporte térmico y de aireación descompone pieles de fruta y restos blandos en unas 6 a 12 horas, ligeramente más rápido que las 12 a 24 horas habituales de Reencle. Sin embargo, ese flujo de aire más vigoroso eleva el sonido a unos 35–40 dB (similar a un frigorífico antiguo), frente a los 28 dB casi inaudibles de Reencle.",
+        "En ergonomía, Reencle destaca por su peso contenido (9,5 kg) y su sensor inferior de apertura con el pie. GEME pesa 18 kg y mide 66,5 cm de alto, por lo que conviene asignarle un sitio fijo en el suelo de la cocina o lavadero desde el primer día."
+      ],
+      "callout": {
+        "label": "Regla de espacio",
+        "text": "Mide la altura libre bajo tus muebles altos de cocina antes de comprar: GEME mide 66,5 cm de alto (más el ángulo de apertura de la tapa) y está pensado para ir en el suelo, no sobre una encimera estándar."
+      }
+    },
+    {
+      "id": "calidad-del-compost-final-y-aplicacion",
+      "heading": "Calidad del compost saliente y uso en el huerto",
+      "level": 2,
+      "paragraphs": [
+        "En ambos equipos el producto final es muy parecido: un compost oscuro, suelto y biológicamente activo, muy superior al polvo seco de las deshidratadoras. En los dos casos, si procesas restos de comida cocinada con sal o condimentos, conviene mezclarlo en proporción 1:4 o 1:5 con tierra o sustrato de maceta antes de plantar.",
+        "Como el GEME tiene una cámara más profunda, tiende a entregar un material ligeramente más granulado cuando procesas muchas fibras seguidas, mientras que Reencle suele dejar una textura algo más fina y homogénea."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo decidir entre Reencle Prime y GEME Bio Composter",
+    "paragraphs": [
+      "La decisión entre Reencle Prime y GEME Bio Composter se resume en tres variables prácticas: espacio disponible, tamaño del hogar y sensibilidad al ruido. Si vives en un piso con cocina abierta al salón, tienes entre 1 y 3 personas en casa y quieres un equipo compacto, bonito y ultrasilencioso (28 dB) que además cueste bastante menos, el Reencle Prime es la elección más equilibrada.",
+      "Si tienes una familia numerosa de 4 o más personas, generas entre 1,5 y 2 kg de materia orgánica diaria, dispones de un hueco en el suelo de la cocina o lavadero y prefieres pagar más al principio a cambio de olvidarte para siempre de comprar filtros de carbón, el GEME Bio Composter te dará mayor margen diario sin saturarse."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El inóculo de GEME (Kobold) y el de Reencle (ReencleMicrobe) duran para siempre?",
+      "answer": "Sí, en ambos casos los microorganismos se autorreproducen dentro de la cubeta siempre que mantengas la máquina encendida y dejes la base mínima de sustrato al vaciar el exceso."
+    },
+    {
+      "question": "¿Cuál de los dos consume menos electricidad al mes?",
+      "answer": "Reencle Prime suele consumir ligeramente menos (~1,1–1,3 kWh/día) por tener una cámara más pequeña de 14 L frente a los 19 L del GEME (~1,5–1,8 kWh/día según carga y temperatura ambiente)."
+    },
+    {
+      "question": "¿Puedo poner el GEME o el Reencle en un balcón cerrado?",
+      "answer": "Ambos necesitan temperaturas ambientales moderadas (ideal entre 10 y 35 °C) y protección total frente a lluvia y sol directo. En un lavadero cerrado o cocina funcionan mejor que en un balcón con heladas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadoras-electricas-cocina",
+    "pela-lomi-compostadora-electrica-opiniones",
+    "reencle-prime-compostador-microbiano-analisis",
+    "mejores-compostadoras-domesticas-casa-piso-jardin"
+  ]
+}

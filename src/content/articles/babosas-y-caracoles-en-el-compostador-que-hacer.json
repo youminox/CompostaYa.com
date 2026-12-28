@@ -1,0 +1,199 @@
+{
+  "id": 240,
+  "slug": "babosas-y-caracoles-en-el-compostador-que-hacer",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termometros-medidores-compost",
+  "title": "Babosas y Caracoles en el Compostador: ¿Debo Sacarlos?",
+  "metaDescription": "Ayudan a descomponer restos duros dentro del contenedor, pero cómo evitar trasladar sus huevos al huerto al cosechar compost joven.",
+  "primaryKeyword": "babosas en el compostador",
+  "secondaryKeywords": [
+    "huevos babosas en compost",
+    "caracoles en compostera",
+    "limpiar compost antes huerto"
+  ],
+  "searchIntentSummary": "Guía de manejo de moluscos en compostadores de jardín.",
+  "amazonBrandsModels": [
+    "Garland Rotary Soil Sieve",
+    "REOTEMP Backyard 20\""
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "100% detritívoros útiles",
+    "methodOrPhase": "Control térmico + tamizado",
+    "cycleOrTemp": ">50 °C destruye huevos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-28",
+  "publishedAt": "2027-03-28",
+  "updatedAt": "2027-03-28",
+  "readTime": "5 min de lectura",
+  "wordCount": 1156,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Dentro del compostador, las babosas y caracoles son aliados gratuitos que trituran restos duros y hojas en descomposición sin causar malos olores. Sin embargo, sí debes evitar trasladar sus huevos translúcidos y ejemplares jóvenes al huerto al cosechar el compost. La solución es alcanzar un pico térmico superior a 50 °C, tamizar el compost maduro antes de aplicarlo y colocar el compostador lejos de bancales de lechuga.",
+  "comparisonTable": {
+    "caption": "Impacto de babosas y caracoles dentro del compostador frente a su llegada al huerto",
+    "headers": [
+      "Escenario",
+      "Efecto real",
+      "Nivel de riesgo",
+      "Acción recomendada"
+    ],
+    "rows": [
+      [
+        "Dentro de un compostador de jardín cerrado",
+        "Comen materia muerta y aceleran el proceso",
+        "Bajo / Beneficioso",
+        "Dejarlos trabajar si no hay exceso"
+      ],
+      [
+        "Compostador pegado a bancales de fresas o lechugas",
+        "Refugio húmedo diurno desde donde salen a comer brotes",
+        "Alto para el huerto",
+        "Reubicar a 3-5 m o rodear con grava seca"
+      ],
+      [
+        "Cosecha de compost joven sin tamizar",
+        "Posible traslado de racimos de huevos blancos",
+        "Medio-Alto",
+        "Tamizar y dejar secar al sol 1 hora"
+      ],
+      [
+        "Compostador caliente (50-65 °C)",
+        "Los adultos huyen y los huevos mueren por calor",
+        "Nulo",
+        "Medir temperatura central con sonda"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Garland Rotary Soil Sieve",
+      "badge": "Limpieza Cosecha",
+      "bestFor": "Cernir el compost maduro y detectar caracoles o racimos de huevos antes de abonar",
+      "capacity": "Tambor de 40 cm",
+      "method": "Tamizado rotatorio por manivela",
+      "cycleTime": "10 minutos por carretilla",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Rejilla de acero galvanizado que retiene moluscos y restos gruesos",
+        "Apto para apoyar sobre cubos y carretillas",
+        "Fácil limpieza con manguera"
+      ],
+      "pros": [
+        "Separa al instante caracoles, babosas y trozos sin digerir",
+        "Entrega un abono fino seguro para semilleros y macetas"
+      ],
+      "cons": [
+        "Los huevos más diminutos pueden pasar si el compost está muy húmedo",
+        "Ocupa algo de espacio en el cobertizo"
+      ],
+      "analysis": "Tamizar el compost antes de llevarlo a los bancales de lechugas o fresas es el filtro físico más eficaz contra los moluscos. El tamiz rotatorio Garland retiene en la malla tanto a los caracoles adultos como a las babosas ocultas en los grumos, dejándote un humus suelto y limpio para el huerto.",
+      "queryES": "Garland tamiz rotatorio compost",
+      "queryUS": "Garland rotary soil sieve"
+    },
+    {
+      "name": "REOTEMP Backyard 20\"",
+      "badge": "Control Térmico",
+      "bestFor": "Verificar que el núcleo del compostador supera los 50 °C para higienizar huevos",
+      "capacity": "Vástago de 50 cm (20 pulgadas)",
+      "method": "Termómetro bimetálico de acero inoxidable",
+      "cycleTime": "Lectura en 30-60 segundos",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Esfera hermética antiempañamiento con zonas de temperatura marcadas",
+        "Varilla gruesa de 6 mm resistente a pilas densas",
+        "Rango de 0 °C a 90 °C"
+      ],
+      "pros": [
+        "Confirma cuándo tu pila alcanza la temperatura letal para huevos de babosa y semillas",
+        "Ayuda a saber cuándo toca voltear o añadir nitrógeno"
+      ],
+      "cons": [
+        "No mide humedad, solo temperatura",
+        "En compostadores muy pequeños el vástago de 50 cm puede sobresalir"
+      ],
+      "analysis": "Si quieres asegurarte de que tu compostador de jardín no actúa como incubadora de plagas, el termómetro REOTEMP de 50 cm te muestra en segundos si el centro de la pila ha alcanzado la zona activa (50-65 °C). Un par de días a esa temperatura bastan para destruir los huevos de babosa sin usar ningún veneno.",
+      "queryES": "REOTEMP termometro compost",
+      "queryUS": "REOTEMP backyard compost thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "papel-ecologico-de-babosas-en-compost",
+      "heading": "Por qué las babosas no son enemigas dentro del compostador",
+      "level": 2,
+      "paragraphs": [
+        "Muchas especies de babosas de jardín (como la babosa leopardo, Limax maximus, o pequeñas babosas grises) cumplen una función detritívora muy valiosa dentro de los compostadores cerrados: su rádula raspadora tritura hojas coriáceas, tallos de col y restos de fruta blanda que luego las bacterias digieren el doble de rápido.",
+        "De hecho, la gran babosa leopardo atigrada incluso depreda a otras babosas pequeñas dañinas y casi nunca toca plantas vivas del huerto. Por tanto, ver media docena de babosas bajo la tapa del compostador no es motivo para echar productos químicos."
+      ]
+    },
+    {
+      "id": "el-verdadero-riesgo-huevos-y-refugio",
+      "heading": "El verdadero problema: usar el compostador como hotel junto al huerto",
+      "level": 2,
+      "paragraphs": [
+        "El inconveniente aparece por dos vías muy concretas. La primera es la ubicación: si colocas un compostador de jardín con suelo abierto justo al lado de tus bancales de fresas, hostas o lechugas tiernas, las babosas usarán el compostador como refugio fresco durante el día y saldrán de noche a devorar tus plantas.",
+        "La segunda vía es cosechar compost joven (frío y poco curado) lleno de racimos de huevos de babosa —pequeñas bolitas translúcidas o blanquecinas agrupadas en cavidades húmedas— y esparcirlo directamente alrededor de plántulas recién trasplantadas."
+      ],
+      "bullets": [
+        "Huevos de babosa: racimos de 10 a 30 esferas gelatinosas de 2-3 mm en esquinas húmedas.",
+        "Huevos de lombriz (capullos): cápsulas individuales con forma de limón de color ámbar o amarillento (¡no los tires!).",
+        "Mantén al menos 3 metros entre el compostador de suelo y los cultivos más tiernos."
+      ]
+    },
+    {
+      "id": "como-eliminar-huevos-sin-quimicos",
+      "heading": "Tres métodos limpios para no llevar babosas ni huevos al huerto",
+      "level": 2,
+      "paragraphs": [
+        "El método más elegante es térmico: si equilibras tu pila con restos verdes (césped, posos de café) y material marrón para que alcance entre 50 °C y 60 °C durante dos o tres días, los moluscos adultos saldrán solos huyendo del calor y cualquier huevo oculto quedará inviabilizado.",
+        "Si trabajas con compostaje frío, aplica un doble filtro al cosechar: pasa el compost por un tamiz de 6 a 8 mm para retirar adultos y extiende el material cribado sobre una lona al sol durante una hora antes de aplicarlo, removiendo una vez. La luz solar y la sequedad superficial eliminan los huevos rezagados."
+      ],
+      "callout": {
+        "label": "Precaución Ecológica",
+        "text": "Jamás eches sal común ni antilimacos químicos de metaldehído dentro del compostador: la sal esteriliza el compost y quema las raíces de tus plantas, y el metaldehído mata a las lombrices y aves."
+      }
+    },
+    {
+      "id": "barreras-fisicas-para-compostadores",
+      "heading": "Cómo reducir su entrada si ya hay demasiadas",
+      "level": 2,
+      "paragraphs": [
+        "Si abres la tapa y encuentras decenas de caracoles y babosas trepando por las paredes, suele indicar exceso de humedad superficial y restos de fruta dulce descubiertos.",
+        "Cubre siempre los aportes frescos con una capa seca de viruta, serrín sin tratar o cáscaras de huevo trituradas gruesas, y rodea la base exterior del compostador con una franja de 15 cm de grava gruesa o ceniza de madera seca para disuadir la entrada desde el césped."
+      ]
+    },
+    {
+      "id": "que-hacer-con-las-que-sacas",
+      "heading": "Qué hacer con los ejemplares que retiras al limpiar",
+      "level": 2,
+      "paragraphs": [
+        "Al vaciar el compostador, puedes recoger los caracoles y babosas grandes con guantes y trasladarlos a una zona de seto silvestre o ribera alejada del huerto, donde seguirán reciclando hojarasca sin dañar tus hortalizas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cómo distingo los huevos de babosa de los huevos de lombriz en el compost?",
+      "answer": "Los huevos de babosa aparecen en racimos pegados de 10 a 30 bolitas redondas blancas o translúcidas. Los capullos de lombriz aparecen sueltos, tienen forma ovalada como un grano de arroz o limón diminuto y son de color amarillo ámbar brillante."
+    },
+    {
+      "question": "¿Las cáscaras de huevo trituradas dentro del compost frenan a las babosas?",
+      "answer": "Ayudan ligeramente si están muy secas y afiladas en superficie, pero cuando se humedecen en el compost pierden eficacia. Son mucho más útiles como aporte de calcio y aireación."
+    },
+    {
+      "question": "¿Pueden entrar babosas en un compostador giratorio elevado?",
+      "answer": "Es extremadamente raro porque el tambor está elevado sobre patas metálicas y cerrado por compuertas, lo que hace del compostador giratorio la mejor opción si tu jardín sufre plagas severas de moluscos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termometros-medidores-humedad-compost",
+    "reotemp-termometro-compost-acero-inoxidable",
+    "por-que-mi-compost-huele-mal-solucion-rapida",
+    "como-eliminar-mosquitas-de-la-fruta-en-el-compost"
+  ]
+}

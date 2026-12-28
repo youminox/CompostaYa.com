@@ -1,0 +1,208 @@
+{
+  "id": 112,
+  "slug": "potencia-necesaria-biotrituradora-segun-diametro-ramas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "biotrituradoras-trituradoras",
+  "title": "Qué Potencia (W) y Diámetro (mm) Necesita tu Biotrituradora",
+  "metaDescription": "Relación real entre 2000W, 2500W, 2800W y motores de gasolina según si podas rosales, setos de aligustre o árboles frutales adultos.",
+  "primaryKeyword": "potencia biotrituradora diametro ramas",
+  "secondaryKeywords": [
+    "biotrituradora 2500w o 3000w",
+    "diametro corte 40mm 45mm",
+    "elegir potencia trituradora"
+  ],
+  "searchIntentSummary": "Guía técnica de dimensionamiento de biotrituradoras.",
+  "amazonBrandsModels": [
+    "Black+Decker BEGAS5800",
+    "Makita UD2500"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "2.000 W a 2.800 W / 35-45 mm",
+    "methodOrPhase": "Cuchillas vs Rodillo vs Turbina",
+    "cycleOrTemp": "Capacidad real vs nominal"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-23",
+  "publishedAt": "2027-01-23",
+  "updatedAt": "2027-01-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1302,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El diámetro máximo anunciado en una biotrituradora (40 o 45 mm) se mide siempre en madera verde blanda, no en ramas secas nudosas. Para setos y rosales (<25 mm) basta una máquina de 2.000-2.400 W; para podas mixtas de jardín hasta 35-40 mm necesitas 2.500-2.800 W con rodillo o turbina; y por encima de 45 mm hace falta motor de gasolina.",
+  "comparisonTable": {
+    "caption": "Guía de dimensionamiento real: potencia eléctrica, mecanismo y diámetro cómodo de trabajo",
+    "headers": [
+      "Potencia / Motor",
+      "Diámetro nominal",
+      "Diámetro cómodo continuo",
+      "Mecanismo ideal",
+      "Tipo de jardín"
+    ],
+    "rows": [
+      [
+        "2.000 - 2.200 W",
+        "35 - 40 mm",
+        "Hasta 20 - 25 mm (verde)",
+        "Cuchillas rápidas",
+        "Patio pequeño, rosales y seto joven"
+      ],
+      [
+        "2.500 W",
+        "40 - 45 mm",
+        "Hasta 30 - 35 mm",
+        "Rodillo o turbina",
+        "Jardín mediano (300-800 m²), frutales jóvenes"
+      ],
+      [
+        "2.800 - 3.000 W",
+        "45 mm",
+        "Hasta 38 - 40 mm",
+        "Rodillo fresador alto par",
+        "Parcelas con podas anuales leñosas"
+      ],
+      [
+        "Gasolina (6,5-15 CV)",
+        "60 - 100 mm",
+        "45 - 80 mm (incluso seco)",
+        "Tambor de cuchillas industriales",
+        "Fincas >1.500 m², olivos y arbolado adulto"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Black+Decker BEGAS5800",
+      "badge": "Potencia 2800W",
+      "bestFor": "Jardines medianos y grandes que trituran ramas leñosas de hasta 45 mm",
+      "capacity": "Caja colectora de 45 L / Hasta 45 mm",
+      "method": "Engranaje de rodillo silencioso con marcha atrás",
+      "cycleTime": "Motor 2.800 W con autoarrastre",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Motor de 2.800 W preparado para madera más dura",
+        "Sistema de trituración silenciosa de bajas revoluciones",
+        "Caja rígida integrada de 45 L con bloqueo de seguridad"
+      ],
+      "pros": [
+        "Margen de potencia extra para no atascarse en ramas de 35-40 mm",
+        "Bajo nivel de ruido frente a trituradoras de cuchillas",
+        "Muy estable y con buen acceso para desatascar"
+      ],
+      "cons": [
+        "Peso elevado superior a los 25 kg",
+        "No es ideal para hojas blandas húmedas sin mezcla de madera"
+      ],
+      "analysis": "La Black+Decker BEGAS5800 demuestra por qué esos 300 W extra respecto a los modelos de 2.500 W se notan en madera real. Su rodillo de 2.800 W mantiene el par cuando entran ramas gruesas de poda invernal sin disparar tan rápido el protector térmico.",
+      "queryES": "Black Decker BEGAS5800",
+      "queryUS": "Black Decker 2800W shredder"
+    },
+    {
+      "name": "Makita UD2500",
+      "badge": "Fiabilidad 2500W",
+      "bestFor": "Uso doméstico exigente con ramas de hasta 40-45 mm y mínimo mantenimiento",
+      "capacity": "Cajón de 67 L / Hasta 45 mm",
+      "method": "Rodillo fresador con panel de control y auto-retroceso",
+      "cycleTime": "Motor 2.500 W silencioso",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Gran depósito rígido de 67 litros transparente en ventana de nivel",
+        "Panel de control intuitivo con retroceso automático anti-atasco",
+        "Ruedas grandes y asas bilaterales para transporte"
+      ],
+      "pros": [
+        "Excelente gestión electrónica del par en sus 2.500 W",
+        "Cajón de 67 L que reduce paradas para vaciar",
+        "Construcción muy sólida y repuestos Makita disponibles"
+      ],
+      "cons": [
+        "Precio superior a marcas generalistas de bricolaje",
+        "En madera seca muy dura conviene no pasar de 35-38 mm"
+      ],
+      "analysis": "La Makita UD2500 es un ejemplo claro de que la eficiencia del reductor importa tanto como los vatios nominales. Sus 2.500 W bien desmultiplicados rinden con notable suavidad en ramas de hasta 38-40 mm y su cajón de 67 litros agiliza mucho las jornadas de poda.",
+      "queryES": "Makita UD2500 biotrituradora",
+      "queryUS": "Makita UD2500 shredder"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diametro-nominal-vs-diametro-real",
+      "heading": "El truco del diámetro máximo: por qué 45 mm nominales no son 45 mm secos",
+      "level": 2,
+      "paragraphs": [
+        "Cuando una ficha técnica anuncia capacidad de corte de 40 mm o 45 mm, esa cifra se obtiene en laboratorio utilizando madera verde recién cortada de especies blandas (como sauce o chopo), recta y sin nudos. En el jardín real, una rama seca de olivo, encina, almendro o rosal viejo de 35 mm ofrece más del doble de resistencia mecánica al corte.",
+        "Como regla práctica de seguridad para no quemar el motor ni doblar el eje, aplica un margen del 20-25 % sobre el dato de fábrica: una máquina de 40 mm trabaja cómoda hasta 30-32 mm en madera mixta, y una de 45 mm rinde sin sufrimiento hasta 35-38 mm."
+      ],
+      "bullets": [
+        "Madera verde recién podada: aprovecha hasta el 90-100 % del diámetro nominal.",
+        "Madera seca curada (>3 meses): reduce el límite cómodo al 65-75 %.",
+        "Ramas bifurcadas en Y: córtalas con tijera de podar antes de meterlas en la tolva."
+      ]
+    },
+    {
+      "id": "potencia-electrica-y-par-de-giro",
+      "heading": "Vatios (W) frente a par motor: la diferencia entre cuchillas, rodillo y turbina",
+      "level": 2,
+      "paragraphs": [
+        "Dos biotrituradoras de 2.500 W se comportan de forma muy distinta según su transmisión. Las de cuchillas rápidas giran directamente sobre el eje del motor a 3.500-4.000 rpm: cortan muy fino hojas y tallos tiernos, pero tienen menos par de torsión y se frenan en cuanto entra una rama dura de 30 mm.",
+        "Las biotrituradoras de rodillo o de turbina incorporan una caja reductora planetaria que baja el giro a 40-60 rpm y multiplica el par motor. Gracias a esa desmultiplicación, un motor de 2.500 o 2.800 W aplasta y secciona ramas leñosas con mínimo ruido y sin rebotes hacia el usuario."
+      ]
+    },
+    {
+      "id": "cuanta-potencia-necesitas-segun-tu-poda",
+      "heading": "Qué potencia elegir según el tipo de plantas de tu jardín",
+      "level": 2,
+      "paragraphs": [
+        "Si tu jardín tiene rosales, hortensias, lavandas, restos de huerta y setos jóvenes de aligustre o laurel con tallos de 10 a 25 mm, una biotrituradora de 2.000 a 2.400 W de cuchillas rápidas es más ligera, barata y produce viruta fina ideal para acelerar el compost.",
+        "Si tienes árboles frutales (manzano, cítricos, ciruelo), setos adultos de ciprés o leylandii y ramas de 25 a 40 mm, necesitas 2.500 a 2.800 W con sistema de rodillo o turbina. Por encima de 45-50 mm frecuentes (olivares, encinas o fincas rurales), ninguna eléctrica doméstica de 230 V será suficiente: necesitarás una biotrituradora de gasolina de 6,5 a 15 CV o trocear los troncos gruesos para leña y triturar solo las ramillas."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Si usas alargador eléctrico con una máquina de 2.500-2.800 W, emplea cable de sección mínima de 2,5 mm² y desenróllalo por completo; un cable fino enrollado provoca caídas de tensión que restan fuerza al motor."
+      }
+    },
+    {
+      "id": "tamanio-del-picado-para-compost-o-acolchado",
+      "heading": "Tamaño del triturado según lo quieras para compost o para acolchado",
+      "level": 2,
+      "paragraphs": [
+        "La potencia y el cabezal también definen el producto final. Un disco de cuchillas rápidas de 2.200-2.500 W entrega una viruta menuda (3 a 8 mm) que se mezcla de maravilla con restos de cocina y acelera la fase termófila del compostador.",
+        "Un rodillo de 2.500-2.800 W genera trozos de 10 a 20 mm parcialmente machacados. En compostaje tardan algo más en descomponerse, pero crean canales de aire excelentes dentro de pilas húmedas y funcionan mejor como acolchado protector (mulching) en caminos y alcorques sin volar con el viento."
+      ]
+    },
+    {
+      "id": "errores-electricos-y-mantenimiento",
+      "heading": "Cómo proteger el motor eléctrico frente a sobrecargas",
+      "level": 2,
+      "paragraphs": [
+        "Las ramas nudosas, las raíces con tierra adherida y las prisas al empujar varias ramas juntas son las principales causas de avería. La tierra actúa como lija sobre las cuchillas y frena los rodamientos, mientras que sobrecargar la tolva dispara el disyuntor térmico.",
+        "Introduce las ramas de una en una dejando que el motor recupere velocidad entre pieza y pieza, ajusta la contraplaca de aluminio en los modelos de rodillo cuando notes que salen ramas unidas en cadena y limpia los restos de savia resinosa al terminar la jornada."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Se nota mucha diferencia entre 2.500 W y 2.800 W?",
+      "answer": "En ramas finas de hasta 25 mm apenas hay diferencia. Donde se nota el salto a 2.800 W es en madera dura de 35 a 42 mm: el motor sufre menos caídas de revoluciones y se bloquea con menor frecuencia."
+    },
+    {
+      "question": "¿Puedo conectar una biotrituradora de 2.800 W a un enchufe doméstico normal?",
+      "answer": "Sí, en redes de 220-240 V consume unos 12 amperios, dentro del límite de un circuito estándar de 16 A. Solo asegúrate de no tener otro aparato de alto consumo conectado en la misma línea simultáneamente."
+    },
+    {
+      "question": "¿Qué hago con las ramas de más de 45 mm si tengo máquina eléctrica?",
+      "answer": "Apártalas durante la poda con una sierra de mano: los troncos de más de 4-5 cm sirven como leña o para enterrar en la base de bancales elevados (estilo Hugelkultur), mientras trituras todas las ramas secundarias."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-biotrituradoras-jardin-ramas-compost",
+    "bosch-axt-25-tc-biotrituradora-turbina",
+    "makita-ud2500-biotrituradora-electrica-analisis",
+    "einhell-gc-rs-2540-rodillo-silenciosa"
+  ]
+}

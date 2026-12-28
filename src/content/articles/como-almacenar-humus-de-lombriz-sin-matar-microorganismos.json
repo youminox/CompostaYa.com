@@ -1,0 +1,200 @@
+{
+  "id": 300,
+  "slug": "como-almacenar-humus-de-lombriz-sin-matar-microorganismos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "vermicompostadoras-lombrices",
+  "title": "Cómo Guardar el Humus de Lombriz para Conservar su Vida Microbiana",
+  "metaDescription": "Por qué jamás debes secarlo al sol ni sellarlo herméticamente al vacío: humedad de conservación (35–40%) y recipientes transpirables recomendados.",
+  "primaryKeyword": "como guardar humus de lombriz",
+  "secondaryKeywords": [
+    "caduca el humus de lombriz",
+    "conservar vermicompost meses",
+    "secar humus antes de guardar"
+  ],
+  "searchIntentSummary": "Guía de almacenamiento post-cosecha de humus vivo.",
+  "amazonBrandsModels": [
+    "Garland Rotary Soil Sieve",
+    "VIVOSUN Bolsas Compostaje PE"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Humedad 35–40%",
+    "methodOrPhase": "Envase transpirable",
+    "cycleOrTemp": "Sombra fresca 6–12 m"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-27",
+  "publishedAt": "2027-04-27",
+  "updatedAt": "2027-04-27",
+  "readTime": "6 min de lectura",
+  "wordCount": 1098,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El humus de lombriz es un abono biológicamente vivo: para almacenarlo meses sin matar sus bacterias y hongos beneficiosos debes mantener una humedad del 35 % al 40 % (suelto al tacto, sin barro), guardarlo en sombra fresca (10–22 °C) y usar recipientes transpirables como sacos tejidos o cubos con tapa perforada, nunca bolsas selladas al vacío ni secado al sol.",
+  "comparisonTable": {
+    "caption": "Métodos de almacenamiento del humus de lombriz y su impacto en la vida microbiana",
+    "headers": [
+      "Método de conservación",
+      "Intercambio de oxígeno",
+      "Retención de humedad",
+      "Vida microbiana a los 6 meses"
+    ],
+    "rows": [
+      [
+        "Saco tejido transpirable a la sombra",
+        "Óptimo",
+        "Estable (35–40%)",
+        "Muy alta (recomendado)"
+      ],
+      [
+        "Cubo plástico con tapa perforada",
+        "Bueno",
+        "Alta (vigilar condensación)",
+        "Alta"
+      ],
+      [
+        "Bolsa plástico grueso sellada hermética",
+        "Nulo (anaeróbico)",
+        "Excesiva",
+        "Baja (riesgo de pudrición ácida)"
+      ],
+      [
+        "Secado al sol hasta polvo",
+        "Alto",
+        "< 10% (deshidratado)",
+        "Muy baja (quedan solo esporas)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Garland Rotary Soil Sieve",
+      "badge": "Cribado Post-Cosecha",
+      "bestFor": "Tamizar el humus recién cosechado y recuperar cocones antes de guardarlo",
+      "capacity": "Tambor rotatorio 40 cm",
+      "method": "Cribado mecánico suave",
+      "cycleTime": "15 litros en 2 minutos",
+      "priceRange": "€€",
+      "keySpecs": [
+        "Malla metálica que separa humus fino de restos fibrosos y lombrices",
+        "Se apoya sobre carretilla o cubo grande sin esfuerzo",
+        "Fácil de limpiar y guardar plegado"
+      ],
+      "pros": [
+        "Permite rescatar lombrices adultas y restos sin digerir antes de almacenar",
+        "Airea ligeramente el humus para bajar la humedad del 75 % al 40 %"
+      ],
+      "cons": [
+        "No debe usarse si el humus está hecho barro (déjalo orear 24 h a la sombra)",
+        "La malla estándar puede dejar pasar algunos cocones pequeños"
+      ],
+      "analysis": "Antes de guardar el humus de lombriz durante meses, conviene pasarlo por un tamiz como el Garland Rotary Soil Sieve una vez que se haya oreado un par de días a la sombra. Al girar el tambor, el humus cae suelto, oxigenado y libre de restos vegetales grandes que podrían fermentar dentro del saco, mientras devuelves a la vermicompostera cualquier lombriz rezagada.",
+      "queryES": "Garland Rotary Soil Sieve tamiz compost",
+      "queryUS": "Garland Rotary Soil Sieve"
+    },
+    {
+      "name": "VIVOSUN Bolsas Compostaje PE",
+      "badge": "Envase Transpirable",
+      "bestFor": "Almacenar grandes tandas de humus maduro de 6 a 12 meses sin asfixia",
+      "capacity": "130 litros por saco",
+      "method": "Polietileno tejido respirable",
+      "cycleTime": "Conservación larga",
+      "priceRange": "€",
+      "keySpecs": [
+        "Tejido resistente que permite intercambio gaseoso continuo",
+        "Protege de la luz directa y evita que el humus se reseque rápido",
+        "Asas fuertes para mover el abono del garaje al huerto"
+      ],
+      "pros": [
+        "Evita la fermentación anaeróbica típica de las bolsas cerradas",
+        "Reutilizables durante muchas temporadas"
+      ],
+      "cons": [
+        "Deben colocarse bajo techo o en garaje fresco, no bajo la lluvia directa",
+        "Si se guardan muchos meses conviene revisar humedad una vez al mes"
+      ],
+      "analysis": "Las bolsas tejidas VIVOSUN son una alternativa excelente a los bidones herméticos para conservar humus de lombriz. Su trama micro-transpirable deja respirar a los microorganismos aeróbicos sin exponer el abono a corrientes de aire seco que lo conviertan en polvo inerte.",
+      "queryES": "VIVOSUN bolsas compostaje jardin",
+      "queryUS": "VIVOSUN compost bags"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-humus-es-un-abono-vivo",
+      "heading": "Por qué el humus de lombriz no es un polvo químico inerte",
+      "level": 2,
+      "paragraphs": [
+        "El valor extraordinario del vermicompost no reside únicamente en su contenido mineral (NPK), sino en los miles de millones de bacterias rizosféricas, hongos beneficiosos, enzimas y ácidos húmicos que recubren cada gránulo tras pasar por el intestino de la lombriz.",
+        "Si tratas el humus como si fuera un saco de cemento o de fertilizante sintético granulado, esa flora viva muere por asfixia, deshidratación o calor extremo. Aunque los nutrientes minerales siguen ahí, pierdes el efecto bioestimulante y supresor de enfermedades que diferencia al humus artesanal del producto industrial esterilizado."
+      ],
+      "bullets": [
+        "Humedad de trabajo en bandeja: 75–85 %.",
+        "Humedad óptima de almacenamiento: 35–40 %.",
+        "Temperatura ideal del almacén: 10 °C a 22 °C en oscuridad."
+      ]
+    },
+    {
+      "id": "los-dos-errores-mortales-sol-y-vacio",
+      "heading": "Los dos errores que matan al humus: secarlo al sol y sellarlo al vacío",
+      "level": 2,
+      "paragraphs": [
+        "Cuando cosechas humus de la bandeja inferior suele salir con un 70 % de humedad, demasiado húmedo para guardarlo directo. Muchos principiantes lo extienden sobre una lona al sol de mediodía para secarlo rápido. La radiación ultravioleta y temperaturas por encima de 45 °C esterilizan la capa superficial en pocas horas.",
+        "El error opuesto es meterlo recién cosechado en bolsas de basura negras bien anudadas o cubos con tapa hermética de goma. Sin oxígeno, las bacterias aeróbicas mueren en días y proliferan anaerobios que generan olor agrio y alcoholes tóxicos para las raíces."
+      ]
+    },
+    {
+      "id": "como-orear-y-preparar-antes-de-guardar",
+      "heading": "Cómo orearlo a la sombra hasta el punto exacto (35–40 %)",
+      "level": 2,
+      "paragraphs": [
+        "Tras cosechar la bandeja, extiende el humus en una capa de 4 a 5 cm sobre un cartón o bandeja amplia en un lugar sombreado y ventilado (garaje, porche o terraza cubierta) durante 24 a 48 horas. Remueve suavemente un par de veces con la mano.",
+        "Sabrás que está en su punto perfecto de almacenamiento cuando al apretar un puñado en la palma se siente fresco y ligeramente húmedo, pero al abrir la mano se desgrana con facilidad sin formar barro ni soltar una sola gota."
+      ],
+      "callout": {
+        "label": "Rescate de Cocones",
+        "text": "Si ves cocones amarillos durante el oreado, puedes recogerlos o dejar el humus en un cubo abierto una semana más: las crías que nazcan buscarán humedad y podrás devolverlas a la bandeja activa."
+      }
+    },
+    {
+      "id": "mejores-envases-y-donde-colocarlos",
+      "heading": "Envases recomendados y mantenimiento durante meses",
+      "level": 2,
+      "paragraphs": [
+        "Guarda el humus oreado en sacos tejidos de polipropileno, bolsas de arpillera o cubos plásticos rígidos a los que hayas hecho entre 10 y 15 agujeros de 4 mm en la tapa superior. Así entra el oxígeno justo sin que se evapore toda el agua.",
+        "Coloca los recipientes en un garaje, trastero o armario exterior a la sombra, lejos de calderas o radiadores. Cada 4 o 6 semanas mete la mano hasta el centro: si notas que la capa superior se está secando demasiado, pulveriza un poco de agua sin cloro y remueve ligeramente."
+      ]
+    },
+    {
+      "id": "caduca-el-humus-de-lombriz",
+      "heading": "¿Caduca el humus de lombriz con el paso del tiempo?",
+      "level": 2,
+      "paragraphs": [
+        "El humus de lombriz no caduca en sentido estricto ni se vuelve tóxico si se conserva aireado y húmedo. Bien guardado entre 35 % y 40 % de humedad a la sombra, mantiene una actividad microbiana excelente durante 6 a 12 meses.",
+        "Pasado un año, la población activa de bacterias disminuye de forma natural por agotamiento de carbono lábil, pero sus ácidos húmicos, fúlvicos y nutrientes minerales siguen siendo plenamente efectivos en la tierra o para preparar té de compost aireado con melaza."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo guardar humus de lombriz en botellas de plástico cerradas?",
+      "answer": "No con el tapón cerrado herméticamente. Si usas garrafas o cubos de plástico, deja la tapa ligeramente suelta o hazle varios agujeros pequeños para que respire."
+    },
+    {
+      "question": "¿Qué hago si el humus guardado se secó por completo como polvo?",
+      "answer": "No lo tires: sigue aportando materia orgánica estable y minerales. Humedécelo poco a poco con agua sin cloro 48 horas antes de aplicarlo o úsalo mezclado con sustrato fresco en macetas."
+    },
+    {
+      "question": "¿Es normal encontrar algunas lombrices vivas meses después dentro del saco?",
+      "answer": "Sí, si había algún cocón al embolsar y la humedad se mantuvo cerca del 40 %, pueden nacer crías y sobrevivir alimentándose de restos microscópicos. Es señal de que conservaste muy bien la vida del humus."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-vermicompostadoras-domesticas-lombrices",
+    "plastia-urbalive-vermicompostador-analisis",
+    "worm-factory-360-vermicompostadora-bandejas",
+    "urban-worm-bag-version-2-analisis"
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "id": 246,
+  "slug": "como-almacenar-precompost-electrico-sin-humedad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "compostadoras-electricas",
+  "title": "Cómo Almacenar el Sustrato Seco Eléctrico Hasta Usarlo en Primavera",
+  "metaDescription": "Recipientes herméticos recomendados, control de humedad para evitar reactivación microbiana y cómo mezclarlo en huertas comunitarias o macetas.",
+  "primaryKeyword": "guardar abono compostadora electrica",
+  "secondaryKeywords": [
+    "conservar polvo lomi",
+    "guardar precompost invierno",
+    "donar sustrato reciclador"
+  ],
+  "searchIntentSummary": "Guía práctica de conservación del material producido.",
+  "amazonBrandsModels": [
+    "Pela Lomi Classic",
+    "OXO Good Grips Easy-Clean"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Humedad < 12 %",
+    "methodOrPhase": "Almacenaje seco hermético",
+    "cycleOrTemp": "Estable 6–12 meses"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-31",
+  "publishedAt": "2027-03-31",
+  "updatedAt": "2027-03-31",
+  "readTime": "5 min de lectura",
+  "wordCount": 990,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El sustrato deshidratado y triturado que producen las compostadoras eléctricas de encimera (como Lomi, Vitamix FoodCycler o Mill) puede conservarse entre 6 y 12 meses sin olor ni moho si se guarda completamente frío y con una humedad inferior al 12 % en cubos herméticos opacos (con junta de goma). Si lo guardas todavía tibio, la condensación interior reactivará bacterias y hongos en menos de 48 horas.",
+  "comparisonTable": {
+    "caption": "Opciones de almacenamiento para el precompost eléctrico según volumen y duración",
+    "headers": [
+      "Recipiente",
+      "Sellado",
+      "Capacidad útil",
+      "Duración segura sin moho",
+      "Riesgo principal"
+    ],
+    "rows": [
+      [
+        "Cubo plástico hermético con junta (10–20 L)",
+        "Estanco al vapor",
+        "1–2 meses de ciclos",
+        "6–12 meses",
+        "Condensación si se guarda caliente"
+      ],
+      [
+        "Contenedor de cocina tipo OXO / PET con tapa",
+        "Cierre ajustado",
+        "2–5 litros",
+        "3–6 meses",
+        "No protege de luz directa si es transparente"
+      ],
+      [
+        "Saco de papel kraft doble capa",
+        "Transpirable",
+        "15–25 litros",
+        "2–4 meses (lugar seco)",
+        "Absorbe humedad ambiental en garajes húmedos"
+      ],
+      [
+        "Bote de vidrio con tapa rosca",
+        "Estanco",
+        "1–3 litros",
+        "12+ meses",
+        "Frágil y poco volumen para uso diario"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pela Lomi Classic",
+      "badge": "Deshidratador de encimera",
+      "bestFor": "Reducir restos diarios en un 80 % de volumen en pisos sin jardín",
+      "capacity": "Cubeta de 3 litros por ciclo",
+      "method": "Deshidratación térmica + trituración mecánica",
+      "cycleTime": "3 a 20 horas según modo",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Tres modos de trabajo (Eco-Express, Lomi Approved y Grow)",
+        "Doble filtro de carbón activo recargable para evitar olores en cocina",
+        "Produce un polvo seco y ligero fácil de almacenar hasta primavera"
+      ],
+      "pros": [
+        "El modo Grow combinado con LomiPods deja un precompost muy seco y manejable",
+        "Reduce drásticamente la frecuencia con la que bajas basura orgánica"
+      ],
+      "cons": [
+        "El resultado es precompost estabilizado por secado, no compost maduro listo para usar puro en macetas"
+      ],
+      "analysis": "El Pela Lomi Classic es uno de los equipos más populares para transformar restos de cocina en un material seco en cuestión de horas. Precisamente porque su principio de funcionamiento se basa en deshidratar y moler la materia orgánica, el éxito de almacenarlo durante el invierno hasta la siembra de primavera depende de no dejar que vuelva a hidratarse. Si terminas un ciclo corto (Eco-Express) y notas grumos ligeramente elásticos, conviene dejar la cubeta abierta 30 minutos o usar el modo más largo antes de trasvasar el contenido al cubo de almacenaje.",
+      "queryES": "Pela Lomi compostadora electrica",
+      "queryUS": "Pela Lomi Classic food recycler"
+    },
+    {
+      "name": "OXO Good Grips Easy-Clean",
+      "badge": "Almacenaje intermedio limpio",
+      "bestFor": "Guardar lotes pequeños o restos secos en encimera o despensa sin olores",
+      "capacity": "2,8 litros / 6,6 litros según versión",
+      "method": "Cubo compacto con tapa de cierre suave y asa",
+      "cycleTime": "Uso continuo en interior",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Interior liso sin rincones donde quede adherido el polvo fino",
+        "Tapa desmontable lavable en lavavajillas",
+        "Diseño estrecho que cabe bajo el fregadero o en estanterías"
+      ],
+      "pros": [
+        "Muy cómodo para recoger la producción de una semana antes de pasarla a un bidón grande",
+        "Contiene los olores secos propios de café y verduras deshidratadas"
+      ],
+      "cons": [
+        "No tiene junta de silicona de vacío industrial; para almacenaje de 6 meses en sótanos húmedos es mejor un cubo con tapa a presión"
+      ],
+      "analysis": "Aunque el OXO Good Grips está diseñado originalmente como cubo de restos orgánicos para encimera, su pared interior lisa y su tapa abatible lo convierten en un recipiente práctico para acumular los lotes semanales de precompost frío en la despensa o lavadero antes de llevarlos a una huerta comunitaria. Al carecer de filtro de carbón, no introduce humedad extra ni retiene condensación si el polvo entra ya a temperatura ambiente.",
+      "queryES": "OXO Good Grips cubo compost",
+      "queryUS": "OXO Good Grips Easy-Clean Compost Bin"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-entre-precompost-seco-y-compost-maduro",
+      "heading": "Por qué el material de una compostadora eléctrica es precompost y no humus acabado",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de compostadoras eléctricas de encimera (deshidratadoras-trituradoras) no completan un compostaje biológico largo, sino que aplican calor (70–95 °C) y aspas para secar y pulverizar la comida en pocas horas. El resultado es un polvo marrón o grisáceo inerte mientras está seco, pero químicamente rico en azúcares simples, almidones y proteínas sin digerir.",
+        "Precisamente por eso, si ese polvo entra en contacto con agua o humedad ambiental superior al 20 %, los hongos latentes y las bacterias ambientales despiertan de golpe. En una maceta cerrada eso genera una capa blanca de moho y calor radicular; en un cubo mal cerrado provoca olor agrio y apelmazamiento."
+      ],
+      "bullets": [
+        "Humedad segura para almacenamiento largo: inferior al 12 % (tacto de pan rallado o serrín seco).",
+        "No lo mezcles con tierra húmeda hasta el momento de aplicarlo en primavera.",
+        "Si sale pastoso tras un ciclo con mucha fruta acuosa, repite un secado corto o mézclalo con un poco de cartón seco."
+      ]
+    },
+    {
+      "id": "regla-del-enfriamiento-previo-anti-condensacion",
+      "heading": "La regla del enfriamiento previo: evita la condensación en el cubo",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno al guardar la tanda recién salida de la máquina es volcarla inmediatamente en un cubo hermético mientras aún está a 40 o 50 °C. El aire caliente atrapado dentro del recipiente contiene vapor de agua invisible que, al enfriarse contra las paredes del cubo durante la noche, se condensa en gotitas líquidas.",
+        "Esas pocas gotas bastan para formar costras húmedas pegadas al plástico y disparar el crecimiento de mohos blancos o verdosos en dos o tres días. Deja siempre enfriar la cubeta extraída sobre la encimera durante 45 a 60 minutos (con la tapa de la máquina abierta o en un bol ancho) hasta que alcance la temperatura ambiente antes de sellarla."
+      ],
+      "callout": {
+        "label": "Prueba rápida de sequedad",
+        "text": "Aprieta un puñado de sustrato en la mano: debe desmoronarse como arena seca o posos de café tostado. Si forma un bloque compacto que mancha la palma, aún le falta secado."
+      }
+    },
+    {
+      "id": "recipientes-ideales-para-guardar-todo-el-invierno",
+      "heading": "Qué recipientes elegir para guardarlo de otoño a primavera",
+      "level": 2,
+      "paragraphs": [
+        "Para acumular la producción de todo un invierno (entre 10 y 25 kg de polvo seco en un hogar de 2 a 4 personas), los cubos plásticos alimentarios con tapa de cierre hermético y junta tórica de goma (de 15 a 25 litros, similares a los bidones de pienso seco para mascotas) son la solución más fiable.",
+        "Guárdalos en un lugar fresco, oscuro y seco como un trastero, armario de limpieza o despensa. Evita dejarlos en balcones descubiertos donde el sol de mediodía y las heladas nocturnas provoquen ciclos continuos de dilatación térmica y condensación interna. Añadir un par de bolsitas de gel de sílice reutilizables pegadas bajo la tapa es un seguro extra barato."
+      ]
+    },
+    {
+      "id": "como-incorporarlo-en-primavera-sin-quemar-raices",
+      "heading": "Cómo usar el precompost almacenado al llegar la primavera",
+      "level": 2,
+      "paragraphs": [
+        "Cuando llegue el momento de preparar los bancales o renovar macetas en marzo o abril, recuerda que el polvo eléctrico necesita todavía una fase de digestión en tierra antes de alimentar directamente a plántulas tiernas. La proporción segura en macetas y jardineras es de 1 parte de precompost eléctrico por cada 8 a 10 partes de sustrato o tierra de jardín.",
+        "Mézclalo bien en los primeros 15 cm de tierra entre 2 y 3 semanas antes de plantar o sembrar. Durante esos días, la microbiota del suelo descompondrá los nutrientes concentrados sin competir con las raíces jóvenes ni provocar picos térmicos o de amonio. Si tienes acceso a un compostador tradicional exterior o huerto comunitario, también puedes echarlo como enmienda seca de alta densidad cada vez que aportes restos húmedos."
+      ]
+    },
+    {
+      "id": "alternativas-si-no-tienes-huerto-donacion-y-uso",
+      "heading": "Qué hacer si produces más de lo que caben en tus macetas",
+      "level": 2,
+      "paragraphs": [
+        "Un hogar que cocina a diario suele generar más sustrato deshidratado del que pueden absorber cuatro o cinco macetas de balcón. Al estar seco, ligero y sin olores, es muchísimo más fácil de transportar y donar que los restos crudos.",
+        "Muchos huertos urbanos vecinales, colegios con huerto escolar o amigos con jardín aceptan encantados cubos de precompost seco para enriquecer sus pilas exteriores o acolchar frutales. Al llevarlo en botes secos y cerrados, puedes entregarlo una vez al mes sin manchas ni líquidos."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Puedo guardar el polvo de la compostadora eléctrica en bolsas compostables?",
+      "answer": "No es buena idea para almacenaje largo. Las bolsas de bioplástico (PLA/almidón) son permeables al vapor de agua y empiezan a debilitarse y rasgarse en pocas semanas si absorben algo de humedad ambiental o calor."
+    },
+    {
+      "question": "¿Qué hago si aparece moho blanco dentro del cubo almacenado?",
+      "answer": "Indica que entró con demasiada humedad o aún tibio. No lo tires: es un hongo saprófito normal. Extiéndelo al sol un par de horas para secarlo por completo, o llévalo directamente a un compostador exterior o entiérralo en el huerto."
+    },
+    {
+      "question": "¿Pierde nutrientes el precompost eléctrico si lo guardo 6 meses?",
+      "answer": "Apenas pierde valor nutricional. Al estar deshidratado, la actividad microbiana queda en pausa y tanto los minerales (fósforo, potasio, calcio) como la materia orgánica carbonada se conservan estables hasta que vuelven a hidratarse en la tierra."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadoras-electricas-cocina",
+    "pela-lomi-compostadora-electrica-opiniones",
+    "reencle-prime-compostador-microbiano-analisis",
+    "mejores-compostadoras-domesticas-casa-piso-jardin"
+  ]
+}

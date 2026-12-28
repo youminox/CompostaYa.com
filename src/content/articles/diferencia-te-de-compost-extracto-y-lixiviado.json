@@ -1,0 +1,207 @@
+{
+  "id": 58,
+  "slug": "diferencia-te-de-compost-extracto-y-lixiviado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-aceleradores-compost",
+  "title": "Té de Compost Aireado vs Extracto Acuoso vs Lixiviado",
+  "metaDescription": "Conoce qué contiene realmente cada líquido, cuál multiplica bacterias beneficiosas y cuál puede contener patógenos si no se oxigena adecuadamente.",
+  "primaryKeyword": "te de compost vs extracto vs lixiviado",
+  "secondaryKeywords": [
+    "extracto de compost sin bomba",
+    "riesgos lixiviado sin diluir",
+    "abonos liquidos caseros"
+  ],
+  "searchIntentSummary": "Guía técnica comparativa de biofertilizantes líquidos.",
+  "amazonBrandsModels": [
+    "Bomba Aire Acuario 45L/min",
+    "Luster Leaf Rapitest 1601"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "AACT (con aire) vs Extracto (lavado) vs Lixiviado",
+    "methodOrPhase": "Multiplicación aeróbica vs Extracción física",
+    "cycleOrTemp": "pH 6,5-7,5 (AACT/Extracto) vs 4,0-5,5 (Lixiviado)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1105,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El té de compost aireado (AACT) multiplica millones de bacterias y hongos beneficiosos oxigenando compost y melaza 24–36 horas; sirve para foliar y riego. El extracto acuoso solo «lava» los microbios del compost maduro en agua durante 15 minutos sin bomba, ideal para inocular el suelo. El lixiviado es el líquido drenado por gravedad de compostadores o vermicomposteras: es rico en minerales pero puede contener patógenos anaeróbicos y nunca debe aplicarse sin diluir en hojas comestibles.",
+  "comparisonTable": {
+    "caption": "Diferencias microbiológicas y de uso entre Té de Compost, Extracto y Lixiviado",
+    "headers": [
+      "Criterio",
+      "Té de Compost Aireado (AACT)",
+      "Extracto Acuoso de Compost",
+      "Lixiviado (Drenaje por grifo)"
+    ],
+    "rows": [
+      [
+        "Requiere bomba de aire",
+        "Sí (obligatorio 24–36 h)",
+        "No (masaje manual 10–15 min)",
+        "No (sale por gravedad del cubo)"
+      ],
+      [
+        "Lleva alimento (melaza)",
+        "Sí, para multiplicar microbios",
+        "No",
+        "No"
+      ],
+      [
+        "Carga microbiológica",
+        "Altísima (bacterias, hongos, protozoos)",
+        "Media-alta (fiel al compost origen)",
+        "Variable, riesgo de anaeróbicos"
+      ],
+      [
+        "Apto para pulverización foliar",
+        "Sí (excelente adherencia foliar)",
+        "Poco eficaz en hoja (sin exudados)",
+        "NO recomendado en hortalizas de hoja"
+      ],
+      [
+        "Dilución típica en riego",
+        "Puro en foliar / 1:5 a 1:10 en suelo",
+        "Puro o 1:5 en suelo",
+        "Dilución obligatoria 1:10 a 1:100"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bomba Aire Acuario 45L/min",
+      "badge": "Para AACT Real",
+      "bestFor": "Transformar un simple remojo en verdadero Té de Compost Aireado",
+      "capacity": "45 L/min caudal de aire",
+      "method": "Oxigenación forzada continua",
+      "cycleTime": "24 - 36 horas",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Suficiente caudal para mantener > 6 ppm de oxígeno disuelto",
+        "Incluye divisor multivía para varias piedras difusoras",
+        "Cuerpo metálico robusto para ciclos continuos"
+      ],
+      "pros": [
+        "Diferencia un AACT seguro de un caldo estancado anaeróbico",
+        "Multiplica la población microbiana hasta 1.000 veces",
+        "Permite preparar lotes de 20 a 60 litros sin caídas de oxígeno"
+      ],
+      "cons": [
+        "Requiere toma de corriente y genera zumbido de compresor",
+        "Exige limpieza posterior de mangueras y piedras"
+      ],
+      "analysis": "Mucha gente cree estar haciendo té de compost simplemente remojando un saco de compost en un cubo de agua durante tres días al sol. Sin una bomba potente como esta de 45 L/min, ese remojo prolongado consume todo el oxígeno en pocas horas y se convierte en un caldo anaeróbico maloliente más parecido a un lixiviado estancado que a un AACT. Contar con un compresor de aire real te garantiza el paso seguro de la extracción física al cultivo microbiológico activo.",
+      "queryES": "bomba aire acuario 45 L/min",
+      "queryUS": "air pump 45L/min compost tea"
+    },
+    {
+      "name": "Luster Leaf Rapitest 1601",
+      "badge": "Test NPK y pH",
+      "bestFor": "Comprobar pH y nutrientes del suelo tras aplicar biofertilizantes",
+      "capacity": "40 pruebas (10 pH, 10 N, 10 P, 10 K)",
+      "method": "Colorimetría con cápsulas reactivas",
+      "cycleTime": "Resultados en 10 minutos",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Mide pH, Nitrógeno, Fósforo y Potasio de forma independiente",
+        "Cámaras comparadoras de color incluidas",
+        "Útil para verificar que el lixiviado no acidificó en exceso la maceta"
+      ],
+      "pros": [
+        "Permite ajustar la dosis de abonos líquidos según necesidad real",
+        "Económico y fácil de interpretar sin electrónica",
+        "Ayuda a evitar bloqueos de pH en sustratos urbanos"
+      ],
+      "cons": [
+        "Lectura visual aproximada por comparación de tonos",
+        "Los reactivos son consumibles limitados a 40 test"
+      ],
+      "analysis": "Al alternar lixiviados ácidos de Bokashi o vermicompostera con extractos de compost en macetas pequeñas, es fácil perder la referencia del pH y los niveles reales de nitrógeno del sustrato. El kit Luster Leaf Rapitest 1601 ofrece 40 análisis rápidos de pH y NPK para comprobar en diez minutos si tu suelo necesita más aporte mineral o si está equilibrado para recibir inoculación biológica mediante extracto o AACT.",
+      "queryES": "Luster Leaf Rapitest 1601 kit suelo",
+      "queryUS": "Luster Leaf Rapitest 1601 Soil Test Kit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-confunden-los-tres-liquidos",
+      "heading": "Por qué se confunden los tres líquidos y por qué importa distinguirlos",
+      "level": 2,
+      "paragraphs": [
+        "En redes sociales y foros de jardinería es frecuente llamar «té de compost» o «humus líquido» a cualquier líquido marrón que salga de un compostador. Sin embargo, desde el punto de vista microbiológico y sanitario, un té aireado, un extracto acuoso y un lixiviado son productos completamente distintos.",
+        "Confundirlos lleva a dos errores habituales: pulverizar lixiviado crudo sobre hojas de lechuga con riesgo de quemadura o patógenos, o dejar compost en remojo sin airear durante días creyendo que estás haciendo AACT."
+      ]
+    },
+    {
+      "id": "te-de-compost-aireado-aact",
+      "heading": "Té de Compost Aireado (AACT): cultivo biológico intensivo",
+      "level": 2,
+      "paragraphs": [
+        "El AACT es una fermentación aeróbica líquida controlada. Partes de compost maduro de alta calidad, añades una fuente de carbono asimilable (como melaza ecológica) y mantienes una oxigenación vigorosa durante 24 a 36 horas. Durante ese tiempo, las bacterias producen polímeros pegajosos que les permiten adherirse a las hojas al ser pulverizadas.",
+        "Es la única preparación líquida recomendada para aplicación foliar preventiva en frutales, rosales y tomates, aunque exige equipo de aireación y aplicación inmediata en menos de 4 horas."
+      ]
+    },
+    {
+      "id": "extracto-acuoso-de-compost-sin-bomba",
+      "heading": "Extracto acuoso de compost: la alternativa rápida sin electricidad",
+      "level": 2,
+      "paragraphs": [
+        "Si no tienes bomba de aire ni electricidad en el huerto, no dejes el compost en remojo varios días: haz un extracto acuoso en 15 minutos. Consiste en meter 500 g de compost maduro o humus de lombriz en una bolsa de malla de 400 micras dentro de un cubo con 10 litros de agua sin cloro y masajear o agitar vigorosamente la bolsa bajo el agua durante 10 a 15 minutos.",
+        "La agitación física desprende bacterias, hongos y protozoos hacia el agua sin dar tiempo a que se agote el oxígeno. Tiene menos densidad bacteriana que el AACT, pero conserva íntegra la diversidad fúngica y es fantástico para regar la base de trasplantes y semilleros."
+      ],
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "El extracto acuoso se hace y se riega en la misma hora. Nunca dejes un cubo con compost sumergido sin bomba de aire durante 24 o 48 horas porque se vuelve anaeróbico."
+      }
+    },
+    {
+      "id": "que-es-el-lixiviado-y-sus-riesgos",
+      "heading": "Lixiviado de compostador o vermicompostera: minerales sí, hojas no",
+      "level": 2,
+      "paragraphs": [
+        "El lixiviado es el jugo oscuro que escurre por la parte inferior de una pila húmeda, una vermicompostera (por el grifo inferior) o un cubo Bokashi. Atraviesa capas en descomposición activa con poco oxígeno, arrastrando nutrientes minerales solubles (potasio, nitrógeno amoniacal, ácidos orgánicos), pero también puede arrastrar bacterias anaeróbicas o residuos sin madurar.",
+        "Por precaución sanitaria, nunca pulverices lixiviado sobre hojas de hortalizas que vayas a comer crudas (lechugas, espinacas, fresas). Úsalo siempre diluido en el suelo alrededor de las raíces: 1:10 en el caso de lixiviado de vermicompostera (o 1:100 si es té ácido de Bokashi)."
+      ],
+      "bullets": [
+        "Lixiviado sano de vermicompostera: color marrón té oscuro, sin olor fecal, diluir 1:10 para riego en tierra.",
+        "Lixiviado maloliente o muy viscoso: indica exceso de agua en la vermicompostera; diluir 1:20 y verter solo en árboles o plantas ornamentales."
+      ]
+    },
+    {
+      "id": "cual-elegir-segun-tu-objetivo-en-el-huerto",
+      "heading": "Cuál elegir según tu cultivo y disponibilidad de tiempo",
+      "level": 2,
+      "paragraphs": [
+        "Si buscas proteger las hojas de tus tomates, calabacines o rosales con una barrera microbiana viva, prepara Té de Compost Aireado (AACT) cada dos semanas. Si solo quieres inocular vida en tierra pobre o macetas recién plantadas sin gastar electricidad, prepara un extracto acuoso en 15 minutos.",
+        "Y respecto al lixiviado que recoges del grifo de tu vermicompostera o cubo Bokashi, aprovéchalo como fertilizante mineral líquido diluido directamente en la tierra de macetas ornamentales, frutales o setos, evitando las partes comestibles."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El líquido que sale del grifo de la vermicompostera es humus líquido puro?",
+      "answer": "No exactamente. Es lixiviado mezclado con agua que drena a través del lecho. Contiene minerales útiles, pero si el lecho está encharcado puede tener carga anaeróbica, por eso conviene diluirlo 1:10 y aplicarlo solo al suelo."
+    },
+    {
+      "question": "¿Puedo mezclar purín de ortigas con té de compost aireado?",
+      "answer": "No es recomendable mezclarlos en el tanque de aireación porque el purín fermentado tiene compuestos anaeróbicos y amoniacales que alteran el equilibrio del AACT. Aplícalos en semanas alternas."
+    },
+    {
+      "question": "¿Se puede guardar el extracto acuoso en garrafas para usar el fin de semana siguiente?",
+      "answer": "No. Al ser un líquido vivo sin conservantes, las bacterias consumen el oxígeno en pocas horas dentro de una garrafa cerrada. Prepáralo siempre justo antes de regar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-aireadores-tamices-aceleradores-compost",
+    "como-hacer-te-de-compost-aireado-aact",
+    "purin-de-ortigas-casero-receta-y-dilucion",
+    "como-activar-biochar-biocarbon-con-compost"
+  ]
+}

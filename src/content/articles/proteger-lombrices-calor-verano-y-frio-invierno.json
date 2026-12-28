@@ -1,0 +1,204 @@
+{
+  "id": 252,
+  "slug": "proteger-lombrices-calor-verano-y-frio-invierno",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "vermicompostadoras-lombrices",
+  "title": "Cómo Proteger tus Lombrices del Calor Extremo y del Frío",
+  "metaDescription": "Rango óptimo de 15 a 25 °C: trucos con botellas congeladas en olas de calor de 35 °C y aislamiento térmico para sobrevivir a inviernos bajo 5 °C.",
+  "primaryKeyword": "temperatura ideal lombrices californianas",
+  "secondaryKeywords": [
+    "lombrices en verano calor",
+    "lombrices en invierno frio",
+    "temperatura maxima eisenia fetida"
+  ],
+  "searchIntentSummary": "Guía climática de supervivencia para lombricultores.",
+  "amazonBrandsModels": [
+    "REOTEMP Backyard 20\"",
+    "Urban Worm Bag Version 2"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Óptimo 15–25 °C",
+    "methodOrPhase": "Protección térmica Eisenia fetida",
+    "cycleOrTemp": "Límites críticos < 4 °C / > 32 °C"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-03",
+  "publishedAt": "2027-04-03",
+  "updatedAt": "2027-04-03",
+  "readTime": "5 min de lectura",
+  "wordCount": 990,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La lombriz roja californiana (Eisenia fetida) trabaja a máximo rendimiento entre 15 y 25 °C. Por encima de 30–32 °C entra en estrés térmico y puede morir en pocas horas si supera los 35 °C; por debajo de 5 °C detiene casi toda actividad y muere si el sustrato se congela. En verano, usa sombra total y botellas de agua congeladas; en invierno, reduce la humedad, añade cartón aislante y traslada o envuelve el vermicompostador.",
+  "comparisonTable": {
+    "caption": "Respuesta biológica de Eisenia fetida según la temperatura del lecho",
+    "headers": [
+      "Temperatura del sustrato",
+      "Estado de la colonia",
+      "Tasa de alimentación",
+      "Acción recomendada"
+    ],
+    "rows": [
+      [
+        "< 0 °C (congelación)",
+        "Mortal para adultos (solo sobreviven capullos)",
+        "0 %",
+        "Aislar o meter en interior/garaje de inmediato"
+      ],
+      [
+        "4 – 10 °C",
+        "Letargo invernal (se agrupan en el centro)",
+        "10–25 % de lo normal",
+        "Reducir comida y cubrir con manta o cartón"
+      ],
+      [
+        "15 – 25 °C",
+        "Zona óptima de reproducción y consumo",
+        "100 % (mitad de su peso/día)",
+        "Manejo estándar semanal"
+      ],
+      [
+        "27 – 31 °C",
+        "Estrés térmico; buscan zonas bajas húmedas",
+        "30–50 % (riesgo de fuga)",
+        "Sombra, ventilación y frenar restos dulces"
+      ],
+      [
+        "> 34 °C",
+        "Riesgo de muerte masiva en horas",
+        "0 % (huida masiva)",
+        "Botella congelada envuelta y rociado de agua fresca"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "REOTEMP Backyard 20\"",
+      "badge": "Vigila el núcleo",
+      "bestFor": "Detectar subidas de temperatura ocultas en el centro del lecho en verano o invierno",
+      "capacity": "Vástago de 50 cm en acero inoxidable",
+      "method": "Medición térmica analógica directa",
+      "cycleTime": "Lectura en 30 segundos",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Permite medir la temperatura real del sustrato sin revolver a las lombrices",
+        "Detecta si una tanda de fruta o césped está generando calor termófilo peligroso",
+        "No usa pilas y resiste humedad permanente"
+      ],
+      "pros": [
+        "Avisa antes de que el calor mate la colonia durante olas de calor",
+        "Ayuda a comprobar si el aislamiento invernal mantiene el centro por encima de 8–10 °C"
+      ],
+      "cons": [
+        "En vermicompostadores pequeños de bandejas basta con introducir los primeros 15 cm"
+      ],
+      "analysis": "Muchas bajas masivas de lombrices en verano ocurren porque el aire de la terraza marca 32 °C, pero dentro del lecho fermentando fruta dulce el termómetro sube hasta 39 °C sin que se note por fuera. Usar un termómetro de sonda larga como el REOTEMP te permite pinchar el centro del lecho en segundos y actuar con botellas frías o aireación antes de que sea tarde.",
+      "queryES": "REOTEMP termometro compost 50 cm",
+      "queryUS": "REOTEMP Backyard Compost Thermometer 20 Inch"
+    },
+    {
+      "name": "Urban Worm Bag Version 2",
+      "badge": "Transpirable en verano",
+      "bestFor": "Evitar el efecto horno de los cubos de plástico negro en climas cálidos",
+      "capacity": "Flujo continuo (hasta 140 L útiles)",
+      "method": "Saco de tela técnica transpirable con estructura de soporte",
+      "cycleTime": "Cosecha inferior continua",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Tejido Oxford 900D transpirable que disipa calor por evaporación",
+        "Mayor masa térmica continua que las bandejas finas de plástico",
+        "Cremallera inferior para cosechar humus sin desmontar el lecho"
+      ],
+      "pros": [
+        "No acumula calor estancado como los plásticos cerrados en verano",
+        "Gran volumen central que amortigua mejor las bajadas nocturnas de temperatura"
+      ],
+      "cons": [
+        "En inviernos con heladas fuertes sigue necesitando refugio en porche o garaje"
+      ],
+      "analysis": "Los vermicompostadores de plástico oscuro funcionan como un invernadero cuando sube la temperatura ambiental. El Urban Worm Bag Version 2 sustituye las paredes rígidas por una lona técnica transpirable que permite cierto enfriamiento evaporativo lateral y, al mantener una columna continua de sustrato más profunda, ofrece un refugio térmico central mucho más estable para la colonia.",
+      "queryES": "Urban Worm Bag Version 2",
+      "queryUS": "Urban Worm Bag Version 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "rango-termico-real-de-eisenia-fetida",
+      "heading": "El rango térmico real de la lombriz roja californiana",
+      "level": 2,
+      "paragraphs": [
+        "Aunque Eisenia fetida es más resistente que la lombriz común de tierra, su biología depende por completo de la temperatura del lecho húmedo en el que vive, ya que respira a través de la piel y no puede regular su calor corporal. Su zona de confort absoluto está entre 15 y 25 °C: ahí come la mitad de su peso al día y se reproduce con rapidez.",
+        "El peligro mortal aparece mucho más rápido por calor que por frío. A 33–35 °C las lombrices sufren colapso proteico y mueren en cuestión de horas; en cambio, a 3 °C simplemente entran en letargo lento y, aunque los adultos mueren si el bloque se congela entero, sus capullos (huevos) sobreviven semanas bajo cero para eclosionar en primavera."
+      ],
+      "bullets": [
+        "Límite crítico superior: 32 °C en el interior del sustrato.",
+        "Límite crítico inferior: 0 °C (congelación del bloque húmedo)."
+      ]
+    },
+    {
+      "id": "como-salvar-tus-lombrices-en-olas-de-calor",
+      "heading": "Protocolo de emergencia en verano: olas de calor de 35–40 °C",
+      "level": 2,
+      "paragraphs": [
+        "Lo primero e innegociable es la sombra permanente: ni diez minutos de sol directo de tarde sobre un vermicompostador de plástico negro, porque el interior alcanza 45 °C al instante. Si tu balcón es muy caluroso, mueve el equipo al interior de casa (lavadero, bajo el fregadero o pasillo) o a la cara norte más fresca.",
+        "Cuando la temperatura ambiente supera los 32 °C, llena una botella de plástico de 500 ml o 1 litro con agua, congélala, envuélvela en un paño de algodón o papel de periódico (para que ninguna lombriz se pegue al hielo directo) y entiérrala ligeramente en la esquina de la bandeja superior. Puedes alternar dos botellas cada 12 horas. Además, deja la tapa entreabierta 1 cm con una mosquitera fina encima para ventilar el calor."
+      ],
+      "callout": {
+        "label": "Frena la fruta en verano",
+        "text": "Durante las olas de calor, evita echar melón, sandía o grandes cantidades de fruta dulce de golpe: fermentan rápido y añaden 5–8 °C extra de calor bacteriano al lecho."
+      }
+    },
+    {
+      "id": "proteccion-invernal-cuando-baja-de-5-grados",
+      "heading": "Cómo proteger la colonia en invierno por debajo de 5 °C",
+      "level": 2,
+      "paragraphs": [
+        "En invierno el objetivo no es mantener 22 °C, sino evitar que el sustrato baje de 4–5 °C y se congele. Si no puedes meter el vermicompostador en un garaje, trastero o galería acristalada, agrúpalo pegado a una pared orientada al sur de la vivienda (que irradia calor residual de la casa) y elévalo del suelo frío poniéndolo sobre una plancha de poliestireno extruido o madera.",
+        "Envuelve las paredes exteriores con plástico de burbujas, manta vieja o cartón corrugado grueso dejando libres los orificios superiores de respiración. Dentro de la bandeja activa, coloca una manta gruesa de cartón húmedo, hojas secas o tela de arpillera sobre la superficie para retener el calor del lecho."
+      ]
+    },
+    {
+      "id": "alimentacion-en-invierno-evitar-fermentaciones",
+      "heading": "Ajuste de alimentación y humedad en meses fríos",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el termómetro cae por debajo de 10 °C, el metabolismo de las lombrices se reduce a una cuarta parte. Si sigues echando la misma cantidad de restos de cocina que en mayo, la comida se acumulará sin digerir, se pudrirá por exceso de agua y atraerá ácaros blancos y enquitreidos.",
+        "Reduce las raciones a la mitad o a un tercio, pica los restos más finos para facilitar el trabajo y mantén el sustrato ligeramente menos húmedo que en verano (en torno al 65 % en lugar del 75–80 %), ya que el agua fría conduce el frío mucho más rápido y tarda días en evaporarse."
+      ]
+    },
+    {
+      "id": "truco-del-compost-caliente-como-calefactor-natural",
+      "heading": "Cómo usar posos de café o materia verde para dar calor suave en invierno",
+      "level": 2,
+      "paragraphs": [
+        "En vermicompostadores grandes (como Urban Worm Bag o módulos de 3–4 bandejas) puedes aprovechar una pequeña dosis controlada de actividad bacteriana como manta térmica natural. Añadir un par de tazas de posos de café usados mezclados con restos verdes picados en un único rincón de la bandeja genera un foco templado de 18–22 °C durante varios días.",
+        "Las lombrices son muy listas: si el foco se calienta demasiado se apartan hacia los bordes, y si hace frío fuera se acercan al perímetro templado del foco para seguir comiendo y poniendo capullos sin congelarse."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Pueden sobrevivir las lombrices californianas dentro de casa en verano?",
+      "answer": "Sí, es el mejor sitio si fuera superas los 33 °C. En un lavadero, despensa o bajo el fregadero se mantienen entre 20 y 25 °C sin olores (siempre que no sobrealimentes) y trabajan al 100 % todo el año."
+    },
+    {
+      "question": "¿Si se congela el vermicompostador en invierno mueren todas las lombrices?",
+      "answer": "Si el bloque completo de sustrato se vuelve hielo sólido, las lombrices adultas mueren. Sin embargo, los capullos (pequeñas bolitas amarillas o ámbar del tamaño de una lenteja) suelen resistir el frío y eclosionan cuando vuelve la primavera."
+    },
+    {
+      "question": "¿Sirve poner una manta térmica de terrario debajo del vermicompostador?",
+      "answer": "Puede servir en casos extremos de invierno en garajes muy fríos, siempre que sea de baja potencia con termostato fijado a 18 °C y nunca toque plástico fino directo que reseque el fondo. Suele ser más seguro y barato aislar con poliestireno y plástico de burbujas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-vermicompostadoras-domesticas-lombrices",
+    "plastia-urbalive-vermicompostador-analisis",
+    "worm-factory-360-vermicompostadora-bandejas",
+    "urban-worm-bag-version-2-analisis"
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "id": 251,
+  "slug": "lomi-vs-reencle-prime-comparativa",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "compostadoras-electricas",
+  "title": "Lomi vs Reencle Prime: Deshidratador vs Compost Microbiano",
+  "metaDescription": "¿Pela Lomi o Reencle Prime? Comparamos calidad real del abono para plantas, capacidad diaria, silencio nocturno y gasto anual en filtros.",
+  "primaryKeyword": "lomi vs reencle prime",
+  "secondaryKeywords": [
+    "reencle vs lomi",
+    "lomi o reencle para plantas",
+    "deshidratador vs microbiano",
+    "comparativa reencle lomi"
+  ],
+  "searchIntentSummary": "Comparativa directa Lomi vs Reencle Prime.",
+  "amazonBrandsModels": [
+    "Pela Lomi Classic",
+    "Reencle Prime"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "3 L por lote vs 14 L continuos",
+    "methodOrPhase": "Secado térmico vs Microbios vivos",
+    "cycleOrTemp": "4–20 h/ciclo vs 24 h continuas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-03",
+  "publishedAt": "2027-04-03",
+  "updatedAt": "2027-04-03",
+  "readTime": "7 min de lectura",
+  "wordCount": 1350,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Pela Lomi y Reencle Prime representan dos tecnologías opuestas: Lomi es un deshidratador-triturador compacto de encimera (3 L) que seca restos en pocas horas generando un polvo seco que aún requiere digestión en tierra; Reencle Prime es un reactor microbiano continuo de suelo o encimera amplia (14 L, 28 dB) que digiere restos con bacterias vivas en 24 horas entregando compost biológico auténtico sin esperar fin de ciclo.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica cara a cara: Pela Lomi Classic vs Reencle Prime",
+    "headers": [
+      "Parámetro",
+      "Pela Lomi Classic",
+      "Reencle Prime",
+      "Ganador"
+    ],
+    "rows": [
+      [
+        "Tecnología",
+        "Deshidratación por calor + molienda",
+        "Digestión aeróbica con microbios vivos",
+        "Reencle (compost real)"
+      ],
+      [
+        "Capacidad útil",
+        "3 litros por lote cerrado",
+        "14 litros (hasta 1 kg/día continuo)",
+        "Reencle Prime"
+      ],
+      [
+        "Modo de carga",
+        "Por ciclos (no abrir hasta terminar)",
+        "Continuo 24/7 (sensor de pie)",
+        "Reencle Prime"
+      ],
+      [
+        "Tamaño y ubicación",
+        "Compacto (sobre cualquier encimera)",
+        "Voluminoso (suelo o rincón amplio)",
+        "Pela Lomi"
+      ],
+      [
+        "Nivel de ruido",
+        "45–60 dB durante molienda",
+        "28 dB constantes (ultrasilencioso)",
+        "Reencle Prime"
+      ],
+      [
+        "Coste de consumibles/año",
+        "Alto (perlas de carbón + LomiPods)",
+        "Bajo (1–2 filtros al año)",
+        "Reencle Prime"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pela Lomi Classic",
+      "badge": "Mejor para cocinas mini",
+      "bestFor": "Solteros o parejas con encimeras pequeñas y presupuesto inicial más ajustado",
+      "capacity": "Cubeta de 3 litros por ciclo",
+      "method": "Calentamiento (70–95 °C) + cuchillas trituradoras",
+      "cycleTime": "3–5 horas (Eco-Express) / 16–20 horas (Grow)",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Dimensiones compactas (~31 x 30 x 40 cm) aptas bajo muebles altos",
+        "Tres programas seleccionables con un solo botón",
+        "Cubeta antiadherente extraíble apta para lavavajillas"
+      ],
+      "pros": [
+        "Cabe en cualquier esquina de la encimera sin estorbar",
+        "Precio de compra notablemente inferior al de Reencle",
+        "El polvo seco resultante se puede almacenar meses en un bote sin olor"
+      ],
+      "cons": [
+        "Si cocinas mientras hace un ciclo, debes esperar horas para echar más restos",
+        "Gasto recurrente elevado en recargas de carbón activo y LomiPods",
+        "El producto final no es compost maduro sino alimento deshidratado"
+      ],
+      "analysis": "El Pela Lomi Classic popularizó la categoría de recicladores eléctricos de cocina gracias a su tamaño contenido y su facilidad de uso. Metes los restos de la cena, pulsas el botón y a la mañana siguiente tienes una cubeta llena de polvo marrón seco con una reducción de volumen de hasta el 80 %. Sin embargo, conviene entender su límite biológico: Lomi esteriliza por calor y muele, por lo que si echas ese polvo puro sobre una maceta y riegas, aparecerá moho blanco en dos días. En modo Grow (16–20 horas a menor temperatura junto a las pastillas LomiPods) mejora el resultado, pero a costa de duplicar el consumo eléctrico del lote y depender de consumibles propios. Es brillante para reducir basura en cocinas diminutas, pero menos práctico para familias que cocinan mucho.",
+      "queryES": "Pela Lomi Classic",
+      "queryUS": "Pela Lomi Classic"
+    },
+    {
+      "name": "Reencle Prime",
+      "badge": "Ganador en calidad de compost",
+      "bestFor": "Hogares de 2 a 4 personas que quieren compost vivo real y comodidad continua",
+      "capacity": "14 litros totales (hasta 1 kg de restos/día)",
+      "method": "Fermentación aeróbica continua con ReencleMicrobe",
+      "cycleTime": "24 horas en flujo continuo",
+      "priceRange": "€€€€ / $$$$",
+      "keySpecs": [
+        "Sensor óptico inferior para abrir la tapa con el pie sin mancharte",
+        "Ruido de solo 28 dB (prácticamente inaudible de noche)",
+        "Filtro de carbón activo de 6–12 meses de duración"
+      ],
+      "pros": [
+        "Echas restos en cualquier momento del día sin bloquear la tapa",
+        "Produce compost oscuro rico en microorganismos listos para el suelo",
+        "No requiere comprar sobres activadores en cada tanda; la colonia se mantiene viva"
+      ],
+      "cons": [
+        "Cuesta bastante más que el Lomi y ocupa como un cubo de basura mediano",
+        "Consume electricidad de forma continua (~1,2 kWh/día) aunque no eches nada"
+      ],
+      "analysis": "Reencle Prime juega con una ventaja estructural enorme frente a Lomi: la continuidad. En la cocina real, nadie genera todos sus restos orgánicos a una hora fija del día; pelas fruta en el desayuno, limpias verduras a mediodía y cocinas por la noche. Con Reencle abres la tapa cuando quieras, tiras las pieles y las palas lentas las entierran bajo el lecho microbiano caliente. En 24 horas los restos blandos se integran en un sustrato oscuro que huele a tierra húmeda y café, sin ruido de trituración molesto (28 dB frente a los picos de molienda de Lomi). Además, solo vacías una parte del exceso cada pocas semanas, dejando siempre la colonia viva dentro.",
+      "queryES": "Reencle Prime compostador",
+      "queryUS": "Reencle Prime Food Waste Composter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "calidad-del-abono-para-plantas-y-macetas",
+      "heading": "Calidad real del abono: ¿qué prefieren tus plantas?",
+      "level": 2,
+      "paragraphs": [
+        "Esta es la diferencia más importante y la menos explicada en publicidad. El polvo que sale de Lomi en modo Eco-Express es materia orgánica cruda deshidratada: contiene azúcares, almidones y grasas sin transformar. Si lo mezclas en proporción superior al 10 % en una maceta, fermenta con el primer riego, genera calor radicular y moho superficial.",
+        "Reencle Prime, en cambio, realiza una digestión microbiana aeróbica real. Las bacterias consumen los azúcares fáciles y estabilizan la materia orgánica en un sustrato oscuro con microbiota beneficiosa. Aunque sigue siendo recomendable diluirlo 1:4 con tierra por su concentración mineral, es infinitamente más seguro y nutritivo para huertos urbanos y plantas de interior."
+      ],
+      "bullets": [
+        "Lomi: requiere enterrar el polvo y esperar 2–3 semanas antes de plantar encima.",
+        "Reencle: compost pre-estabilizado por microbios vivos, mucho más rápido de asimilar."
+      ]
+    },
+    {
+      "id": "capacidad-diaria-y-flujo-de-cocina",
+      "heading": "Capacidad y comodidad diaria: ciclos cerrados vs carga continua",
+      "level": 2,
+      "paragraphs": [
+        "La cubeta de 3 litros de Lomi se llena en un solo día si preparas ensaladas, cremas de verduras o fruta para dos o tres personas. Una vez que inicias el ciclo, la tapa queda bloqueada por calor y cuchillas; si pelas una naranja dos horas después, tienes que guardarla en otro recipiente hasta que termine el programa.",
+        "Reencle Prime acepta hasta 1 kg diario dentro de una cámara de 14 litros donde siempre hay espacio libre porque el material anterior se va reduciendo en volumen (hasta un 90 % de pérdida de agua y CO₂). Su sensor de pie permite abrir la tapa con las manos ocupadas mientras cocinas, exactamente igual que un cubo de basura premium."
+      ]
+    },
+    {
+      "id": "ruido-consumo-electrico-y-coste-en-recambios",
+      "heading": "Ruido nocturno, electricidad y gasto oculto en consumibles",
+      "level": 2,
+      "paragraphs": [
+        "A la hora de calcular el coste real a dos años, el precio de compra inicial engaña. Lomi es más barato el primer día, pero sus dos filtros de carbón activo (rellenables con perlas) y las pastillas LomiPods suponen un gasto recurrente notable si haces ciclos casi a diario. En electricidad, Lomi gasta alrededor de 0,6 a 1,0 kWh por ciclo según el modo elegido.",
+        "Reencle Prime cuesta más de entrada, pero el inóculo inicial se autorregenera indefinidamente y solo exige cambiar un filtro de carbón cada 6 a 12 meses. En ruido, Reencle gana por goleada con 28 dB constantes frente a los chasquidos y zumbidos de molienda de Lomi cuando tritura tallos duros o cáscaras."
+      ],
+      "callout": {
+        "label": "Dato de consumo",
+        "text": "Si viajas más de dos semanas seguidas, Lomi se desenchufa sin problema; en Reencle conviene activar el modo vacaciones o mantenerlo encendido en reposo para no perder la colonia."
+      }
+    },
+    {
+      "id": "veredicto-cual-comprar-segun-tu-hogar",
+      "heading": "Veredicto final: cuál elegir según tu casa y tus plantas",
+      "level": 2,
+      "paragraphs": [
+        "Elige Pela Lomi Classic si vives solo o en pareja en un piso muy pequeño donde no tienes espacio en el suelo para un cubo grande, generas pocos restos vegetales y tu prioridad es secar la basura para tirarla o guardarla seca hasta llevarla a un huerto comunitario.",
+        "Elige Reencle Prime si tienes sitio junto a la encimera o en el suelo de la cocina, cocinas a diario para 2 o más personas y quieres olvidarte de ciclos cerrados y recambios frecuentes, obteniendo un compost biológico de verdad para tus macetas o terraza."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen de compra: Lomi vs Reencle Prime",
+    "paragraphs": [
+      "No compres por estética sin valorar primero tu volumen semanal de residuos y el uso que darás al resultado. Si ya tienes un compostador de jardín o un huerto donde enterrar precompost y solo buscas reducir viajes al contenedor marrón con un aparato compacto sobre el mármol, Lomi cumple con creces por menos inversión inicial.",
+      "Por el contrario, si buscas la experiencia más cercana a no tener que gestionar ciclos, con silencio total en cocinas abiertas al salón y un abono oscuro biológicamente activo que no requiera comprar sobres en cada tanda, Reencle Prime amortiza su sobrecoste inicial en comodidad y calidad de sustrato en menos de año y medio."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál de los dos admite huesos de aguacate o huesos de pollo?",
+      "answer": "Ninguno de los dos está diseñado para huesos duros grandes o pepitas leñosas de aguacate o melocotón. En Lomi pueden dañar las cuchillas y el revestimiento antiadherente; en Reencle traban las palas agitadoras lentas."
+    },
+    {
+      "question": "¿Qué pasa si se va la luz en casa con Reencle Prime?",
+      "answer": "Un corte de unas horas no mata a los microorganismos: en cuanto vuelve la corriente, Reencle retoma la temperatura y agitación normales. Solo si pasa varios días apagado con restos muy húmedos puede aparecer olor anaeróbico."
+    },
+    {
+      "question": "¿El polvo de Lomi sirve para abonar macetas de interior directamente?",
+      "answer": "Solo si lo mezclas en proporción muy baja (1 parte de Lomi por 9 o 10 de sustrato) y esperas un par de semanas antes de plantar, o si lo echas en un compostador exterior para que termine de madurar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadoras-electricas-cocina",
+    "pela-lomi-compostadora-electrica-opiniones",
+    "reencle-prime-compostador-microbiano-analisis",
+    "mejores-compostadoras-domesticas-casa-piso-jardin"
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "id": 165,
+  "slug": "simplehuman-compost-caddy-4l-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "bokashi-cubos-cocina",
+  "title": "Simplehuman Compost Caddy 4L: Análisis del Cubo Magnético",
+  "metaDescription": "Evaluamos el cubo orgánico acoplable Simplehuman: soporte magnético para cubos de basura, tapa suave con retención de olores y cubeta extraíble.",
+  "primaryKeyword": "simplehuman compost caddy 4l",
+  "secondaryKeywords": [
+    "simplehuman compost caddy",
+    "cubo organico simplehuman 4l",
+    "simplehuman amazon",
+    "caddy magnetico compost"
+  ],
+  "searchIntentSummary": "Reseña comercial del modelo Simplehuman Detachable Compost Caddy 4L.",
+  "amazonBrandsModels": [
+    "Simplehuman Compost Caddy 4L",
+    "Epica Stainless Steel 1.3 Gal",
+    "Brabantia Sort & Go 6L"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "4 litros",
+    "methodOrPhase": "Acoplable magnético",
+    "cycleOrTemp": "Vaciado cada 2-3 días"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-19",
+  "publishedAt": "2027-02-19",
+  "updatedAt": "2027-02-19",
+  "readTime": "7 min de lectura",
+  "wordCount": 1390,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Simplehuman Detachable Compost Caddy de 4 litros destaca por una idea ingeniosa: se acopla magnéticamente al lateral de los cubos de basura rectangulares Simplehuman, liberando espacio en la encimera. Su sellado suave retiene olores durante 48 a 72 horas sin necesidad de filtros de carbón que haya que reemplazar, aunque solo compensa su precio si ya tienes un cubo compatible o valoras un diseño impecable.",
+  "comparisonTable": {
+    "caption": "Simplehuman Compost Caddy 4L frente a cubos de encimera independientes",
+    "headers": [
+      "Modelo",
+      "Capacidad",
+      "Sistema anti-olor",
+      "Material principal",
+      "Fijación",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Simplehuman Compost Caddy 4L",
+        "4 L",
+        "Junta suave en tapa (sin filtro)",
+        "Acero inox + cubeta PP",
+        "Soporte magnético lateral",
+        "€€€ / $$$"
+      ],
+      [
+        "Epica Stainless Steel 1.3 Gal",
+        "4,9 L",
+        "Doble filtro carbón activo",
+        "Acero inox 304 cepillado",
+        "Encimera independiente",
+        "€€ / $$"
+      ],
+      [
+        "Brabantia Sort & Go 6L",
+        "6 L",
+        "Tapa cerrada sin filtro",
+        "Plástico reciclable",
+        "Encimera o soporte pared",
+        "€ / $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Simplehuman Compost Caddy 4L",
+      "badge": "Mejor Diseño Acoplable",
+      "bestFor": "Cocinas pequeñas sin hueco libre en encimera o usuarios de cubos Simplehuman",
+      "capacity": "4 litros",
+      "method": "Recolección limpia sin filtro",
+      "cycleTime": "Vaciado cada 2-3 días",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Soporte magnético patentado para colgar del borde de cubos Simplehuman",
+        "Tapa con bisagra de apertura total y sello perimetral suave",
+        "Cubeta interior extraíble lavable en lavavajillas con revestimiento anti-huellas"
+      ],
+      "pros": [
+        "Despeja por completo la encimera al colgarse del lateral del cubo principal",
+        "Cero gasto recurrente en filtros de carbón activo",
+        "Acabados premium en acero inoxidable cepillado muy fáciles de limpiar"
+      ],
+      "cons": [
+        "El acople magnético no encaja bien en cubos curvos de otras marcas",
+        "Capacidad de 4 L algo justa para familias de 4 o más personas"
+      ],
+      "analysis": "El Simplehuman Compost Caddy de 4 litros resuelve un problema cotidiano muy concreto: dónde poner el cubo de restos orgánicos cuando la encimera ya está ocupada por la cafetera y la tabla de cortar. Su carcasa de acero inoxidable cepillado con revestimiento invisible antihuellas incluye una placa trasera que se engancha mediante imanes de neodimio y pestaña superior al lateral de los cubos rectangulares de la marca. Cuando estás pelando verduras sobre la encimera, lo desenganchas con una mano, abres su tapa que queda fija en vertical y trabajas cómodamente; al terminar, vuelve a colgarse sin estorbar. En lugar de depender de filtros de carbón que se saturan con la humedad, sella mediante una junta blanda de goma en la tapa. Eso sí, requiere vaciarlo cada dos o tres días para evitar condensación excesiva, y su precio resulta elevado si solo lo vas a apoyar sobre la mesa.",
+      "queryES": "Simplehuman Compost Caddy 4L",
+      "queryUS": "Simplehuman Detachable Compost Caddy 4L"
+    },
+    {
+      "name": "Epica Stainless Steel 1.3 Gal",
+      "badge": "Mejor con Filtro de Carbón",
+      "bestFor": "Quienes buscan un cubo independiente de encimera con mayor volumen y filtro",
+      "capacity": "4,9 litros",
+      "method": "Cubo metálico con filtro superior",
+      "cycleTime": "Vaciado cada 3-4 días",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Cuerpo de una pieza en acero inoxidable 304 sin soldaduras ni fugas",
+        "Doble disco de carbón activado reemplazable en la tapa",
+        "Asa metálica abatible para transportarlo al jardín"
+      ],
+      "pros": [
+        "Un 22 % más de capacidad que el Simplehuman por menos dinero",
+        "El filtro neutraliza olores incluso tras 4 días en verano",
+        "No depende de ningún otro cubo para instalarse"
+      ],
+      "cons": [
+        "No tiene cubeta interior de plástico: se lava entero a mano",
+        "Exige comprar recambios de filtro de carbón cada 3-6 meses"
+      ],
+      "analysis": "El Epica de 1,3 galones (4,9 litros) es el rival clásico de encimera frente al Simplehuman Compost Caddy. Mientras Simplehuman apuesta por la ergonomía magnética y la ausencia de filtros, Epica ofrece un recipiente tradicional de acero inoxidable 304 moldeado en una sola pieza, lo que elimina cualquier riesgo de óxido en juntas soldadas. Sus casi cinco litros permiten espaciar el vaciado hasta cuatro días en hogares de dos personas, apoyado por un filtro de carbón activado bajo la tapa que atrapa compuestos volátiles. Su punto débil frente al Simplehuman es la limpieza: al no tener cubeta interior extraíble, debes enjuagar todo el cuerpo metálico si no usas bolsas compostables.",
+      "queryES": "Epica cubo compost acero inoxidable",
+      "queryUS": "Epica Stainless Steel Compost Bin 1.3 Gallon"
+    },
+    {
+      "name": "Brabantia Sort & Go 6L",
+      "badge": "Mejor Opción Económica",
+      "bestFor": "Cajones bajo fregadero o fijación atornillada dentro de puertas de armario",
+      "capacity": "6 litros",
+      "method": "Cubo compacto multi-instalación",
+      "cycleTime": "Vaciado cada 3-5 días",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Incluye soporte para colgar en pared o interior de puerta de cocina",
+        "Borde superior que oculta la bolsa compostable por completo",
+        "Tapa abatible que permanece abierta mientras cocinas"
+      ],
+      "pros": [
+        "50 % más capacidad que el Simplehuman a menos de la mitad de precio",
+        "Muy ligero y apto para lavavajillas",
+        "Garantía de 10 años de Brabantia"
+      ],
+      "cons": [
+        "Plástico menos elegante que el acero inoxidable cepillado",
+        "Sin junta de goma hermética ni filtro de carbón"
+      ],
+      "analysis": "Si te atrae la idea de colgar el cubo de orgánico para no ocupar la encimera pero no tienes un cubo Simplehuman compatible, el Brabantia Sort & Go de 6 litros ofrece una alternativa muy práctica y económica. Incluye un bastidor discreto que se atornilla al interior de la puerta bajo el fregadero o a la pared lateral de un mueble. Con 6 litros reales, admite bolsas compostables estándar sin quedar justo tras cocinar para cuatro personas. Aunque su tapa no incorpora sello blando como el Simplehuman ni filtro como el Epica, cumple perfectamente si vacías el orgánico cada dos o tres días al compostador exterior o al contenedor marrón.",
+      "queryES": "Brabantia Sort Go 6L",
+      "queryUS": "Brabantia Sort & Go Waste Bin 6L"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sistema-magnetico-y-compatibilidad",
+      "heading": "Cómo funciona el acople magnético y con qué cubos es compatible",
+      "level": 2,
+      "paragraphs": [
+        "El rasgo distintivo del Simplehuman Compost Caddy 4L es su sistema de fijación dual: una pestaña superior de goma apoya sobre el borde del cubo principal mientras dos imanes traseros lo mantienen pegado verticalmente al lateral metálico, sin tambalearse al pisar el pedal.",
+        "Está diseñado específicamente para los cubos rectangulares Simplehuman de 45 L, 55 L y 58 L con borde plano. Si intentas acoplarlo a un cubo cilíndrico o a un modelo plástico sin chapa metálica lateral, los imanes no agarran y la pestaña puede resbalar. Aun así, su base plana con patas de goma permite utilizarlo perfectamente como cubo independiente sobre la encimera."
+      ],
+      "bullets": [
+        "Se desengancha en un segundo para llevarlo junto a la tabla de cortar.",
+        "Dimensiones compactas (23,6 x 18,3 x 20,8 cm) que no bloquean cajones contiguos."
+      ]
+    },
+    {
+      "id": "sellado-sin-filtro-de-carbon",
+      "heading": "Retención de olores sin filtros de carbón: ventajas y límites reales",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de la mayoría de cubos de cocina para compost, el Simplehuman Compost Caddy prescinde del disco de carbón activado. En su lugar, la tapa integra una junta perimetral blanda que cierra a ras con la cubeta interior y bloquea la salida de aromas y la entrada de moscas de la fruta.",
+        "La gran ventaja es ahorrar en recambios y evitar filtros mohosos cuando se acumula vapor de peladuras calientes. El límite físico aparece si dejas restos de pescado, cebolla o melón durante más de cuatro días en verano: al abrir la tapa saldrá el olor concentrado de golpe, por lo que está pensado para vaciarse cada 48 a 72 horas."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Coloca un trozo de papel de cocina en el fondo de la bolsa compostable antes de usar el caddy: absorbe el líquido de la fruta y evita que la bolsa se pegue a la cubeta."
+      }
+    },
+    {
+      "id": "cubeta-extraible-y-bolsas-code-z",
+      "heading": "Limpieza de la cubeta interior y uso con bolsas compostables",
+      "level": 2,
+      "paragraphs": [
+        "Por dentro, la cubeta de polipropileno gris se extrae tirando de su asa metálica integrada y puede lavarse directamente en el lavavajillas. Un anillo superior sujeta el borde de la bolsa para que no quede colgando por fuera cuando la tapa está cerrada.",
+        "Simplehuman comercializa sus propias bolsas compostables Code Z (certificadas EN 13432 / BPI), que encajan como un guante sin sobrante. Sin embargo, cualquier bolsa compostable estándar de 5 a 10 litros funciona igual de bien y cuesta bastante menos por unidad."
+      ]
+    },
+    {
+      "id": "vale-la-pena-frente-a-epica-o-brabantia",
+      "heading": "¿Compensa el Simplehuman Compost Caddy 4L frente a sus rivales?",
+      "level": 2,
+      "paragraphs": [
+        "En términos puramente de capacidad por euro, un Epica de 4,9 L o un Brabantia de 6 L ofrecen más volumen por menos dinero. El Simplehuman juega en otra liga: la de la integración estética y el ahorro de espacio en encimera.",
+        "Si ya tienes un cubo rectangular Simplehuman en la cocina, el Caddy 4L es el accesorio más limpio y ergonómico que puedes añadir. Si buscas un cubo suelto para dejar bajo el fregadero o en una esquina amplia, otras opciones más económicas cumplen la misma función."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: qué comprobar antes de pedir el Simplehuman Compost Caddy",
+    "paragraphs": [
+      "Antes de añadir el Simplehuman Compost Caddy 4L al carrito, mide dos cosas en tu cocina: primero, si tu cubo actual es un Simplehuman rectangular con al menos 20 cm de lateral libre (ten en cuenta que añade 18,3 cm de anchura extra al conjunto). Segundo, calcula tu ritmo de cocina diario.",
+      "Cuatro litros equivalen aproximadamente a las peladuras de dos días para una pareja o tres días para una persona sola. Si cocinas para cuatro personas cada día y solo vacías el cubo al compostador del jardín una vez por semana, se te quedará pequeño y te convendrá un modelo de 6 a 8 litros o un cubo Bokashi hermético. Para todo lo demás, su acabado en acero inoxidable, la bisagra que se mantiene abierta mientras pelas verdura y el olvido definitivo de los filtros de carbón justifican su excelente reputación."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede usar el Simplehuman Compost Caddy sin bolsas?",
+      "answer": "Sí. Su cubeta interior de plástico liso se extrae por completo para vaciar los restos directamente en el compostador o vermicompostera y lavarla bajo el grifo o en el lavavajillas."
+    },
+    {
+      "question": "¿Es obligatorio comprar las bolsas oficiales Code Z de Simplehuman?",
+      "answer": "No. Las bolsas Code Z tienen el ajuste perfecto, pero cualquier bolsa compostable estándar de entre 5 y 10 litros queda sujeta con el aro interior sin problemas."
+    },
+    {
+      "question": "¿Los imanes aguantan cuando el cubo de 4 litros está lleno?",
+      "answer": "Sí, porque la mayor parte del peso recae sobre la pestaña superior colgada del borde del cubo principal; los imanes solo impiden que el caddy bascule o golpee al abrir y cerrar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadoras-bokashi-cocina",
+    "mejores-cubos-compost-encimera-filtro-carbon",
+    "skaza-bokashi-organko-2-opiniones",
+    "hozelock-bokashi-kitchen-composter-16l"
+  ]
+}

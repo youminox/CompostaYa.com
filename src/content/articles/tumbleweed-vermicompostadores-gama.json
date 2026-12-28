@@ -1,0 +1,249 @@
+{
+  "id": 243,
+  "slug": "tumbleweed-vermicompostadores-gama",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "vermicompostadoras-lombrices",
+  "title": "Tumbleweed: Comparativa Can-O-Worms, Worm Cafe y Worm Buffet",
+  "metaDescription": "Analizamos la marca australiana pionera en vermicompostaje doméstico: diferencias entre Can-O-Worms, Worm Cafe rectangular y Worm Buffet enterrado.",
+  "primaryKeyword": "tumbleweed vermicompostadores",
+  "secondaryKeywords": [
+    "marca tumbleweed compost",
+    "worm cafe vs can o worms",
+    "tumbleweed worm buffet",
+    "vermicompostadores australianos"
+  ],
+  "searchIntentSummary": "Guía comercial de marca Tumbleweed.",
+  "amazonBrandsModels": [
+    "Tumbleweed Can-O-Worms",
+    "Tumbleweed Worm Cafe",
+    "Tumbleweed Worm Buffet"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "2 a 4 kg residuos/semana",
+    "methodOrPhase": "Vermicompostaje Eisenia fetida",
+    "cycleOrTemp": "15–25 °C continuos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-30",
+  "publishedAt": "2027-03-30",
+  "updatedAt": "2027-03-30",
+  "readTime": "7 min de lectura",
+  "wordCount": 1350,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Tumbleweed ofrece tres enfoques muy claros según tu espacio: el Can-O-Worms es un clásico circular de 3 bandejas ideal para balcones pequeños y hogares de 1 a 3 personas; el Worm Cafe es rectangular, más ergonómico y estable para familias de 3 a 5 personas en terrazas; y el Worm Buffet es un cilindro perforado que se entierra directamente en el huerto o césped para alimentar el suelo sin recoger bandejas.",
+  "comparisonTable": {
+    "caption": "Comparativa de la gama de vermicompostadores Tumbleweed",
+    "headers": [
+      "Modelo Tumbleweed",
+      "Formato",
+      "Capacidad / Bandejas",
+      "Ubicación ideal",
+      "Extracción de lixiviado"
+    ],
+    "rows": [
+      [
+        "Can-O-Worms",
+        "Circular con 5 patas",
+        "3 bandejas (~15 L c/u)",
+        "Balcón, galería o cocina cubierta",
+        "Grifo inferior + montículo anti-ahogo"
+      ],
+      [
+        "Worm Cafe",
+        "Rectangular robusto",
+        "3 bandejas (~25 L c/u)",
+        "Terraza, porche o garaje",
+        "Grifo antigoteo + bandeja colectora"
+      ],
+      [
+        "Worm Buffet",
+        "Cilindro enterrado",
+        "1 cámara (~35 L)",
+        "Bancal elevado, huerto o jardín",
+        "Directa al subsuelo (sin grifo)"
+      ],
+      [
+        "Worm Factory 360 (referencia rival)",
+        "Cuadrada apilable",
+        "4 bandejas ampliables",
+        "Interior o terraza protegida",
+        "Grifo inferior estándar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Tumbleweed Can-O-Worms",
+      "badge": "El clásico circular",
+      "bestFor": "Pisos con balcón estrecho y hogares de 1 a 3 personas",
+      "capacity": "3 bandejas de trabajo + colector inferior (~60 L totales)",
+      "method": "Migración vertical por bandejas perforadas",
+      "cycleTime": "Cosecha de humus cada 3–4 meses",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Diseño circular de ~51 cm de diámetro en plástico 100 % reciclado",
+        "Rampa central en la base para que las lombrices suban si caen al líquido",
+        "Incluye grifo de drenaje y patas elevadas anti-hormigas"
+      ],
+      "pros": [
+        "Ocupa muy poca superficie en balcones o rincones de cocina",
+        "La rampa de rescate inferior reduce drásticamente el ahogamiento de lombrices",
+        "Muy fácil de montar y ligero para moverlo entre zonas de sombra"
+      ],
+      "cons": [
+        "Las bandejas llenas de humus húmedo pesan y tienen menos agarre lateral que un modelo cuadrado",
+        "No admite ampliaciones tan cómodas como el Worm Cafe o Worm Factory"
+      ],
+      "analysis": "El Can-O-Worms lleva décadas siendo el vermicompostador circular de referencia en Australia y Europa por una razón muy práctica: su arquitectura pensada para la biología real de la Eisenia fetida. Muchas imitaciones redondas dejan una piscina plana en el fondo donde las lombrices que bajan por los agujeros terminan ahogándose en el lixiviado. Tumbleweed resolvió esto moldeando un montículo central texturizado en la bandeja colectora que permite a las lombrices trepar de vuelta hacia la primera bandeja activa. Con tres bandejas de trabajo, procesa entre 1,5 y 2,5 kg de restos vegetales por semana sin generar malos olores siempre que mantengas el grifo abierto sobre un recipiente o lo vacíes cada semana. Es la opción más sensata si tienes poco fondo en el balcón.",
+      "queryES": "Tumbleweed Can-O-Worms",
+      "queryUS": "Tumbleweed Can-O-Worms"
+    },
+    {
+      "name": "Tumbleweed Worm Cafe",
+      "badge": "Mejor para familias",
+      "bestFor": "Familias de 3 a 5 personas con terraza, porche o patio sombreado",
+      "capacity": "3 bandejas rectangulares (~75 L útiles)",
+      "method": "Migración vertical con ventilación perimetral",
+      "cycleTime": "Cosecha de humus cada 2,5–4 meses",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Formato rectangular (aprox. 57 x 39 x 75 cm) con tapa abatible",
+        "Patas anchas con huecos para colocar aceite o agua anti-hormigas",
+        "Canales de ventilación diseñados para evitar condensación excesiva"
+      ],
+      "pros": [
+        "Mayor superficie por bandeja: admite más restos semanales y se calienta menos",
+        "Bandejas con asas ergonómicas mucho más cómodas de levantar que las redondas",
+        "Tapa con bisagra que evita tener que apoyarla en el suelo al alimentar"
+      ],
+      "cons": [
+        "Su peso lleno supera los 35 kg, por lo que conviene ubicarlo en un sitio definitivo",
+        "Precio ligeramente superior al Can-O-Worms"
+      ],
+      "analysis": "El Tumbleweed Worm Cafe corrige las pequeñas incomodidades del formato circular clásico y se posiciona como uno de los vermicompostadores más cómodos de operar del mercado. Al tener bandejas rectangulares más amplias (unos 57 cm de largo), las lombrices disponen de mayor superficie horizontal para dispersarse, lo que evita acumulaciones de calor cuando añades restos de fruta en verano y acelera el secado superficial del exceso de humedad. Sus asas integradas y la tapa abisagrada marcan una gran diferencia en el uso diario: puedes abrir con una mano, echar los restos de la cena y volver a cerrar sin ensuciarte. Además, el plástico reciclado de pared gruesa aporta una estabilidad térmica muy agradecida en terrazas orientadas al este o al norte.",
+      "queryES": "Tumbleweed Worm Cafe",
+      "queryUS": "Tumbleweed Worm Cafe"
+    },
+    {
+      "name": "Tumbleweed Worm Buffet",
+      "badge": "Cero mantenimiento",
+      "bestFor": "Huertos en tierra, bancales elevados y jardines sin ganas de cosechar bandejas",
+      "capacity": "35 litros (cámara única enterrada)",
+      "method": "Vermicompostaje in situ en el suelo (alimentación directa)",
+      "cycleTime": "Proceso continuo sin cosecha manual",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Cilindro perforado en todo su perímetro para entrada y salida libre de lombrices",
+        "Tapa verde con cierre seguro a nivel del suelo",
+        "Sin grifos, sin bandejas y sin riesgo de encharcamiento"
+      ],
+      "pros": [
+        "Las lombrices entran a comer y salen al bancal fertilizando las raíces alrededor",
+        "El suelo circundante actúa como tampón térmico contra olas de calor y heladas",
+        "Instalación en 5 minutos cavando un hoyo de unos 30 cm"
+      ],
+      "cons": [
+        "No recolectas humus separado ni té de lixiviado para macetas de interior",
+        "Requiere disponer de tierra o un bancal profundo donde enterrarlo"
+      ],
+      "analysis": "El Worm Buffet representa la vertiente más práctica del vermicompostaje en jardín: en lugar de llevar el humus a las plantas, dejas que las lombrices lo distribuyan directamente en la zona radicular. Se entierra dejando apenas la tapa verde asomando sobre el terreno o dentro de un bancal elevado de huerto. Los orificios laterales permiten que tanto las Eisenia fetida como las lombrices autóctonas entren a procesar los restos vegetales que depositas dentro y salgan después a depositar sus deyecciones ricas en nutrientes en un radio de hasta 50 cm alrededor. Como está rodeado de tierra húmeda, soporta mucho mejor las temperaturas extremas que cualquier vermicompostador aéreo de plástico.",
+      "queryES": "Tumbleweed Worm Buffet",
+      "queryUS": "Tumbleweed Worm Buffet"
+    },
+    {
+      "name": "Worm Factory 360 (referencia rival)",
+      "badge": "Alternativa modulable",
+      "bestFor": "Usuarios que buscan 4 o más bandejas apilables en interior",
+      "capacity": "4 bandejas ampliables hasta 6",
+      "method": "Migración vertical con termo-ventilación",
+      "cycleTime": "Cosecha cada 2–3 meses",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Incluye 4 bandejas de serie frente a las 3 habituales de Tumbleweed",
+        "Base cuadrada estable con grifo inferior",
+        "Amplia disponibilidad de bandejas de repuesto"
+      ],
+      "pros": [
+        "Mayor capacidad vertical inicial gracias a la cuarta bandeja incluida",
+        "Diseño cuadrado fácil de encajar en esquinas"
+      ],
+      "cons": [
+        "Cuando apilas 5 o 6 bandejas el centro de gravedad sube y pesa bastante",
+        "Plástico ligeramente más rígido ante golpes en frío que el Worm Cafe"
+      ],
+      "analysis": "Si comparamos la gama Tumbleweed con su rival directo en Amazon, el Worm Factory 360 destaca por traer cuatro bandejas de serie en lugar de tres. Para hogares muy productores de restos vegetales o quienes desean espaciar al máximo las cosechas, esa bandeja extra es una ventaja clara. Sin embargo, el Worm Cafe de Tumbleweed sigue resultando más cómodo de limpiar y airear por su tapa abatible y la amplitud de cada bandeja individual.",
+      "queryES": "Worm Factory 360 vermicompostador",
+      "queryUS": "Worm Factory 360 Worm Composter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "materiales-y-ventilacion-tumbleweed",
+      "heading": "Materiales, grosor de plástico y ventilación en Tumbleweed",
+      "level": 2,
+      "paragraphs": [
+        "Tumbleweed fabrica sus modelos en Australia con polipropileno 100 % reciclado post-consumo tratado contra radiación UV. En comparación con cubos genéricos de plástico fino, el grosor de las bandejas del Can-O-Worms y del Worm Cafe aporta rigidez cuando están cargadas de humus húmedo (que supera fácilmente los 10 kg por bandeja) y evita que los bordes se deformen al apilarse.",
+        "La ventilación se resuelve mediante ranuras perimetrales protegidas bajo el labio de la tapa, de forma que el aire entra para mantener condiciones aeróbicas (evitando olor a ácido sulfhídrico) pero la lluvia no penetra en el interior. Este equilibrio es clave para que el sustrato no se convierta en un lodo compacto."
+      ],
+      "bullets": [
+        "Polipropileno 100 % reciclado libre de BPA y resistente a la intemperie.",
+        "Rampa de rescate anti-ahogamiento integrada en la bandeja colectora.",
+        "Orificios de migración calibrados para paso fluido de Eisenia fetida adulta y juvenil."
+      ]
+    },
+    {
+      "id": "cuantas-lombrices-necesitas-segun-modelo",
+      "heading": "Población inicial de lombrices recomendada por modelo",
+      "level": 2,
+      "paragraphs": [
+        "Un error frecuente al estrenar un Tumbleweed es empezar con 100 lombrices y echar dos kilos de restos en la primera semana. La regla técnica para un arranque limpio sin fermentaciones ni mosquitas es respetar la proporción: una población de lombrices come aproximadamente la mitad de su peso al día en condiciones óptimas de 20 °C.",
+        "Para el Can-O-Worms y el Worm Buffet, un núcleo inicial de 500 g (unas 1.000 lombrices rojas californianas) es el punto de partida ideal. Para el Worm Cafe, si tienes una familia de cuatro o cinco personas, arrancar con 1 kg (unas 2.000 lombrices) te permitirá procesar restos desde la segunda semana sin esperar meses a que la colonia se duplique."
+      ],
+      "callout": {
+        "label": "Arranque sin olores",
+        "text": "Durante las dos primeras semanas, limita la comida a restos picados pequeños y añade siempre el mismo volumen de cartón húmedo o fibra de coco para estabilizar el pH."
+      }
+    },
+    {
+      "id": "ubicacion-temperatura-y-proteccion-hormigas",
+      "heading": "Dónde colocar tu Tumbleweed y cómo frenar a las hormigas",
+      "level": 2,
+      "paragraphs": [
+        "Ningún vermicompostador de plástico negro o verde oscuro debe recibir sol directo en verano: el interior puede superar los 35 °C en cuestión de horas y matar a toda la colonia. Busca siempre sombra permanente, un porche orientado al norte o un garaje ventilado donde la temperatura oscile entre 12 y 26 °C.",
+        "Si las hormigas descubren el azúcar de la fruta dentro de las bandejas, el Worm Cafe y el Can-O-Worms permiten colocar las puntas de sus patas dentro de pequeños recipientes con agua o tierra de diatomeas. En el caso del Worm Buffet enterrado, mantener el sustrato húmedo (como una esponja escurrida) ahuyenta de forma natural a la mayoría de hormigueros."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué Tumbleweed elegir según tu vivienda y volumen de residuos",
+    "paragraphs": [
+      "La elección dentro del catálogo de Tumbleweed depende casi por completo de dónde vayas a colocar el equipo y de qué quieras obtener al final del proceso. Si vives en un piso urbano con un balcón pequeño o una galería estrecha y buscas producir humus sólido y lixiviado para tus macetas, el Can-O-Worms es la opción más compacta y probada: ocupa poco diámetro y su rampa interior protege a las lombrices.",
+      "Si cuentas con una terraza amplia, patio o porche cubierto y cocináis a diario mucha verdura y fruta fresca, merece la pena pagar la diferencia por el Tumbleweed Worm Cafe. Sus bandejas rectangulares más anchas, las asas laterales y la tapa abisagrada hacen que alimentar y cosechar sea mucho más limpio y rápido. Por último, si ya tienes un huerto en tierra o bancales elevados y no quieres limpiar grifos ni mover bandejas pesadas, entierra un Worm Buffet (o dos en bancales largos): las lombrices trabajarán en piloto automático directo sobre las raíces de tus hortalizas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia real entre Can-O-Worms y Worm Cafe?",
+      "answer": "El Can-O-Worms es redondo, ligeramente más estrecho y orientado a 1–3 personas en balcones pequeños. El Worm Cafe es rectangular, ofrece mayor superficie por bandeja para familias de 3–5 personas, incluye tapa abatible con bisagra y sus asas facilitan mucho levantar las bandejas llenas."
+    },
+    {
+      "question": "¿El Tumbleweed Worm Buffet sirve para terrazas con macetas?",
+      "answer": "Solo si tienes un macetón o jardinera muy profunda (mínimo 40–45 cm de profundidad y 60 cm de ancho) donde enterrarlo. En macetas pequeñas no funciona; para balcones y macetas estándar debes elegir el Can-O-Worms o el Worm Cafe."
+    },
+    {
+      "question": "¿Las lombrices vienen incluidas al comprar un Tumbleweed?",
+      "answer": "Por normativa de transporte de animales vivos, la gran mayoría de kits vendidos en Amazon incluyen el vermicompostador y el bloque de fibra de coco inicial, pero no las lombrices. Deberás adquirir un núcleo de 500 g a 1 kg de Eisenia fetida por separado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-vermicompostadoras-domesticas-lombrices",
+    "plastia-urbalive-vermicompostador-analisis",
+    "worm-factory-360-vermicompostadora-bandejas",
+    "urban-worm-bag-version-2-analisis"
+  ]
+}

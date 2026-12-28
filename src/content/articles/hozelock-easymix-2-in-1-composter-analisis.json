@@ -1,0 +1,221 @@
+{
+  "id": 145,
+  "slug": "hozelock-easymix-2-in-1-composter-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "compostadores-jardin",
+  "title": "Hozelock EasyMix 2-en-1 (100L): Análisis del Tambor Rodante",
+  "metaDescription": "Evaluamos el ingenioso Hozelock EasyMix: rueda sobre el césped para mezclar en segundos e incluye depósito Click & Spray para fertilizante líquido.",
+  "primaryKeyword": "hozelock easymix 2 in 1",
+  "secondaryKeywords": [
+    "hozelock easymix opiniones",
+    "compostador rodante hozelock",
+    "hozelock 100l amazon",
+    "easymix 2 en 1"
+  ],
+  "searchIntentSummary": "Análisis comercial del modelo Hozelock EasyMix 2-in-1.",
+  "amazonBrandsModels": [
+    "Hozelock EasyMix 2-in-1",
+    "Envirocycle Original",
+    "FCMP Outdoor IM4000"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "100 litros",
+    "methodOrPhase": "Tambor rodante + Click & Spray",
+    "cycleOrTemp": "6 a 8 semanas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-09",
+  "publishedAt": "2027-02-09",
+  "updatedAt": "2027-02-09",
+  "readTime": "7 min de lectura",
+  "wordCount": 1390,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Hozelock EasyMix 2-en-1 (100 L) es una solución compacta y bien pensada para jardines pequeños y terrazas: combina un tambor rodante fácil de mezclar con una base recolectora de lixiviado que se conecta directamente a la manguera mediante su sistema Click & Spray. Funciona por lotes de 6 a 8 semanas sin atraer roedores.",
+  "comparisonTable": {
+    "caption": "Hozelock EasyMix 2-en-1 frente a sus principales alternativas giratorias",
+    "headers": [
+      "Modelo",
+      "Capacidad",
+      "Forma de mezclar",
+      "Sistema fertilizante líquido",
+      "Adecuado para",
+      "Precio"
+    ],
+    "rows": [
+      [
+        "Hozelock EasyMix 2-in-1",
+        "100 litros",
+        "Se gira en la base o se rueda por el césped",
+        "Sí, depósito integrado con boquilla Click & Spray",
+        "Jardines pequeños y patios de 1-3 personas",
+        "€€"
+      ],
+      [
+        "Envirocycle Original",
+        "132 litros",
+        "Gira sobre rodillos fijos en su base",
+        "Sí, bandeja base de hasta 19 L con tapón",
+        "Terrazas pavimentadas y cero montaje",
+        "€€€"
+      ],
+      [
+        "FCMP Outdoor IM4000",
+        "140 litros (2 x 70 L)",
+        "Tambor doble elevado sobre patas metálicas",
+        "No incluye recolector",
+        "Hogares con aporte diario continuo",
+        "€€"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Hozelock EasyMix 2-in-1",
+      "badge": "Protagonista / Muy Práctico",
+      "bestFor": "Jardines urbanos de hasta 150 m² que buscan compost rápido y riego fertilizado en un solo equipo",
+      "capacity": "100 litros",
+      "method": "Tambor hermético de compostaje aeróbico rodante",
+      "cycleTime": "6 a 8 semanas",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Fabricado con más del 85 % de plástico reciclado resistente a UV",
+        "Depósito inferior acoplable a manguera Hozelock o conector rápido estándar",
+        "Tapa de apertura por cuarto de giro con cierre seguro"
+      ],
+      "pros": [
+        "Muy fácil de airear: puedes hacerlo rodar por el jardín y llevarlo directo al arriate para vaciar",
+        "Aprovecha el lixiviado líquido conectando la manguera sin mancharte las manos",
+        "Compacto y a prueba de perros, gatos y ratones"
+      ],
+      "cons": [
+        "Al ser de una sola cámara, requiere esperar a terminar el lote antes de meter restos nuevos",
+        "Con carga máxima de restos mojados pesa bastante para levantarlo sobre la base"
+      ],
+      "analysis": "El Hozelock EasyMix 2-en-1 destaca por resolver dos incomodidades clásicas del compostaje doméstico: mover una masa pesada con horca y descargar el compost lejos de donde lo vas a usar. En lugar de apoyarse en un eje metálico alto, el barril de 100 litros descansa sobre un soporte bajo que recoge los líquidos drenados. Cuando quieres oxigenar la mezcla, puedes girar el tambor sobre sí mismo o sacarlo del soporte y hacerlo rodar suavemente por el césped hasta la zona de cultivo donde vayas a esparcirlo. Su detalle estrella es el depósito Click & Spray: el líquido oscuro recogido en la base se extrae en un cartucho transparente que encaja en cualquier pistola de riego o conector rápido de manguera, diluyendo automáticamente el nutriente al regar el huerto o las macetas. Con 100 litros de volumen real es perfecto para restos de cocina de 1 a 3 personas y recortes moderados de jardín, completando un lote oscuro y suelto en unas 6 a 8 semanas si mantienes la proporción entre restos húmedos y hojas secas o cartón.",
+      "queryES": "Hozelock EasyMix 2 en 1 compostador 100L",
+      "queryUS": "Hozelock EasyMix 2-in-1 Composter"
+    },
+    {
+      "name": "Envirocycle Original",
+      "badge": "Mayor Capacidad / Sin Montaje",
+      "bestFor": "Terrazas sin césped donde prefieras no sacar el tambor de su base",
+      "capacity": "132 litros",
+      "method": "Tambor sobre base fija con rodillos",
+      "cycleTime": "4 a 8 semanas",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Plástico libre de BPA entregado en una sola pieza",
+        "Base con rodillos de baja fricción",
+        "Depósito integrado para té de compost con tapón"
+      ],
+      "pros": [
+        "32 litros adicionales de capacidad frente al Hozelock",
+        "No requiere montaje ni levantar el barril para girarlo",
+        "Acabado muy robusto frente a golpes y heladas"
+      ],
+      "cons": [
+        "Precio notablemente superior en tiendas europeas",
+        "No incluye acoplamiento directo para manguera de riego"
+      ],
+      "analysis": "El Envirocycle Original es el competidor conceptual más cercano al Hozelock EasyMix, pero enfocado a quienes prefieren un barril fijo sobre rodillos antes que un tambor rodante por el suelo. Gana en capacidad bruta (132 litros frente a 100) y en comodidad de giro cuando está lleno hasta arriba, ya que los rodillos integrados absorben el peso sin exigir fuerza de brazos. Sin embargo, el Hozelock ofrece una relación prestaciones-precio mucho más atractiva en Amazon España y añade el práctico conector de manguera Click & Spray para fertilizar mientras riegas.",
+      "queryES": "Envirocycle Original compostador",
+      "queryUS": "Envirocycle Original Compost Tumbler"
+    },
+    {
+      "name": "FCMP Outdoor IM4000",
+      "badge": "Alternativa Doble Cámara",
+      "bestFor": "Familias que generan residuos orgánicos a diario y necesitan rotación continua",
+      "capacity": "140 litros (2 x 70 L)",
+      "method": "Tambor elevado de doble cámara",
+      "cycleTime": "4 a 6 semanas",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Dos compartimentos separados con puertas independientes",
+        "Bastidor de acero pintado elevado del suelo",
+        "Paneles aireados para compostaje rápido"
+      ],
+      "pros": [
+        "Permite cargar residuos frescos todos los días sin interrumpir la maduración",
+        "Descarga cómoda colocando una carretilla o capazo debajo",
+        "Buen equilibrio entre volumen y precio"
+      ],
+      "cons": [
+        "Montaje laborioso con tornillería",
+        "Sin depósito para recoger lixiviados"
+      ],
+      "analysis": "Si tu prioridad es no detener nunca la entrada de restos de cocina, el FCMP Outdoor IM4000 de doble cámara supera al Hozelock EasyMix en flujo de trabajo. Mientras llenas el lado izquierdo durante un mes, el derecho completa su curado sin contaminarse con peladuras frescas. A cambio pierdes la portabilidad del tambor rodante de Hozelock y la recogida limpia de fertilizante líquido para manguera, además de necesitar espacio fijo en el patio para su estructura metálica.",
+      "queryES": "FCMP Outdoor IM4000 compostador",
+      "queryUS": "FCMP Outdoor IM4000 Dual Chamber Tumbling Composter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-sistema-click-and-spray",
+      "heading": "El sistema Click & Spray de Hozelock: cómo aprovechar el líquido",
+      "level": 2,
+      "paragraphs": [
+        "La característica diferencial del EasyMix 2-en-1 está en su pedestal inferior. A medida que los restos vegetales y de cocina se descomponen dentro del barril, el exceso de humedad gotea a través de una rejilla hacia un depósito cerrado situado en la base, evitando charcos malolientes alrededor del compostador.",
+        "Cuando ese depósito se llena, solo tienes que desenroscar el tapón o desacoplar la botella dosificadora, encajarla en el adaptador de manguera incluido y regar como de costumbre. El efecto Venturi mezcla automáticamente una pequeña dosis de fertilizante líquido con el chorro de agua, evitando quemaduras en las hojas o raíces por exceso de concentración."
+      ],
+      "bullets": [
+        "Evita regar hojas comestibles (lechuga, espinaca) con lixiviado directo; aplícalo en la base de la planta o sobre el césped.",
+        "Si el líquido huele fuerte a amoniaco o huevo podrido, deséchalo y añade material seco (cartón o hojas secas) al tambor.",
+        "Limpia el filtro de la boquilla Click & Spray con agua limpia tras cada uso para evitar obstrucciones por sedimentos."
+      ]
+    },
+    {
+      "id": "montaje-capacidad-real-y-manejo-en-jardin",
+      "heading": "Capacidad real de 100 litros y ergonomía al rodar el tambor",
+      "level": 2,
+      "paragraphs": [
+        "El Hozelock EasyMix llega desmontado en piezas plásticas de encaje rápido y tornillería mínima, completándose en unos 15 a 20 minutos. Sus 100 litros nominales equivalen en la práctica a unos 75-80 litros de llenado óptimo, dejando el espacio libre necesario para que la masa caiga y se mezcle cuando gira el tambor.",
+        "Rodar el barril sobre el césped resulta muy cómodo hasta los 30-35 kg de peso. Si lo llenas exclusivamente con restos pesados muy mojados, sacarlo y devolverlo a la base elevada requerirá cierto esfuerzo; por eso conviene equilibrar la carga con material ligero como virutas de madera, hojas secas o cartón troceado."
+      ],
+      "callout": {
+        "label": "Truco de carga",
+        "text": "No llenes el EasyMix solo con césped cortado recién segado: se apelmaza en una bola húmeda sin oxígeno. Mézclalo siempre al 50 % con hojas secas, paja o cartón de hueveras troceado."
+      }
+    },
+    {
+      "id": "como-cosechar-sin-esfuerzo-al-final-del-ciclo",
+      "heading": "Cómo vaciar el EasyMix en el huerto o macetas",
+      "level": 2,
+      "paragraphs": [
+        "Al llegar a la sexta u octava semana, cuando la mezcla adquiere color marrón oscuro y olor a tierra de bosque, basta con desenroscar la tapa ancha del lateral, hacer rodar el tambor directamente hasta el bancal o las jardineras y volcar el contenido sobre una lona o directamente en la tierra.",
+        "Si quedan algunos trozos grandes sin deshacer del todo (como cáscaras de nuez o tallos gruesos), puedes retirarlos con la mano y devolverlos al tambor para que inicien el siguiente ciclo como inóculo microbiano."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: ¿es el Hozelock EasyMix 2-en-1 el compostador adecuado para ti?",
+    "paragraphs": [
+      "El Hozelock EasyMix 2-en-1 brilla especialmente en jardines pequeños, patios urbanos y adosados donde un cajón estático de 400 litros resulta demasiado grande y lento. Si buscas un aparato limpio, cerrado frente a perros o roedores y que además te regale fertilizante líquido listo para la manguera, es una de las compras más ingeniosas por debajo de los 150 euros.",
+      "Por el contrario, si tienes una familia numerosa o un jardín grande con mucha poda semanal, sus 100 litros y su formato de cámara única se te quedarán cortos enseguida. En ese caso, valora un tambor doble de 140-160 litros o un compostador térmico estático de 300 a 400 litros."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto tiempo tarda en hacer compost el Hozelock EasyMix?",
+      "answer": "En primavera y verano, respetando la mezcla de restos húmedos y secos y girándolo 2 o 3 veces por semana, completa un lote en 6 a 8 semanas. En invierno el proceso se ralentiza a 10-12 semanas."
+    },
+    {
+      "question": "¿El conector Click & Spray sirve para cualquier manguera?",
+      "answer": "Sí, utiliza el acople rápido estándar europeo (tipo Hozelock o Gardena), por lo que encaja directamente en la mayoría de mangueras domésticas."
+    },
+    {
+      "question": "¿Se puede dejar en la terraza todo el año?",
+      "answer": "Sí, el plástico reciclado cuenta con tratamiento anti-UV y soporta lluvia y sol, aunque en heladas intensas conviene vaciar el depósito inferior de líquido."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadores-jardin-exterior",
+    "graf-garantia-thermo-king-compostador-termico",
+    "keter-mega-composter-650l-analisis",
+    "prosperplast-compogreen-380l-analisis"
+  ]
+}

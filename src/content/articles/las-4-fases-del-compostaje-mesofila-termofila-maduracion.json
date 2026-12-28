@@ -1,0 +1,207 @@
+{
+  "id": 41,
+  "slug": "las-4-fases-del-compostaje-mesofila-termofila-maduracion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "compostadores-jardin",
+  "title": "Las 4 Fases del Compostaje: Mesófila, Termófila y Maduración",
+  "metaDescription": "Qué bacterias y hongos actúan en cada rango térmico (20 a 65 °C), cuánto dura cada fase y por qué la fase termófila esteriliza semillas y patógenos.",
+  "primaryKeyword": "fases del compostaje temperatura",
+  "secondaryKeywords": [
+    "fase termofila compostaje",
+    "etapas proceso compost",
+    "microbiologia del compost"
+  ],
+  "searchIntentSummary": "Guía científica divulgativa de las etapas del compostaje.",
+  "amazonBrandsModels": [
+    "REOTEMP Backyard 20\"",
+    "Graf Garantia Thermo-King 400L"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "4 etapas térmicas",
+    "methodOrPhase": "Mesófila → Termófila → Curado",
+    "cycleOrTemp": "20 °C a 65 °C máx."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1290,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El compostaje aeróbico atraviesa cuatro fases térmicas consecutivas: 1) Mesófila inicial (20-45 °C, 2 a 5 días), donde bacterias degradan azúcares simples; 2) Termófila (45-65 °C, 1 a 4 semanas), que higieniza patógenos y semillas; 3) Enfriamiento (45-25 °C), donde hongos y actinomicetos rompen celulosa y lignina; y 4) Maduración (temperatura ambiente, 1 a 3 meses), que estabiliza el humus y el pH neutro.",
+  "comparisonTable": {
+    "caption": "Perfil microbiológico, térmico y químico de las 4 fases del compostaje",
+    "headers": [
+      "Fase",
+      "Rango térmico",
+      "Duración típica",
+      "Organismos dominantes",
+      "Evolución del pH"
+    ],
+    "rows": [
+      [
+        "1. Mesófila inicial",
+        "20 °C a 45 °C",
+        "2 a 5 días",
+        "Bacterias mesófilas y hongos de azúcares",
+        "Baja ligeramente a 5,5 - 6,0"
+      ],
+      [
+        "2. Termófila (higienización)",
+        "45 °C a 65 °C",
+        "1 a 4 semanas",
+        "Bacterias termófilas (Bacillus) y actinomicetos",
+        "Sube a 7,5 - 8,5 (alcalino)"
+      ],
+      [
+        "3. Enfriamiento",
+        "45 °C a 25 °C",
+        "2 a 6 semanas",
+        "Hongos filamentosos y mesófilos secundarios",
+        "Desciende gradualmente a 7,2 - 7,5"
+      ],
+      [
+        "4. Maduración / Curado",
+        "Temperatura ambiente",
+        "1 a 3 meses",
+        "Lombrices, ácaros, colémbolos y hongos humificantes",
+        "Estable entre 6,8 y 7,5 (neutro)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "REOTEMP Backyard 20\"",
+      "badge": "Termómetro de Sonda Larga",
+      "bestFor": "Medir la temperatura exacta del núcleo de la pila sin excavar",
+      "capacity": "Vástago de acero inoxidable de 50 cm (20 pulgadas)",
+      "method": "Lectura analógica bimetálica en °C o °F",
+      "cycleTime": "Lectura en 30-45 segundos",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Esfera sellada hermética antiempañamiento con zonas de color",
+        "Sonda robusta de 50 cm para llegar al centro térmico",
+        "Escala marcada con zonas Steady, Active y Hot"
+      ],
+      "pros": [
+        "Indica al instante en qué fase térmica está tu pila",
+        "Avisa si la pila supera los 68 °C para voltear antes de quemar bacterias",
+        "Construcción muy resistente sin pilas"
+      ],
+      "cons": [
+        "Requiere clavarlo recto evitando chocar con ramas gruesas",
+        "Precio superior a termómetros cortos de cocina"
+      ],
+      "analysis": "Sin un termómetro de sonda larga como el REOTEMP Backyard 20\", gestionar las fases del compostaje es ir a ciegas. El calor real ocurre en los 30-40 cm centrales de la pila, no en la superficie donde un termómetro de cocina ni siquiera llega. Su esfera divide la lectura en tres franjas claras: cuando la aguja entra en la zona Hot (por encima de 55 °C), sabes que la higienización está en marcha; cuando empieza a caer por debajo de 45 °C tras varios días, te avisa de que toca voltear para dar oxígeno o de que ha empezado la fase de enfriamiento.",
+      "queryES": "REOTEMP termometro compost",
+      "queryUS": "REOTEMP Backyard 20 inch compost thermometer"
+    },
+    {
+      "name": "Graf Garantia Thermo-King 400L",
+      "badge": "Aislado para Fase Termófila",
+      "bestFor": "Alcanzar y sostener 55-65 °C incluso en jardines con noches frías",
+      "capacity": "400 litros",
+      "method": "Termocompostador de pared espumada Thermolen",
+      "cycleTime": "3 a 5 meses",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Paredes gruesas de polipropileno espumado aislante",
+        "Tapa con regulación de ventilación verano/invierno",
+        "Gran volumen útil para alcanzar masa crítica térmica"
+      ],
+      "pros": [
+        "Conserva el calor metabólico mucho mejor que plásticos finos",
+        "Permite completar la fase termófila en menor tiempo",
+        "Montaje sin tornillos mediante clips"
+      ],
+      "cons": [
+        "Si se seca por dentro, hay que regar al estar cerrado por arriba",
+        "Más costoso que compostadores básicos de pared fina"
+      ],
+      "analysis": "En compostadores pequeños o de plástico delgado, la fase termófila suele abortarse a los dos días porque el calor escapa por las paredes más rápido de lo que las bacterias lo generan. El Graf Garantia Thermo-King 400L emplea paneles de Thermolen con cámara aislante que retienen la energía térmica generada durante las fases 1 y 2. Esto permite que incluso pilas domésticas alimentadas de forma gradual alcancen temperaturas de higienización reales durante semanas.",
+      "queryES": "Graf Garantia Thermo-King 400L",
+      "queryUS": "Graf Thermo-King 400L composter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fase-1-mesofila-inicial",
+      "heading": "Fase 1: Etapa mesófila inicial (20 °C a 45 °C)",
+      "level": 2,
+      "paragraphs": [
+        "Nada más apilar los restos verdes y marrones con una humedad del 50-60 %, las bacterias y hongos mesófilos presentes de forma natural en el ambiente y en las pieles de las frutas comienzan a consumir los azúcares simples, almidones y aminoácidos más fáciles de digerir.",
+        "Esta actividad metabólica libera calor rápidamente y genera ácidos orgánicos temporales, haciendo que el pH descienda ligeramente hacia 5,5 o 6,0. En una pila bien dimensionada (mínimo 60-80 cm de lado o 300 litros), la temperatura sube de 20 °C a 45 °C en apenas 48 a 72 horas."
+      ]
+    },
+    {
+      "id": "fase-2-termofila-higienizacion",
+      "heading": "Fase 2: Etapa termófila (45 °C a 65 °C) y esterilización",
+      "level": 2,
+      "paragraphs": [
+        "Al superar los 45 °C, los microorganismos mesófilos mueren o entran en latencia y toman el relevo las bacterias termófilas (principalmente del género Bacillus) y actinomicetos resistentes al calor. Ellos descomponen proteínas complejas, grasas y hemicelulosa a gran velocidad.",
+        "Mantener el núcleo entre 55 °C y 65 °C durante al menos 3 días consecutivos es el estándar técnico para higienizar el compost: elimina bacterias patógenas (como E. coli o Salmonella), larvas de insectos y la capacidad germinativa de la mayoría de semillas de malas hierbas. Si la temperatura supera los 68-70 °C, conviene voltear de inmediato para evitar que el propio calor mate incluso a las bacterias beneficiosas."
+      ],
+      "callout": {
+        "label": "Límite Crítico",
+        "text": "Por encima de 70 °C el compostaje se detiene por autoesterilización y aumenta el riesgo de combustión química en pilas gigantes; el rango ideal de trabajo termófilo es 55-62 °C."
+      }
+    },
+    {
+      "id": "fase-3-enfriamiento-mesofila-secundaria",
+      "heading": "Fase 3: Etapa de enfriamiento (45 °C a 25 °C)",
+      "level": 2,
+      "paragraphs": [
+        "Cuando se agotan los nutrientes fáciles de asimilar, la actividad de las bacterias termófilas disminuye y la pila empieza a enfriarse progresivamente, incluso aunque la voltees. En este momento vuelven a colonizar el sustrato los hongos filamentosos y actinomicetos mesófilos.",
+        "Es una fase clave porque estos hongos poseen enzimas capaces de degradar las fibras más duras de la madera, la celulosa cristalina y la lignina de las hojas secas. A menudo verás manchas blancas con aspecto de telaraña o polvo grisáceo dentro de la pila: es señal de actividad fúngica saludable."
+      ]
+    },
+    {
+      "id": "fase-4-maduracion-y-humificacion",
+      "heading": "Fase 4: Maduración o curado (temperatura ambiente)",
+      "level": 2,
+      "paragraphs": [
+        "Una vez igualada la temperatura con el ambiente, comienza la maduración, que dura de 1 a 3 meses. Aunque parezca que no ocurre nada, en esta etapa se producen las reacciones bioquímicas más valiosas: las moléculas rotas se recombinan formando ácidos húmicos y fúlvicos estables, el verdadero humus.",
+        "En compostadores en contacto con el suelo, entran ahora las lombrices rojas, cochinillas, ácaros y colémbolos para triturar los últimos fragmentos. El pH se estabiliza en torno a 6,8-7,5 y desaparece cualquier fitotoxina que pudiera dañar raíces jóvenes."
+      ],
+      "bullets": [
+        "Olor final: tierra húmeda de bosque tras la lluvia (geosmina).",
+        "Aspecto: color marrón muy oscuro o negro, textura suelta y esponjosa.",
+        "Temperatura: no vuelve a subir aunque humedezcas y voltees la pila."
+      ]
+    },
+    {
+      "id": "como-saber-si-falto-fase-termofila",
+      "heading": "Qué pasa si tu compostador nunca alcanza la fase termófila",
+      "level": 2,
+      "paragraphs": [
+        "Muchos compostadores domésticos alimentados poco a poco o con poco volumen trabajan en lo que se llama «compostaje en frío», permaneciendo siempre entre 20 °C y 35 °C. El proceso sigue funcionando y produce excelente abono, pero tarda de 6 a 12 meses en lugar de 2 a 4 meses.",
+        "La única precaución con el compostaje en frío es evitar echar semillas de malas hierbas agresivas (como grama o diente de león con flor) y restos de plantas enfermas con hongos foliares, ya que al no superar los 55 °C esas semillas y esporas pueden sobrevivir en el producto final."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué sale humo blanco de mi compostador al abrirlo?",
+      "answer": "No es humo de fuego, sino vapor de agua condensándose al contacto con el aire fresco exterior. Indica que tu pila está en plena fase termófila (50-65 °C) con buena humedad."
+    },
+    {
+      "question": "¿Cuánto tiempo tiene que estar a 55 °C para matar semillas de malas hierbas?",
+      "answer": "Con mantener el núcleo por encima de 55 °C durante 3 días seguidos (y voltear un par de veces para que el material de los bordes pase al centro) se inactivan casi todas las semillas comunes."
+    },
+    {
+      "question": "¿Puedo usar el compost en cuanto baja de la fase termófila sin esperar la maduración?",
+      "answer": "No conviene para macetas ni semilleros. El compost recién salido de la fase caliente aún contiene compuestos inmaduros que pueden inhibir la germinación; déjalo curar al menos 4 semanas más."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadores-jardin-exterior",
+    "graf-garantia-thermo-king-compostador-termico",
+    "keter-mega-composter-650l-analisis",
+    "prosperplast-compogreen-380l-analisis"
+  ]
+}

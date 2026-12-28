@@ -1,0 +1,187 @@
+{
+  "id": 136,
+  "slug": "donde-colocar-compostador-giratorio-sol-o-sombra",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "compostadores-giratorios",
+  "title": "Dónde Colocar tu Compostador Giratorio: ¿Sol o Sombra?",
+  "metaDescription": "Cómo afecta la radiación directa en tambores negros en verano, protección frente al viento, drenaje de lixiviados en baldosas y altura para carretilla.",
+  "primaryKeyword": "donde poner compostador giratorio",
+  "secondaryKeywords": [
+    "ubicacion tumbler patio",
+    "compostador al sol o sombra",
+    "evitar manchas suelo compostador"
+  ],
+  "searchIntentSummary": "Guía de emplazamiento óptimo para tambores en patios y terrazas.",
+  "amazonBrandsModels": [
+    "Maze Two-Stage 245L",
+    "Outsunny Compostador Giratorio 160L"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Semisombra (2–4 h sol suave)",
+    "methodOrPhase": "Protección térmica + Drenaje",
+    "cycleOrTemp": "Rango ideal 25–55 °C internos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-04",
+  "publishedAt": "2027-02-04",
+  "updatedAt": "2027-02-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 1204,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El mejor lugar para un compostador giratorio es una zona de semisombra o sol de mañana (2 a 4 horas de sol suave), resguardada del viento fuerte y cerca de la cocina o una toma de agua. Nunca dejes un tambor plástico negro a pleno sol de tarde en verano: el interior superará los 65–70 °C, resecará los restos y matará a las bacterias beneficiosas.",
+  "comparisonTable": {
+    "caption": "Comportamiento del tambor giratorio según su exposición solar",
+    "headers": [
+      "Ubicación",
+      "Invierno / Clima frío",
+      "Verano (>30 °C ambiente)",
+      "Riesgo principal"
+    ],
+    "rows": [
+      [
+        "Sol directo todo el día",
+        "Excelente (ayuda a arrancar)",
+        "Peligroso (>65 °C internos, se seca)",
+        "Esterilización térmica y deformación plástica"
+      ],
+      [
+        "Semisombra (sol de mañana)",
+        "Bueno con mezcla equilibrada",
+        "Óptimo (mantiene 40–55 °C estables)",
+        "Mínimo; requiere riego moderado"
+      ],
+      [
+        "Sombra total permanente",
+        "Muy lento (compostaje frío)",
+        "Bueno en zonas muy cálidas (>38 °C)",
+        "Exceso de humedad si falta material seco"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Maze Two-Stage 245L",
+      "badge": "Altura Ideal para Carretilla",
+      "bestFor": "Patios y jardines que buscan gran capacidad con base elevada y resistente",
+      "capacity": "245 litros (2 cámaras)",
+      "method": "Tambor rotativo con engranaje de manivela lateral",
+      "cycleTime": "6 a 10 semanas",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Estructura metálica muy alta que permite meter debajo un cubo grande o carretilla",
+        "Sistema de giro por trinquete y manivela sin esfuerzo incluso lleno",
+        "Plástico grueso tratado contra radiación UV"
+      ],
+      "pros": [
+        "Vaciado limpio directamente sobre la carretilla sin agacharse",
+        "Base muy estable frente a rachas de viento"
+      ],
+      "cons": [
+        "Ocupa más espacio y tiene un precio superior a los modelos de 160 L"
+      ],
+      "analysis": "La altura libre inferior suele olvidarse al elegir dónde poner un compostador giratorio. El Maze Two-Stage 245L destaca precisamente porque su chasis elevado deja espacio real para deslizar una carretilla o gaveta de obra debajo de las compuertas, evitando derrames en el suelo del patio. Además, su manivela con engranaje permite girarlo con una sola mano incluso en semisombra con cargas densas.",
+      "queryES": "Maze Two-Stage 245L compostador",
+      "queryUS": "Maze Two-Stage Composter Tumbler 245L"
+    },
+    {
+      "name": "Outsunny Compostador Giratorio 160L",
+      "badge": "Compacto para Terrazas",
+      "bestFor": "Balcones amplios, patios pavimentados y jardines pequeños",
+      "capacity": "160 litros (2 x 80 L)",
+      "method": "Rotación manual directa sobre eje",
+      "cycleTime": "4 a 8 semanas",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Huella compacta fácil de ubicar bajo un porche o junto a una pared en semisombra",
+        "Doble cámara para compostaje continuo",
+        "Ligero para reubicarlo entre invierno y verano cuando está medio vacío"
+      ],
+      "pros": [
+        "Cabe en terrazas urbanas donde un compostador de suelo es inviable",
+        "Precio muy accesible para empezar"
+      ],
+      "cons": [
+        "Al ser bajo, requiere bandeja plana debajo para proteger baldosas de goteos"
+      ],
+      "analysis": "El Outsunny 160L es lo bastante ligero como para moverlo según la estación si lo colocas en una terraza: en invierno puedes acercarlo a un muro soleado orientado al sur para aprovechar el calor, y en julio arrastrarlo bajo la sombra de una pérgola o toldo para evitar que el tambor negro sobrecaliente el interior.",
+      "queryES": "Outsunny compostador giratorio 160L",
+      "queryUS": "Outsunny Dual Chamber Compost Tumbler"
+    }
+  ],
+  "sections": [
+    {
+      "id": "el-mito-del-sol-directo-en-tambores-negros",
+      "heading": "Por qué el sol directo de verano arruina un tambor negro",
+      "level": 2,
+      "paragraphs": [
+        "Existe la idea extendida de que cuanto más sol reciba el compostador, más rápido hará el compost. Esto solo es cierto a medias en invierno o en climas muy fríos del norte. La mayoría de tambores giratorios del mercado están fabricados en polipropileno negro o verde muy oscuro para absorber calor.",
+        "Cuando un tambor negro de 160 litros recibe seis horas de sol directo en julio o agosto, su superficie exterior supera los 55 °C y el aire interior puede rebasar los 65–70 °C. A esa temperatura mueren incluso las bacterias termófilas beneficiosas, la humedad se evapora por las rejillas y los restos quedan momificados y secos sin descomponerse."
+      ]
+    },
+    {
+      "id": "la-ubicacion-perfecta-semisombra-y-cercania-al-agua",
+      "heading": "La ubicación ideal: semisombra, toma de agua y distancia a la cocina",
+      "level": 2,
+      "paragraphs": [
+        "El punto óptimo es un lugar en semisombra —por ejemplo, bajo un árbol de hoja caduca que dé sombra en verano y deje pasar el sol en invierno, o junto a una pared orientada al este que reciba solo el sol suave de la mañana—.",
+        "Colócalo lo suficientemente cerca de la puerta de la cocina como para que no te dé pereza salir a tirar las peladuras en una noche de lluvia, pero a al menos 2 o 3 metros de ventanas de dormitorios por si algún día se desajusta la humedad. Tener una manguera o grifo cerca facilita muchísimo el riego semanal del tambor."
+      ]
+    },
+    {
+      "id": "como-evitar-manchas-de-lixiviado-en-baldosas",
+      "heading": "Cómo evitar manchas oscuras de lixiviado en terrazas y patios",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de un compostador de suelo, el tambor giratorio está suspendido en el aire. Si echas restos muy jugosos (melón, tomate, lechuga) o si entra agua de lluvia por las juntas de las puertas, goteará un líquido marrón oscuro rico en taninos que mancha de forma permanente la piedra porosa, el gres o la madera de la terraza.",
+        "Si vas a instalarlo sobre pavimento, coloca debajo una bandeja colectora de plástico (sirve una bandeja de jaula de mascota o un plato grande de maceta rectangular) o sitúalo sobre un lecho de grava o césped donde ese goteo fertilice el suelo sin dejar marcas."
+      ],
+      "callout": {
+        "label": "Truco Anti-Goteo",
+        "text": "Echa siempre un puñado de cartón troceado o serrín seco antes de girar el tambor tras añadir fruta húmeda. Absorberá el exceso de jugo libre antes de que escurra por las rendijas."
+      }
+    },
+    {
+      "id": "proteccion-contra-el-viento-y-nivelacion-del-suelo",
+      "heading": "Nivelación del terreno y anclaje frente al viento fuerte",
+      "level": 2,
+      "paragraphs": [
+        "Un compostador giratorio requiere que las cuatro patas apoyen de forma completamente plana. Si el suelo tiene pendiente o es irregular, el eje de acero trabajará torcido, rozará contra las paredes del tambor y las puertas correderas acabarán desencajándose al girar.",
+        "Además, durante las primeras semanas cuando el tambor está casi vacío, pesa menos de 15 kilos y ofrece mucha superficie al viento. Si vives en una zona ventosa o un ático abierto, fija las patas con piquetas al césped o coloca un par de baldosas pesadas o sacos de grava sobre los travesaños inferiores del bastidor."
+      ]
+    },
+    {
+      "id": "espacio-de-maniobra-para-girar-y-vaciar",
+      "heading": "Espacio libre necesario alrededor para girar y cosechar cómodo",
+      "level": 2,
+      "paragraphs": [
+        "No pegues el compostador giratorio a centímetros de una valla o pared. Necesitas dejar al menos 40 cm libres por detrás para que el tambor gire sin golpear, y unos 80 cm libres por delante para abrir las puertas correderas, introducir restos con comodidad y deslizar una caja o carretilla debajo al vaciarlo.",
+        "Si tienes dos alturas disponibles en tu jardín, ubícalo cerca del huerto o de las macetas principales para reducir al mínimo los viajes cargando el compost maduro."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner un compostador giratorio dentro de un garaje o trastero?",
+      "answer": "Sí, siempre que tenga buena ventilación natural y sea fácil limpiar el suelo si gotea algo de líquido. En un garaje estará protegido de heladas y sol extremo, aunque recuerda que en invierno al estar frío el proceso será algo más lento."
+    },
+    {
+      "question": "¿Le puede caer la lluvia encima al tambor?",
+      "answer": "Están diseñados para exterior, pero las puertas correderas y ranuras de aireación no son 100 % estancas. En climas muy lluviosos conviene ponerlo bajo un alero o cubrirlo sin tapar los respiraderos laterales para que no se encharque el interior."
+    },
+    {
+      "question": "¿A qué distancia de la casa o de los vecinos conviene colocarlo?",
+      "answer": "Con un manejo correcto no huele mal, pero por prudencia y comodidad colócalo a 3–5 metros de ventanas y zonas de comedor exterior, y a una distancia similar de la valla del vecino."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadores-giratorios-tambor",
+    "fcmp-outdoor-im4000-compostador-giratorio",
+    "joraform-jora-jk125-compostador-termico-giratorio",
+    "vivosun-compostador-giratorio-160l-analisis"
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "id": 169,
+  "slug": "termometros-compost-vastago-largo-acero-inoxidable",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "termometros-medidores-compost",
+  "title": "Termómetros de Compost de Vástago Largo (40 a 90 cm)",
+  "metaDescription": "Cómo elegir la longitud exacta de sonda según los litros de tu compostador para medir el núcleo térmico real sin doblar el vástago.",
+  "primaryKeyword": "termometro compost vastago largo",
+  "secondaryKeywords": [
+    "termometro sonda 50 cm",
+    "termometro pila caliente",
+    "medir temperatura compost",
+    "termometro analogico compost"
+  ],
+  "searchIntentSummary": "Guía comercial por subtipo técnico de vástago largo.",
+  "amazonBrandsModels": [
+    "REOTEMP Backyard 20\"",
+    "REOTEMP Heavy Duty 36\"",
+    "Garden Weasel Compost Thermometer"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Sondas 40 a 90 cm",
+    "methodOrPhase": "Acero inox 304",
+    "cycleOrTemp": "Rango 0 a 95 °C"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-21",
+  "publishedAt": "2027-02-21",
+  "updatedAt": "2027-02-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1380,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un termómetro de compost de vástago largo en acero inoxidable permite medir la temperatura real del núcleo biológico sin dejarte engañar por la capa fría superficial. Para compostadores domésticos de 250 a 450 litros basta una sonda de 50 cm (20 pulgadas) como el REOTEMP Backyard, mientras que pilas abiertas de más de 800 litros o montones de granja requieren sondas reforzadas de 90 cm (36 pulgadas).",
+  "comparisonTable": {
+    "caption": "Comparativa de termómetros de compost de vástago largo en acero inoxidable",
+    "headers": [
+      "Modelo",
+      "Longitud de sonda",
+      "Diámetro vástago",
+      "Escala térmica",
+      "Sellado esfera",
+      "Uso ideal"
+    ],
+    "rows": [
+      [
+        "REOTEMP Backyard 20\"",
+        "50 cm (20\")",
+        "6,35 mm (1/4\")",
+        "-10 a 93 °C (0-200 °F)",
+        "Hermético anti-vaho",
+        "Compostadores 250-500 L"
+      ],
+      [
+        "REOTEMP Heavy Duty 36\"",
+        "91 cm (36\")",
+        "7,9 mm (5/16\")",
+        "-10 a 93 °C (0-200 °F)",
+        "Hermético vidrio templado",
+        "Pilas grandes > 800 L / suelo"
+      ],
+      [
+        "Garden Weasel Compost Thermometer",
+        "48 cm (19\")",
+        "5,5 mm",
+        "0 a 90 °C (30-190 °F)",
+        "Resistente salpicaduras",
+        "Tambores y compostadores pequeños"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "REOTEMP Backyard 20\"",
+      "badge": "Estándar Doméstico",
+      "bestFor": "Compostadores estáticos de 280 a 500 litros y tambores giratorios medianos",
+      "capacity": "Sonda de 50 cm",
+      "method": "Bimetálico analógico sin pilas",
+      "cycleTime": "Lectura estable en 30-45 s",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Vástago de 6,35 mm en acero inoxidable 304 resistente a torsión",
+        "Esfera sellada herméticamente que no se empaña bajo la lluvia",
+        "Zonas de color (Steady, Active, Hot) calibradas de fábrica"
+      ],
+      "pros": [
+        "Longitud exacta de 50 cm para llegar al centro de cualquier compostador residencial",
+        "Cero mantenimiento: no lleva pilas ni pantalla LCD que falle al sol",
+        "Incluye guía básica de compostaje térmico en el reverso"
+      ],
+      "cons": [
+        "Puede quedarse corto en montones abiertos de más de 1 metro de alto",
+        "Esfera algo compacta si se lee desde lejos"
+      ],
+      "analysis": "El REOTEMP Backyard de 20 pulgadas (50 cm) es el termómetro más equilibrado para el compostador doméstico medio. Fabricado en acero inoxidable 304 con un diámetro de un cuarto de pulgada (6,35 mm), ofrece el compromiso justo entre rigidez para atravesar capas densas de césped o ramas trituradas y sensibilidad térmica en la punta. Su mecanismo bimetálico prescinde de baterías y electrónica delicada, permitiendo dejarlo clavado en la pila bajo la lluvia gracias a su esfera sellada contra condensación interna. Los tres tramos de color en el dial te indican de un vistazo si la pila está fría, activa o en fase termófila higienizante (por encima de 55 °C), ayudándote a decidir el momento exacto del volteo.",
+      "queryES": "REOTEMP Backyard 20 termometro compost",
+      "queryUS": "REOTEMP Backyard Compost Thermometer 20 Inch"
+    },
+    {
+      "name": "REOTEMP Heavy Duty 36\"",
+      "badge": "Uso Intensivo / Pilas Grandes",
+      "bestFor": "Hileras de compost en suelo, sistemas de 3 compartimentos y pilas de más de 800 L",
+      "capacity": "Sonda de 91 cm",
+      "method": "Bimetálico reforzado de grado industrial",
+      "cycleTime": "Lectura en 30-45 s",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Vástago extra grueso de 7,9 mm (5/16\") prácticamente imposible de doblar",
+        "Esfera grande de 7,6 cm con cristal resistente y ajuste de calibración trasero",
+        "Construcción robusta pensada para dejarse instalada de forma permanente"
+      ],
+      "pros": [
+        "Alcanza el corazón térmico real de pilas gigantes de 1,2 metros",
+        "Rigidez superior que soporta madera sin triturar sin curvarse",
+        "Lectura muy cómoda a distancia por el tamaño de su esfera"
+      ],
+      "cons": [
+        "Demasiado largo y pesado para tambores giratorios o cubos pequeños",
+        "Precio elevado para uso ocasional en jardín pequeño"
+      ],
+      "analysis": "Quien intenta clavar un termómetro doméstico fino de 40 cm en una pila de compostaje de granja de 1 metro de altura acaba doblando la varilla al primer tropiezo con una rama. El REOTEMP Heavy Duty de 36 pulgadas (91 cm) resuelve ese problema aumentando el grosor del vástago hasta casi 8 mm de acero inoxidable macizo y ampliando la esfera de lectura a 7,6 cm. Su punta cónica penetra capas compactas con firmeza y alcanza el núcleo profundo donde se concentran los 60–68 °C de la fase termófila. Además, incorpora un tornillo trasero de recalibración para mantener la precisión exacta tras años de uso intensivo.",
+      "queryES": "REOTEMP Heavy Duty 36 termometro compost",
+      "queryUS": "REOTEMP Heavy Duty Compost Thermometer 36 Inch"
+    },
+    {
+      "name": "Garden Weasel Compost Thermometer",
+      "badge": "Mejor Opción Económica",
+      "bestFor": "Compostadores pequeños, tambores de 160 L y uso puntual semanal",
+      "capacity": "Sonda de 48 cm",
+      "method": "Bimetálico analógico",
+      "cycleTime": "Lectura en 45 s",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Sonda de 48 cm en acero inoxidable con lectura dual °C y °F",
+        "Esfera de alto contraste con rangos recomendados impresos",
+        "Peso ligero fácil de guardar en el cobertizo"
+      ],
+      "pros": [
+        "Precio muy accesible frente a la gama REOTEMP",
+        "Longitud práctica para tambores giratorios y cubos de 200-350 L",
+        "No requiere pilas ni configuración"
+      ],
+      "cons": [
+        "Vástago algo más fino (5,5 mm): requiere cuidado si hay ramas gruesas",
+        "La esfera puede acumular algo de vaho si se deja bajo lluvia continua"
+      ],
+      "analysis": "El Garden Weasel Compost Thermometer es una alternativa económica muy válida si buscas comprobar la temperatura de tu compostador dos veces por semana sin dejar la herramienta clavada permanentemente a la intemperie. Con 48 cm de sonda llega al centro de tambores giratorios de 160 litros y torres estándar de 300 litros, mostrando de forma clara las escalas Celsius y Fahrenheit. Al tener un vástago ligeramente más delgado que el REOTEMP Backyard, conviene introducirlo sin forzarlo si notas resistencia de una rama dura; si topas con algo sólido, retira un par de centímetros y busca otro ángulo.",
+      "queryES": "Garden Weasel termometro compost",
+      "queryUS": "Garden Weasel Compost Thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-elegir-longitud-sonda-segun-litros",
+      "heading": "Qué longitud de vástago necesitas según los litros de tu compostador",
+      "level": 2,
+      "paragraphs": [
+        "Comprar un termómetro de cocina corto (15–20 cm) para un compostador de jardín es tirar el dinero: los primeros 15 cm exteriores siempre pierden calor hacia el ambiente y marcan entre 10 °C y 20 °C menos que el centro biológico de la pila.",
+        "La regla geométrica es sencilla: la sonda debe medir al menos la mitad del ancho o alto útil de tu compostador. Para tambores giratorios de 140–200 L y cubos de 300 L, una sonda de 45 a 50 cm (18–20 pulgadas) es ideal. Para termocompostadores altos de 600 L o montones abiertos en el suelo de más de 1 metro de base, necesitas saltar a 60–90 cm (24–36 pulgadas)."
+      ],
+      "bullets": [
+        "Tambor giratorio (160–200 L): vástago de 40–50 cm.",
+        "Compostador estático (300–650 L): vástago de 50–60 cm.",
+        "Pila abierta en suelo o 3 cajones (> 800 L): vástago de 75–90 cm."
+      ]
+    },
+    {
+      "id": "como-interpretar-las-tres-zonas-termicas",
+      "heading": "Cómo interpretar las lecturas: mesófila, termófila y enfriamiento",
+      "level": 2,
+      "paragraphs": [
+        "Un buen termómetro analógico no solo sirve para curiosear la temperatura: es tu tablero de mandos para saber cuándo airear o añadir nitrógeno. Entre 20 °C y 40 °C la pila está en fase mesófila (arranque o maduración). Entre 45 °C y 65 °C entras en fase termófila óptima, donde mueren las semillas de malas hierbas y patógenos en cuestión de días.",
+        "Si ves que la aguja sube a 60 °C y a los cuatro días cae de golpe por debajo de 40 °C aunque la pila siga húmeda y llena, las bacterias han consumido el oxígeno del centro: es el momento exacto de voltear o airear para reactivar otro pico térmico."
+      ],
+      "callout": {
+        "label": "Alerta Térmica",
+        "text": "Si la aguja supera los 70 °C, voltea la pila de inmediato y humedece ligeramente: por encima de 72 °C mueren incluso las bacterias compostadoras beneficiosas."
+      }
+    },
+    {
+      "id": "cuidados-para-no-doblar-ni-empanar-la-sonda",
+      "heading": "Cómo clavar la sonda sin doblarla y evitar vaho en la esfera",
+      "level": 2,
+      "paragraphs": [
+        "Nunca empujes el termómetro haciendo palanca desde la esfera del dial: la unión entre la carcasa y el vástago es el punto más frágil. Sujeta la varilla cerca de la parte superior con una mano para guiarla verticalmente y presiona suavemente desde el centro del cuerpo metálico.",
+        "Si topas con una rama dura o una piedra, no fuerces; saca unos centímetros y cambia de ángulo. Además, aunque modelos como REOTEMP están sellados herméticamente, guardar el termómetro bajo techo cuando no lo uses prolonga la transparencia del cristal durante décadas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: en qué fijarte antes de elegir tu termómetro de compost",
+    "paragraphs": [
+      "Fíjate en tres especificaciones técnicas por encima del precio: el grosor del vástago en acero inoxidable (busca al menos 6 mm para sondas de 50 cm y 7,5–8 mm para sondas de 90 cm), el sellado hermético de la esfera y que la escala incluya grados Celsius bien legibles (muchos modelos importados priorizan Fahrenheit en grande).",
+      "Si tienes un compostador estándar de jardín de 280 a 450 litros, el REOTEMP Backyard 20\" es la compra más segura y duradera. Si buscas gastar lo mínimo para mediciones esporádicas en un tambor giratorio, el Garden Weasel cumple sin problemas. Reserva el REOTEMP Heavy Duty 36\" exclusivamente para pilas grandes en suelo o fincas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo dejar el termómetro clavado todo el tiempo en el compostador?",
+      "answer": "En modelos con esfera sellada herméticamente como REOTEMP sí puedes dejarlo clavado, aunque retirarlo antes de voltear la pila con horca o de girar el tambor evita golpes y torceduras accidentales."
+    },
+    {
+      "question": "¿Sirve un termómetro digital de cocina para medir el compost?",
+      "answer": "Solo en vermicomposteras o cubos pequeños de menos de 20 cm de profundidad. En compostadores de jardín de 70–90 cm de alto, las sondas cortas de cocina no alcanzan el núcleo térmico."
+    },
+    {
+      "question": "¿Por qué mi termómetro marca siempre temperatura ambiente?",
+      "answer": "Si la sonda está bien calibrada (pruébala en agua tibia), significa que tu pila no ha arrancado la fase termófila por falta de volumen mínimo, exceso de carbono seco o falta de humedad (< 40 %)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termometros-medidores-humedad-compost",
+    "reotemp-termometro-compost-acero-inoxidable",
+    "por-que-mi-compost-huele-mal-solucion-rapida",
+    "como-eliminar-mosquitas-de-la-fruta-en-el-compost"
+  ]
+}

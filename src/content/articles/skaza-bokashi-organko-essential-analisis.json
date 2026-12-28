@@ -1,0 +1,216 @@
+{
+  "id": 85,
+  "slug": "skaza-bokashi-organko-essential-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "bokashi-cubos-cocina",
+  "title": "Skaza Bokashi Organko Essential (15,3L): Análisis Ecológico",
+  "metaDescription": "Analizamos el Organko Essential fabricado con plástico reciclado postconsumo: diseño cilíndrico apto para lavavajillas y comparativa con Organko 1 y 2.",
+  "primaryKeyword": "skaza bokashi organko essential",
+  "secondaryKeywords": [
+    "organko essential opiniones",
+    "skaza essential 15.3l",
+    "bokashi plastico reciclado",
+    "organko essential amazon"
+  ],
+  "searchIntentSummary": "Reseña comercial del modelo Skaza Bokashi Organko Essential.",
+  "amazonBrandsModels": [
+    "Skaza Bokashi Organko Essential",
+    "Skaza Bokashi Organko 2",
+    "Plastia Urbalive Bokashi"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "15,3 Litros",
+    "methodOrPhase": "Fermentación Anaeróbica",
+    "cycleOrTemp": "14 días (sellado hermético)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-10",
+  "publishedAt": "2027-01-10",
+  "updatedAt": "2027-01-10",
+  "readTime": "7 min de lectura",
+  "wordCount": 1415,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Skaza Bokashi Organko Essential (15,3 L) es la versión más sostenible y práctica de la firma eslovena para fermentar restos de cocina —incluidos carne, lácteos y cítricos— sin olores ni insectos. Fabricado con plástico reciclado postconsumo y con un cuerpo cilíndrico sin esquinas difíciles de fregar, resulta más fácil de limpiar que el Organko 1 y ofrece mayor volumen útil que el Organko 2.",
+  "comparisonTable": {
+    "caption": "Skaza Bokashi Organko Essential frente a sus rivales directos de cocina",
+    "headers": [
+      "Modelo",
+      "Capacidad",
+      "Material principal",
+      "Apto lavavajillas",
+      "Grifo y drenaje"
+    ],
+    "rows": [
+      [
+        "Skaza Bokashi Organko Essential",
+        "15,3 L",
+        "Plástico reciclado postconsumo (PP)",
+        "Sí (excepto junta/grifo si se prefiere a mano)",
+        "Grifo giratorio integrado + rejilla"
+      ],
+      [
+        "Skaza Bokashi Organko 2",
+        "9,6 L",
+        "Plástico reciclado + diseño encimera",
+        "Sí (cubo interior extraíble)",
+        "Tapón de drenaje inferior sin grifo saliente"
+      ],
+      [
+        "Plastia Urbalive Bokashi",
+        "10,6 L",
+        "Plástico resistente diseño checo",
+        "Limpieza manual recomendada",
+        "Grifo frontal + rejilla separadora"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Skaza Bokashi Organko Essential",
+      "badge": "Mejor Equilibrio Capacidad y Limpieza",
+      "bestFor": "Hogares de 2 a 4 personas que buscan fermentar todo tipo de restos sin olores",
+      "capacity": "15,3 litros (29,5 × 29,5 × 38,5 cm)",
+      "method": "Fermentación láctica anaeróbica con salvado Bokashi (EM)",
+      "cycleTime": "2–3 semanas de llenado + 14 días de reposo sellado",
+      "priceRange": "€€",
+      "keySpecs": [
+        "Fabricado en la UE con plástico reciclado postconsumo libre de BPA",
+        "Cuerpo cilíndrico sin aristas internas para vaciado y lavado rápido",
+        "Incluye prensa compactadora, dosificador de salvado y rejilla drenante"
+      ],
+      "pros": [
+        "Casi 15,3 litros reales que permiten espaciar el vaciado en familias medias",
+        "Forma cilíndrica mucho más higiénica que los cubos cuadrados con esquinas",
+        "Sellado hermético de silicona eficaz contra moscas y olor a fermento"
+      ],
+      "cons": [
+        "Para uso continuo necesitas idealmente dos cubos (uno fermentando mientras llenas otro)",
+        "El grifo sobresale ligeramente en armarios muy estrechos"
+      ],
+      "analysis": "El Organko Essential nació para modernizar el clásico cubo cuadrado Organko 1 manteniendo una capacidad generosa de 15,3 litros, pero con una ergonomía muy superior. Al adoptar una sección cilíndrica suave y lisa en su interior, los restos fermentados salen de una sola vez al volcarlo en el huerto o compostador, sin quedarse pegados en ángulos rectos. Su tapa incorpora un aro de cierre hermético que mantiene las condiciones anaeróbicas indispensables para que las bacterias ácido-lácticas del salvado Bokashi transformen peladuras, restos cocinados, queso o huesos pequeños en un precompost encurtido sin putrefacción. Además, es apto para lavavajillas, lo que simplifica la higiene entre ciclos. Conviene tener presente que un solo cubo te obliga a pausar la recogida durante los 14 días de fermentación cerrada, por lo que el formato pack de 2 unidades es el más funcional para uso diario.",
+      "queryES": "Skaza Bokashi Organko Essential",
+      "queryUS": "Skaza Bokashi Organko Essential composter"
+    },
+    {
+      "name": "Skaza Bokashi Organko 2",
+      "badge": "Ganador en Estética de Encimera",
+      "bestFor": "Cocinas modernas con poco espacio bajo fregadero o parejas",
+      "capacity": "9,6 litros (24 × 24 × 34 cm)",
+      "method": "Fermentación Bokashi en doble recipiente",
+      "cycleTime": "14 días de reposo tras llenado",
+      "priceRange": "€€€",
+      "keySpecs": [
+        "Premiado con Red Dot Design Award por su estética minimalista",
+        "Cubo interior extraíble con asa para vaciar sin manchas",
+        "Tapa interna flotante para prensar y aislar el aire"
+      ],
+      "pros": [
+        "Queda discreto y elegante directamente sobre la encimera",
+        "Sistema sin grifo saliente que evita goteos accidentales al moverlo",
+        "Muy fácil de transportar al jardín gracias al cubo interior con asa"
+      ],
+      "cons": [
+        "Capacidad reducida (9,6 L) que se queda justa para familias de 4 personas",
+        "Precio por litro superior al Essential"
+      ],
+      "analysis": "El Skaza Bokashi Organko 2 apuesta por el diseño de encimera frente a la capacidad bruta del Essential. Con 9,6 litros de volumen útil, encaja sin estorbar junto al fregadero y prescinde del grifo frontal clásico, sustituyéndolo por un tapón inferior sellado en el cuerpo exterior. El cubo interior perforado se extrae por el asa como si fuera una freidora de aire, lo que hace comodísimo llevar los restos al compostador o enterrarlos en el bancal. Sin embargo, para hogares de tres o más personas que cocinan a diario con verdura fresca, esos 9,6 litros se llenan en menos de una semana, haciendo que el Essential de 15,3 L sea bastante más práctico y económico.",
+      "queryES": "Skaza Bokashi Organko 2",
+      "queryUS": "Skaza Bokashi Organko 2"
+    },
+    {
+      "name": "Plastia Urbalive Bokashi",
+      "badge": "Alternativa Compacta con Grifo",
+      "bestFor": "Pisos pequeños que buscan diseño amable en formato 10 L",
+      "capacity": "10,6 litros (24 × 24 × 32 cm)",
+      "method": "Fermentación anaeróbica con salvado EM",
+      "cycleTime": "14 días de maduración",
+      "priceRange": "€€",
+      "keySpecs": [
+        "Cuerpo compacto de formas redondeadas en varios colores",
+        "Tapa de presión con cierre de seguridad",
+        "Grifo frontal robusto para extraer el líquido Bokashi"
+      ],
+      "pros": [
+        "Buen equilibrio visual entre el Essential y el Organko 2",
+        "Estabilidad excelente sobre encimeras o bajo fregaderos bajos"
+      ],
+      "cons": [
+        "Menor capacidad (10,6 L) que el Essential",
+        "No incluye cubo interior extraíble como el Organko 2"
+      ],
+      "analysis": "El cubo Bokashi de la firma checa Plastia (de la misma línea de diseño que su popular vermicompostador Urbalive) ofrece una capacidad intermedia de 10,6 litros en un formato cuadrado de esquinas suaves. Incluye rejilla separadora de líquidos, grifo inferior bien sellado y prensa manual. Frente al Organko Essential, pierde casi 5 litros de volumen útil pero gana algunos centímetros de compactación si tu hueco bajo el fregadero es muy bajo. La calidad del plástico y las juntas es sólida, aunque el vaciado sigue requiriendo volcar todo el cubo principal.",
+      "queryES": "Plastia Urbalive Bokashi",
+      "queryUS": "Plastia Urbalive Bokashi composter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-essential-vs-organko-1-y-2",
+      "heading": "Diferencias reales entre Organko Essential, Organko 1 y Organko 2",
+      "level": 2,
+      "paragraphs": [
+        "Dentro del catálogo de Skaza, el Organko Essential ocupa el punto dulce entre funcionalidad clásica y facilidad de mantenimiento. El Organko 1 original ofrecía 16 litros, pero su base cuadrada generaba rincones difíciles de limpiar donde se acumulaban restos adheridos tras la fermentación. El Essential mantiene prácticamente la misma capacidad (15,3 L) en un cuerpo cilíndrico de plástico reciclado postconsumo (procedente de envases desechados) que se vacía limpio y cabe en el lavavajillas.",
+        "Frente al Organko 2 (9,6 L), el Essential sacrifica el cubo interior extraíble y la estética minimalista de encimera a cambio de un 60 % más de capacidad útil y un coste sensiblemente menor por litro. Si vas a guardarlo bajo el fregadero, en una galería o en la despensa, el Essential resulta más rentable y te obliga a vaciar con menos frecuencia."
+      ],
+      "bullets": [
+        "Organko Essential: 15,3 L, cuerpo cilíndrico, grifo giratorio, ideal bajo fregadero o despensa.",
+        "Organko 2: 9,6 L, cubo interior extraíble, sin grifo saliente, ideal sobre la encimera.",
+        "Ambos utilizan el mismo salvado Bokashi con microorganismos eficientes (EM) y generan té ácido cada 3–5 días."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Drena el líquido Bokashi del grifo cada 3 o 4 días y dilúyelo al 1:100 en agua para regar plantas, o viértelo puro por el desagüe del fregadero para mantener limpias las tuberías."
+      }
+    },
+    {
+      "id": "como-usar-organko-essential-sin-olores",
+      "heading": "Cómo usar el Organko Essential sin olores ni moho verde",
+      "level": 2,
+      "paragraphs": [
+        "El éxito de la fermentación Bokashi depende de dos reglas simples: minimizar el aire atrapado y dosificar bien el salvado inoculado. Trocea los restos grandes (cáscaras de sandía, troncos de brócoli) en piezas de 2 a 3 cm, échalos al cubo, espolvorea 20 ml (una cucharada colmada) de salvado Bokashi por cada capa de 3 a 4 cm y presiona con fuerza usando el pisón incluido para expulsar bolsas de aire.",
+        "Cierra la tapa comprobando que todo el perímetro queda encajado. Es normal percibir un ligero aroma agridulce parecido al vinagre de manzana o al chucrut al abrirlo; lo que nunca debe oler es a putrefacción. Una vez lleno, déjalo cerrado en un lugar templado (15–25 °C) durante 14 días sin abrirlo, drenando el líquido acumulado cada pocos días."
+      ]
+    },
+    {
+      "id": "que-hacer-con-los-restos-fermentados",
+      "heading": "Qué hacer con el precompost tras los 14 días de fermentación",
+      "level": 2,
+      "paragraphs": [
+        "Al terminar las dos semanas de reposo, los restos conservan su forma original pero están encurtidos y cargados de bacterias lácticas. No los apliques directamente sobre raíces de plantas ni los dejes en superficie: su pH inicial es ácido (alrededor de 3,8–4,5).",
+        "Puedes enterrarlos en una zanja de 20 cm en el huerto o en una maceta grande con tierra, cubriéndolos con al menos 10 cm de sustrato; en 2 a 4 semanas la microbiota del suelo los transformará en humus fértil. También puedes volcarlos dentro de un compostador de jardín o vermicompostadora en pequeñas tandas para acelerar enormemente la descomposición general."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: ¿un cubo Essential o el pack doble?",
+    "paragraphs": [
+      "El error más habitual al comprar una compostadora Bokashi por primera vez es adquirir un solo cubo pensando que bastará. Como el proceso exige 14 días de fermentación completamente sellada una vez lleno, si solo tienes un recipiente pasarás dos semanas sin poder usarlo mientras madura el lote anterior.",
+      "Por ese motivo, para un funcionamiento fluido durante todo el año conviene elegir el pack de dos Skaza Bokashi Organko Essential junto con una bolsa de 1 o 2 kg de salvado inoculado. Así llenas el cubo A mientras el cubo B fermenta cerrado, manteniendo una rotación continua sin olores en la cocina."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El plástico reciclado del Organko Essential retiene olores con el tiempo?",
+      "answer": "Al tener un interior liso y cilíndrico y ser apto para lavavajillas, no retiene olores permanentes si lo lavas con agua templada y jabón neutro tras vaciar cada ciclo."
+    },
+    {
+      "question": "¿Puedo usar salvado Bokashi de cualquier marca con el Organko Essential?",
+      "answer": "Sí, el cubo es compatible con cualquier salvado inoculado con microorganismos eficientes (EM) o incluso con spray líquido Bokashi, aunque el salvado seco ayuda a absorber el exceso de humedad."
+    },
+    {
+      "question": "¿Cuánto dura el líquido extraído del grifo una vez recogido?",
+      "answer": "El té Bokashi es un producto vivo y ácido que pierde propiedades y huele fuerte si se almacena: úsalo diluido en agua el mismo día o en las 24 horas siguientes a su extracción."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadoras-bokashi-cocina",
+    "mejores-cubos-compost-encimera-filtro-carbon",
+    "skaza-bokashi-organko-2-opiniones",
+    "hozelock-bokashi-kitchen-composter-16l"
+  ]
+}

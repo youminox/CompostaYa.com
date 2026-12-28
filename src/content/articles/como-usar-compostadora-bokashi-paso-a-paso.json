@@ -1,0 +1,208 @@
+{
+  "id": 48,
+  "slug": "como-usar-compostadora-bokashi-paso-a-paso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bokashi-cubos-cocina",
+  "title": "Cómo Usar una Compostadora Bokashi Paso a Paso sin Errores",
+  "metaDescription": "Troceado, dosis de salvado por capa, compactado diario para sacar el aire, drenado del grifo cada 3 días y reposo hermético de 14 días.",
+  "primaryKeyword": "como usar cubo bokashi paso a paso",
+  "secondaryKeywords": [
+    "manual uso bokashi",
+    "cuanto salvado echar bokashi",
+    "prensar residuos bokashi"
+  ],
+  "searchIntentSummary": "Guía práctica de operación diaria con cubo Bokashi.",
+  "amazonBrandsModels": [
+    "Skaza Bokashi Organko 1",
+    "Skaza Salvado Bokashi 1kg"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "20 g salvado / 2-3 cm residuos",
+    "methodOrPhase": "Compactado + drenado cada 3 días",
+    "cycleOrTemp": "14 días de reposo sellado"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1105,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para usar una compostadora Bokashi sin fallos, cubre el fondo con 20 g de salvado activador, añade tus restos troceados a menos de 3 cm, espárceles otra cucharada de salvado y prénsalos con firmeza para expulsar el aire. Cierra herméticamente, vacía el grifo inferior cada 3 días y, cuando el cubo se llene, déjalo fermentar sellado 14 días antes de enterrarlo en tierra.",
+  "comparisonTable": {
+    "caption": "Rutina operativa y dosificación recomendada en cubo Bokashi doméstico",
+    "headers": [
+      "Etapa del ciclo",
+      "Frecuencia",
+      "Dosis o medida exacta",
+      "Objetivo técnico"
+    ],
+    "rows": [
+      [
+        "Preparación del fondo",
+        "Al iniciar cubo vacío",
+        "20 g (1 cucharada colmada) sobre la rejilla",
+        "Inocular el primer jugo que drene hacia la base"
+      ],
+      [
+        "Aporte diario",
+        "1 vez al día (máx. 2)",
+        "Trozos < 3 cm + 15–20 g de salvado por capa",
+        "Minimizar entradas de oxígeno y repartir EM"
+      ],
+      [
+        "Capa con carne o lácteos",
+        "Cuando haya proteína animal",
+        "Doble dosis de salvado (30–40 g)",
+        "Acelerar acidificación y bloquear mal olor"
+      ],
+      [
+        "Drenado de lixiviado",
+        "Cada 3 a 4 días",
+        "Vaciar por completo (diluir 1:100 para riego)",
+        "Evitar encharcamiento y pudrición en el fondo"
+      ],
+      [
+        "Reposo hermético",
+        "Al llenar el cubo",
+        "14 días sin abrir la tapa (18–25 °C)",
+        "Completar fermentación láctica hasta pH < 4,0"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Skaza Bokashi Organko 1",
+      "badge": "Clásico Robusto",
+      "bestFor": "Uso intensivo diario con capacidad estándar de 16 L",
+      "capacity": "16 L",
+      "method": "Fermentación anaeróbica EM",
+      "cycleTime": "14 días",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Volumen de 16 L con rejilla perforada de drenaje",
+        "Tapa con pestañas de sellado estanco y pisón incluido",
+        "Disponible en pack doble para rotación continua"
+      ],
+      "pros": [
+        "Gran durabilidad de bisagras y grifo tras años de uso",
+        "Capacidad ideal para hogares de 2 a 4 personas",
+        "Fácil limpieza con agua tibia sin detergentes agresivos"
+      ],
+      "cons": [
+        "Diseño más utilitario que el Organko 2",
+        "Requiere un espacio de 27 x 32 cm en suelo o armario"
+      ],
+      "analysis": "El Skaza Bokashi Organko 1 es el estándar de referencia en Europa para iniciarse en la fermentación doméstica sin gastar de más en estética. Sus 16 litros permiten acumular restos de cocina durante dos a tres semanas en un hogar medio antes de pasar a la fase de reposo. La clave operativa de este modelo está en su pisón plano de gran superficie: permite compactar cada capa nueva contra los laterales sin ensuciarse las manos, eliminando bolsas de aire alrededor de pieles de fruta o restos fibrosos. Además, su grifo inferior queda ligeramente elevado respecto al suelo del cubo para evitar obstrucciones con partículas finas, facilitando el vaciado periódico del té de bokashi cada tres días.",
+      "queryES": "Skaza Bokashi Organko 1",
+      "queryUS": "Skaza Bokashi Organko 1"
+    },
+    {
+      "name": "Skaza Salvado Bokashi 1kg",
+      "badge": "Inoculante Oficial",
+      "bestFor": "Arrancar con carga microbiana estable sin errores de receta",
+      "capacity": "1 kg (rinde 2-3 meses)",
+      "method": "Salvado de trigo inoculado con EM",
+      "cycleTime": "Inoculación inmediata",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Mezcla seca de salvado de trigo, melaza y microorganismos eficaces",
+        "Bolsa con cierre zip para proteger de la humedad",
+        "Rendimiento aproximado de 2 a 3 cubos completos de 16 L"
+      ],
+      "pros": [
+        "Aroma agradable a cereal fermentado desde el primer uso",
+        "Granulometría uniforme que se espolvorea sin apelmazarse",
+        "Garantiza colonización rápida de Lactobacillus"
+      ],
+      "cons": [
+        "Coste por kilo superior frente a fabricarlo en casa",
+        "Caducidad recomendada de 12 meses en lugar fresco y seco"
+      ],
+      "analysis": "Contar con un inoculante fiable marca la diferencia entre una fermentación limpia y un cubo maloliente en las primeras semanas. El salvado Bokashi de Skaza viene estabilizado y seco, listo para espolvorear sobre cada capa sin necesidad de hidratarlo previamente. Su soporte de salvado de trigo absorbe parte de la humedad superficial de frutas jugosas como melón o tomate, mientras libera bacterias ácido-lácticas y levaduras en cuanto entra en contacto con el jugo vegetal. Una bolsa de 1 kg suele cubrir entre dos y tres meses de uso normal en una cocina doméstica, siempre que se cierre bien el envase tras cada uso para evitar que la humedad ambiental reactive el salvado antes de tiempo.",
+      "queryES": "Skaza Salvado Bokashi 1kg",
+      "queryUS": "Bokashi Bran 2.2 lb"
+    }
+  ],
+  "sections": [
+    {
+      "id": "preparacion-del-cubo-y-regla-de-apertura",
+      "heading": "Preparación inicial del cubo y la regla de abrir una sola vez al día",
+      "level": 2,
+      "paragraphs": [
+        "Antes de añadir el primer resto de comida, coloca la rejilla de drenaje en el fondo del cubo y espolvorea unos 20 gramos de salvado Bokashi sobre ella. Este primer lecho inocula los líquidos que empezarán a escurrir durante los primeros días, impidiendo que el lixiviado se estanque sin bacterias beneficiosas.",
+        "Uno de los errores más comunes es abrir la tapa cinco o seis veces al día cada vez que pelas una pieza de fruta. Cada apertura renueva el oxígeno interior y frena la fermentación láctica. La solución práctica es guardar los restos del día en un táper pequeño sobre la encimera o bajo el fregadero y volcarlos todos juntos una sola vez al final de la jornada."
+      ]
+    },
+    {
+      "id": "troceado-y-dosificacion-exacta-de-salvado",
+      "heading": "Troceado de residuos y cuánta dosis de salvado echar por capa",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la fermentación ablanda la materia orgánica, los trozos grandes —como media coliflor, mazorcas enteras o cáscaras grandes de sandía— atrapan bolsas de aire imposibles de aplastar y tardan mucho más en deshacerse cuando los entierres en tierra. Corta los restos a un tamaño máximo de 2 a 3 centímetros antes de meterlos al cubo.",
+        "La dosificación estándar es de una cucharada sopera colmada (15 a 20 gramos) por cada capa de 2 a 3 cm de altura de residuos. Si añades un bloque rico en proteínas o grasas —como restos de pescado, queso o carne cocinada—, duplica la dosis a 35–40 gramos sobre esa zona específica para garantizar una bajada rápida del pH."
+      ],
+      "bullets": [
+        "Tamaño máximo de corte: 2–3 cm para facilitar el prensado.",
+        "Dosis estándar vegetal: 15–20 g de salvado por capa.",
+        "Dosis refuerzo proteico: 30–40 g sobre carne, lácteos o marisco."
+      ]
+    },
+    {
+      "id": "como-prensar-correctamente-y-expulsar-aire",
+      "heading": "Cómo compactar las capas diarias para mantener el vacío anaeróbico",
+      "level": 2,
+      "paragraphs": [
+        "Después de repartir el salvado sobre la capa nueva, utiliza la prensa plana del cubo (o un plato viejo que quepa dentro) para aplastar con firmeza toda la superficie. Este paso cumple dos funciones: expulsa el aire atrapado entre las peladuras y pone en contacto íntimo los microorganismos del salvado con la humedad celular de los alimentos.",
+        "Si tu cubo incluye una lámina flexible o disco de contacto interno, colócalo justo encima de la masa prensada antes de cerrar la tapa principal. De este modo, aunque el cubo esté a medio llenar, la cámara superior con aire queda aislada de la masa en fermentación."
+      ],
+      "callout": {
+        "label": "Truco de Cocina",
+        "text": "Si no tienes disco prensador interior, coloca una bolsa de plástico reutilizable llena de arena o grava limpia apoyada sobre los restos: ejerce peso constante y sella la superficie contra el aire."
+      }
+    },
+    {
+      "id": "drenado-del-grifo-y-control-de-humedad",
+      "heading": "Drenado del grifo cada 3 días y gestión de restos muy jugosos",
+      "level": 2,
+      "paragraphs": [
+        "A partir del tercer o cuarto día empezarás a obtener té de bokashi por el grifo inferior. No dejes que el nivel de líquido supere la rejilla del fondo: si los sólidos quedan sumergidos en caldo durante días, la fermentación se vuelve más lenta y el olor se torna más intenso al abrir la tapa.",
+        "En verano, cuando abundan melón, sandía y tomate, conviene equilibrar la humedad añadiendo pequeñas tiras de cartón de huevera o servilletas de papel sin tintas mezcladas con el salvado. Así absorbes parte del exceso de agua sin perder capacidad de compactación."
+      ]
+    },
+    {
+      "id": "fase-de-reposo-de-14-dias-y-cierre-del-ciclo",
+      "heading": "Reposo sellado de 14 días y señales de que está listo para enterrar",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el cubo alcance unos 3 cm por debajo del borde, añade una última capa generosa de salvado (30 g), prensa por última vez, limpia el borde de la junta de la tapa y ciérralo herméticamente. Apunta la fecha en una cinta adhesiva sobre la tapa y déjalo en un rincón templado (18 a 25 °C) durante al menos 14 días sin volver a abrirlo.",
+        "Durante esas dos semanas sigue vaciando el grifo cada 3 o 4 días. Al cumplir el plazo, el precompost estará listo: olerá a encurtido dulce o vinagre de sidra y puede presentar una película blanca superficial. En ese punto ya puedes enterrarlo en zanja o mezclarlo en maceta profunda con tierra."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué hago si abro el cubo y huele a huevo podrido?",
+      "answer": "Es señal de entrada de aire o exceso de líquido estancado. Vacía el grifo por completo, espolvorea el doble de salvado (40 g), añade un poco de cartón troceado para absorber humedad, prensa con fuerza y deja cerrado 14 días."
+    },
+    {
+      "question": "¿El cubo Bokashi puede dejarse en el balcón o terraza en invierno?",
+      "answer": "Sí, pero por debajo de 10 °C las bacterias lácticas ralentizan mucho su metabolismo. Si hace frío intenso, alarga el reposo final de 14 a 21–28 días o mantén el cubo dentro de casa."
+    },
+    {
+      "question": "¿Hace falta lavar el cubo con lejía entre un ciclo y otro?",
+      "answer": "No uses lejía ni jabones antibacterianos porque dejan residuos que matan los microorganismos del siguiente ciclo. Enjuágalo únicamente con agua tibia y un cepillo suave."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadoras-bokashi-cocina",
+    "mejores-cubos-compost-encimera-filtro-carbon",
+    "skaza-bokashi-organko-2-opiniones",
+    "hozelock-bokashi-kitchen-composter-16l"
+  ]
+}

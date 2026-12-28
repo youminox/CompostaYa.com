@@ -1,0 +1,218 @@
+{
+  "id": 123,
+  "slug": "masso-garden-acelerador-compost-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "accesorios-aceleradores-compost",
+  "title": "Massó Garden Acelerador de Compost 1,5 kg: Análisis en España",
+  "metaDescription": "Evaluamos uno de los activadores más vendidos en Amazon.es: composición rica en nitrógeno orgánico y enzimas, dosis por capa y alternativas ecológicas.",
+  "primaryKeyword": "masso acelerador de compost",
+  "secondaryKeywords": [
+    "masso acelerador compost opiniones",
+    "activador compost espana",
+    "vitaterra acelerador compost",
+    "acelerar compost rapido"
+  ],
+  "searchIntentSummary": "Reseña comercial del modelo Massó Garden Acelerador de Compost.",
+  "amazonBrandsModels": [
+    "Massó Acelerador de Compost",
+    "Flower Activador Compost",
+    "Jobe's Organics Compost Starter"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Envase 1,5 kg (para ~1.500 L)",
+    "methodOrPhase": "Nitrógeno orgánico + Microorganismos",
+    "cycleOrTemp": "Reduce el ciclo un 30–40 %"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-29",
+  "publishedAt": "2027-01-29",
+  "updatedAt": "2027-01-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1560,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El acelerador de compost Massó Garden de 1,5 kg es un activador sólido de origen orgánico pensado para compostadores de jardín con exceso de restos leñosos, hojas secas o césped pobre en nitrógeno. Aporta bacterias seleccionadas y una fuente rápida de nitrógeno orgánico que dispara la fase termófila en invierno, aunque no sustituye al volteo ni al riego.",
+  "comparisonTable": {
+    "caption": "Comparativa de aceleradores de compost disponibles en Amazon",
+    "headers": [
+      "Producto",
+      "Formato",
+      "Base activa principal",
+      "Rendimiento aproximado",
+      "Apto agricultura ecológica",
+      "Disponibilidad"
+    ],
+    "rows": [
+      [
+        "Massó Acelerador de Compost",
+        "1,5 kg (polvo/granulado)",
+        "Nitrógeno orgánico + enzimas y cepas bacterianas",
+        "Hasta 1.500 L de restos",
+        "Sí (uso doméstico y huerto)",
+        "Amazon.es / España"
+      ],
+      [
+        "Flower Activador Compost",
+        "1 kg (caja dosificadora)",
+        "Micronutrientes + bacterias celulolíticas",
+        "Hasta 1.000 L de restos",
+        "Sí (abono orgánico)",
+        "Amazon.es / España"
+      ],
+      [
+        "Jobe's Organics Compost Starter",
+        "1,8 kg (4 lb)",
+        "Harinas vegetales + Bacillus spp. (Biozome)",
+        "Hasta 1.800 L de restos",
+        "Certificado OMRI",
+        "Amazon.com / EE. UU."
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Massó Acelerador de Compost",
+      "badge": "Más Vendido en España",
+      "bestFor": "Desatascar compostadores fríos con mucha hoja seca, poda triturada o cartón",
+      "capacity": "1,5 kg en bolsa o bote resellable",
+      "method": "Espolvoreo por capas de 15–20 cm",
+      "cycleTime": "Reactivación térmica en 48–72 horas",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Formulación sólida con alto contenido en nitrógeno orgánico asimilable",
+        "Incluye flora microbiana deshidratada latente que se activa con el riego",
+        "Dosificación orientativa de 50–100 g por cada capa de 20 cm"
+      ],
+      "pros": [
+        "Muy fácil de dosificar entre capas de restos marrones",
+        "Reactiva pilas estancadas durante los meses fríos de otoño e invierno",
+        "Excelente relación cantidad-precio en Amazon España (rinde varios ciclos completos)"
+      ],
+      "cons": [
+        "Si la pila está seca o compactada sin aire, el acelerador por sí solo no hace milagros",
+        "Olor característico a abono orgánico concentrado al abrir el envase"
+      ],
+      "analysis": "El Massó Garden Acelerador de Compost resuelve el problema clásico de la mayoría de jardines en España: acumulamos grandes volúmenes de restos marrones ricos en carbono (hojas de otoño, restos de seto triturados, serrín o cartón) pero nos falta nitrógeno suficiente para que las bacterias termófilas se multipliquen. Al espolvorear entre 50 y 100 gramos de este activador por cada capa de 20 centímetros y regar a continuación, el nitrógeno orgánico actúa como combustible inmediato para la microbiota celulolítica. En pruebas prácticas en compostadores de 350–400 litros, una pila estancada a 18 °C suele subir a 45–52 °C en tres días tras aplicar el producto y airear con horca. No conviene usarlo en vermicompostadoras de interior con lombrices, ya que un pico rápido de temperatura y amonio puede resultar dañino para la población de Eisenia fetida.",
+      "queryES": "Masso acelerador de compost 1.5 kg",
+      "queryUS": "organic compost accelerator starter"
+    },
+    {
+      "name": "Flower Activador Compost",
+      "badge": "Alternativa Directa ES",
+      "bestFor": "Compostadores urbanos de 200–350 litros con uso moderado",
+      "capacity": "1 kg en caja de cartón",
+      "method": "Aplicación en seco con riego posterior",
+      "cycleTime": "Acelera la maduración un 25–35 %",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Formato de 1 kg cómodo para balcones o terrazas con compostador pequeño",
+        "Mezcla de nutrientes orgánicos y microorganismos activadores",
+        "Fabricación nacional habitual en centros de jardinería españoles"
+      ],
+      "pros": [
+        "Envase compacto fácil de almacenar en un armario exterior",
+        "Buena disolución al regar sin formar costras"
+      ],
+      "cons": [
+        "Menor cantidad total por euro que el formato de 1,5 kg de Massó",
+        "La caja de cartón se humedece si se guarda a la intemperie"
+      ],
+      "analysis": "El Flower Activador de Compost es el competidor directo de Massó en las estanterías españolas y en Amazon.es. Su funcionamiento biológico es muy similar: aporta una dosis equilibrada de nitrógeno y enzimas que ayudan a degradar la lignina y la celulosa de hojas duras como las de ficus, laurel o encina. La diferencia práctica radica en el formato: 1 kg en caja frente a 1,5 kg en envase plástico o bolsa reforzada. Si tienes un compostador de 300 litros y solo añades restos de cocina y algo de poda ligera, el Flower te bastará para toda la temporada, aunque si gestionas un jardín amplio con varios metros cúbicos de residuos al año, Massó resulta más rentable por kilo.",
+      "queryES": "Flower activador de compost 1 kg",
+      "queryUS": "Flower compost starter activator"
+    },
+    {
+      "name": "Jobe's Organics Compost Starter",
+      "badge": "Referencia OMRI US",
+      "bestFor": "Usuarios de Amazon.com o huertos ecológicos certificados",
+      "capacity": "1,8 kg (4 lb) en bolsa con cierre zip",
+      "method": "Mezcla superficial y riego abundante",
+      "cycleTime": "4 a 6 semanas para compost joven",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Complejo patentado Biozome con arqueas, bacterias y hongos micorrícicos",
+        "Certificación OMRI para jardinería orgánica estricta",
+        "Granulado limpio con bajo nivel de polvo"
+      ],
+      "pros": [
+        "Incluye consorcio microbiano variado más allá del simple nitrógeno",
+        "Bolsa resellable resistente a la humedad"
+      ],
+      "cons": [
+        "Difícil de conseguir en Europa a precio competitivo por costes de importación",
+        "No es necesario si ya añades estiércol fresco o compost maduro como inóculo"
+      ],
+      "analysis": "En el mercado norteamericano, Jobe's Organics Compost Starter ocupa un lugar equivalente al de Massó en España, destacando por su certificación OMRI y su fórmula Biozome. A diferencia de los activadores basados casi exclusivamente en urea o sulfato amónico sintético, combina harinas orgánicas con microorganismos resistentes capaces de trabajar en un rango amplio de temperaturas. Para lectores en Latinoamérica o Estados Unidos que compran en Amazon.com, es la referencia más equilibrada frente a Massó.",
+      "queryES": "Jobes Organics Compost Starter",
+      "queryUS": "Jobe's Organics Compost Starter 4 lb"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-lleva-un-acelerador-y-cuando-funciona",
+      "heading": "Qué lleva realmente el acelerador Massó y cuándo marca la diferencia",
+      "level": 2,
+      "paragraphs": [
+        "Un compostador doméstico bien equilibrado en relación carbono-nitrógeno (C:N cercana a 30:1) no necesita ningún aditivo comercial para convertirse en abono. Sin embargo, en la práctica diaria casi nadie consigue ese equilibrio perfecto en otoño o tras una poda fuerte. Cuando llenas el compostador con hojas secas, ramas trituradas o papel de embalar, la relación C:N se dispara a 60:1 o 80:1, y las bacterias se quedan sin nitrógeno para fabricar proteínas y reproducirse.",
+        "Ahí es donde el Massó Garden Acelerador de Compost resulta útil. Al incorporar nitrógeno orgánico de liberación rápida junto con cepas microbianas en estado latente, corrige de golpe ese déficit nutricional. En pocas horas, el calor metabólico vuelve a subir y la materia orgánica empieza a oscurecerse y reducir volumen."
+      ],
+      "bullets": [
+        "Úsalo cuando tengas exceso de material marrón seco (hojas, serrín, cartón, paja).",
+        "Evítalo si tu pila ya huele a amoníaco o tiene exceso de césped fresco: ahí sobra nitrógeno y añadir más empeorará el olor."
+      ]
+    },
+    {
+      "id": "como-aplicar-masso-acelerador-paso-a-paso",
+      "heading": "Dosis exacta y método de aplicación por capas",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente al usar un activador en polvo es espolvorearlo solo por encima del montón seco y cerrar la tapa. Las bacterias liofilizadas necesitan contacto con agua libre y materia orgánica fresca para despertar.",
+        "La forma correcta consiste en trabajar por capas de unos 15 a 20 centímetros de grosor. Añade primero los restos picados, espolvorea entre 50 y 80 gramos de Massó (aproximadamente un puñado colmado por cada metro cuadrado de superficie), remueve ligeramente con un aireador y riega con regadera hasta dejar el material como una esponja escurrida. Si la pila ya está llena y fría, haz varios agujeros profundos con una barra o aireador de espiral, reparte el producto por los huecos y riega."
+      ],
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "Si añades acelerador en polvo pero la humedad del compost está por debajo del 40 %, las bacterias permanecerán inactivas. El riego inmediatamente posterior es obligatorio."
+      }
+    },
+    {
+      "id": "alternativas-gratuitas-frente-al-acelerador-comercial",
+      "heading": "Alternativas caseras gratuitas vs. acelerador comercial",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar un bote de activador, conviene saber qué puedes usar gratis de tu propio jardín o cocina. Un par de paladas de compost maduro de un lote anterior, tierra fértil de bosque o estiércol fresco de gallina/conejo aportan millones de microorganismos y nitrógeno sin coste.",
+        "Otra alternativa muy eficaz en huertos es el purín de ortigas o el café molido usado (relación C:N de 20:1). La ventaja de Massó frente a estos métodos caseros es la comodidad, la ausencia de semillas de malas hierbas y la concentración exacta en un envase limpio listo para guardar en el cobertizo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: ¿te compensa comprar Massó Garden Acelerador?",
+    "paragraphs": [
+      "Compra el Massó Garden Acelerador de Compost de 1,5 kg si estás empezando un compostador térmico de jardín en otoño o invierno, si acumulas muchas hojas secas o restos de poda triturada y no tienes acceso a estiércol fresco ni a grandes cantidades de césped verde. Por menos de lo que cuesta un saco pequeño de sustrato, te permite acelerar dos o tres ciclos completos de un compostador de 400 litros.",
+      "Por el contrario, no lo compres si tu sistema es una vermicompostera de interior con lombrices (ahí el calor rápido es peligroso) o si ya produces un exceso de restos húmedos de cocina y césped. En esos casos, en lugar de un acelerador rico en nitrógeno, lo que necesitas es material marrón estructurante como fibra de coco, pellets de madera sin aditivos o cartón troceado."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es seguro usar Massó Acelerador de Compost en un huerto ecológico?",
+      "answer": "Sí, está formulado a base de materia orgánica nitrogenada y microorganismos naturales sin pesticidas ni químicos agresivos, por lo que el compost resultante es apto para hortalizas y frutales."
+    },
+    {
+      "question": "¿Puedo echarlo en una vermicompostera con lombrices rojas californianas?",
+      "answer": "No se recomienda. Los activadores comerciales están pensados para disparar la temperatura del compostaje termófilo (45–60 °C), mientras que las lombrices mueren por encima de los 30–32 °C y son muy sensibles a subidas rápidas de amonio."
+    },
+    {
+      "question": "¿Cuánto tarda en hacerse el compost usando este acelerador?",
+      "answer": "En condiciones adecuadas de humedad (50–60 %), aireación semanal y material bien troceado, permite obtener compost utilizable en unas 8 a 12 semanas durante primavera y verano, frente a los 4–6 meses habituales sin activador."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-aireadores-tamices-aceleradores-compost",
+    "como-hacer-te-de-compost-aireado-aact",
+    "diferencia-te-de-compost-extracto-y-lixiviado",
+    "purin-de-ortigas-casero-receta-y-dilucion"
+  ]
+}

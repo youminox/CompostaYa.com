@@ -1,0 +1,203 @@
+{
+  "id": 200,
+  "slug": "como-equilibrar-humedad-en-compostador-de-tambor",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "compostadores-giratorios",
+  "title": "Cómo Regular la Humedad en un Tambor Cerrado sin Evaporación",
+  "metaDescription": "Al ser cerrados, los tambores retienen más agua que una pila abierta: prueba del puño y tabla de materiales absorbentes de rescate.",
+  "primaryKeyword": "controlar humedad compostador tambor",
+  "secondaryKeywords": [
+    "tambor compost muy mojado",
+    "secar compostador giratorio",
+    "humedad ideal tumbler"
+  ],
+  "searchIntentSummary": "Guía de control hídrico específica para tambores cerrados.",
+  "amazonBrandsModels": [
+    "REOTEMP Garden and Compost Moisture Meter",
+    "VIVOSUN Dual Rotating 43 Gal"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Humedad 45-55 %",
+    "methodOrPhase": "Tambor cerrado sin drenaje",
+    "cycleOrTemp": "Cero bolas de barro"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-08",
+  "publishedAt": "2027-03-08",
+  "updatedAt": "2027-03-08",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "A diferencia de una pila en el suelo donde el exceso de agua drena hacia la tierra, un compostador giratorio cerrado retiene prácticamente toda la humedad de frutas, verduras y posos de café. Si supera el 60-65 %, al girar el tambor se forman bolas compactas y malolientes. La clave es la prueba del puño semanal y tener a mano absorbentes secos rápidos (cartón troceado, serrín o fibra de coco) para mantener el 45-55 % ideal.",
+  "comparisonTable": {
+    "caption": "Tabla de materiales absorbentes de rescate para tambores demasiado húmedos",
+    "headers": [
+      "Material absorbente",
+      "Capacidad de absorción",
+      "Velocidad de rescate",
+      "Dosis orientativa por tanda"
+    ],
+    "rows": [
+      [
+        "Serrín o pellets madera virgen",
+        "Muy alta (3-4x su peso)",
+        "Inmediata (en 1 giro)",
+        "1 a 2 vasos grandes por cubo de restos"
+      ],
+      [
+        "Fibra de coco seca desmenuzada",
+        "Muy alta (hasta 6x)",
+        "Inmediata y esponjosa",
+        "2 a 3 puñados bien repartidos"
+      ],
+      [
+        "Cartón ondulado troceado (2 cm)",
+        "Media-alta",
+        "Gradual (24-48 horas)",
+        "1 parte por cada parte húmeda"
+      ],
+      [
+        "Hojas secas trituradas",
+        "Media",
+        "Buena + aporta estructura",
+        "2 partes por cada parte de cocina"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "REOTEMP Garden and Compost Moisture Meter",
+      "badge": "Medición Precisa",
+      "bestFor": "Comprobar el porcentaje real de humedad en el centro del tambor antes de girar",
+      "capacity": "Sonda de 38 cm en acero inoxidable",
+      "method": "Higrómetro eléctrico calibrable por conductividad",
+      "cycleTime": "Lectura instantánea",
+      "priceRange": "€€€",
+      "keySpecs": [
+        "Vástago largo de 38 cm que alcanza el corazón del tambor giratorio",
+        "Rueda de calibración manual tras hacer la prueba del puño",
+        "Construcción robusta apta para mezclas fibrosas de compost"
+      ],
+      "pros": [
+        "Detecta a tiempo si el fondo está saturado antes de que huela mal",
+        "Evita ensuciarte las manos cada semana",
+        "Lectura mucho más fiable que los medidores cortos de maceta"
+      ],
+      "cons": [
+        "Precio elevado para uso ocasional",
+        "Requiere 1 pila AA"
+      ],
+      "analysis": "En un tambor cerrado, la superficie puede parecer seca tras abrir la puerta mientras el centro acumula agua libre. Clavar la sonda de 38 cm del REOTEMP Moisture Meter en dos puntos distintos te da una lectura inmediata del núcleo, permitiéndote dosificar material marrón seco o agua con exactitud matemática.",
+      "queryES": "REOTEMP medidor humedad compost",
+      "queryUS": "REOTEMP Garden and Compost Moisture Meter"
+    },
+    {
+      "name": "VIVOSUN Dual Rotating 43 Gal",
+      "badge": "Doble Cámara",
+      "bestFor": "Patios y jardines que buscan aireación fácil y dos cámaras independientes de 160 L",
+      "capacity": "160 litros (43 galones)",
+      "method": "Tambor giratorio doble cámara con palas internas",
+      "cycleTime": "4 a 8 semanas",
+      "priceRange": "€€",
+      "keySpecs": [
+        "Barras mezcladoras internas que rompen grumos húmedos al girar",
+        "Respiraderos laterales ajustables para regular evaporación",
+        "Doble cámara para separar cargas frescas de la tanda en maduración"
+      ],
+      "pros": [
+        "Los aireadores interiores deshacen mejor las bolas que los tambores lisos",
+        "Permite dejar madurar una cámara sin añadir más humedad fresca",
+        "Buena relación capacidad-precio"
+      ],
+      "cons": [
+        "En climas muy lluviosos conviene vigilar que no entre agua por la junta superior",
+        "Requiere apretar bien la tornillería en el montaje"
+      ],
+      "analysis": "El VIVOSUN Dual Rotating de 160 litros incorpora palas internas que cortan la masa al girar y respiraderos regulables en los extremos. Separar la cámara en reposo evita el problema clásico de seguir echando restos de cocina mojados encima de un compost que ya estaba casi listo para cosechar.",
+      "queryES": "VIVOSUN compostador giratorio 160L",
+      "queryUS": "VIVOSUN dual rotating composter 43 gal"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-los-tambores-se-encharcan-mas-facil",
+      "heading": "Por qué un tambor cerrado retiene mucha más agua que una pila en tierra",
+      "level": 2,
+      "paragraphs": [
+        "Los restos de cocina (frutas, verduras, posos de café) contienen entre un 75 % y un 90 % de agua. En una pila abierta apoyada directamente sobre el suelo del jardín, la gravedad drena el exceso líquido hacia la tierra y el aire exterior evapora parte de la humedad.",
+        "En cambio, un compostador giratorio es un cilindro plástico cerrado y suspendido sin drenaje inferior. Toda el agua que metes dentro se queda atrapada dando vueltas, y si no compensas con suficiente material marrón seco, en dos semanas tendrás una sopa anaeróbica."
+      ],
+      "bullets": [
+        "Humedad ideal en tambor giratorio: 45 % a 55 % (algo más baja que en pilas abiertas).",
+        "Síntoma claro de exceso: al abrir la puerta notas olor a huevo podrido o vinagre fuerte y ves bolas brillantes.",
+        "Síntoma de sequedad: el material está frío, polvoriento y las cáscaras siguen intactas tras semanas."
+      ]
+    },
+    {
+      "id": "como-hacer-la-prueba-del-puno-en-tambor",
+      "heading": "La prueba del puño: diagnóstico fiable en 10 segundos",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas aparatos caros para comprobar la humedad cada semana. Ponte un guante de jardinería, mete la mano hasta el centro de la mezcla, coge un puñado y apriétalo con fuerza sobre la palma.",
+        "Si escurren varias gotas o un hilo de agua entre los dedos, el tambor está pasado de humedad (>65 %). Si al abrir la mano el bloque se desmorona al instante como arena seca, le falta agua (<40 %). El punto exacto es cuando el puñado mantiene la forma compacto al abrir la mano y apenas deja la palma ligeramente húmeda sin gotear."
+      ]
+    },
+    {
+      "id": "como-rescatar-un-tambor-hecho-bolas-de-barro",
+      "heading": "Cómo deshacer las bolas de barro y rescatar un tambor pasado de agua",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un tambor está demasiado húmedo, el movimiento circular actúa como una hormigonera y enrolla la mezcla en pelotas densas del tamaño de una naranja o un melón. El interior de esas bolas se queda sin oxígeno y huele mal.",
+        "Para rescatarlo, abre la puerta, rompe manualmente las bolas con una pala de mano o horca pequeña y espolvorea un absorbente seco rápido como serrín virgen, pellets de madera o fibra de coco desmenuzada. Deja la puerta abierta un par de horas en un día soleado y gira despacio para que la fibra seca se mezcle."
+      ],
+      "callout": {
+        "label": "Regla Preventiva",
+        "text": "Ten siempre un cubo con tapa lleno de cartón troceado, hojas secas picadas o serrín justo al lado del tambor giratorio para echar una parte seca cada vez que añadas restos de cocina."
+      }
+    },
+    {
+      "id": "cuando-y-como-hidratar-un-tambor-seco",
+      "heading": "Qué hacer en verano si el tambor se reseca por completo",
+      "level": 2,
+      "paragraphs": [
+        "En veranos calurosos del sur de España o zonas áridas, un tambor negro colocado a pleno sol puede alcanzar más de 50 °C por radiación y secar la mezcla por evaporación a través de los respiraderos.",
+        "Nunca eches un cubo de agua de golpe: el agua resbalará por la pared del tambor y encharcará el fondo. Utiliza una regadera con alcachofa fina o un pulverizador mientras giras el tambor media vuelta cada vez, repartiendo el agua en capas finas hasta recuperar el punto de esponja escurrida."
+      ]
+    },
+    {
+      "id": "evitar-que-entre-lluvia-por-las-juntas",
+      "heading": "Proteger las puertas correderas en días de lluvia intensa",
+      "level": 2,
+      "paragraphs": [
+        "Muchos tambores de dos cámaras tienen puertas correderas en la parte curva del cilindro. Si dejas la puerta mirando exactamente hacia arriba durante un temporal de lluvia, el agua se colará por las guías laterales e inundará la cámara en una noche.",
+        "Un hábito sencillo consiste en dejar siempre el tambor aparcado con la puerta orientada ligeramente hacia un lateral o hacia abajo (si cierra bien) cuando haya previsión de tormenta, manteniendo los respiraderos despejados."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Es normal que gotee un poco de líquido oscuro por la puerta del tambor?",
+      "answer": "No es lo ideal: indica que la mezcla supera el 65 % de humedad y está generando lixiviado. Añade abundante cartón troceado o serrín seco y gira para absorber ese exceso."
+    },
+    {
+      "question": "¿Puedo usar arena de gato para secar un tambor muy mojado?",
+      "answer": "Solo si es arena vegetal 100 % biodegradable de fibra de madera o maíz sin perfumes ni aglomerantes minerales. Nunca uses arena de bentonita o sílice porque no se composta y convertirá tu abono en cemento."
+    },
+    {
+      "question": "¿Con qué frecuencia debo girar el tambor para controlar la humedad?",
+      "answer": "En verano o con cargas húmedas, gira 3-5 vueltas cada 2 o 3 días para ventilar. En invierno o si la mezcla está algo seca, reduce los giros a una vez por semana para conservar calor y humedad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadores-giratorios-tambor",
+    "fcmp-outdoor-im4000-compostador-giratorio",
+    "joraform-jora-jk125-compostador-termico-giratorio",
+    "vivosun-compostador-giratorio-160l-analisis"
+  ]
+}

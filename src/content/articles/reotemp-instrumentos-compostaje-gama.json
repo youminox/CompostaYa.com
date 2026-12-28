@@ -1,0 +1,224 @@
+{
+  "id": 217,
+  "slug": "reotemp-instrumentos-compostaje-gama",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "termometros-medidores-compost",
+  "title": "REOTEMP: Guía Completa de Termómetros y Sondas de Compost",
+  "metaDescription": "Analizamos toda la gama de compostaje de REOTEMP: Backyard 20\", Heavy Duty 24\"/36\", modelos digitales y el medidor de humedad calibrable.",
+  "primaryKeyword": "reotemp compostaje catalogo",
+  "secondaryKeywords": [
+    "marca reotemp compost",
+    "reotemp 20 vs 36",
+    "termometros profesionales compost",
+    "reotemp amazon"
+  ],
+  "searchIntentSummary": "Guía comercial de marca REOTEMP.",
+  "amazonBrandsModels": [
+    "REOTEMP Backyard 20\"",
+    "REOTEMP Heavy Duty 36\"",
+    "REOTEMP Garden and Compost Moisture Meter"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Vástagos de 50 a 91 cm",
+    "methodOrPhase": "Instrumentación bimetálica",
+    "cycleOrTemp": "0–93 °C (calibrable)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-17",
+  "publishedAt": "2027-03-17",
+  "updatedAt": "2027-03-17",
+  "readTime": "8 min de lectura",
+  "wordCount": 1410,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "REOTEMP es el estándar de referencia en instrumentación analógica para compostaje doméstico y profesional gracias a sus esferas selladas herméticamente y vástagos calibrables de acero inoxidable. El Backyard 20\" (50 cm) es el modelo ideal para compostadores domésticos de 300–600 L, el Heavy Duty 36\" (91 cm) está construido para pilas grandes de finca sin doblarse, y el Moisture Meter calibrable completa el control de humedad en pilas activas.",
+  "comparisonTable": {
+    "caption": "Catálogo REOTEMP para compostaje: comparación de longitudes, grosor de vástago y uso",
+    "headers": [
+      "Modelo REOTEMP",
+      "Longitud de sonda",
+      "Grosor / Construcción",
+      "Parámetro medido",
+      "Aplicación ideal"
+    ],
+    "rows": [
+      [
+        "REOTEMP Backyard 20\"",
+        "50 cm (20 pulgadas)",
+        "Acero inox 1/4\" (6,3 mm)",
+        "Temperatura (0–93 °C / F)",
+        "Compostadores de jardín y tumblers"
+      ],
+      [
+        "REOTEMP Heavy Duty 36\"",
+        "91 cm (36 pulgadas)",
+        "Acero inox reforzado 5/16\" (8 mm)",
+        "Temperatura (0–93 °C / F)",
+        "Pilas grandes de +1 m³ y fincas"
+      ],
+      [
+        "REOTEMP Garden & Compost Moisture Meter",
+        "38 cm (15 pulgadas)",
+        "Acero inox 5/16\" calibrable",
+        "Humedad relativa (escala 0–10)",
+        "Compostaje activo y maceteros hondos"
+      ],
+      [
+        "REOTEMP Digital Fast-Response (F12 / Dig)",
+        "50–91 cm",
+        "Acero inox + cabezal digital",
+        "Temperatura digital rápida",
+        "Inspecciones rápidas en múltiples pilas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "REOTEMP Backyard 20\"",
+      "badge": "Estándar Doméstico",
+      "bestFor": "Compostadores cerrados de 300 a 650 L y tambores giratorios grandes",
+      "capacity": "Vástago de 50 cm (20 pulgadas)",
+      "method": "Termómetro bimetálico sellado sin pilas",
+      "cycleTime": "Lectura estable en 30–45 segundos",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Esfera de acero inoxidable herméticamente sellada contra condensación",
+        "Zonas de temperatura codificadas por color (Steady, Active, Hot)",
+        "Tornillo trasero de calibración en agua con hielo (0 °C)"
+      ],
+      "pros": [
+        "Longitud perfecta para alcanzar el núcleo térmico de un compostador de jardín",
+        "No se empaña el cristal por dentro tras lluvias o cambios térmicos",
+        "Sin baterías: siempre listo en el cobertizo año tras año"
+      ],
+      "cons": [
+        "Se queda corto en pilas abiertas de más de 1,2 metros de altura",
+        "Si lo clavas haciendo palanca contra una rama gruesa puede curvarse"
+      ],
+      "analysis": "El REOTEMP Backyard 20\" es el termómetro más equilibrado para el compostador doméstico medio. Su vástago de 50 cm y 6,3 mm de grosor llega exactamente al centro geométrico de los contenedores habituales de 300 a 650 litros sin sobresalir demasiado ni resultar incómodo al abrir la tapa. Frente a las copias económicas chinas de 12 euros cuya esfera se llena de vaho en la primera semana de lluvia, REOTEMP suelda y sella el cuerpo de acero inoxidable para impedir la entrada de vapor húmedo. La lectura en grados Celsius (o Fahrenheit según versión) se interpreta de un vistazo gracias a sus franjas de color: ves al momento si tu pila está en fase mesófila (25–45 °C) o si ha entrado en la zona termófila ideal (55–68 °C) para higienizar semillas.",
+      "queryES": "REOTEMP Backyard 20 termometro compost",
+      "queryUS": "REOTEMP Backyard Compost Thermometer 20 Inch"
+    },
+    {
+      "name": "REOTEMP Heavy Duty 36\"",
+      "badge": "Grado Profesional Finca",
+      "bestFor": "Pilas grandes de +1 m³, hileras de estiércol y compostadores de 900–1200 L",
+      "capacity": "Vástago extra largo de 91 cm (36 pulgadas)",
+      "method": "Sonda bimetálica reforzada de 8 mm (5/16\")",
+      "cycleTime": "Lectura estable en 45–60 segundos",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Varilla gruesa de 8 mm resistente a flexión en pilas densas",
+        "Incluye funda o opción de empuñadura para clavar con fuerza",
+        "Esfera grande de lectura clara a distancia"
+      ],
+      "pros": [
+        "Alcanza el corazón real de montones altos donde un 20\" solo lee el borde",
+        "Rigidez estructural muy superior para atravesar paja o poda apretada",
+        "Calibrable y fabricado para durar décadas en uso agrícola"
+      ],
+      "cons": [
+        "Demasiado largo y aparatoso para compostadores pequeños o tumblers de 160 L",
+        "Precio notablemente superior a la gama Backyard"
+      ],
+      "analysis": "Cuando trabajas con montones de compost de jardín de 1,2 a 1,5 metros de altura o contenedores XL de 900 litros, un termómetro de 50 cm solo mide la capa externa más fría y te engaña haciéndote creer que la pila no ha arrancado. El REOTEMP Heavy Duty 36\" alcanza casi un metro de profundidad con una varilla de acero de 8 mm de espesor que no se dobla como un alambre al empujar entre ramas trituradas o estiércol apelmazado. Es el instrumento habitual en huertos comunitarios, viveros y fincas ecológicas que necesitan verificar por normativa o control de calidad que toda la masa ha superado los 55 °C durante varios días seguidos.",
+      "queryES": "REOTEMP Heavy Duty 36 termometro compost",
+      "queryUS": "REOTEMP Heavy Duty Compost Thermometer 36 Inch"
+    },
+    {
+      "name": "REOTEMP Garden and Compost Moisture Meter",
+      "badge": "Higrómetro Calibrable",
+      "bestFor": "Controlar la humedad exacta en pilas activas sin fiarse de medidores baratos",
+      "capacity": "Vástago de 38 cm (15 pulgadas)",
+      "method": "Medidor conductivo calibrable con pila de 9V y tornillo de ajuste",
+      "cycleTime": "Lectura instantánea con botón",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Único higrómetro doméstico calibrable por el usuario según su sustrato",
+        "Varilla gruesa de 8 mm en acero inoxidable de grado industrial",
+        "Escala de 0 a 10 para identificar sequedad o exceso de agua"
+      ],
+      "pros": [
+        "Puedes calibrarlo con tu propio compost en 'humedad perfecta de puño'",
+        "Sonda robusta que no se parte al clavarla en pilas con ramas",
+        "Lectura profunda de 38 cm imposible con higrómetros cortos de maceta"
+      ],
+      "cons": [
+        "Utiliza pila (requiere recambio ocasional) a diferencia del termómetro",
+        "La calibración inicial exige hacer la prueba manual de humedad una vez"
+      ],
+      "analysis": "La mayoría de medidores de humedad baratos de jardinería fallan estrepitosamente en el compost porque están calibrados para tierra mineral de maceta y la alta conductividad de las sales del abono dispara la aguja al máximo aunque la pila esté seca. El REOTEMP Garden and Compost Moisture Meter resuelve ese defecto con un dial de calibración manual: preparas una muestra pequeña de tu compost con la humedad ideal (cuando al apretarla en el puño suelta una o dos gotas sin escurrir), clavas la sonda y ajustas el tornillo al punto 5 de la escala. A partir de ese momento, obtienes lecturas fiables y repetibles en segundos en cualquier punto profundo de tu compostera.",
+      "queryES": "REOTEMP medidor humedad compost",
+      "queryUS": "REOTEMP Garden and Compost Moisture Meter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-entre-gama-backyard-y-heavy-duty",
+      "heading": "Backyard (20\") frente a Heavy Duty (24\" y 36\"): diferencias reales",
+      "level": 2,
+      "paragraphs": [
+        "A simple vista las esferas de REOTEMP parecen iguales, pero la diferencia mecánica entre la línea Backyard y la Heavy Duty es clave. La serie Backyard usa un vástago de 6,3 mm (1/4 de pulgada) pensado para compostadores domésticos donde el material es relativamente blando; si la fuerzas lateralmente contra una rama gruesa, puede doblarse.",
+        "La serie Heavy Duty sube el diámetro de la varilla a 8 mm (5/16 de pulgada) con una pared de acero mucho más gruesa y una unión reforzada bajo el dial. Está pensada para clavarse con fuerza en pilas agrícolas, estiércol compacto o contenedores altos sin riesgo de flexión."
+      ],
+      "bullets": [
+        "Compostador de 300–650 L o tumbler: Backyard 20\" (50 cm).",
+        "Compostador de 800–1000 L: Heavy Duty 24\" (60 cm) o 36\" (91 cm).",
+        "Pilas abiertas de +1,2 m de alto: Heavy Duty 36\" obligatorio."
+      ]
+    },
+    {
+      "id": "como-calibrar-tu-termometro-reotemp-en-casa",
+      "heading": "Cómo calibrar un termómetro bimetálico REOTEMP en dos minutos",
+      "level": 2,
+      "paragraphs": [
+        "Todos los termómetros bimetálicos analógicos llevan una pequeña tuerca hexagonal en la parte posterior de la esfera. Aunque vienen calibrados de fábrica, un golpe durante el transporte o una caída al suelo pueden desplazar la aguja dos o tres grados.",
+        "Para verificarlo, llena un vaso alto con cubitos de hielo y agua fría, remueve un minuto y sumerge los primeros 10 cm de la punta del termómetro sin tocar el fondo. La aguja debe marcar exactamente 0 °C (32 °F). Si marca distinto, sujeta la tuerca trasera con una llave inglesa pequeña mientras giras suavemente la esfera hasta alinear el cero."
+      ],
+      "callout": {
+        "label": "Dato Técnico",
+        "text": "El sensor real de un termómetro bimetálico está situado únicamente en los últimos 5 a 7 cm de la punta del vástago. Clava siempre la sonda hasta el centro de la pila y espera 45 segundos antes de leer."
+      }
+    },
+    {
+      "id": "interpretacion-de-zonas-termicas-de-reotemp",
+      "heading": "Cómo leer las zonas Steady, Active y Hot de la esfera",
+      "level": 2,
+      "paragraphs": [
+        "La escala cromática de REOTEMP divide el proceso en tres franjas prácticas: Steady (25–45 °C) indica compostaje mesófilo lento o fase de maduración; Active (45–55 °C) muestra buena actividad bacteriana; y Hot (55–70 °C) señala fase termófila plena.",
+        "No te obsesiones con mantener la aguja en Hot todo el mes: lo ideal es alcanzar 55–65 °C durante 3 a 5 días tras cada mezcla grande para higienizar semillas y patógenos, y luego dejar que descienda gradualmente hacia Steady para que los hongos y lombrices completen el curado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué instrumento REOTEMP elegir según tu compostera",
+    "paragraphs": [
+      "Si tienes un compostador de jardín estándar de 300 a 600 litros o un tambor giratorio, el REOTEMP Backyard 20\" cubre el 95 % de tus necesidades por un precio contenido y sin mantenimiento. Nunca lo dejes clavado permanentemente en un tumbler antes de girar el tambor (un descuido clásico que parte o dobla la varilla).",
+      "Si gestionas una parcela grande con pilas abiertas de más de un metro de altura o astilla de biotrituradora densa, invierte directamente en el REOTEMP Heavy Duty 36\": su varilla de 8 mm marca la diferencia en robustez. Añade el Moisture Meter únicamente si sueles tener problemas para juzgar la humedad a mano en pilas profundas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo dejar el termómetro REOTEMP clavado en el compostador todo el año?",
+      "answer": "En compostadores estáticos cerrados sí puedes dejarlo clavado (siempre que la tapa no golpee el dial al cerrarse), aunque en zonas con heladas fuertes o sol directo extremo es mejor guardarlo bajo techo para alargar la claridad de la lente."
+    },
+    {
+      "question": "¿Qué longitud necesito para un compostador de 400 litros?",
+      "answer": "Un compostador de 400 litros mide unos 80 cm de ancho por 80–90 cm de alto. El modelo de 20 pulgadas (50 cm) llega justo al centro del núcleo desde arriba o desde un lateral, siendo la medida más cómoda."
+    },
+    {
+      "question": "¿Los termómetros REOTEMP marcan en grados Celsius o Fahrenheit?",
+      "answer": "REOTEMP fabrica versiones con doble escala (°C y °F), versiones solo Fahrenheit para EE. UU. y versiones solo Celsius para Europa. Revisa siempre la fotografía de la esfera en Amazon antes de comprar para asegurarte de que incluye grados Celsius."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termometros-medidores-humedad-compost",
+    "reotemp-termometro-compost-acero-inoxidable",
+    "por-que-mi-compost-huele-mal-solucion-rapida",
+    "como-eliminar-mosquitas-de-la-fruta-en-el-compost"
+  ]
+}

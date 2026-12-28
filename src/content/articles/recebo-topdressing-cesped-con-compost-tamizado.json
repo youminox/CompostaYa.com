@@ -1,0 +1,203 @@
+{
+  "id": 148,
+  "slug": "recebo-topdressing-cesped-con-compost-tamizado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-aceleradores-compost",
+  "title": "Recebo (Topdressing) de Césped con Compost Tamizado Fino",
+  "metaDescription": "Cómo aplicar una capa de 5–8 mm de compost cribado a 6 mm tras escarificar en primavera u otoño para lograr un césped denso sin fertilizantes químicos.",
+  "primaryKeyword": "recebo cesped con compost",
+  "secondaryKeywords": [
+    "abonar cesped con compost casero",
+    "capa recebo organico jardin",
+    "tamizar compost para cesped"
+  ],
+  "searchIntentSummary": "Guía práctica de jardinería con compost fino.",
+  "amazonBrandsModels": [
+    "Garland Rotary Soil Sieve",
+    "Fiskars Xact Horca"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Capa de 5 a 8 mm (tamiz 6 mm)",
+    "methodOrPhase": "Topdressing primavera u otoño",
+    "cycleOrTemp": "100 % orgánico tras escarificado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-10",
+  "publishedAt": "2027-02-10",
+  "updatedAt": "2027-02-10",
+  "readTime": "6 min de lectura",
+  "wordCount": 1010,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El recebo (topdressing) de césped con compost consiste en esparcir una capa fina de 5 a 8 mm de compost muy maduro y cribado a 6 mm tras airear o escarificar la pradera en primavera u otoño. Mejora la estructura del suelo, retiene humedad en verano y aporta microorganismos benéficos sin riesgo de quemar la hierba ni depender de abonos químicos.",
+  "comparisonTable": {
+    "caption": "Comparativa de recebo con compost casero frente a recebo clásico de arena y turba",
+    "headers": [
+      "Parámetro",
+      "Compost maduro tamizado (6 mm)",
+      "Mezcla clásica arena silícea + turba",
+      "Recomendación según suelo"
+    ],
+    "rows": [
+      [
+        "Aporte biológico y nutrientes",
+        "Alto (humus, micorrizas y liberación lenta)",
+        "Muy bajo (inerte o solo retención hídrica)",
+        "Compost ideal en suelos pobres o arenosos"
+      ],
+      [
+        "Corrección de drenaje y compactación",
+        "Buena a medio plazo",
+        "Inmediata en suelos muy arcillosos",
+        "En arcilla pesada: mezclar 50 % compost + 50 % arena de sílice"
+      ],
+      [
+        "Sostenibilidad",
+        "100 % circular y sin extracción de turberas",
+        "Depende de turba no renovable",
+        "El compost casero elimina residuos y costes"
+      ],
+      [
+        "Dosis recomendada",
+        "5 a 8 litros por m² (5-8 mm de espesor)",
+        "5 a 10 litros por m²",
+        "No enterrar las hojas del césped por completo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Garland Rotary Soil Sieve",
+      "badge": "Tamiz Rotatorio Rápido",
+      "bestFor": "Cribar grandes cantidades de compost casero a grano fino uniforme para recebar el césped",
+      "capacity": "Malla intercambiable (6 mm y 12 mm)",
+      "method": "Tamizado rotatorio manual con manivela",
+      "cycleTime": "Hasta 3-4 veces más rápido que un cedazo plano",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Tambor metálico galvanizado de giro suave con manivela",
+        "Incluye mallas de 6 mm (ideal césped) y 12 mm",
+        "Rechaza automáticamente ramitas, huesos y piedras"
+      ],
+      "pros": [
+        "Ahorra muchísimo tiempo y dolor de muñecas frente a cribas cuadradas",
+        "El grano de 6 mm cae suelto sin apelmazar el césped",
+        "Fácil de apoyar directamente sobre una carretilla estándar"
+      ],
+      "cons": [
+        "El compost debe estar ligeramente seco; si está embarrado obstruye la malla",
+        "Ocupa algo más de espacio en el cobertizo que un tamiz plano"
+      ],
+      "analysis": "El Garland Rotary Soil Sieve es una herramienta casi imprescindible si vas a recebar más de 30 o 40 m² de césped con tu propio compost. Aplicar compost sin tamizar sobre la pradera deja trozos de madera y cáscaras que estropean la siega y asfixian los estolones. Con la malla de 6 mm de este tamiz rotatorio obtienes en minutos un sustrato fino, esponjoso y libre de piedras que se cuela sin dificultad entre las briznas de hierba al pasar el rastrillo.",
+      "queryES": "Garland Rotary Soil Sieve tamiz compost",
+      "queryUS": "Garland Rotary Soil Sieve"
+    },
+    {
+      "name": "Fiskars Xact Horca",
+      "badge": "Aireación Previa",
+      "bestFor": "Pinchar y airear zonas compactadas del césped antes de extender el recebo de compost",
+      "capacity": "4 púas de acero al boro",
+      "method": "Aireación manual profunda sin voltear el tepe",
+      "cycleTime": "Uso estacional rápido",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Mango ergonómico en D con ángulo de trabajo optimizado",
+        "Púas forjadas que penetran suelos duros sin doblarse",
+        "Longitud ideal para trabajar sin curvar la espalda"
+      ],
+      "pros": [
+        "Permite que el compost fino entre en los orificios de aireación hasta las raíces",
+        "Muy ligera y prácticamente indestructible en uso doméstico",
+        "Útil también para voltear la pila de compost"
+      ],
+      "cons": [
+        "No extrae cilindros de tierra como un aireador hueco profesional",
+        "Requiere esfuerzo físico en praderas de más de 200 m²"
+      ],
+      "analysis": "Antes de extender el compost tamizado, descompactar el terreno multiplica el efecto del recebo. La horca Fiskars Xact permite clavar sus cuatro púas cada 15 centímetros en las zonas de paso más pisoteadas y mover ligeramente el mango hacia atrás para abrir canales de aireación. Al barrer después el compost fino con el dorso de un rastrillo, parte del humus cae dentro de esos canales y regenera la capa radicular.",
+      "queryES": "Fiskars Xact horca jardin",
+      "queryUS": "Fiskars Xact Digging Fork"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-hacer-recebo-de-cesped-y-preparacion",
+      "heading": "Cuándo aplicar el recebo y cómo preparar el césped antes",
+      "level": 2,
+      "paragraphs": [
+        "El momento óptimo para hacer un topdressing con compost coincide con las fases de crecimiento activo del césped: mediados de primavera (abril-mayo en el hemisferio norte) o principios de otoño (septiembre-octubre). Nunca lo apliques en pleno verano con olas de calor ni sobre césped helado o encharcado, ya que el estrés térmico puede dañar las hojas cubiertas.",
+        "Antes de esparcir el compost, realiza una siega algo más baja de lo habitual (en torno a 3,5-4 cm) y pasa un escarificador o rastrillo de púas para retirar el fieltro seco acumulado. Si el suelo está muy duro por pisoteo, pincha la superficie con una horca de jardín para abrir vías de entrada hacia las raíces."
+      ]
+    },
+    {
+      "id": "requisitos-del-compost-madurez-y-tamizado",
+      "heading": "Cómo debe estar tu compost casero: madurez y cribado a 6 mm",
+      "level": 2,
+      "paragraphs": [
+        "El único requisito innegociable del recebo es usar compost completamente maduro y estable. Un compost fresco a medio hacer puede contener ácidos orgánicos inmaduros o semillas de malas hierbas que germinarían sobre tu pradera.",
+        "El compost maduro debe tener olor a tierra de bosque, temperatura ambiente y color marrón oscuro uniforme. Pásalo por un tamiz de 6 mm (o como máximo 8 mm) en un día seco para separar ramitas, cáscaras de huevo enteras o piedras. Ese grano fino se integra de inmediato en la base del césped sin ensuciar las cuchillas del cortacésped."
+      ],
+      "callout": {
+        "label": "Cálculo rápido de volumen",
+        "text": "Para aplicar una capa de 5 mm necesitarás exactamente 5 litros de compost tamizado por cada metro cuadrado de césped (500 litros por cada 100 m²)."
+      }
+    },
+    {
+      "id": "tecnica-paso-a-paso-para-repartir-la-capa",
+      "heading": "Paso a paso para extender una capa uniforme de 5 a 8 mm",
+      "level": 2,
+      "paragraphs": [
+        "Distribuye el compost cribado en pequeños montones repartidos a intervalos regulares sobre la pradera usando una pala o carretilla. A continuación, extiéndelo con el dorso plano de un rastrillo de jardín o con un nivelador de césped, arrastrando el material con movimientos largos de vaivén.",
+        "La clave visual es muy sencilla: nunca debes cubrir por completo las puntas verdes de la hierba. El compost debe quedar asentado entre los tallos tocando el suelo, dejando asomar al menos un tercio superior de las hojas para que el césped siga haciendo la fotosíntesis."
+      ],
+      "bullets": [
+        "Corta el césped un poco bajo y retira los restos segados.",
+        "Escarifica o airea las zonas compactadas.",
+        "Reparte entre 5 y 8 litros/m² de compost tamizado a 6 mm.",
+        "Nivela con el dorso del rastrillo hasta que el grano baje a la base.",
+        "Riega suavemente al terminar para asentar el compost y activar la microbiología."
+      ]
+    },
+    {
+      "id": "combinar-recebo-con-resemillado-de-calvas",
+      "heading": "Cómo aprovechar el recebo para reparar calvas con semilla",
+      "level": 2,
+      "paragraphs": [
+        "El topdressing con compost es el lecho perfecto si tienes zonas clareadas por perros, sombra o sequía. Tras escarificar y antes de rastrillar el compost, esparce semilla de césped de resiembra en las calvas y luego cúbrelas con una fina capa de 5 mm de compost tamizado.",
+        "El compost oscuro retiene la humedad alrededor de la semilla mucho mejor que la arena sola, aporta calor suave para acelerar la germinación y protege el grano frente a los pájaros."
+      ]
+    },
+    {
+      "id": "errores-que-asfixian-la-pradera",
+      "heading": "Errores habituales que debes evitar al recebar",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más grave es excederse en el grosor: echar una manta de 2 o 3 centímetros pensando que 'cuanto más abono mejor' asfixia la hierba y crea una capa blanda propensa a hongos. Si necesitas nivelar hoyos profundos de más de 2 cm, hazlo en dos o tres aplicaciones separadas por varias semanas, o mezcla el compost con un 50 % de arena silícea lavada."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar humus de lombriz en lugar de compost normal para el recebo?",
+      "answer": "Sí, el humus de lombriz es excelente pero resulta caro para superficies grandes. Puedes mezclarlo al 20-30 % con compost vegetal tamizado para potenciar el efecto bioestimulante."
+    },
+    {
+      "question": "¿Cuántos días debo esperar para volver a cortar el césped tras el recebo?",
+      "answer": "Espera entre 7 y 10 días y da un par de riegos ligeros antes de pasar el cortacésped para que el compost haya bajado al suelo y no dañe las cuchillas."
+    },
+    {
+      "question": "¿El compost atrae lombrices y topos al césped?",
+      "answer": "Atrae lombrices de tierra benéficas que airean el suelo de forma natural y mejoran el drenaje. Solo si ya hay topos en la finca vecina podrían acercarse buscando alimento."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-aireadores-tamices-aceleradores-compost",
+    "como-hacer-te-de-compost-aireado-aact",
+    "diferencia-te-de-compost-extracto-y-lixiviado",
+    "purin-de-ortigas-casero-receta-y-dilucion"
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "id": 193,
+  "slug": "compostadores-madera-tratada-autoclave-huerto",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "compostadores-jardin",
+  "title": "Compostadores de Madera Tratada para Huerto y Jardín",
+  "metaDescription": "Selección de compostadores de madera de pino tratado en autoclave clase III/IV: ventilación natural, estética rústica y cómo protegerlos de la humedad.",
+  "primaryKeyword": "compostador madera jardin",
+  "secondaryKeywords": [
+    "compostera de madera amazon",
+    "compostador madera autoclave",
+    "compostador listones madera",
+    "compostera rustica huerto"
+  ],
+  "searchIntentSummary": "Guía comercial por material (madera natural tratada).",
+  "amazonBrandsModels": [
+    "VidaXL Compostador Madera Impregnada",
+    "Gardebruk Compostador Madera 540L",
+    "Garland Wooden Composter"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "400 a 900 litros",
+    "methodOrPhase": "Pino autoclave sin cobre tóxico",
+    "cycleOrTemp": "Ventilación por listones"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-05",
+  "publishedAt": "2027-03-05",
+  "updatedAt": "2027-03-05",
+  "readTime": "8 min de lectura",
+  "wordCount": 1415,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los compostadores de madera de pino tratada en autoclave ofrecen una estética natural que se integra en huertos ecológicos y jardines rústicos sin aportar plásticos al terreno. Sus listones separados garantizan una ventilación lateral continua y permiten alcanzar volúmenes de 400 a 900 litros a buen precio. Gardebruk 540L y VidaXL destacan por su montaje rápido, mientras que los diseños tipo colmena como Zest4Leisure suman tapa abatible.",
+  "comparisonTable": {
+    "caption": "Comparativa de compostadores de madera tratada para huerto y jardín",
+    "headers": [
+      "Modelo",
+      "Capacidad",
+      "Dimensiones aprox.",
+      "Tratamiento madera",
+      "Tapa / Acceso",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Gardebruk Compostador Madera 540L",
+        "540 litros",
+        "100 x 100 x 70 cm",
+        "Pino impregnado autoclave",
+        "Abierto / listones extraíbles",
+        "Huertos medianos y relación calidad-precio"
+      ],
+      [
+        "VidaXL Compostador Madera Impregnada",
+        "540 a 800 L (varios)",
+        "100 x 100 x 70 cm",
+        "Pino verde certificado FSC",
+        "Abierto / ensamblaje ranurado",
+        "Presupuestos ajustados y módulos dobles"
+      ],
+      [
+        "Garland Wooden Composter",
+        "~420 litros",
+        "90 x 90 x 65 cm",
+        "Madera tratada sin arsénico",
+        "Listones frontales deslizantes",
+        "Jardines ordenados y vaciado fácil"
+      ],
+      [
+        "Zest4Leisure Beehive Composter",
+        "440 litros",
+        "84 x 84 x 90 cm",
+        "Pino autoclave + tapa",
+        "Tapa abatible + compuerta inferior",
+        "Jardines visibles que buscan estética cuidada"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Gardebruk Compostador Madera 540L",
+      "badge": "Más Vendido",
+      "bestFor": "Huertos familiares que buscan gran volumen (540 L) y montaje rápido sin herramientas",
+      "capacity": "540 litros",
+      "method": "Cajón abierto de listones de pino ensamblados",
+      "cycleTime": "4 a 6 meses",
+      "priceRange": "€€",
+      "keySpecs": [
+        "Listones de madera de pino macizo impregnados a presión",
+        "Sistema de encaje macho-hembra sin tornillos en pocos minutos",
+        "Separación uniforme entre tablas para aireación pasiva continua"
+      ],
+      "pros": [
+        "Precio muy económico por litro de capacidad",
+        "Fácil de desmontar por completo para voltear o cosechar el montón",
+        "Estética cálida mucho más agradable que los arcones de plástico negro"
+      ],
+      "cons": [
+        "No incluye tapa superior: en zonas muy lluviosas conviene cubrir con lona",
+        "Los listones inferiores en contacto con tierra húmeda duran menos si no se protegen"
+      ],
+      "analysis": "El Gardebruk Compostador de Madera de 540 litros es la opción más práctica si quieres un silo abierto de gran capacidad para restos de poda fina, hojas y huerta. Su sistema de ensamblaje ranurado permite armarlo en diez minutos y, lo más importante a la hora de trabajar, desmontar solo una cara o levantar toda la estructura cuando quieras mover la pila a un segundo compartimento. Al estar abierto por arriba y tener rendijas laterales de unos 2 cm, el oxígeno entra sin problemas, reduciendo el riesgo de olores anaeróbicos incluso cuando añades césped recién cortado. Para prolongar su vida útil más allá de 7 u 8 años, coloca cuatro ladrillos o una hilera de grava bajo el marco base.",
+      "queryES": "Gardebruk compostador madera 540L",
+      "queryUS": "Gardebruk wooden compost bin 540L"
+    },
+    {
+      "name": "VidaXL Compostador Madera Impregnada",
+      "badge": "Económico",
+      "bestFor": "Quienes desean montar dos o tres módulos contiguos en línea a bajo coste",
+      "capacity": "540 a 800 litros según versión",
+      "method": "Estructura de listones de pino impregnado en verde FSC",
+      "cycleTime": "4 a 6 meses",
+      "priceRange": "€",
+      "keySpecs": [
+        "Madera de pino con certificación FSC impregnada contra hongos",
+        "Disponible en formatos cuadrados y rectangulares amplios",
+        "Montaje modular mediante piezas encajables"
+      ],
+      "pros": [
+        "Muy asequible para comprar dos unidades y hacer compostaje en dos fases",
+        "Gran superficie de base para contacto directo con lombrices del suelo",
+        "Permite rellenar con carretilla cómoda y rápidamente"
+      ],
+      "cons": [
+        "Acabado rústico: algunas tablas pueden traer nudos o requerir lija ligera",
+        "Sin tapa ni base incluida"
+      ],
+      "analysis": "El compostador de madera impregnada de VidaXL ofrece la manera más económica de montar una estación de compostaje de dos o tres bahías en un huerto grande. Sus 540 a 800 litros permiten acumular suficiente masa crítica para que el centro de la pila se caliente en primavera y otoño, mientras que la madera natural actúa como aislante moderado frente al sol directo. Al ser un kit de madera económica, conviene revisar que las tablas encajen bien y guardar un par de listones en seco o aplicar un protector ecológico al agua en la cara interior antes de llenarlo. Es ideal para restos vegetales de jardín; si vas a echar restos de cocina, entiérralos siempre en el centro del montón para no atraer pájaros o perros.",
+      "queryES": "VidaXL compostador madera impregnada",
+      "queryUS": "VidaXL impregnated pine wood compost bin"
+    },
+    {
+      "name": "Garland Wooden Composter",
+      "badge": "Acceso Cómodo",
+      "bestFor": "Jardines medianos donde se busca sacar compost maduro por abajo sin desmontar todo",
+      "capacity": "420 litros aprox.",
+      "method": "Cajón de listones con frontal desmontable por láminas",
+      "cycleTime": "4 a 6 meses",
+      "priceRange": "€€",
+      "keySpecs": [
+        "Panel frontal con guías para deslizar y retirar solo las tablas inferiores",
+        "Madera tratada a presión segura para huerto orgánico",
+        "Estructura compacta de 90 x 90 cm apta para jardines medianos"
+      ],
+      "pros": [
+        "Retirar las tablas frontales de abajo hace muy fácil cosechar con pala",
+        "Dimensiones bien proporcionadas para huertos urbanos",
+        "Buena rigidez estructural en las esquinas"
+      ],
+      "cons": [
+        "Capacidad algo menor que los silos de 100 x 100 cm",
+        "Tampoco incluye tapa superior de serie"
+      ],
+      "analysis": "El Garland Wooden Composter resuelve el punto incómodo de muchos silos de madera ranurados: tener que desmontar toda la pared para llegar al compost maduro del fondo. Gracias a sus guías frontales, puedes sacar únicamente las dos o tres lamas inferiores, recoger el humus oscuro con una pala y volver a deslizarlas en su sitio mientras la parte superior sigue descomponiéndose. Su madera tratada sin compuestos de arsénico ni cromo resulta segura para cultivar hortalizas de raíz y hoja, y su tamaño cuadrado de 90 cm encaja sin agobiar junto a los bancales elevados.",
+      "queryES": "Garland compostador madera jardin",
+      "queryUS": "Garland wooden compost bin"
+    },
+    {
+      "name": "Zest4Leisure Beehive Composter",
+      "badge": "Estética Premium",
+      "bestFor": "Jardines ornamentales y patios visibles donde la estética de colmena es prioritaria",
+      "capacity": "440 litros",
+      "method": "Compostador decorativo cerrado en madera autoclave con tapa",
+      "cycleTime": "3 a 5 meses",
+      "priceRange": "€€€",
+      "keySpecs": [
+        "Diseño clásico tipo colmena inglesa con tapa abatible superior",
+        "Compuerta inferior con bisagras para extracción limpia del compost",
+        "Madera de pino tratada en autoclave con garantía prolongada contra pudrición"
+      ],
+      "pros": [
+        "Incluye tapa superior: protege de lluvias torrenciales y oculta los restos",
+        "Parece un mueble decorativo de jardín más que un cubo de residuos",
+        "Mantiene mejor la humedad y el calor que los cajones abiertos"
+      ],
+      "cons": [
+        "Precio claramente superior a los silos de listones básicos",
+        "Requiere montaje con tornillería incluida"
+      ],
+      "analysis": "El Zest4Leisure Beehive Composter está pensado para quienes no quieren esconder el compostador detrás de un seto. Su silueta piramidal de colmena en madera tratada en autoclave combina la elegancia de la jardinería británica con una funcionalidad muy superior a los cajones abiertos: lleva tapa abatible para impedir que el aguacero lave los nutrientes y una puerta inferior con pestillo para extraer el humus maduro con comodidad. Al ser más cerrado por los lados, conserva mejor la humedad en veranos secos y alcanza temperaturas más altas en el núcleo.",
+      "queryES": "compostador madera con tapa colmena",
+      "queryUS": "Zest4Leisure beehive wooden composter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "es-segura-la-madera-tratada-en-huerto",
+      "heading": "Seguridad en huerto ecológico: qué es el tratamiento autoclave moderno",
+      "level": 2,
+      "paragraphs": [
+        "Hasta principios de los años 2000, mucha madera exterior se trataba con CCA (arseniato de cobre cromado), un conservante tóxico prohibido hoy en día para uso residencial en Europa y Norteamérica. Los compostadores actuales de marcas reconocidas emplean tratamientos libres de arsénico y cromo (normalmente sales de cobre orgánico o clase III/IV sin metales pesados peligrosos).",
+        "Aunque las pruebas científicas muestran una migración mínima de cobre hacia el compost, si eres especialmente estricto en agricultura ecológica puedes grapar una lámina de malla geotextil o cartón grueso en la cara interior de los listones. Esto separa físicamente la madera del compost húmedo y además alarga la vida del cajón."
+      ],
+      "bullets": [
+        "Busca siempre madera con certificación FSC y tratamiento libre de CCA.",
+        "Evita fabricar compostadores caseros con traviesas de tren antiguas (contienen creosota tóxica).",
+        "Evita también madera de palés marcados con «MB» (bromuro de metilo); usa solo «HT» (tratado térmico)."
+      ]
+    },
+    {
+      "id": "como-proteger-la-madera-para-que-dure-10-anos",
+      "heading": "Cómo evitar que los listones inferiores se pudran antes de tiempo",
+      "level": 2,
+      "paragraphs": [
+        "El punto débil de cualquier compostador de madera son los dos listones que tocan directamente la tierra húmeda del jardín. Si permanecen encharcados todo el año, los mismos hongos que fabrican tu compost acabarán descomponiendo la base del cajón en 4 o 5 años.",
+        "La solución más sencilla consiste en asentar las cuatro esquinas sobre adoquines, ladrillos macizos o losetas de hormigón, dejando una ligera cámara o apoyando una malla metálica galvanizada en la base (que de paso frena a topos y ratones). Asimismo, aplicar una mano de aceite de linaza o lasur ecológico al agua antes de estrenarlo protege la fibra de la lluvia."
+      ],
+      "callout": {
+        "label": "Truco de Mantenimiento",
+        "text": "Si montas el silo sin tapa, coloca encima del montón una alfombra vieja de yute, un cartón grueso o una lona transpirable para evitar que el sol reseque la capa superior."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: cuándo elegir madera frente a plástico térmico",
+    "paragraphs": [
+      "El compostador de madera gana por goleada en integración paisajística, transpiración natural y facilidad para montar estaciones dobles o triples en huertos grandes. Al permitir que el aire entre por todas las rendijas laterales, resulta mucho más tolerante con principiantes que tienden a echar demasiado césped húmedo sin mezclar.",
+      "Por el contrario, si vives en una zona muy seca y ventosa o quieres compostar muchos restos de cocina cocinados en un jardín pequeño, un compostador cerrado de plástico grueso retendrá mejor la humedad y bloqueará el acceso de roedores e insectos. Para restos vegetales de huerta, hojas y podas trituradas, la madera tratada en autoclave de 420 a 600 litros es una inversión duradera y sostenible."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los compostadores de madera abiertos atraen ratones?",
+      "answer": "Pueden atraer roedores si echas restos de comida cocinada, pan, carne o queso. Si limitas el contenido a restos de huerto, hojas, café y peladuras crudas enterradas en el centro, y pones malla metálica de 10 mm en la base, no tendrás problemas."
+    },
+    {
+      "question": "¿Es mejor un compostador de madera con tapa o abierto?",
+      "answer": "En zonas muy lluviosas (norte de España, clima atlántico) conviene con tapa o cubrirlo con lona para no lavar nutrientes. En climas secos, el formato abierto aprovecha la lluvia natural para hidratar el montón."
+    },
+    {
+      "question": "¿Cuánto dura un compostador de pino tratado en autoclave?",
+      "answer": "Bien asentado sobre piedra o ladrillo para evitar contacto directo con charcos, suele durar entre 8 y 12 años en perfecto estado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadores-jardin-exterior",
+    "graf-garantia-thermo-king-compostador-termico",
+    "keter-mega-composter-650l-analisis",
+    "prosperplast-compogreen-380l-analisis"
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "id": 106,
+  "slug": "posos-de-cafe-en-el-compost-y-plantas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "compostadores-jardin",
+  "title": "Posos de Café en el Compost: ¿Son Verdes o Marrones?",
+  "metaDescription": "Pese a su color oscuro, el café molido es un material VERDE rico en nitrógeno (C:N 20:1). Dosis segura, filtros de papel y mitos sobre la acidez.",
+  "primaryKeyword": "posos de cafe en el compost",
+  "secondaryKeywords": [
+    "borra de cafe abono",
+    "poner cafe en compostadora",
+    "ph posos de cafe"
+  ],
+  "searchIntentSummary": "Guía bioquímica específica de posos de café (alta búsqueda Google Trends).",
+  "amazonBrandsModels": [
+    "OXO Good Grips Easy-Clean",
+    "Plastia Urbalive Worm Farm"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Relación C:N 20:1 (Verde)",
+    "methodOrPhase": "Aporte de nitrógeno y textura",
+    "cycleOrTemp": "pH neutro (6,5-6,8) tras colado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-20",
+  "publishedAt": "2027-01-20",
+  "updatedAt": "2027-01-20",
+  "readTime": "6 min de lectura",
+  "wordCount": 1360,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Aunque su color sea marrón oscuro, los posos de café son un material VERDE en el compostaje porque aportan un 2 % de nitrógeno y una relación C:N de 20:1. Tras la infusión, su pH queda casi neutro (6,5-6,8), por lo que no acidifican el compost. La dosis segura es no superar el 15-20 % del volumen total para evitar apelmazamiento.",
+  "comparisonTable": {
+    "caption": "Perfil bioquímico de los posos de café y sus subproductos en el compostador",
+    "headers": [
+      "Material",
+      "Categoría compost",
+      "Relación C:N aprox.",
+      "pH tras uso",
+      "Límite recomendado"
+    ],
+    "rows": [
+      [
+        "Posos de café húmedos",
+        "Verde (Nitrógeno)",
+        "20:1",
+        "6,5 - 6,8",
+        "Máximo 15-20 % del volumen"
+      ],
+      [
+        "Filtros de papel sin blanquear",
+        "Marrón (Carbono)",
+        "150:1 - 200:1",
+        "Neutro",
+        "Sin límite (troceados)"
+      ],
+      [
+        "Cápsulas de aluminio/plástico",
+        "No compostable",
+        "N/A",
+        "N/A",
+        "Vaciar borra y reciclar envase"
+      ],
+      [
+        "Café en grano seco sin usar",
+        "Verde muy ácido",
+        "20:1",
+        "5,0 - 5,5",
+        "Máximo 5 % (contiene más cafeína)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "OXO Good Grips Easy-Clean",
+      "badge": "Cubo Encimera Práctico",
+      "bestFor": "Almacenar posos de café y restos vegetales en cocina sin olores antes de llevarlos al jardín",
+      "capacity": "6,6 litros",
+      "method": "Recipiente de encimera ventilado de fácil vaciado",
+      "cycleTime": "Vaciado cada 2-4 días",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Tapa abatible con cierre suave que evita la entrada de moscas",
+        "Interior liso sin rincones donde se pegue el café húmedo",
+        "Asa metálica giratoria para vaciar con una sola mano"
+      ],
+      "pros": [
+        "Muy fácil de lavar en fregadero o lavavajillas",
+        "Tamaño equilibrado para encimeras pequeñas",
+        "No necesita bolsas desechables ni filtros costosos"
+      ],
+      "cons": [
+        "No realiza fermentación; es un cubo de acopio temporal",
+        "En verano conviene vaciarlo cada 2-3 días para evitar moho blanco en el café"
+      ],
+      "analysis": "El OXO Good Grips Easy-Clean de 6,6 litros es uno de los mejores cubos auxiliares si tomas varios cafés diarios y vas acumulando borra húmeda junto a peladuras antes de salir al compostador exterior. Su pared interior lisa impide que el café molido quede incrustado en las esquinas al volcarlo.",
+      "queryES": "OXO Good Grips cubo compost",
+      "queryUS": "OXO Good Grips compost bin"
+    },
+    {
+      "name": "Plastia Urbalive Worm Farm",
+      "badge": "Ideal para Café + Lombrices",
+      "bestFor": "Transformar posos de café diarios en humus fino mediante lombriz roja",
+      "capacity": "40 litros (2-3 bandejas)",
+      "method": "Vermicompostaje doméstico con Eisenia fetida",
+      "cycleTime": "2 a 3 meses por bandeja",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Bandejas amplias que permiten esparcir el café en capas finas",
+        "Grifo inferior para drenar excesos de humedad",
+        "Diseño apto para interior, cocina amplia o terraza cubierta"
+      ],
+      "pros": [
+        "Las lombrices consumen el café con gran rapidez y mejoran la textura del humus",
+        "Incluye bandeja de goteo y patas estables de madera o plástico",
+        "Cero olores cuando se equilibra con cartón troceado"
+      ],
+      "cons": [
+        "Si echas bloques gruesos de café sin desmenuzar, pueden fermentar y calentarse",
+        "Requiere mezclar cada taza de café con un puñado de papel o cartón"
+      ],
+      "analysis": "La Plastia Urbalive Worm Farm aprovecha los posos de café mejor que casi cualquier otro sistema. A las lombrices rojas les atrae el grano fino ya hidratado, que además ayuda a su digestión mecánica en la molleja como si fuera arena fina.",
+      "queryES": "Plastia Urbalive vermicompostador",
+      "queryUS": "Urbalive Worm Farm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-los-posos-de-cafe-son-verdes",
+      "heading": "Por qué los posos de café son material verde y no marrón",
+      "level": 2,
+      "paragraphs": [
+        "En compostaje, clasificar un ingrediente como verde o marrón no depende del color visible, sino de su proporción entre carbono y nitrógeno (relación C:N). Los posos de café ya infusionados contienen alrededor de un 2 % de nitrógeno y un 40 % de carbono, lo que arroja una relación C:N cercana a 20:1, muy similar a la del césped fresco o los restos de cocina.",
+        "Por esa razón, si echas grandes cantidades de borra de café en tu compostador pensando que estás aportando material seco o marrón, desequilibrarás la pila hacia el exceso de nitrógeno. Para compensarlo, cada volumen de café húmedo necesita entre dos y tres volúmenes de material marrón real, como hojas secas, cartón corrugado troceado, paja o viruta de madera sin tratar."
+      ],
+      "bullets": [
+        "Relación C:N de los posos de café: 20:1 (acelerador nitrogenado).",
+        "Aportan además fósforo (~0,3 %), potasio (~0,6 %), magnesio y cobre.",
+        "Los filtros de papel marrón (sin blanquear) sí cuentan como carbono y pueden ir juntos."
+      ]
+    },
+    {
+      "id": "mito-de-la-acidez-del-cafe",
+      "heading": "El mito de la acidez: cuál es el pH real tras preparar el café",
+      "level": 2,
+      "paragraphs": [
+        "Existe la creencia extendida de que los posos de café acidifican mucho el compost o la tierra y solo sirven para hortensias, camelias o arándanos. Esto es cierto para el café molido seco sin usar (pH de 5,0 a 5,5), pero los ácidos orgánicos del café son hidrosolubles y pasan casi por completo a la bebida durante el colado o la extracción en cafetera exprés.",
+        "Cuando analizas los posos húmedos residuales, su pH habitual oscila entre 6,5 y 6,8, prácticamente neutro. Tras pasar por un ciclo normal de compostaje o digestión con lombrices, el producto final se estabiliza en torno a 6,8-7,2, resultando seguro para todo tipo de hortalizas y plantas de jardín."
+      ],
+      "callout": {
+        "label": "Dato Bioquímico",
+        "text": "Si recoges sacos de café en una cafetería, esparce la borra en capas finas o mézclala con hojas secas el mismo día; amontonada en bloque genera calor anaeróbico y moho gris en menos de 48 horas."
+      }
+    },
+    {
+      "id": "dosis-segura-en-compostador-y-vermicompostera",
+      "heading": "Dosis segura en compostador de jardín y en vermicompostera",
+      "level": 2,
+      "paragraphs": [
+        "El problema físico del café molido es su granulometría diminuta. Si viertes varios kilos juntos sin mezclar, las partículas finas forman una capa compacta e impermeable que bloquea la circulación del aire y el drenaje del agua, creando zonas sin oxígeno y mal olor.",
+        "En un compostador exterior, mantén los posos por debajo del 15 % o 20 % del volumen total y desmenuza las pastillas compactas que salen de la cafetera exprés. En una vermicompostera con lombrices Eisenia fetida, limita el aporte a un máximo de 100-150 gramos semanales por cada bandeja mediana y mézclalo siempre con cartón húmedo desmenuzado; las lombrices ingieren las partículas finas para triturar otros restos vegetales en su molleja, pero un exceso de cafeína residual puede irritar su piel."
+      ]
+    },
+    {
+      "id": "poner-posos-directo-en-macetas-si-o-no",
+      "heading": "¿Conviene echar posos de café directos en macetas sin compostar?",
+      "level": 2,
+      "paragraphs": [
+        "Aplicar posos frescos directamente sobre la tierra de una maceta de interior suele dar más problemas que beneficios. Mientras el café fresco se descompone, los microorganismos del sustrato consumen temporalmente el nitrógeno disponible (inmovilización) y los restos de cafeína y polifenoles pueden frenar la germinación de semillas jóvenes.",
+        "Además, en ambientes interiores poco ventilados, la borra húmeda sobre el sustrato desarrolla rápidamente una capa de moho blanco superficial e impermeable que repele el agua de riego. Si quieres usarlo sin compostador, sécalo primero al sol y entierra una cucharadita muy fina mezclada con tierra, o mejor aún, pásalo siempre por el compostador o la vermicompostera."
+      ]
+    },
+    {
+      "id": "capsulas-filtros-y-cafe-descafeinado",
+      "heading": "Filtros de papel, cápsulas compostables y café descafeinado",
+      "level": 2,
+      "paragraphs": [
+        "Los filtros de papel celulósico sin blanquear (color marrón) se descomponen en pocas semanas y aportan carbono muy necesario para compensar la humedad del café. Incluso los filtros blancos blanqueados con oxígeno son seguros, aunque los más recomendables son los de celulosa cruda.",
+        "Con las cápsulas conviene extremar la precaución. Las de aluminio o plástico convencional nunca deben entrar en la pila. Incluso las etiquetas de cápsulas compostables industriales suelen requerir temperaturas sostenidas de 60 °C durante varias semanas (norma EN 13432) y se degradan muy lento en una compostera doméstica fría; si las usas, ábrelas para extraer el café y comprueba si el envase se desintegra en tu pila antes de acumular decenas."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Los posos de café ahuyentan caracoles, babosas o gatos de las plantas?",
+      "answer": "Su efecto repelente es muy limitado y breve. Cuando el café está seco resulta algo molesto para las babosas por su textura abrasiva, pero en cuanto llueve o se riega pierde ese efecto físico y se incorpora al suelo."
+    },
+    {
+      "question": "¿Puedo echar posos de café en un cubo Bokashi?",
+      "answer": "Sí, funcionan muy bien en Bokashi junto con restos de cocina, pero espolvorea un poco de salvado inoculado encima y no acumules capas muy gruesas solo de café para evitar que el líquido se sature de partículas finas."
+    },
+    {
+      "question": "¿Qué hago si aparece moho verde o blanco sobre los posos en el cubo de cocina?",
+      "answer": "No es peligroso para el compostador exterior: esos hongos están iniciando la descomposición aeróbica. Vacía el cubo en tu compostador y mézclalo con hojas secas o cartón; en la pila exterior desaparecerá en pocos días."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadores-jardin-exterior",
+    "graf-garantia-thermo-king-compostador-termico",
+    "keter-mega-composter-650l-analisis",
+    "prosperplast-compogreen-380l-analisis"
+  ]
+}

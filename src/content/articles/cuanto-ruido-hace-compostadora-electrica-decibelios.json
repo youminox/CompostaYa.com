@@ -1,0 +1,208 @@
+{
+  "id": 182,
+  "slug": "cuanto-ruido-hace-compostadora-electrica-decibelios",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "compostadoras-electricas",
+  "title": "¿Hacen Mucho Ruido las Compostadoras Eléctricas? Guía en dB",
+  "metaDescription": "Comparamos el nivel sonoro real (28 a 55 dB) durante molienda y ventilación para saber si puedes programarla de noche en un piso pequeño.",
+  "primaryKeyword": "ruido compostadora electrica decibelios",
+  "secondaryKeywords": [
+    "decibelios lomi reencle",
+    "compostadora nocturna silenciosa",
+    "ruido foodcycler cocina"
+  ],
+  "searchIntentSummary": "Guía informativa sobre acústica en cocinas abiertas.",
+  "amazonBrandsModels": [
+    "Reencle Prime",
+    "GEME Bio Composter"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "28 a 58 dB reales",
+    "methodOrPhase": "Molienda vs. microbiano",
+    "cycleOrTemp": "Uso nocturno en pisos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-27",
+  "publishedAt": "2027-02-27",
+  "updatedAt": "2027-02-27",
+  "readTime": "6 min de lectura",
+  "wordCount": 1040,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las compostadoras eléctricas emiten entre 28 dB y 58 dB según su tecnología y fase de trabajo. Los modelos microbianos continuos como Reencle Prime o GEME rondan los 28-35 dB (más silenciosos que un frigorífico moderno) y pueden funcionar de noche en estudios abiertos. En cambio, las trituradoras térmicas como Lomi o FoodCycler alcanzan 45-58 dB durante los picos de molienda de huesos blandos o cáscaras duras.",
+  "comparisonTable": {
+    "caption": "Nivel sonoro real por tipo de compostadora eléctrica y fase de ciclo",
+    "headers": [
+      "Tecnología / Modelo",
+      "Fase de reposo / aireación",
+      "Pico de agitación o molienda",
+      "Equivalente doméstico",
+      "Apta para cocina abierta nocturna"
+    ],
+    "rows": [
+      [
+        "Reencle Prime (Microbiana)",
+        "28 dB",
+        "32 - 35 dB",
+        "Susurro o frigorífico silencioso",
+        "Sí, prácticamente imperceptible"
+      ],
+      [
+        "GEME Bio Composter (Microbiana)",
+        "30 dB",
+        "35 - 38 dB",
+        "Ventilador de ordenador al mínimo",
+        "Sí, sin molestias en salón"
+      ],
+      [
+        "Pela Lomi / Lomi 2 (Térmica)",
+        "38 - 42 dB",
+        "50 - 55 dB",
+        "Lavavajillas silencioso en marcha",
+        "Recomendable con puerta cerrada"
+      ],
+      [
+        "Vitamix FoodCycler FC-50 (Térmica)",
+        "40 dB",
+        "52 - 58 dB",
+        "Conversación moderada o extractor bajo",
+        "Mejor programar de día"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Reencle Prime",
+      "badge": "Más Silenciosa",
+      "bestFor": "Pisos pequeños, lofts y cocinas abiertas al salón donde se busca silencio absoluto",
+      "capacity": "14 litros",
+      "method": "Fermentación aeróbica microbiana continua",
+      "cycleTime": "24 horas continuas",
+      "priceRange": "€€€€",
+      "keySpecs": [
+        "Nivel sonoro certificado de 28 dB en funcionamiento normal",
+        "Agitador lento de bajo par sin cuchillas de alta velocidad",
+        "Filtro de carbón activado integrado sin recambios frecuentes"
+      ],
+      "pros": [
+        "Silencio real comparable al de una biblioteca tranquila",
+        "Sin chasquidos bruscos al triturar cáscaras o huesos",
+        "Produce compost activo listo para mezclar con sustrato"
+      ],
+      "cons": [
+        "Inversión inicial elevada frente a deshidratadores térmicos",
+        "Requiere mantener el cultivo microbiano hidratado"
+      ],
+      "analysis": "El Reencle Prime destaca como la opción más silenciosa del mercado doméstico porque sustituye las cuchillas rápidas por una pala mezcladora de bajas revoluciones que airea el sustrato microbiano sin golpear residuos secos. A un metro de distancia registra alrededor de 28 dB, por debajo del ruido de fondo habitual de un apartamento urbano (32-38 dB). Esto permite instalarlo en cocinas americanas sin interferir con el descanso nocturno ni con llamadas de teletrabajo.",
+      "queryES": "Reencle Prime compostador electrico silencioso",
+      "queryUS": "Reencle Prime electric composter"
+    },
+    {
+      "name": "GEME Bio Composter",
+      "badge": "Silenciosa Gran Capacidad",
+      "bestFor": "Familias en pisos que necesitan mayor volumen con bajo nivel de decibelios",
+      "capacity": "19 litros",
+      "method": "Compostaje microbiano continuo Kobold",
+      "cycleTime": "6 a 24 horas según residuo",
+      "priceRange": "€€€€",
+      "keySpecs": [
+        "Emisión acústica de 30 a 38 dB según densidad de carga",
+        "Motor de corriente continua sin escobillas de larga duración",
+        "Admite hasta 2 kg diarios de materia orgánica variada"
+      ],
+      "pros": [
+        "Funcionamiento continuo suave sin picos estridentes",
+        "Capacidad muy superior a las trituradoras de encimera",
+        "Filtro de ionización permanente sin costes recurrentes"
+      ],
+      "cons": [
+        "Tamaño de suelo equivalente a un cubo de basura grande",
+        "Precio alto pensado para hogares muy comprometidos"
+      ],
+      "analysis": "El GEME Bio Composter aplica la misma lógica de agitación lenta que Reencle, pero en un chasis de 19 litros con motor brushless muy bien aislado. Su ventilador de extracción y filtro de catalizador generan un murmullo grave y constante cercano a los 35 dB, fácil de ignorar en cualquier cocina abierta. No produce los golpes secos típicos de los molinillos térmicos cuando encuentran un hueso de aguacate o una cáscara gruesa.",
+      "queryES": "GEME Bio Composter compostador",
+      "queryUS": "GEME Bio Composter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-acustica-entre-tecnologias",
+      "heading": "Por qué las trituradoras térmicas suenan más que las microbianas",
+      "level": 2,
+      "paragraphs": [
+        "El mercado de compostadoras eléctricas se divide en dos familias mecánicas con perfiles acústicos opuestos. Por un lado están los deshidratadores-trituradores rápidos (como Lomi, FoodCycler o Mill), que calientan los restos entre 70 °C y 130 °C mientras unas cuchillas metálicas giran con fuerza para pulverizar fibra vegetal, cáscaras de huevo y restos duros.",
+        "Por otro lado, los compostadores microbianos continuos (como Reencle o GEME) mantienen una cama húmeda de serrín inoculado a 40-50 °C y solo mueven unas palas lentas para oxigenar. Al no existir fase de secado a alta temperatura ni triturado agresivo, el ventilador trabaja a bajas revoluciones y el motor apenas supera los 35 dB."
+      ],
+      "bullets": [
+        "Ventilador de extracción en fase de secado: aporta entre 38 y 44 dB constantes.",
+        "Molienda de restos fibrosos o huesos blandos: genera picos intermitentes de 50 a 58 dB.",
+        "Agitación microbiana lenta: se mantiene entre 28 y 35 dB sin vibraciones agudas."
+      ]
+    },
+    {
+      "id": "que-significan-estos-decibelios-en-casa",
+      "heading": "Qué significan 30 dB frente a 55 dB en un piso pequeño",
+      "level": 2,
+      "paragraphs": [
+        "La escala de decibelios es logarítmica, no lineal: cada incremento de 10 dB equivale aproximadamente a percibir el doble de volumen sonoro. Pasar de 30 dB a 50 dB supone multiplicar por cuatro la sensación de ruido percibida por el oído humano en un entorno silencioso.",
+        "En una cocina cerrada por puerta, un equipo de 52 dB apenas se oye desde el dormitorio, de forma similar a un lavavajillas moderno. Sin embargo, en un estudio o piso con cocina americana abierta al salón, 52 dB durante las 3-5 horas de un ciclo nocturno resultan molestos si duermes a menos de cinco metros."
+      ],
+      "callout": {
+        "label": "Dato Acústico",
+        "text": "Si tu encimera es de madera hueca o piedra fina, la vibración del motor puede amplificarse entre 3 y 5 dB por resonancia del mueble."
+      }
+    },
+    {
+      "id": "factores-que-aumentan-el-ruido",
+      "heading": "Qué residuos disparan el ruido durante la molienda",
+      "level": 2,
+      "paragraphs": [
+        "Incluso una trituradora térmica relativamente silenciosa puede emitir crujidos metálicos y chirridos si se carga de forma inadecuada. Las cáscaras de nuez, los huesos de pollo pequeños, las mazorcas de maíz enteras y los tallos muy leñosos obligan al motor a invertir el giro repetidamente para evitar atascos.",
+        "Cortar los restos voluminosos en trozos de 3 cm y mezclar residuos húmedos (frutas, posos de café) con restos secos amortigua el contacto entre las cuchillas y la cubeta de aluminio, reduciendo los picos de decibelios hasta en un 20 %."
+      ]
+    },
+    {
+      "id": "como-reducir-las-vibraciones-en-encimera",
+      "heading": "Cómo reducir entre 4 y 6 dB en tu cocina sin gastar dinero",
+      "level": 2,
+      "paragraphs": [
+        "Colocar la compostadora sobre una alfombrilla de silicona gruesa, corcho prensado de 5 mm o una base antivibración de lavadora absorbe la transmisión estructural hacia el tablero de la encimera. Esta simple medida elimina el zumbido grave que suele viajar por los muebles de cocina.",
+        "También conviene mantener una separación mínima de 8 a 10 cm respecto a la pared trasera y los electrodomésticos vecinos. Si el flujo de aire caliente rebota contra los azulejos sin espacio, el ventilador trabaja forzado y genera turbulencias sonoras adicionales."
+      ]
+    },
+    {
+      "id": "cuando-programar-el-ciclo-segun-tu-vivienda",
+      "heading": "Cuándo conviene programar el ciclo según el tipo de vivienda",
+      "level": 2,
+      "paragraphs": [
+        "En hogares con tarifa eléctrica nocturna y cocina independiente, programar la trituradora térmica a las 23:00 permite aprovechar el menor coste por kWh sin afectar al descanso. Si vives en un piso abierto o compartes pared con el dormitorio de un vecino, es preferible ejecutar los ciclos de molienda tras el desayuno o durante la tarde.",
+        "Con sistemas microbianos continuos como Reencle o GEME no hace falta programar nada: trabajan las 24 horas en segundo plano con un consumo acústico inferior al de la mayoría de frigoríficos domésticos."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Una compostadora eléctrica hace más ruido que un frigorífico?",
+      "answer": "Depende del tipo. Los modelos microbianos (28-35 dB) suenan igual o menos que un frigorífico moderno (35-40 dB). Las trituradoras térmicas con cuchillas (48-58 dB) sí superan al frigorífico durante las fases de molienda."
+    },
+    {
+      "question": "¿Puedo poner Lomi o FoodCycler por la noche en un estudio?",
+      "answer": "No es lo más recomendable si duermes en la misma estancia sin tabiques. Sus picos de molienda rondan los 50-55 dB y las paradas y arranques del motor rompen el silencio nocturno."
+    },
+    {
+      "question": "¿El ruido aumenta cuando el filtro de carbón está saturado?",
+      "answer": "Ligeramente sí, porque el flujo de aire encuentra más resistencia y el ventilador puede generar un silbido sutil. Cambiar el carbón activado cada 3 a 6 meses mantiene el caudal suave y silencioso."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadoras-electricas-cocina",
+    "pela-lomi-compostadora-electrica-opiniones",
+    "reencle-prime-compostador-microbiano-analisis",
+    "mejores-compostadoras-domesticas-casa-piso-jardin"
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "id": 116,
+  "slug": "como-abonar-tomates-y-hortalizas-con-compost",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-aceleradores-compost",
+  "title": "Cómo Abonar Tomates, Pimientos y Hortalizas con Compost",
+  "metaDescription": "Calendario de abonado desde el trasplante hasta el cuajado de frutos combinando compost maduro, humus de lombriz y té de consuelda rico en potasio.",
+  "primaryKeyword": "abonar tomates con compost y humus",
+  "secondaryKeywords": [
+    "cuanto compost por tomatera",
+    "abono ecologico hortalizas fruto",
+    "nutricion organica tomates"
+  ],
+  "searchIntentSummary": "Guía de aplicación en cultivos de huerta de máxima demanda.",
+  "amazonBrandsModels": [
+    "Luster Leaf Rapitest 1601",
+    "Garland Rotary Soil Sieve"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "2 - 3 kg compost / m²",
+    "methodOrPhase": "Fondo + cobertera + potasio orgánico",
+    "cycleOrTemp": "Desde trasplante hasta engorde"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-25",
+  "publishedAt": "2027-01-25",
+  "updatedAt": "2027-01-25",
+  "readTime": "6 min de lectura",
+  "wordCount": 1375,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para abonar tomates, pimientos y calabacines con éxito, aplica de 2 a 3 kg de compost maduro por metro cuadrado al preparar el bancal (o 1 litro de humus de lombriz en el hoyo de trasplante) y refuerza con riegos ricos en potasio (té de consuelda o extracto de compost) al iniciar la floración y el cuajado de frutos para evitar exceso de follaje sin flores.",
+  "comparisonTable": {
+    "caption": "Calendario y dosis de abonado orgánico para solanáceas y cucurbitáceas",
+    "headers": [
+      "Fase del cultivo",
+      "Abono recomendado",
+      "Dosis exacta",
+      "Objetivo nutricional"
+    ],
+    "rows": [
+      [
+        "Preparación del bancal (15 días antes)",
+        "Compost maduro de jardín",
+        "2 - 3 kg por m² (capa 2-3 cm)",
+        "Estructura del suelo y reserva NPK gradual"
+      ],
+      [
+        "Trasplante al hoyo",
+        "Humus de lombriz tamizado",
+        "500 ml - 1 L por planta",
+        "Enraizamiento rápido y protección microbiana"
+      ],
+      [
+        "Crecimiento vegetativo (semana 3-4)",
+        "Purín o infusión de ortigas (1:10)",
+        "1 L por planta cada 15 días",
+        "Nitrógeno disponible para tallos y hojas"
+      ],
+      [
+        "Floración y cuajado",
+        "Té de consuelda o té de compost (1:5)",
+        "1 - 1,5 L por planta semanal",
+        "Potasio (K) y fósforo (P) para flor y fruto"
+      ],
+      [
+        "Engorde y cosecha continua",
+        "Acolchado de compost + humus superficial",
+        "1 puñado (250 g) cada 3 semanas",
+        "Mantener producción sin agotar el suelo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Luster Leaf Rapitest 1601",
+      "badge": "Test NPK + pH Suelo",
+      "bestFor": "Medir si tu tierra necesita más nitrógeno, fósforo o potasio antes de trasplantar tomates",
+      "capacity": "40 pruebas colorimétricas (10 pH, 10 N, 10 P, 10 K)",
+      "method": "Cápsulas reactivas con solución de suelo",
+      "cycleTime": "Resultado en 10 minutos",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Evalúa pH y niveles reales de Nitrógeno, Fósforo y Potasio",
+        "No depende de varillas metálicas imprecisas",
+        "Incluye tabla de corrección para hortalizas"
+      ],
+      "pros": [
+        "Mucho más fiable que los medidores digitales baratos de doble pincho",
+        "Te evita sobreabonar con nitrógeno si la tierra ya viene muy cargada",
+        "Compacto y económico para planificar la temporada de huerta"
+      ],
+      "cons": [
+        "Las cápsulas son consumibles y se agotan tras 40 análisis",
+        "Requiere agua destilada para no alterar el pH de la muestra"
+      ],
+      "analysis": "El kit Luster Leaf Rapitest 1601 resulta muy práctico al empezar la primavera: en diez minutos sabes si tu suelo o macetohuerto anda corto de potasio o tiene el pH demasiado alto antes de enterrar tus tomateras.",
+      "queryES": "Luster Leaf Rapitest 1601",
+      "queryUS": "Luster Leaf Rapitest 1601 Soil Test Kit"
+    },
+    {
+      "name": "Garland Rotary Soil Sieve",
+      "badge": "Tamiz Rotatorio Rápido",
+      "bestFor": "Cernir compost maduro para preparar sustrato fino de trasplante y cobertera en macetas",
+      "capacity": "Diámetro 40 cm / Malla fina intercambiable",
+      "method": "Tamizado mecánico por manivela rotatoria",
+      "cycleTime": "Tamiza 20 L en menos de 3 minutos",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Tambor giratorio con palas internas que deshacen terrones",
+        "Incluye tamices intercambiables según granulometría deseada",
+        "Plástico ligero y resistente a la intemperie"
+      ],
+      "pros": [
+        "Separa ramas sin descomponer de la fracción fina en minutos",
+        "Mucho menos cansado para las muñecas que un cedazo plano de vaivén",
+        "Ideal para obtener compost uniforme para semilleros y macetas"
+      ],
+      "cons": [
+        "El compost debe estar oreado (ni empapado ni hecho barro) para no atascar la malla",
+        "Capacidad pensada para carretillas medianas, no para toneladas"
+      ],
+      "analysis": "El Garland Rotary Soil Sieve convierte un compost de jardín con ramitas en un sustrato suelto y homogéneo perfecto para el hoyo de plantación de tomates y pimientos.",
+      "queryES": "Garland tamiz rotatorio compost",
+      "queryUS": "Garland Rotary Soil Sieve"
+    }
+  ],
+  "sections": [
+    {
+      "id": "preparacion-del-suelo-y-dosis-de-fondo",
+      "heading": "Abonado de fondo: cuánto compost necesita cada tomatera",
+      "level": 2,
+      "paragraphs": [
+        "El tomate, el pimiento, la berenjena y el calabacín son cultivos muy exigentes en nutrientes, pero plantar directamente en compost puro al 100 % es un error frecuente: retiene demasiada agua, puede tener exceso de sales solubles y provoca raíces perezosas. El rango agronómico equilibrado en suelo de huerta es aportar de 2 a 3 kg de compost maduro bien tamizado por metro cuadrado (una capa de 2 a 3 cm) incorporada en los primeros 15 cm de tierra dos semanas antes del trasplante.",
+        "Si cultivas en macetas grandes (mínimo 25-30 litros por tomatera) o mesas de cultivo, mezcla un 25-30 % de compost maduro o humus de lombriz con un 50 % de fibra de coco o turba y un 20 % de perlita o arena gruesa para garantizar un drenaje impecable."
+      ],
+      "bullets": [
+        "Compost maduro = liberación lenta de nutrientes y mejora de estructura.",
+        "Humus de lombriz = alta carga microbiana y ácidos húmicos en el hoyo.",
+        "Evita compost fresco sin curar: consume nitrógeno del suelo y quema raíces."
+      ]
+    },
+    {
+      "id": "hoyo-de-trasplante-y-prevencion-podredumbre-apical",
+      "heading": "El hoyo de trasplante: calcio, fósforo y humus de lombriz",
+      "level": 2,
+      "paragraphs": [
+        "Al trasplantar la plántula de tomate, entierra parte del tallo (retirando las hojas inferiores) para que emita raíces adventicias fuertes. En el fondo del hoyo, mezcla medio litro a un litro de humus de lombriz con la tierra nativa. El humus aporta fósforo disponible y auxinas naturales que aceleran el arraigo sin quemar las raíces jóvenes.",
+        "Para prevenir la temida podredumbre apical (el culo negro del tomate o pimiento), la clave no es solo tener calcio en el compost —que suele estar presente gracias a las cáscaras de huevo trituradas—, sino mantener riegos regulares sin altibajos bruscos de sequía y encharcamiento, ya que el calcio se transporta únicamente por flujo de transpiración."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Si añades cáscaras de huevo al compost para aportar calcio, tuéstalas y muélelas hasta hacer polvo; enterrar trozos grandes en el hoyo del tomate no libera calcio a tiempo para esa temporada."
+      }
+    },
+    {
+      "id": "cuidado-con-el-exceso-de-nitrogeno-en-floracion",
+      "heading": "Por qué el exceso de nitrógeno da plantas gigantes sin tomates",
+      "level": 2,
+      "paragraphs": [
+        "Un fallo habitual en huertos principiantes es seguir echando purín de ortigas o compost muy rico en nitrógeno (procedente de mucho césped verde o estiércol fresco) cuando la planta ya mide un metro. El exceso de nitrógeno dispara el crecimiento de tallos gruesos y hojas verde oscuro muy tiernas, pero inhibe la formación de ramilletes florales y vuelve la planta irresistible para pulgones y mosca blanca.",
+        "En cuanto veas aparecer los primeros botones florales amarillos, suspende los aportes ricos en nitrógeno y cambia hacia fertilizantes orgánicos ricos en potasio y fósforo."
+      ]
+    },
+    {
+      "id": "te-de-consuelda-y-potasio-para-engorde-de-frutos",
+      "heading": "Té de consuelda y té de compost aireado para el cuajado y sabor",
+      "level": 2,
+      "paragraphs": [
+        "La consuelda rusa (Symphytum x uplandicum) es la mejor aliada orgánica del tomate y el pimiento porque sus hojas acumulan niveles extraordinarios de potasio. Llena un cubo con hojas picadas de consuelda, cúbrelas con agua sin cloro, tapa sin cerrar hermético y deja fermentar 2 o 3 semanas removiendo cada pocos días. Diluye ese extracto al 1:10 en agua de riego y aplica 1 litro por planta cada 7-10 días desde el cuajado del primer ramillete.",
+        "Si no tienes consuelda, un té de compost aireado (AACT) preparado con compost maduro y una pizca de ceniza de madera sin tratar (máximo 1 cucharada por 10 litros de agua, muy rica en potasio) cumple una función similar mejorando el dulzor y la firmeza del fruto."
+      ]
+    },
+    {
+      "id": "acolchado-de-compost-en-pleno-verano",
+      "heading": "Abonado de refuerzo en cobertera durante la cosecha",
+      "level": 2,
+      "paragraphs": [
+        "A mitad de verano, cuando la tomatera está produciendo varios pisos de frutos a la vez, las raíces superficiales agradecen un refuerzo suave. Retira las malas hierbas alrededor del tallo, esparce una corona de 250-300 gramos de humus de lombriz o compost tamizado sin enterrarlo profundamente para no cortar raíces, y cubre encima con 4 cm de paja limpia o hierba seca.",
+        "Este acolchado protege los microorganismos del compost frente al sol directo, reduce la evaporación del agua de riego hasta en un 40 % y evita que las salpicaduras de tierra contagien hongos como el mildiu o la alternaria a las hojas bajas."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Puedo usar compost recién hecho que todavía está tibio para plantar tomates?",
+      "answer": "No. El compost inmaduro sigue en actividad termófila, contiene ácidos orgánicos y amonio que queman las raíces tiernas y puede robar nitrógeno del suelo. Déjalo curar hasta que huela a tierra de bosque y esté a temperatura ambiente."
+    },
+    {
+      "question": "¿Cuál es la diferencia entre abonar con compost o con humus de lombriz?",
+      "answer": "El compost maduro aporta gran volumen de materia orgánica estructurante a bajo coste para todo el bancal; el humus de lombriz es más concentrado en nutrientes disponibles, enzimas y hormonas vegetales, ideal para el hoyo de trasplante y macetas."
+    },
+    {
+      "question": "¿Con qué frecuencia debo regar con té de humus o consuelda en maceta?",
+      "answer": "En maceta los nutrientes se lavan antes por el drenaje que en tierra firme. Aplica té de humus o extracto de consuelda diluido cada 7 a 10 días durante la fase de floración y engorde de frutos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-aireadores-tamices-aceleradores-compost",
+    "como-hacer-te-de-compost-aireado-aact",
+    "diferencia-te-de-compost-extracto-y-lixiviado",
+    "purin-de-ortigas-casero-receta-y-dilucion"
+  ]
+}

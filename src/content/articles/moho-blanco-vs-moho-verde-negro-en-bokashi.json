@@ -1,0 +1,190 @@
+{
+  "id": 94,
+  "slug": "moho-blanco-vs-moho-verde-negro-en-bokashi",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bokashi-cubos-cocina",
+  "title": "Moho Blanco vs Moho Verde o Negro en el Bokashi: Diagnóstico",
+  "metaDescription": "Por qué una capa algodonosa blanca indica fermentación excelente y cómo rescatar el cubo si aparece moho azul/verde u olor pútrido por entrada de aire.",
+  "primaryKeyword": "moho blanco en bokashi es bueno",
+  "secondaryKeywords": [
+    "hongo blanco cubo bokashi",
+    "bokashi podrido rescate",
+    "fermentacion sana bokashi"
+  ],
+  "searchIntentSummary": "Guía de diagnóstico visual de fermentación Bokashi.",
+  "amazonBrandsModels": [
+    "Skaza Bokashi Organko 2",
+    "Skaza Salvado Bokashi 1kg"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "pH 3,5 – 4,5 óptimo",
+    "methodOrPhase": "Diagnóstico Fermentación",
+    "cycleOrTemp": "Anaeróbico sin O₂"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-14",
+  "publishedAt": "2027-01-14",
+  "updatedAt": "2027-01-14",
+  "readTime": "5 min de lectura",
+  "wordCount": 970,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El moho blanco fino o algodonoso en la superficie de un cubo Bokashi es una señal excelente: confirma que las levaduras y bacterias ácido-lácticas beneficiosas (EM) dominan la fermentación sin putrefacción. En cambio, el moho verde, azul o negro acompañado de olor a basura podrida indica entrada de oxígeno o falta de salvado inoculado, pero puede rescatarse en la mayoría de los casos.",
+  "comparisonTable": {
+    "caption": "Diagnóstico visual y olfativo de los hongos en un cubo Bokashi",
+    "headers": [
+      "Color y textura",
+      "Olor asociado",
+      "Causa biológica",
+      "Qué hacer"
+    ],
+    "rows": [
+      [
+        "Velo blanco fino o algodonoso",
+        "Agridulce, vinagre de manzana o sidra",
+        "Levaduras y actinomicetos sanos del EM",
+        "Nada: fermentación perfecta, seguir normal"
+      ],
+      [
+        "Manchas pequeñas verdes o azuladas",
+        "Agrio suave, ligeramente rancio",
+        "Entrada puntual de aire o restos ya mohosos",
+        "Prensar fuerte + añadir doble dosis de salvado"
+      ],
+      [
+        "Moho negro o gris espeso con baba",
+        "Putrefacción, amoníaco o huevo podrido",
+        "Fallo de sellado, exceso de líquido o poco salvado",
+        "Drenar todo, retirar capa superior y reiniciar pH"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Skaza Bokashi Organko 2",
+      "badge": "Sellado Hermético de Precisión",
+      "bestFor": "Evitar entradas de aire que provocan moho verde en la cocina",
+      "capacity": "9,6 litros con tapa interna de prensado",
+      "method": "Fermentación anaeróbica en doble cuerpo",
+      "cycleTime": "14 días de maduración",
+      "priceRange": "€€€",
+      "keySpecs": [
+        "Tapa flotante interior que expulsa el aire de la superficie",
+        "Junta de sellado perimetral de alta estanqueidad",
+        "Cubo interior fácil de lavar entre lotes"
+      ],
+      "pros": [
+        "Minimiza la cámara de aire superior gracias a su prensador integrado",
+        "Reduce al mínimo el riesgo de mohos indeseados por mal cierre"
+      ],
+      "cons": [
+        "Capacidad moderada para familias grandes"
+      ],
+      "analysis": "La causa número uno del moho verde o negro en Bokashi es una tapa mal encajada o un espacio de aire atrapado sobre los restos. El Skaza Bokashi Organko 2 incorpora una placa de prensado que queda apoyada directamente sobre la capa superior de residuos debajo de la tapa exterior, reduciendo el contacto con el oxígeno y favoreciendo el desarrollo limpio del velo blanco beneficioso.",
+      "queryES": "Skaza Bokashi Organko 2",
+      "queryUS": "Skaza Bokashi Organko 2"
+    },
+    {
+      "name": "Skaza Salvado Bokashi 1kg",
+      "badge": "Inóculo EM de Rescate",
+      "bestFor": "Mantener pH ácido estable y rescatar cubos con inicio de olor fuerte",
+      "capacity": "Bolsa hermética de 1 kg (dura 2–3 meses)",
+      "method": "Salvado de trigo inoculado con microorganismos eficientes",
+      "cycleTime": "Acción inmediata en cada capa",
+      "priceRange": "€",
+      "keySpecs": [
+        "Cargado con bacterias ácido-lácticas, levaduras y bacterias fototróficas",
+        "Absorbe humedad superficial excesiva entre capas",
+        "Fecha de caducidad amplia si se conserva cerrado y seco"
+      ],
+      "pros": [
+        "Restaura rápidamente la acidez cuando aparece un foco de moho verde",
+        "Dosificación sencilla con cuchara medidora"
+      ],
+      "cons": [
+        "Debe guardarse en lugar fresco y seco para no perder actividad"
+      ],
+      "analysis": "Cuando un cubo empieza a oler fuerte o muestra un parche verdoso, el problema suele ser que la dosis habitual de salvado quedó corta frente a restos muy húmedos o proteicos. Añadir dos o tres cucharadas extra de salvado fresco Skaza Bokashi sobre la zona afectada reintroduce millones de lactobacilos que bajan el pH por debajo de 4,0 y desplazan a los hongos de putrefacción en cuestión de 48 horas.",
+      "queryES": "salvado bokashi skaza 1kg",
+      "queryUS": "Bokashi bran 1kg"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-sale-moho-blanco-en-bokashi",
+      "heading": "Por qué el moho blanco es señal de una fermentación Bokashi perfecta",
+      "level": 2,
+      "paragraphs": [
+        "Al abrir tu cubo Bokashi tras unos días cerrado, es muy común encontrar una película blanca aterciopelada o algodonosa cubriendo las peladuras de fruta y los posos de café. Lejos de ser un problema, esa capa blanca está formada por levaduras beneficiosas y micelio sano procedente del salvado con microorganismos eficientes (EM).",
+        "Su presencia confirma dos cosas: que la temperatura es adecuada y que el ambiente dentro del cubo es lo bastante ácido y libre de oxígeno como para impedir la proliferación de bacterias putrefactas. Si hueles el cubo, notarás un aroma agridulce parecido al vinagre de sidra, encurtidos o masa madre. No lo retires ni lo laves: es parte activa del proceso."
+      ]
+    },
+    {
+      "id": "por-que-aparece-moho-verde-azul-o-negro",
+      "heading": "Causas del moho verde, azul o negro en el cubo",
+      "level": 2,
+      "paragraphs": [
+        "Cuando aparecen manchas verde azuladas (como en una naranja olvidada) o negras viscosas, el equilibrio anaeróbico se ha roto. Esto ocurre casi siempre por una de estas tres razones:"
+      ],
+      "bullets": [
+        "Entrada de aire: la tapa no cerró hermética en todo su perímetro o abres el cubo demasiadas veces al día.",
+        "Falta de compactación: quedaron bolsas de aire entre restos grandes sin trocear ni prensar.",
+        "Exceso de líquido estancado o escasez de salvado al añadir carne, pescado o restos cocinados."
+      ]
+    },
+    {
+      "id": "plan-de-rescate-paso-a-paso",
+      "heading": "Cómo rescatar un cubo Bokashi con moho verde o mal olor",
+      "level": 2,
+      "paragraphs": [
+        "Si detectas un foco de moho verde o un olor agrio tirando a podrido antes de que el cubo esté perdido por completo, no hace falta tirarlo a la basura. Sigue este protocolo de rescate en cinco minutos:",
+        "Primero, abre el grifo inferior y vacía por completo el líquido acumulado (deséchalo por el desagüe si huele mal). Segundo, con una cuchara o paleta, retira la fina capa superficial donde se concentra el moho verde/negro y tírala. Tercero, presiona con fuerza el resto del contenido con el pisón y coloca encima un trozo de cartón o papel de cocina para absorber humedad. Por último, espolvorea el doble de dosis habitual de salvado Bokashi (o un chorrito de melaza diluida con spray EM) y sella la tapa."
+      ],
+      "callout": {
+        "label": "Cuándo NO rescatar",
+        "text": "Si todo el contenido se ha convertido en una papilla negra con olor insoportable a alcantarilla y gusanos de mosca, es mejor enterrarlo directamente en un agujero profundo de 30 cm en el jardín y lavar el cubo con agua caliente y vinagre."
+      }
+    },
+    {
+      "id": "prevencion-en-el-dia-a-dia",
+      "heading": "Hábitos diarios para mantener el moho blanco todo el año",
+      "level": 2,
+      "paragraphs": [
+        "La prevención en Bokashi es cuestión de rutina. Acumula los restos de cocina del día en un pequeño táper sobre la encimera y abre el cubo Bokashi una sola vez por la noche para volcarlos todos juntos; abrirlo diez veces al día renueva el oxígeno interior sin necesidad.",
+        "Corta las piezas grandes a menos de 3 cm para que encajen sin huecos, espolvorea salvado de forma uniforme llegando a los bordes y limpia la junta de goma de la tapa con un papel si cae algún resto de comida al cerrarla."
+      ]
+    },
+    {
+      "id": "puedo-enterrar-bokashi-con-algo-de-moho",
+      "heading": "¿Es peligroso para las plantas enterrar Bokashi que tuvo un poco de moho verde?",
+      "level": 2,
+      "paragraphs": [
+        "No. Los hongos saprófitos como Penicillium o Aspergillus que generan ese moho verde superficial existen de forma natural en cualquier suelo de jardín y son rápidamente superados por la microbiota del terreno en cuanto entierras el precompost bajo 15 cm de tierra. Simplemente asegúrate de esperar las 2 a 4 semanas habituales antes de plantar encima para que el pH se neutralice."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El moho blanco del Bokashi es tóxico si lo respiro al abrir?",
+      "answer": "En personas sanas no supone riesgo en las pequeñas exposiciones domésticas al abrir el cubo, aunque como con cualquier fermento o compost, conviene no inhalar directamente pegando la nariz si eres alérgico a mohos."
+    },
+    {
+      "question": "¿Puedo echar restos de fruta que ya traían un poco de moho verde al cubo Bokashi?",
+      "answer": "Es mejor evitar fruta muy enmohecida de la nevera o añadirla en poca cantidad enterrada en el centro con una dosis extra de salvado Bokashi para que los lactobacilos la neutralicen rápido."
+    },
+    {
+      "question": "¿Por qué no sale nada de líquido por el grifo aunque el cubo esté sano?",
+      "answer": "Si echas restos poco acuosos (cáscaras secas, pan, posos de café) o mucho papel/cartón, es normal que apenas drene líquido. No afecta a la fermentación."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadoras-bokashi-cocina",
+    "mejores-cubos-compost-encimera-filtro-carbon",
+    "skaza-bokashi-organko-2-opiniones",
+    "hozelock-bokashi-kitchen-composter-16l"
+  ]
+}

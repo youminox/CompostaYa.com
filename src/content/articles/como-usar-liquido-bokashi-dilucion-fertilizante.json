@@ -1,0 +1,195 @@
+{
+  "id": 78,
+  "slug": "como-usar-liquido-bokashi-dilucion-fertilizante",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bokashi-cubos-cocina",
+  "title": "Cómo Usar el Líquido Bokashi: Dilución en Plantas y Tuberías",
+  "metaDescription": "Cómo diluir el té de Bokashi (1:100 a 1:200) para abonar sin quemar raíces por acidez y cómo usarlo puro en desagües como limpiador biológico.",
+  "primaryKeyword": "como usar liquido bokashi",
+  "secondaryKeywords": [
+    "te de bokashi dosis",
+    "lixiviado bokashi plantas",
+    "desatascar tuberias liquido bokashi"
+  ],
+  "searchIntentSummary": "Guía de aprovechamiento del fertilizante líquido Bokashi.",
+  "amazonBrandsModels": [
+    "Hozelock Bokashi 16L",
+    "Skaza Bokashi Organko 2"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "1:100 a 1:200 en agua",
+    "methodOrPhase": "Té / Lixiviado ácido",
+    "cycleOrTemp": "pH 3,5 - 4,2 (uso en 24-48h)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-06",
+  "publishedAt": "2027-01-06",
+  "updatedAt": "2027-01-06",
+  "readTime": "6 min de lectura",
+  "wordCount": 1005,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El líquido que drenas por el grifo del cubo Bokashi (té de Bokashi) es muy ácido (pH 3,5 a 4,0) y rico en bacterias lácticas y nutrientes solubles. Para abonar plantas sin quemar sus raíces debes diluirlo siempre en agua sin cloro en proporción 1:100 (10 ml por litro de agua) en plantas adultas o 1:200 en plántulas, aplicándolo en las primeras 24-48 horas. Si prefieres no regar con él, viértelo puro directamente en el desagüe para limpiar tuberías.",
+  "comparisonTable": {
+    "caption": "Tabla de dilución exacta del líquido Bokashi según el tipo de uso",
+    "headers": [
+      "Aplicación",
+      "Dilución exacta",
+      "Dosis práctica (por 1 L agua)",
+      "Frecuencia recomendada"
+    ],
+    "rows": [
+      [
+        "Huerto y macetas exteriores adultas",
+        "1:100 (1 %)",
+        "10 ml (1 cucharada sopera)",
+        "Cada 7 - 10 días"
+      ],
+      [
+        "Plantas de interior y semilleros",
+        "1:200 (0,5 %)",
+        "5 ml (1 cucharadita)",
+        "Cada 15 días"
+      ],
+      [
+        "Acelerador de compostador exterior",
+        "1:20 (5 %)",
+        "50 ml por litro",
+        "Al añadir capas secas"
+      ],
+      [
+        "Limpieza biológica de desagües",
+        "Puro (sin diluir)",
+        "100 - 200 ml directos",
+        "1 vez por semana (de noche)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Hozelock Bokashi 16L",
+      "badge": "Grifo Práctico",
+      "bestFor": "Drenar el té Bokashi cada 3 días de forma limpia en cocinas familiares",
+      "capacity": "16 litros por cubo",
+      "method": "Fermentación anaeróbica con rejilla inferior de drenaje",
+      "cycleTime": "Drenaje continuo cada 2-4 días",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Rejilla elevada que separa los sólidos del líquido fermentado",
+        "Grifo frontal de apertura rápida con boquilla estrecha",
+        "Disponible en pack doble con salvado inoculado"
+      ],
+      "pros": [
+        "El grifo permite dosificar directamente en un vaso medidor sin salpicaduras"
+      ],
+      "cons": [
+        "Conviene enjuagar el conducto del grifo al vaciar cada cubo lleno"
+      ],
+      "analysis": "Un buen grifo estanco es clave en Bokashi: el Hozelock de 16L mantiene el líquido separado del fondo sólido gracias a su rejilla, evitando que los restos se pudran sumergidos.",
+      "queryES": "Hozelock Bokashi 16L",
+      "queryUS": "Hozelock Bokashi kitchen composter"
+    },
+    {
+      "name": "Skaza Bokashi Organko 2",
+      "badge": "Diseño Encimera",
+      "bestFor": "Pisos pequeños que buscan cubo estético de encimera con drenaje fácil",
+      "capacity": "9,6 litros",
+      "method": "Fermentación Bokashi hermética",
+      "cycleTime": "Drenaje cada 3-4 días",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Tapa de cierre rápido y filtro superior elegante",
+        "Base con grifo discreto integrado en el cuerpo cilíndrico",
+        "Plástico reciclado de alta calidad fabricado en Europa"
+      ],
+      "pros": [
+        "Muy cómodo de manipular y limpiar en pisos sin terraza"
+      ],
+      "cons": [
+        "Produce menos líquido por tanda que un cubo de 16L por su menor volumen"
+      ],
+      "analysis": "El Skaza Organko 2 está pensado para quienes drenan pequeñas dosis de té Bokashi cada pocos días directamente sobre la encimera sin mover un cubo pesado.",
+      "queryES": "Skaza Bokashi Organko 2",
+      "queryUS": "Skaza Bokashi Organko 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-es-tan-acido-y-cuando-drenarlo",
+      "heading": "Qué contiene el líquido Bokashi y cada cuánto debes vaciarlo",
+      "level": 2,
+      "paragraphs": [
+        "Durante la fermentación anaeróbica, las bacterias ácido-lácticas y las levaduras rompen las paredes celulares de frutas y verduras, liberando agua vegetal cargada de ácidos orgánicos (ácido láctico y acético), minerales disueltos y metabolitos microbianos. Ese líquido cae a través de la rejilla al fondo del cubo.",
+        "Es fundamental drenar el grifo cada 2 o 3 días desde que notas acumulación. Si dejas que el nivel suba y vuelva a sumergir la capa inferior de residuos, el ambiente se vuelve demasiado húmedo, se frena la fermentación limpia y aparece olor desagradable a putrefacción."
+      ]
+    },
+    {
+      "id": "como-diluir-para-plantas-sin-quemar",
+      "heading": "Cómo diluirlo para regar plantas y huerto sin quemar raíces",
+      "level": 2,
+      "paragraphs": [
+        "El error más grave de principiante es regar una maceta directamente con el líquido salido del grifo. Con un pH cercano a 3,5-4,0 (similar al del vinagre diluido), el té Bokashi puro quema los pelos absorbentes de las raíces en cuestión de horas.",
+        "Para usarlo como bioestimulante seguro, dilúyelo siempre al 1:100 (10 ml en 1 litro de agua) para plantas de exterior y hortalizas establecidas, o al 1:200 (5 ml por litro) en plantas de interior delicadas y plántulas. Usa agua de lluvia o agua del grifo dejada reposar 24 horas para que se evapore el cloro, ya que el cloro mata las bacterias beneficiosas del té."
+      ],
+      "bullets": [
+        "Aplica el riego sobre el sustrato húmedo, nunca por pulverización foliar",
+        "Úsalo preferiblemente en plantas acidófilas o de huerto con tierra bien tamponada",
+        "No lo guardes diluido ni puro en botellas cerradas durante semanas"
+      ]
+    },
+    {
+      "id": "por-que-no-se-puede-almacenar",
+      "heading": "Por qué debes gastarlo en 24-48 horas (no es un abono embotellado)",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de un fertilizante mineral comercial, el líquido Bokashi está vivo y cargado de azúcares y microorganismos activos. Si lo guardas en una botella cerrada durante una semana, la actividad microbiana continúa consumiendo el oxígeno disponible y fermenta hacia olores sulfurosos muy intensos.",
+        "Saca únicamente lo que vayas a gastar en el día. Lo que sobre, nunca lo almacenes: viértelo directamente por el fregadero."
+      ]
+    },
+    {
+      "id": "uso-puro-en-desagues-y-tuberias",
+      "heading": "Uso en desagües: cómo desatasca y elimina olores de tuberías",
+      "level": 2,
+      "paragraphs": [
+        "Si en invierno no riegas macetas o te sobra líquido Bokashi, su segunda mejor aplicación es verterlo puro (100 a 200 ml) por el desagüe del fregadero, la ducha o el inodoro antes de acostarte.",
+        "Las bacterias ácido-lácticas y las enzimas naturales presentes en el líquido colonizan el biofilm orgánico y las grasas adheridas a las paredes internas del sifón, digiriéndolas de forma biológica sin corroer tuberías de PVC ni contaminar aguas residuales como hacen los desatascadores cáusticos."
+      ],
+      "callout": {
+        "label": "Nota sobre el Color y Olor",
+        "text": "El color del líquido varía del amarillo ámbar al marrón oscuro según lo que hayas echado (posos de café o remolacha lo oscurecen). Su olor normal es agrio/avinagrado; si huele a alcantarilla, deséchalo por el desagüe y añade más salvado al cubo."
+      }
+    },
+    {
+      "id": "uso-en-compostador-exterior",
+      "heading": "Aprovechamiento como acelerador en pilas de compost secas",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes un compostador de jardín lleno de hojas secas o cartón que tarda en arrancar, diluye el líquido Bokashi al 1:20 en una regadera y empapa las capas secas mientras volteas la pila. Aportarás humedad e inóculo microbiano de forma gratuita."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es normal que mi cubo Bokashi no suelte nada de líquido las dos primeras semanas?",
+      "answer": "Sí, es completamente normal si echas restos secos o poca fruta jugosa, o si usas abundante salvado o papel absorbente en el fondo. El sistema funciona igual de bien aunque no drene gota."
+    },
+    {
+      "question": "¿Sirve el líquido Bokashi para orquídeas o cactus?",
+      "answer": "En cactus y suculentas es mejor evitarlo porque aporta humedad y materia orgánica fermentable que puede favorecer pudriciones. En orquídeas puede usarse muy diluido (1:250) muy de tarde en tarde."
+    },
+    {
+      "question": "¿Puedo mezclar el líquido Bokashi con humus líquido de lombriz?",
+      "answer": "Es preferible alternarlos en semanas distintas; el lixiviado de humus tiene pH neutro (~7) y el té Bokashi tiene pH ácido (~3,8), por lo que aplicarlos por separado respeta mejor la microbiología de cada uno."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadoras-bokashi-cocina",
+    "mejores-cubos-compost-encimera-filtro-carbon",
+    "skaza-bokashi-organko-2-opiniones",
+    "hozelock-bokashi-kitchen-composter-16l"
+  ]
+}

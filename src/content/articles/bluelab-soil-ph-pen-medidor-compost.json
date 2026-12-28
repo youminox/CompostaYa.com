@@ -1,0 +1,217 @@
+{
+  "id": 137,
+  "slug": "bluelab-soil-ph-pen-medidor-compost",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "termometros-medidores-compost",
+  "title": "Bluelab Soil pH Pen: Análisis del Medidor Digital Profesional",
+  "metaDescription": "Analizamos el electrodo directo de lanza Bluelab Soil pH Pen: medición exacta de pH y temperatura en humus, Bokashi neutralizado y sustratos.",
+  "primaryKeyword": "bluelab soil ph pen",
+  "secondaryKeywords": [
+    "bluelab soil ph pen opiniones",
+    "medidor ph digital sustrato",
+    "bluelab compost amazon",
+    "sonda ph directa tierra"
+  ],
+  "searchIntentSummary": "Reseña comercial del modelo Bluelab Soil pH Pen.",
+  "amazonBrandsModels": [
+    "Bluelab Soil pH Pen",
+    "Hanna Instruments HI98331",
+    "Luster Leaf Rapitest 1835"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Resolución 0,1 pH / ±0,1 pH",
+    "methodOrPhase": "Electrodo vidrio + Unión doble",
+    "cycleOrTemp": "pH 0–14 y Temp. 0–50 °C"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-05",
+  "publishedAt": "2027-02-05",
+  "updatedAt": "2027-02-05",
+  "readTime": "7 min de lectura",
+  "wordCount": 1523,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Bluelab Soil pH Pen es el medidor portátil de referencia para quienes necesitan conocer el pH real de su humus de lombriz, compost maduro o sustratos de cultivo con precisión de laboratorio (±0,1 pH). Su electrodo cónico de inserción directa evita tener que hacer diluciones constantes, pero exige calibración mensual y mantener la punta siempre hidratada en solución KCl.",
+  "comparisonTable": {
+    "caption": "Comparativa de medidores de pH para compost y sustrato",
+    "headers": [
+      "Modelo",
+      "Tecnología",
+      "Precisión pH",
+      "Mide temperatura",
+      "Mantenimiento",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "Bluelab Soil pH Pen",
+        "Electrodo vidrio lanza directa",
+        "±0,1 pH (resolución 0,1)",
+        "Sí (0–50 °C / ATC)",
+        "Calibración pH 4/7 + KCl",
+        "Humus, Bokashi, sustratos técnicos"
+      ],
+      [
+        "Hanna Instruments HI98331",
+        "Sonda directa acero/vidrio",
+        "±0,1 pH / Conductividad",
+        "Sí (sensor integrado)",
+        "Calibración + KCl",
+        "Agronomía, viveros y EC directa"
+      ],
+      [
+        "Luster Leaf Rapitest 1835",
+        "Colorimetría / Cápsulas reactivas",
+        "±0,3–0,5 pH (visual)",
+        "No",
+        "Cero (consumibles cápsulas)",
+        "Pruebas puntuales en compost maduro"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bluelab Soil pH Pen",
+      "badge": "Referencia Profesional",
+      "bestFor": "Cultivadores exigentes, productores de humus, usuarios de Bokashi y té de compost",
+      "capacity": "Rango 0,0–14,0 pH y temperatura 0–50 °C",
+      "method": "Electrodo de lanza directa con doble unión y compensación automática de temperatura",
+      "cycleTime": "Lectura estabilizada en 15–30 segundos",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Cuerpo completamente impermeable (flotante) resistente a salpicaduras de riego",
+        "Capuchón Dibber incluido para perforar el suelo antes de insertar el bulbo de vidrio",
+        "Indicador visual en pantalla cuando requiere nueva calibración (cada 30 días)"
+      ],
+      "pros": [
+        "Exactitud real de ±0,1 pH frente a la imprecisión total de las sondas analógicas baratas",
+        "Mide directamente en el sustrato húmedo o en té de compost líquido",
+        "Compensación automática de temperatura (ATC) para evitar errores térmicos"
+      ],
+      "cons": [
+        "Precio elevado (alrededor de 120–160 € según mercado)",
+        "El bulbo de vidrio es frágil si lo clavas en compost con piedras o ramas sin usar el perforador"
+      ],
+      "analysis": "El Bluelab Soil pH Pen resuelve la mayor frustración de quienes pasan de un medidor analógico de 12 euros a la medición seria: aquí la lectura no oscila por la conductividad ni se queda clavada en 7,0. Su electrodo de vidrio con doble unión de referencia está diseñado específicamente para medios semisólidos ricos en materia orgánica como el humus de lombriz, el compost tamizado o la mezcla de tierra con Bokashi en reposo. Incluye un práctico accesorio perforador (dibber) que se encaja en la punta para abrir primero el hueco en sustratos densos y proteger así el bulbo de vidrio. Además, mide temperatura de forma simultánea y aplica compensación automática (ATC). Su única exigencia es la disciplina del usuario: si dejas secar la punta fuera de su capuchón con solución de almacenamiento KCl o la guardas en agua destilada pura, el electrodo se agotará antes de tiempo.",
+      "queryES": "Bluelab Soil pH Pen medidor",
+      "queryUS": "Bluelab Soil pH Pen"
+    },
+    {
+      "name": "Hanna Instruments HI98331",
+      "badge": "Rival Técnico con EC",
+      "bestFor": "Quienes además del pH o temperatura necesitan medir conductividad eléctrica (sales)",
+      "capacity": "EC 0,00 a 4,00 mS/cm + Temperatura (versión pH directa HI981030)",
+      "method": "Sonda de penetración en acero inoxidable",
+      "cycleTime": "Lectura en 10–20 s",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Sonda robusta metálica de 114 mm pensada para inserción directa en suelo",
+        "Alta precisión de laboratorio portátil marca Hanna Instruments",
+        "Calibración automática en un punto"
+      ],
+      "pros": [
+        "Construcción muy resistente frente a impactos mecánicos",
+        "Permite controlar la salinidad del compost antes de aplicarlo en semilleros"
+      ],
+      "cons": [
+        "El HI98331 mide EC y temperatura (para pH directo de Hanna necesitas el modelo HI981030)",
+        "Precio similar o superior al Bluelab"
+      ],
+      "analysis": "Hanna Instruments es el gran competidor histórico de Bluelab en instrumentación agrícola. Mientras el HI98331 brilla midiendo conductividad eléctrica (EC) directa en el sustrato —un dato clave para saber si un compost de estiércol tiene demasiadas sales solubles—, la línea equivalente para pH de suelo de Hanna (HI981030) compite palmo a palmo con el Bluelab Soil pH Pen. Bluelab suele ser más fácil de encontrar en Amazon con kits de calibración y mantenimiento incluidos.",
+      "queryES": "Hanna Instruments HI98331 medidor suelo",
+      "queryUS": "Hanna Instruments HI98331 Soil Test"
+    },
+    {
+      "name": "Luster Leaf Rapitest 1835",
+      "badge": "Alternativa Económica Fiable",
+      "bestFor": "Usuarios domésticos que solo miden el pH de su compost 3 o 4 veces al año",
+      "capacity": "Kit con cápsulas colorimétricas",
+      "method": "Reacción química colorimétrica en tubo",
+      "cycleTime": "2 minutos por prueba",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "No requiere calibración electrónica ni mantenimiento en KCl",
+        "No se desajusta con el tiempo mientras las cápsulas estén secas",
+        "Lectura visual comparativa de pH 4,5 a 7,5"
+      ],
+      "pros": [
+        "Mucho más fiable que las sondas metálicas analógicas baratas",
+        "Coste muy bajo si solo haces controles estacionales"
+      ],
+      "cons": [
+        "En compost muy oscuro con muchos taninos cuesta distinguir el matiz de color",
+        "Requiere mezclar muestra con agua destilada en el tubo"
+      ],
+      "analysis": "Si el Bluelab Soil pH Pen se sale de tu presupuesto pero no quieres sufrir la imprecisión de los medidores analógicos de agujas, el kit químico Luster Leaf Rapitest 1835 es la alternativa inteligente. Al basarse en reactivos líquidos/en polvo reales, no sufre errores por bolsas de aire ni conductividad. Su única pega en compostaje es que el agua teñida de marrón oscuro puede dificultar la lectura del color; conviene dejar decantar el agua o filtrarla con un filtro de café antes de comparar.",
+      "queryES": "Luster Leaf Rapitest 1835 test ph",
+      "queryUS": "Luster Leaf Rapitest 1835 Digital Soil Test"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-necesitas-precision-real-de-ph-en-compost",
+      "heading": "Cuándo necesitas realmente la precisión del Bluelab Soil pH Pen",
+      "level": 2,
+      "paragraphs": [
+        "En un compostador de jardín convencional bien equilibrado, rara vez necesitas medir el pH a la décima: la naturaleza tampona el proceso cerca de pH 6,8–7,5 al madurar. Sin embargo, existen cuatro escenarios donde un medidor profesional como el Bluelab Soil pH Pen marca la diferencia entre el éxito y quemar un cultivo:",
+        "El primero es el uso de Bokashi enterrado en macetas o bancales: te permite comprobar cuándo ha subido desde pH 4,0 hasta pH 6,2+ antes de plantar. El segundo es la lombricultura intensiva para evitar fugas por acidez (<6,0). El tercero es la preparación de té de compost aireado (AACT) y el cuarto es el cultivo de plantas acidófilas (arándanos, camelias, hortensias) con compost casero."
+      ]
+    },
+    {
+      "id": "como-medir-correctamente-en-compost-y-humus",
+      "heading": "Cómo medir paso a paso sin romper el electrodo de vidrio",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno que destruye un Bluelab Soil pH Pen en la primera semana es clavarlo directamente en una pila de compost duro, seco o lleno de ramitas. El bulbo sensor de la punta es de vidrio fino y no soporta golpes laterales.",
+        "Para medir correctamente, humedece primero la zona del compost o humus con agua limpia (de lluvia o destilada si está muy seco), utiliza el perforador plástico (dibber) incluido para abrir un agujero de 5–8 cm de profundidad y luego introduce el Bluelab con suavidad asegurándote de que el material húmedo envuelve por completo la punta."
+      ],
+      "callout": {
+        "label": "Regla de Oro del KCl",
+        "text": "Nunca guardes el Bluelab en seco ni sumergido en agua destilada o del grifo. El agua pura extrae los iones de referencia del electrodo y lo inutiliza. Mantén siempre unas gotas de solución de almacenamiento KCl dentro del capuchón."
+      }
+    },
+    {
+      "id": "calibracion-y-coste-de-mantenimiento-anual",
+      "heading": "Calibración en 2 puntos y coste real de mantenimiento",
+      "level": 2,
+      "paragraphs": [
+        "El Bluelab avisa en su pantalla LCD con un pequeño icono de verificación cuando han pasado 30 días desde la última calibración. Calibrarlo lleva menos de tres minutos: sumerges la punta limpia en solución tampón pH 7,0, pulsas el botón de calibración, enjuagas, repites en pH 4,0 y listo.",
+        "A la inversión inicial del aparato debes sumar unos 20–25 € al año en sobres o botellas de solución pH 4,0, pH 7,0 y solución de almacenamiento KCl. Es un coste asumible si mides sustratos todas las semanas, pero excesivo si solo lo usarás dos veces al año."
+      ],
+      "bullets": [
+        "Temperatura límite de medición: no lo introduzcas en el núcleo de un compostador termófilo a 60 °C (su rango máximo es 50 °C)."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "¿Vale la pena invertir en el Bluelab Soil pH Pen?",
+    "paragraphs": [
+      "Compra el Bluelab Soil pH Pen si te tomas en serio la calidad técnica de tus sustratos, elaboras té de compost, neutralizas fermentados Bokashi o cultivas especies sensibles al pH como arándanos, cítricos o cannabis/hortalizas de alto rendimiento. Su precisión de ±0,1 pH y su durabilidad cuando se cuida el electrodo en KCl lo convierten en una herramienta definitiva.",
+      "No lo compres si solo quieres saber si tu compostador de jardín está húmedo o seco, o si sabes de antemano que olvidarás calibrarlo cada mes y reponer el líquido del capuchón: en ese caso, un kit de tiras/cápsulas químicas o un medidor de humedad XLUX T10 te darán mejor servicio."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Bluelab Soil pH Pen sirve también para medir líquidos como el té de compost?",
+      "answer": "Sí, al ser un electrodo de pH con compensación térmica funciona perfectamente tanto en sustratos húmedos (humus, tierra, turba) como sumergido directamente en líquidos como té de compost o soluciones nutritivas."
+    },
+    {
+      "question": "¿Puedo usarlo para medir la temperatura de un compostador térmico en fase caliente?",
+      "answer": "No para fase termófila alta. El Bluelab solo soporta hasta 50 °C; si lo metes en un compostador activo a 60–65 °C puedes dañar la unión del electrodo. Para altas temperaturas usa un termómetro de sonda larga de acero."
+    },
+    {
+      "question": "¿Incluye las soluciones de calibración y almacenamiento en la caja?",
+      "answer": "La versión básica suele incluir pequeños sobres de inicio o solución KCl en el capuchón, pero conviene comprar junto con el medidor botellas de solución pH 4,0, pH 7,0 y KCl de mantenimiento para todo el año."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termometros-medidores-humedad-compost",
+    "reotemp-termometro-compost-acero-inoxidable",
+    "por-que-mi-compost-huele-mal-solucion-rapida",
+    "como-eliminar-mosquitas-de-la-fruta-en-el-compost"
+  ]
+}

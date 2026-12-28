@@ -1,0 +1,194 @@
+{
+  "id": 179,
+  "slug": "vermicompostadoras-flujo-continuo-cft",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "vermicompostadoras-lombrices",
+  "title": "Vermicompostadoras de Flujo Continuo (CFT): Ventajas y Top",
+  "metaDescription": "Por qué los sistemas CFT eliminan el trabajo de levantar bandejas pesadas: comparativa de Urban Worm Bag V2, Hungry Bin y opciones transpirables.",
+  "primaryKeyword": "vermicompostadora flujo continuo",
+  "secondaryKeywords": [
+    "sistema cft lombrices",
+    "vermicompostaje flujo continuo",
+    "cosecha inferior humus",
+    "bolsa vermicompostaje"
+  ],
+  "searchIntentSummary": "Guía comercial por arquitectura de flujo continuo (CFT).",
+  "amazonBrandsModels": [
+    "Urban Worm Bag Version 2",
+    "Hungry Bin Flow-Through"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "120 a 200 litros",
+    "methodOrPhase": "Flujo continuo (CFT)",
+    "cycleOrTemp": "Cosecha inferior sin levantar"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-26",
+  "publishedAt": "2027-02-26",
+  "updatedAt": "2027-02-26",
+  "readTime": "7 min de lectura",
+  "wordCount": 1340,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las vermicompostadoras de flujo continuo (CFT, Continuous Flow Through) permiten añadir comida por la parte superior y cosechar humus maduro por la boca inferior sin levantar jamás bandejas de 15 kg ni perturbar a las lombrices. La Urban Worm Bag Version 2 destaca en transpirabilidad y precio compacto en tela técnica, mientras que la Hungry Bin ofrece una tolva rígida de gran capacidad para familias grandes.",
+  "comparisonTable": {
+    "caption": "Comparativa de vermicompostadoras de flujo continuo (CFT) frente a torres de bandejas",
+    "headers": [
+      "Modelo / Sistema",
+      "Material",
+      "Capacidad útil",
+      "Sistema de cosecha",
+      "Ventilación",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Urban Worm Bag Version 2",
+        "Tela Oxford 900D transpirable",
+        "~140 litros",
+        "Cremallera inferior + cordón",
+        "Máxima (360° por tejido)",
+        "€€ / $$"
+      ],
+      [
+        "Hungry Bin Flow-Through",
+        "Plástico rígido cónico",
+        "~160 litros",
+        "Bandeja inferior desmontable",
+        "Tapa ventilada + ranuras",
+        "€€€€ / $$$$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Urban Worm Bag Version 2",
+      "badge": "Ganadora Calidad-Precio CFT",
+      "bestFor": "Hogares de 2 a 4 personas que buscan máxima aireación y cero condensación en interior",
+      "capacity": "140 litros (hasta 2-3 kg/semana)",
+      "method": "Bolsa colgante de flujo continuo",
+      "cycleTime": "Primera cosecha a los 4-5 meses",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Tejido técnico Oxford 900D recubierto de poliuretano transpirable",
+        "Cremallera inferior reforzada con doble cursor y cordón de estrangulamiento",
+        "Estructura tubular metálica desmontable en 10 minutos sin herramientas"
+      ],
+      "pros": [
+        "La transpirabilidad del tejido evita el encharcamiento y el mal olor",
+        "No tienes que levantar bandejas pesadas ni separar lombrices a mano",
+        "Cuesta menos de la mitad que las CFT rígidas de plástico"
+      ],
+      "cons": [
+        "Al evaporar humedad por las paredes requiere revisar el riego semanal en climas secos",
+        "No recoge lixiviado líquido en grifo (el exceso se evapora o se recoge con bandeja)"
+      ],
+      "analysis": "La Urban Worm Bag Version 2 revolucionó el vermicompostaje doméstico al adaptar el concepto de las grandes camas CFT de granja a un formato doméstico de 70 x 70 cm. Gracias a su tejido Oxford 900D transpirable, el oxígeno entra por todo el perímetro de la bolsa, manteniendo un entorno aerobio espectacular donde las lombrices Eisenia fetida se reproducen mucho más rápido que en cajas plásticas cerradas. La versión 2 corrigió las debilidades de la primera generación reforzando las costuras superiores y sustituyendo el cierre inferior por un cordón de tensión previo a la cremallera para soportar el peso del humus maduro. Tras unos 4 o 5 meses de alimentación superior, abres el fondo y cae humus suelto y oscuro prácticamente libre de lombrices, ya que ellas permanecen siempre en los 15 cm superiores comiendo.",
+      "queryES": "Urban Worm Bag Version 2",
+      "queryUS": "Urban Worm Bag Version 2 Worm Composter"
+    },
+    {
+      "name": "Hungry Bin Flow-Through",
+      "badge": "Mejor CFT Rígida de Gran Capacidad",
+      "bestFor": "Familias grandes, huertos escolares o terrazas que procesan hasta 2 kg diarios",
+      "capacity": "160 litros",
+      "method": "Tolva cónica rígida de flujo continuo",
+      "cycleTime": "Primera cosecha a los 4-6 meses",
+      "priceRange": "€€€€ / $$$$",
+      "keySpecs": [
+        "Diseño cónico estrechado hacia abajo que comprime suavemente el humus maduro",
+        "Bandeja colectora inferior con ruedas para sacar bloques completos de humus",
+        "Depósito independiente de lixiviados líquidos integrado en la base"
+      ],
+      "pros": [
+        "Capacidad masiva de procesamiento (hasta 1-2 kg diarios en población plena)",
+        "Cosecha limpísima soltando los cierres de la bandeja inferior",
+        "Plástico grueso ultra duradero apto para porche o garaje"
+      ],
+      "cons": [
+        "Precio muy elevado frente a la Urban Worm Bag o torres de bandejas",
+        "Gran altura (95 cm) y peso cuando está llena"
+      ],
+      "analysis": "Diseñada en Nueva Zelanda, la Hungry Bin Flow-Through es probablemente la vermicompostadora doméstica de plástico rígido más eficiente del mercado. Su secreto es la geometría cónica invertida: a medida que el humus baja por gravedad hacia la base más estrecha, se compacta ligeramente lo justo para que las lombrices no quieran descender a esa zona densa y sin comida fresca, migrando automáticamente hacia la superficie amplia. Cuando toca cosechar, sueltas las dos pinzas laterales de la bandeja inferior, la bajas sobre sus guías y retiras varios kilos de humus puro de una sola vez, volviendo a cerrarla en treinta segundos. Incluye además un colector de líquidos separado que evita manchas en el suelo.",
+      "queryES": "Hungry Bin vermicompostadora",
+      "queryUS": "Hungry Bin Flow Through Worm Composter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-el-flujo-continuo-cft",
+      "heading": "Cómo funciona la arquitectura de flujo continuo (CFT) frente a bandejas",
+      "level": 2,
+      "paragraphs": [
+        "En una vermicompostera tradicional de bandejas apilables, cuando quieres cosechar el humus maduro de la bandeja inferior tienes que desmontar toda la torre, levantar tres o cuatro cajas llenas de compost húmedo (que pesan entre 8 y 12 kg cada una) y volver a apilarlas.",
+        "Un sistema de flujo continuo (CFT) invierte esa dinámica utilizando una única cámara vertical profunda. Tú siempre añades comida y cartón por la trampilla superior. Como la lombriz roja californiana vive en los primeros 15 cm superficiales, a medida que sube la columna de material, las lombrices ascienden detrás de la comida nueva y dejan el fondo convertido en humus puro y estable, que se extrae por la base sin tocar la zona activa."
+      ],
+      "bullets": [
+        "Cero interrupción biológica: el núcleo superior sigue comiendo mientras cosechas por debajo.",
+        "Mayor estabilidad térmica gracias al mayor volumen de masa orgánica (140-160 litros)."
+      ]
+    },
+    {
+      "id": "transpirable-de-tela-vs-tolva-rigida-cual-elegir",
+      "heading": "Bolsa de tela transpirable (Urban Worm Bag) vs tolva rígida (Hungry Bin)",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambas comparten el principio de flujo continuo, su comportamiento hídrico es opuesto. La Urban Worm Bag transpira vapor de agua por sus paredes de tela Oxford 900D; eso hace casi imposible que se encharque o huela mal, pero en veranos secos te pedirá pulverizar agua una vez por semana.",
+        "La Hungry Bin, al ser de plástico rígido cerrado, retiene prácticamente toda la humedad de frutas y verduras y drena el sobrante a un colector líquido inferior. Es ideal si echas mucha verdura acuosa y quieres despreocuparte de regar."
+      ],
+      "callout": {
+        "label": "Consejo de Arranque",
+        "text": "En sistemas CFT altos, empieza llenando los primeros 25 cm con abundante cartón húmedo, fibra de coco y papel picado como tapón inicial para que la primera comida no caiga por el fondo."
+      }
+    },
+    {
+      "id": "cuanto-tarda-la-primera-cosecha-en-cft",
+      "heading": "Paciencia inicial: por qué la primera cosecha tarda de 4 a 6 meses",
+      "level": 2,
+      "paragraphs": [
+        "El único punto que sorprende a quienes estrenan una vermicompostera CFT es el tiempo hasta la primera extracción. Al tener una cámara de 50 a 70 cm de profundidad, necesitas acumular material durante cuatro o cinco meses hasta que la columna alcance casi toda la altura y el fondo esté maduro.",
+        "A partir de esa primera cosecha, el sistema entra en régimen continuo: puedes extraer entre 5 y 10 litros de humus tamizado cada mes sin volver a esperar."
+      ]
+    },
+    {
+      "id": "mantenimiento-y-cosecha-limpia-sin-lombrices",
+      "heading": "Cómo cosechar por abajo sin llevarte lombrices en el cubo",
+      "level": 2,
+      "paragraphs": [
+        "Para garantizar que el humus que sale por la parte inferior esté libre de lombrices adultas, asegúrate de mantener una capa fresca de restos en la superficie durante los días previos a la cosecha: el 99 % de la colonia estará arriba alimentándose.",
+        "Coloca un cubo o bandeja bajo la abertura inferior, abre la cremallera (en Urban Worm Bag) o suelta la bandeja (en Hungry Bin) y raspa suavemente los primeros centímetros de humus oscuro que asoman. Si cae alguna lombriz rezagada, simplemente devuélvela arriba."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: cuándo dar el salto a una vermicompostera CFT",
+    "paragraphs": [
+      "Si tienes problemas de espalda, odias desmontar torres de bandejas o generas un volumen constante de restos vegetales cada semana, una vermicompostera de flujo continuo es la arquitectura más cómoda a largo plazo. Eso sí, requiere algo más de espacio en planta (unos 60–75 cm de lado) que una torre compacta de 40 x 40 cm.",
+      "Elige la Urban Worm Bag Version 2 si buscas la mejor relación calidad-precio, máxima oxigenación natural en interior y un formato ligero fácil de desmontar en mudanzas. Opta por la Hungry Bin Flow-Through si tu prioridad es la máxima capacidad de carga diaria en un porche o garaje, la recogida de lixiviado líquido y un chasis rígido indestructible."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Con cuántas lombrices conviene empezar una CFT de 140-160 litros?",
+      "answer": "Se recomienda iniciar con al menos 500 g a 1 kg de lombriz roja californiana (unas 1.000 a 2.000 lombrices) para que procesen la comida al ritmo adecuado desde el primer mes."
+    },
+    {
+      "question": "¿Se puede tener una Urban Worm Bag dentro de un piso o apartamento?",
+      "answer": "Sí. Al transpirar por todas sus paredes no genera olores anaerobios y la tapa superior con cremallera cierra herméticamente frente a mosquitas de la fruta."
+    },
+    {
+      "question": "¿Qué pasa si no sale humus por la cremallera inferior al abrirla?",
+      "answer": "Es normal si el humus inferior se ha compactado ligeramente formando un puente; basta con pasar un palo o pala estrecha en horizontal por la abertura inferior para desprender los primeros 3-5 cm."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-vermicompostadoras-domesticas-lombrices",
+    "plastia-urbalive-vermicompostador-analisis",
+    "worm-factory-360-vermicompostadora-bandejas",
+    "urban-worm-bag-version-2-analisis"
+  ]
+}

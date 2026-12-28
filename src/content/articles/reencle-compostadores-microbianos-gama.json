@@ -1,0 +1,245 @@
+{
+  "id": 249,
+  "slug": "reencle-compostadores-microbianos-gama",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "compostadoras-electricas",
+  "title": "Reencle: Análisis de la Marca Líder en Compostaje Microbiano",
+  "metaDescription": "Todo sobre Reencle: cómo funciona su tecnología aeróbica con microorganismos vivos, recambios ReencleMicrobe, filtros y por qué lidera en pisos.",
+  "primaryKeyword": "reencle compostadores",
+  "secondaryKeywords": [
+    "marca reencle opiniones",
+    "reencle prime vs classic",
+    "reencle microbe recambio",
+    "compostador coreano reencle"
+  ],
+  "searchIntentSummary": "Guía comercial de marca Reencle y su ecosistema.",
+  "amazonBrandsModels": [
+    "Reencle Prime",
+    "Reencle Starter Compost Microbe",
+    "Reencle Carbon Filter"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "1 kg residuos/día (14 L)",
+    "methodOrPhase": "Fermentación aeróbica viva",
+    "cycleOrTemp": "24 horas continuas / 28 dB"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-02",
+  "publishedAt": "2027-04-02",
+  "updatedAt": "2027-04-02",
+  "readTime": "7 min de lectura",
+  "wordCount": 1340,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Reencle se diferencia de las deshidratadoras eléctricas (como Lomi o FoodCycler) porque no cocina ni seca los restos: mantiene un lecho vivo de microorganismos termófilos (ReencleMicrobe) a temperatura templada con agitación continua y flujo de aire, generando compost biológico real en 24 horas. Su modelo estrella, Reencle Prime (14 litros), admite carga continua sin esperar fin de ciclo, funciona a apenas 28 dB y solo requiere renovar el filtro de carbón cada 6–12 meses.",
+  "comparisonTable": {
+    "caption": "Ecosistema Reencle: equipo principal, consumibles y comparativa frente a deshidratadoras",
+    "headers": [
+      "Producto / Elemento",
+      "Función",
+      "Capacidad / Duración",
+      "Consumo / Frecuencia",
+      "Rol en el sistema"
+    ],
+    "rows": [
+      [
+        "Reencle Prime",
+        "Compostador microbiano continuo",
+        "Cámara de 14 L (hasta 1 kg/día)",
+        "~1,2 kWh/día (28 dB)",
+        "Unidad principal de cocina"
+      ],
+      [
+        "Reencle Starter Compost Microbe",
+        "Inóculo inicial de bacterias y levaduras",
+        "Bolsa de arranque (~800 g)",
+        "1 vez al estrenar (se autorregenera)",
+        "Crea el lecho biológico vivo"
+      ],
+      [
+        "Reencle Carbon Filter",
+        "Cartucho de carbón activo anti-olor",
+        "Vida útil 6–12 meses",
+        "Reemplazo semestral/anual",
+        "Filtración de gases de salida"
+      ],
+      [
+        "Pela Lomi Classic (referencia rival)",
+        "Deshidratadora por lotes",
+        "Cubeta de 3 L por ciclo",
+        "Solo al pulsar ciclo (~4–20 h)",
+        "Alternativa de secado rápido"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Reencle Prime",
+      "badge": "Ganador en pisos",
+      "bestFor": "Hogares de 1 a 4 personas que generan restos a diario y buscan compost vivo sin olores",
+      "capacity": "14 litros totales (procesa hasta 1 kg de restos al día)",
+      "method": "Digestión microbiana aeróbica con palas lentas y calefacción controlada",
+      "cycleTime": "24 horas en régimen continuo (añades restos en cualquier momento)",
+      "priceRange": "€€€€ / $$$$",
+      "keySpecs": [
+        "Sensor óptico de apertura manos libres en el frontal inferior",
+        "Nivel sonoro ultrasilencioso de 28 dB (más bajo que una nevera)",
+        "Sistema de triple filtración con carbón activo y catalizador UV/malla"
+      ],
+      "pros": [
+        "Permite abrir y echar restos en cualquier momento sin interrumpir ciclos",
+        "Produce compost oscuro y microbiano auténtico, no comida seca molida",
+        "No tienes que vaciarlo tras cada uso: la pala sigue reduciendo el volumen durante semanas"
+      ],
+      "cons": [
+        "Inversión inicial alta y tamaño mayor que un cubo de encimera pequeño",
+        "No tritura huesos duros ni cáscaras leñosas gruesas (aguacate, nueces)"
+      ],
+      "analysis": "El Reencle Prime resolvió el mayor inconveniente de las compostadoras eléctricas convencionales: tener que esperar 6 o 12 horas con la tapa bloqueada mientras acumulas restos de la siguiente comida en un bol aparte. En Reencle, el reactor permanece encendido en modo continuo manteniendo una colonia de microorganismos extremófilos (capaces de tolerar cierta sal y acidez de cocina) a temperatura óptima y con aireación constante. Cada vez que pelas una manzana o limpias verduras, pasas el pie por el sensor, abres la tapa y los restos desaparecen bajo el sustrato en cuestión de horas, reduciendo su volumen hasta en un 90 %. Solo cuando el nivel supera la marca máxima coges una pala y retiras el excedente de compost ya digerido, dejando siempre la base viva para seguir trabajando.",
+      "queryES": "Reencle Prime compostador",
+      "queryUS": "Reencle Prime Food Waste Composter"
+    },
+    {
+      "name": "Reencle Starter Compost Microbe",
+      "badge": "Inóculo esencial",
+      "bestFor": "Arranque inicial del Reencle o reinicio si la colonia muere por error de uso",
+      "capacity": "Bolsa de sustrato activador (~800 g)",
+      "method": "Consorcio microbiano Patentado (Bacillus y levaduras termotolerantes)",
+      "cycleTime": "Activación inicial en 24 horas con agua",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Incluido con la compra de un Reencle Prime nuevo",
+        "Se autorreproduce indefinidamente si respetas la línea mínima al vaciar",
+        "Mezclado con soporte vegetal poroso que retiene aireación"
+      ],
+      "pros": [
+        "No es un consumible semanal como los polvos de deshidratadoras",
+        "Arranca rápido con olor suave a tierra húmeda o pan tostado"
+      ],
+      "cons": [
+        "Si viertes lejía, mucho aceite frito o dejas la máquina desenchufada semanas húmeda, toca comprar recambio"
+      ],
+      "analysis": "El secreto técnico de Reencle reside en su bolsa de arranque ReencleMicrobe. A diferencia de los pods enzimáticos de otras marcas que debes comprar para cada tanda, este consorcio bacteriano permanece vivo dentro del tambor mes tras mes. Al vaciar el exceso de compost maduro, siempre dejas el volumen mínimo marcado en el interior de la cubeta; esa masa actúa como 'masa madre' que inocula automáticamente los restos frescos que añadas al día siguiente. Tener una bolsa de repuesto solo es necesario si alguna vez cometes un error grave de mantenimiento (como apagar el equipo en vacaciones con el sustrato empapado) y quieres reiniciar desde cero.",
+      "queryES": "Reencle Starter Compost Microbe",
+      "queryUS": "Reencle Compost Starter Microbe"
+    },
+    {
+      "name": "Reencle Carbon Filter",
+      "badge": "Mantenimiento semestral",
+      "bestFor": "Mantener el aire de la cocina 100 % libre de olores durante todo el año",
+      "capacity": "Cartucho de larga duración (6 a 12 meses)",
+      "method": "Carbón activo de alta densidad en módulo cerrado",
+      "cycleTime": "Sustitución rápida sin herramientas",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Encaje directo en la parte trasera del Reencle Prime",
+        "Trabaja en conjunto con el sistema interno de eliminación de olores",
+        "Vida útil mucho mayor que los filtros de espuma de cubos normales"
+      ],
+      "pros": [
+        "Cambio muy espaciado (entre 6 y 12 meses según carga)",
+        "Mantiene la cocina neutra incluso al digerir restos cocinados o pescado suave"
+      ],
+      "cons": [
+        "Precio del cartucho original superior al de filtros genéricos"
+      ],
+      "analysis": "El filtro trasero de carbón activo es prácticamente el único mantenimiento periódico real que exige un Reencle Prime. Mientras el ventilador interior extrae el vapor de agua generado durante la digestión microbiana, el cartucho retiene cualquier resto de compuestos volátiles antes de devolver el aire a la cocina. En hogares que procesan sobre todo fruta y verdura dura cerca del año completo; si sueles añadir restos cocinados con especias o cebolla, conviene cambiarlo cada 6 meses para conservar la neutralidad total.",
+      "queryES": "Reencle filtro carbon recambio",
+      "queryUS": "Reencle Replacement Carbon Filter"
+    },
+    {
+      "name": "Pela Lomi Classic (referencia rival)",
+      "badge": "Alternativa de encimera",
+      "bestFor": "Cocinas pequeñas con poco espacio en el suelo que prefieren funcionamiento por ciclos",
+      "capacity": "3 litros por tanda",
+      "method": "Deshidratación térmica y trituración",
+      "cycleTime": "4 a 20 horas por lote",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Tamaño compacto para colocar sobre la encimera junto a la cafetera",
+        "Solo consume electricidad cuando activas un ciclo",
+        "Produce polvo seco almacenable durante meses"
+      ],
+      "pros": [
+        "Ocupa menos superficie que el Reencle Prime",
+        "Precio de compra inicial más bajo"
+      ],
+      "cons": [
+        "No puedes añadir restos a mitad de ciclo",
+        "El resultado es alimento seco triturado, no compost biológicamente activo"
+      ],
+      "analysis": "Frente al enfoque continuo de Reencle, el Pela Lomi juega en otra liga: es más compacto para encimeras pequeñas y cuesta menos al comprarlo, pero exige gestionar ciclos cerrados, vaciar la cubeta cada día o dos y recargar perlas de carbón con mayor frecuencia.",
+      "queryES": "Pela Lomi Classic",
+      "queryUS": "Pela Lomi Classic"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tecnologia-coreana-de-microorganismos-vivos",
+      "heading": "Cómo funciona la digestión aeróbica de Reencle sin secar la comida",
+      "level": 2,
+      "paragraphs": [
+        "Reencle nació en Corea del Sur, un país con regulación estricta sobre residuos alimentarios en apartamentos donde secar basura no siempre resuelve el problema biológico. Su cámara interior combina tres variables controladas por microprocesador: temperatura templada-cálida constante, agitación lenta continua mediante palas de acero y un flujo de aire calculado.",
+        "Gracias a esa combinación, los microorganismos del lecho descomponen proteínas, hidratos y celulosa blanda mediante respiración aeróbica real, liberando vapor de agua limpio y CO₂ en lugar de tostar los alimentos. El resultado es un sustrato oscuro, suelto y con microbiota activa que se comporta mucho mejor al mezclarlo con tierra de macetas."
+      ],
+      "bullets": [
+        "Carga continua 24/7: echas los restos cuando cocinas sin esperar a que termine ningún programa.",
+        "Silencio real de 28 dB: imperceptible en cocinas abiertas al salón.",
+        "Menor gasto en consumibles a largo plazo al no requerir sobres por cada ciclo."
+      ]
+    },
+    {
+      "id": "que-puedes-echar-y-que-esta-prohibido-en-reencle",
+      "heading": "Qué admite Reencle y qué debes dejar fuera de la cámara",
+      "level": 2,
+      "paragraphs": [
+        "Al digerir mediante bacterias y no mediante cuchillas trituradoras de alta fuerza, Reencle admite restos cotidianos que estarían prohibidos en un vermicompostador de lombrices, como pequeñas porciones de comida cocinada, pan, arroz, pasta, fruta, verdura, posos de café e incluso pequeñas raspas de pescado o restos tiernos de carne sin hueso.",
+        "Sin embargo, las palas lentas están diseñadas para mezclar, no para moler piedra. Huesos grandes de ternera o pollo, conchas de marisco, huesos de aguacate o melocotón y cáscaras muy duras pueden trabar o forzar el motor de giro. También conviene evitar verter aceites líquidos en cantidad o exceso de líquidos caldosos de golpe."
+      ],
+      "callout": {
+        "label": "Equilibrio de humedad",
+        "text": "Si añades mucha sandía, melón o sopa escurrida y ves el lecho pastoso, pulsa el modo 'Dry' (Secado) durante unas horas o añade un puñado de pan duro o cartón limpio picado."
+      }
+    },
+    {
+      "id": "consumo-electrico-y-curado-del-compost-saliente",
+      "heading": "Consumo eléctrico real y cómo aplicar el compost saliente en plantas",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de una deshidratadora que trabaja con picos de resistencia de 500 W durante horas, Reencle mantiene un consumo bajo continuo que ronda los 1 a 1,3 kWh diarios según la temperatura ambiente y la humedad de lo que eches. En la factura eléctrica mensual equivale aproximadamente a tener un pequeño electrodoméstico eficiente encendido.",
+        "Cuando extraes el exceso de compost tras varias semanas de uso, aunque ya está biológicamente transformado, sigue siendo un abono muy concentrado y algo salino si procesaste comida cocinada. Para no quemar raíces delicadas en macetas, mézclalo siempre en proporción 1:4 o 1:5 con tierra o sustrato universal y deja reposar la mezcla una o dos semanas antes de trasplantar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo merece la pena elegir Reencle frente a otras marcas",
+    "paragraphs": [
+      "Reencle es la compra más lógica si vives en un piso urbano sin jardín, cocinas a diario y quieres olvidarte de bajar bolsas orgánicas o lidiar con lombrices, pero valoras obtener un compost biológico real en lugar de comida deshidratada. Su capacidad de 14 litros y la posibilidad de abrir la tapa en cualquier momento (gracias al sensor inferior) hacen que la experiencia diaria sea prácticamente idéntica a usar un cubo normal de cocina.",
+      "El único freno real es su precio de compra inicial y su volumen físico (similar al de un cubo de basura estrecho de suelo o un rincón amplio de encimera). Si tienes una cocina diminuta donde solo cabe un aparato de 25 cm o generas muy pocos restos a la semana, una deshidratadora compacta como Lomi Classic será más fácil de ubicar; pero para familias de 2 a 4 personas que priorizan silencio, comodidad continua y bajo coste en recambios a varios años vista, Reencle Prime lidera la categoría."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto tarda en hacer compost el Reencle Prime?",
+      "answer": "Los restos blandos de fruta y verdura se descomponen e integran en el lecho en unas 24 horas. El sustrato excedente se va retirando cada pocas semanas cuando alcanza la línea máxima de la cubeta."
+    },
+    {
+      "question": "¿Hay que comprar el polvo ReencleMicrobe cada mes?",
+      "answer": "No. La bolsa de arranque se usa una sola vez al estrenar la máquina. Los microorganismos siguen vivos y reproduciéndose en la base que dejas dentro tras cada vaciado parcial."
+    },
+    {
+      "question": "¿Huele mal el Reencle dentro de la cocina?",
+      "answer": "En funcionamiento normal con el filtro de carbón en buen estado no desprende mal olor en la cocina; al abrir la tapa se percibe un aroma suave a tierra húmeda o café tostado. Solo huele agrio si se inunda de líquido sin secarlo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadoras-electricas-cocina",
+    "pela-lomi-compostadora-electrica-opiniones",
+    "reencle-prime-compostador-microbiano-analisis",
+    "mejores-compostadoras-domesticas-casa-piso-jardin"
+  ]
+}

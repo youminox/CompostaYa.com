@@ -1,0 +1,220 @@
+{
+  "id": 177,
+  "slug": "termocompostadores-aislados-jardin-thermolen",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "compostadores-jardin",
+  "title": "Termocompostadores Aislados de Jardín: Mejores Modelos",
+  "metaDescription": "Comparamos los termocompostadores con paredes aislantes de espuma que aceleran la descomposición a 60 °C y evitan que la pila se congele en invierno.",
+  "primaryKeyword": "termocompostador jardin aislado",
+  "secondaryKeywords": [
+    "mejor termocompostador",
+    "compostador termico jardin",
+    "compostador rapido exterior",
+    "thermolen compost"
+  ],
+  "searchIntentSummary": "Guía comercial por subtipo térmico aislado de jardín.",
+  "amazonBrandsModels": [
+    "Graf Garantia Thermo-King 400L",
+    "Prosperplast Thermoquick 400L",
+    "AL-KO K390"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "390 a 400 litros",
+    "methodOrPhase": "Pared aislada Thermolen/EPP",
+    "cycleOrTemp": "50 a 65 °C en núcleo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-25",
+  "publishedAt": "2027-02-25",
+  "updatedAt": "2027-02-25",
+  "readTime": "7 min de lectura",
+  "wordCount": 1350,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los termocompostadores aislados de jardín utilizan paredes celulares de polipropileno espumado (como el Thermolen alemán) para retener el calor generado por las bacterias y sostener entre 50 °C y 65 °C incluso en días fríos. Esto higieniza semillas de malas hierbas y acelera la obtención de compost maduro a 6–10 semanas, destacando el Graf Garantia Thermo-King 400L como líder de durabilidad y aislamiento.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores termocompostadores aislados de jardín (390-400 L)",
+    "headers": [
+      "Modelo",
+      "Capacidad",
+      "Material aislante",
+      "Ventilación regulable",
+      "Montaje",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Graf Garantia Thermo-King 400L",
+        "400 L",
+        "Thermolen espumado UV",
+        "Sí (dial verano/invierno)",
+        "Easy-Lock sin herramientas",
+        "€€€ / $$$"
+      ],
+      [
+        "Prosperplast Thermoquick 400L",
+        "400 L",
+        "PP reforzado con nervios",
+        "Ranuras fijas perimetrales",
+        "Encastre rápido",
+        "€€ / $$"
+      ],
+      [
+        "AL-KO K390",
+        "390 L",
+        "Polipropileno reciclado grueso",
+        "Aireación lateral optimizada",
+        "Clic modular",
+        "€€ / $$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Graf Garantia Thermo-King 400L",
+      "badge": "Ganador en Aislamiento Real",
+      "bestFor": "Jardines de clima continental o frío que buscan fase termófila rápida todo el año",
+      "capacity": "400 litros",
+      "method": "Termocompostador de pared espumada",
+      "cycleTime": "6-10 semanas en verano",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Fabricado en Alemania en Thermolen (polipropileno celular con microburbujas aislantes)",
+        "Tapa de dos hojas con regulador mecánico de ventilación verano/invierno",
+        "Sistema de montaje Easy-Lock sin tornillos en menos de 5 minutos"
+      ],
+      "pros": [
+        "Aislamiento térmico real que conserva el calor nocturno en otoño e invierno",
+        "Doble compuerta inferior amplia para extraer compost cómodamente",
+        "Disponible también en versión de 600 L y 900 L para parcelas grandes"
+      ],
+      "cons": [
+        "Precio superior a los compostadores básicos de pared simple",
+        "No incluye la rejilla metálica inferior anti-roedores (se vende aparte)"
+      ],
+      "analysis": "El Graf Garantia Thermo-King 400L es el referente europeo cuando se habla de termocompostadores domésticos. Su secreto no está solo en el color verde oscuro, sino en la formulación del plástico Thermolen: una estructura celular cerrada llena de microcámaras de aire que frena la pérdida de calor hacia el exterior igual que una nevera portátil, pero a la inversa. En la tapa incorpora una palanca sencilla que abre o restringe el tiro de aire según la estación: más ventilación en verano para evitar sobrecalentamiento y flujo mínimo en invierno para conservar el núcleo por encima de 45 °C. Con 400 litros de volumen, cubre sin problemas los restos de cocina y jardín de una familia de 3 a 5 personas.",
+      "queryES": "Graf Garantia Thermo-King 400L",
+      "queryUS": "Graf Thermo-King Composter 400L"
+    },
+    {
+      "name": "Prosperplast Thermoquick 400L",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Presupuestos ajustados en climas templados que buscan 400 L de gran volumen",
+      "capacity": "400 litros",
+      "method": "Compostador térmico cerrado",
+      "cycleTime": "8-12 semanas",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "400 litros con huella compacta (80 x 80 x 95 cm)",
+        "Sistema de goteo integrado en la tapa para redistribuir condensación",
+        "Doble trampilla inferior con cierre de pestillo"
+      ],
+      "pros": [
+        "Cuesta notablemente menos que el Graf Thermo-King con los mismos 400 L",
+        "Orificios laterales bien distribuidos que evitan zonas anaerobias",
+        "Plástico ligero muy fácil de montar por una sola persona"
+      ],
+      "cons": [
+        "Paredes de polipropileno estándar (menos aislamiento celular que el Thermolen)",
+        "Las bisagras de la tapa requieren trato suave si hace viento fuerte"
+      ],
+      "analysis": "El Prosperplast Thermoquick 400L compite en el segmento de los 400 litros apostando por un precio muy agresivo sin renunciar a detalles prácticos. Aunque no emplea espuma celular gruesa como el Graf Thermo-King, su diseño cerrado en color negro/verde oscuro absorbe bien la radiación solar y mantiene la humedad interna gracias a los relieves bajo la tapa que devuelven el vapor condensado hacia el centro de la pila. En zonas de inviernos suaves o mediterráneos ofrece un rendimiento excelente por la mitad de presupuesto.",
+      "queryES": "Prosperplast Thermoquick 400L",
+      "queryUS": "Prosperplast Thermoquick 400L Composter"
+    },
+    {
+      "name": "AL-KO K390",
+      "badge": "Más Fácil de Montar",
+      "bestFor": "Jardines medianos que valoran paredes firmes y ventilación cruzada equilibrada",
+      "capacity": "390 litros",
+      "method": "Compostador cerrado modular",
+      "cycleTime": "8-12 semanas",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Capacidad de 390 L con base cuadrada estable de 77 x 77 cm",
+        "Paredes laterales acanaladas que aportan rigidez frente a deformaciones",
+        "Amplia apertura superior con tapa abatible con tope de viento"
+      ],
+      "pros": [
+        "Acabado sólido de marca alemana de jardinería a precio intermedio",
+        "Buena circulación de aire lateral sin resecar el borde exterior",
+        "Fácil extracción inferior con pala plana"
+      ],
+      "cons": [
+        "Aislamiento térmico moderado en comparación con Thermolen",
+        "Disponibilidad más intermitente en Amazon frente a Graf o Prosperplast"
+      ],
+      "analysis": "El AL-KO K390 se sitúa a medio camino entre los modelos económicos de gran superficie y el Graf Thermo-King. Con 390 litros de volumen y una altura cómoda de 105 cm, permite llenar la pila en capas ordenadas y airearla con un aireador de manivela sin agacharse demasiado. Sus paneles acanalados resisten bien la presión lateral del compost húmedo y cuentan con ranuras de aireación estratégicas que mantienen el flujo de oxígeno constante.",
+      "queryES": "AL-KO K390 compostador",
+      "queryUS": "AL-KO K390 Composter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-el-aislamiento-en-un-termocompostador",
+      "heading": "Cómo funciona el aislamiento térmico y por qué acelera el compostaje",
+      "level": 2,
+      "paragraphs": [
+        "El calor en un compostador no viene del sol, sino de la respiración metabólica de millones de bacterias termófilas que descomponen nitrógeno y carbono. El problema de las pilas abiertas o los cubos de plástico fino (1,5–2 mm) es que ese calor se escapa al aire en cuanto cae la noche.",
+        "Un termocompostador aislado —especialmente los fabricados en Thermolen celular como el Graf Thermo-King— actúa como un abrigo térmico alrededor de la pila. Al frenar la pérdida de calor por las paredes, el núcleo alcanza los 55–65 °C con menos volumen de restos y permanece activo varias semanas más durante el otoño y el invierno."
+      ],
+      "bullets": [
+        "A 55–60 °C durante 3 días consecutivos se destruyen la mayoría de semillas de malas hierbas y patógenos de jardín.",
+        "Permite reducir el ciclo completo de 6–9 meses a unas 6–12 semanas en condiciones equilibradas."
+      ]
+    },
+    {
+      "id": "reglas-para-alcanzar-60-grados-en-casa",
+      "heading": "Cómo llenar un termocompostador para alcanzar 60 °C reales",
+      "level": 2,
+      "paragraphs": [
+        "Tener un termocompostador aislado no garantiza calor por sí solo si echas un puñado de peladuras cada tres días: la masa se enfriará antes de arrancar. Para activar una fase termófila real, acumula material suficiente para llenar al menos la mitad del cubo (unos 150–200 litros) en un periodo corto de una semana.",
+        "Alterna capas de 10 cm de material marrón seco triturado (hojas picadas, cartón, viruta) con capas de 10 cm de material verde rico en nitrógeno (césped fresco, restos de verdura, posos de café) regando ligeramente cada capa hasta lograr un 50 % de humedad."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Instala el termocompostador directamente sobre tierra desnuda o césped (nunca sobre cemento) para que las lombrices suban cuando la pila se enfríe en la fase de maduración."
+      }
+    },
+    {
+      "id": "proteccion-base-y-mantenimiento-estacional",
+      "heading": "Base anti-roedores y ajuste de ventilación según la estación",
+      "level": 2,
+      "paragraphs": [
+        "El ambiente tibio y protegido de un termocompostador resulta muy atractivo para topillos y ratones en invierno. Si vives cerca de campos o zonas rurales, coloca una rejilla metálica galvanizada de cuadro inferior a 10–12 mm bajo la base antes de empezar a llenarlo.",
+        "Recuerda también revisar la tapa al cambiar de estación: en invierno cierra parcialmente las entradas superiores para retener calor; en verano ábrelas al máximo y vigila que la humedad no baje del 45 %."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: qué termocompostador aislado elegir para tu jardín",
+    "paragraphs": [
+      "El criterio decisivo entre estos modelos es el clima de tu zona y el grosor real del aislamiento. Si vives en zonas con heladas frecuentes, montaña o inviernos largos, el Graf Garantia Thermo-King 400L amortiza su precio extra gracias a sus paredes de Thermolen celular espumado y su regulador de ventilación estacional.",
+      "Si tu jardín está en clima templado o mediterráneo donde rara vez hiela durante el día, el Prosperplast Thermoquick 400L o el AL-KO K390 te darán los mismos 400 litros de volumen térmico cerrado por bastante menos dinero. En cualquier caso, evita bajar de 350–400 litros en modelos estáticos de jardín: es el volumen mínimo necesario para sostener temperaturas termófilas estables."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Hace falta echar aceleradores químicos en un termocompostador?",
+      "answer": "No es obligatorio. Si respetas la proporción 2:1 o 3:1 entre marrón y verde, mantienes 50 % de humedad y añades una palada de tierra de jardín o compost maduro entre capas, las bacterias naturales arrancan solas."
+    },
+    {
+      "question": "¿Puedo poner un termocompostador al sol directo todo el día?",
+      "answer": "En climas frescos del norte le viene muy bien el sol. En zonas muy calurosas de verano (> 35 °C) conviene situarlo en semisombra para que no se reseque demasiado rápido la capa superior."
+    },
+    {
+      "question": "¿Cómo saco el compost del fondo sin desmontar el aparato?",
+      "answer": "Abriendo las compuertas inferiores situadas en la base y usando una pala corta o azada de mano. Al retirar el abono oscuro del fondo, las capas superiores descienden por gravedad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadores-jardin-exterior",
+    "graf-garantia-thermo-king-compostador-termico",
+    "keter-mega-composter-650l-analisis",
+    "prosperplast-compogreen-380l-analisis"
+  ]
+}

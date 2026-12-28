@@ -1,0 +1,255 @@
+{
+  "id": 163,
+  "slug": "vermicompostadoras-verticales-bandejas-piso",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "vermicompostadoras-lombrices",
+  "title": "Vermicompostadoras Verticales de Bandejas para Apartamento",
+  "metaDescription": "Comparativa de torres de 2 a 6 bandejas apilables que ocupan menos de 0,25 m² y permiten cosechar humus puro migrando las lombrices hacia arriba.",
+  "primaryKeyword": "vermicompostadora bandejas piso",
+  "secondaryKeywords": [
+    "torre lombrices piso",
+    "vermicompostera apilable",
+    "lombricompostera departamento",
+    "bandejas humus lombriz"
+  ],
+  "searchIntentSummary": "Guía comercial por subtipo vertical apilable para apartamentos.",
+  "amazonBrandsModels": [
+    "Plastia Urbalive Worm Farm",
+    "Worm Factory 360",
+    "VermiHut Plus 5-Tray",
+    "WormBox Modular 4 Bandejas"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "40 a 75 L (2-6 bandejas)",
+    "methodOrPhase": "Migración vertical",
+    "cycleOrTemp": "15 a 25 °C interior"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-18",
+  "publishedAt": "2027-02-18",
+  "updatedAt": "2027-02-18",
+  "readTime": "8 min de lectura",
+  "wordCount": 1490,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las vermicompostadoras verticales de bandejas apilables son la solución más limpia para producir humus de lombriz en un apartamento ocupando menos de 0,25 m² de suelo. Funcionan por migración ascendente: cuando llenas una bandeja, colocas la siguiente encima con comida fresca y las lombrices suben solas por los orificios, dejando abajo humus listo para cosechar sin olor.",
+  "comparisonTable": {
+    "caption": "Comparativa de las mejores vermicompostadoras verticales de bandejas para piso",
+    "headers": [
+      "Modelo",
+      "Bandejas incluidas",
+      "Huella en suelo",
+      "Grifo de lixiviado",
+      "Ventilación",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Plastia Urbalive Worm Farm",
+        "2 (+ ampl. opcional)",
+        "50 x 38 cm",
+        "Sí (con malla anti-ahogo)",
+        "Canales en tapa",
+        "€€€ / $$$"
+      ],
+      [
+        "Worm Factory 360",
+        "4 (ampliable a 8)",
+        "46 x 46 cm",
+        "Sí (con escalera rescate)",
+        "Termo-sifón en tapa",
+        "€€€ / $$$"
+      ],
+      [
+        "VermiHut Plus 5-Tray",
+        "5 bandejas",
+        "40 x 40 cm",
+        "Sí + placa anti-lombrices",
+        "Rejilla en M-Board",
+        "€€ / $$"
+      ],
+      [
+        "WormBox Modular 4 Bandejas",
+        "4 (ampliable a 6)",
+        "43 x 43 cm",
+        "Sí",
+        "Orificios laterales",
+        "€€€ / $$$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Plastia Urbalive Worm Farm",
+      "badge": "Mejor Diseño para Interior",
+      "bestFor": "Cocinas y salones de diseño donde la estética importa tanto como el humus",
+      "capacity": "2 bandejas de 20 L (ampliable)",
+      "method": "Torre apilable con patas de madera",
+      "cycleTime": "3-4 meses por bandeja",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Diseño premiado de Jiří Pelcl con patas de madera maciza de haya",
+        "Tapa sellada con ranuras ocultas que evita mosquitas de la fruta",
+        "Incluye rastrillo, pala pequeña y tejido filtrante en la base"
+      ],
+      "pros": [
+        "Aspecto de mueble nórdico que no desentona en la cocina",
+        "Bandejas suaves fáciles de lavar y sin rebabas cortantes",
+        "Excelente estanqueidad contra malos olores"
+      ],
+      "cons": [
+        "Solo incluye 2 bandejas de serie (conviene comprar una 3ª para hogares de 3-4 personas)",
+        "Precio superior frente a torres básicas de plástico reciclado"
+      ],
+      "analysis": "La Plastia Urbalive Worm Farm demuestra que tener lombrices dentro de casa no implica ocultar un cubo industrial en el armario. Fabricada en República Checa con plástico resistente y cuatro patas torneadas de madera, mide apenas 50 x 38 cm de planta. Su mayor virtud técnica reside en la geometría de los bordes: las bandejas encajan con precisión milimétrica, impidiendo que las moscas del vinagre (Drosophila) entren a poner huevos o que las lombrices escapen por las juntas. De serie viene con dos bandejas de trabajo más el depósito colector con grifo, suficiente para una o dos personas. Para familias de tres o más miembros resulta muy recomendable añadir una bandeja extra para dar tiempo a que el humus inferior madure por completo antes de cosechar.",
+      "queryES": "Plastia Urbalive Worm Farm",
+      "queryUS": "Urbalive Worm Farm Composter"
+    },
+    {
+      "name": "Worm Factory 360",
+      "badge": "Referencia Histórica Modular",
+      "bestFor": "Hogares de 2 a 5 personas que quieren escalar capacidad hasta 8 bandejas",
+      "capacity": "4 bandejas (ampliable a 8)",
+      "method": "Torre térmica apilable",
+      "cycleTime": "2-3 meses por bandeja",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Escala de ampliación líder hasta 8 bandejas apiladas",
+        "Tapa con efecto termosifón que expulsa exceso de humedad",
+        "Escalera moldeada en el depósito inferior para que las lombrices trepen"
+      ],
+      "pros": [
+        "Incluye kit de inicio completo (termómetro, rastrillo, bloque de coco)",
+        "Muy fácil encontrar bandejas de repuesto en Amazon",
+        "Base robusta cuadrada muy estable incluso con 6 niveles"
+      ],
+      "cons": [
+        "Estética puramente funcional en plástico negro, verde o terracota",
+        "Si se sobrealimenta, el depósito inferior acumula restos finos"
+      ],
+      "analysis": "La Worm Factory 360 es el estándar norteamericano en vermicompostadoras de bandejas desde hace más de una década. Su arquitectura cuadrada de 46 x 46 cm ofrece una superficie de trabajo generosa para alojar entre 1.500 y 3.000 lombrices rojas californianas (Eisenia fetida). Incluye cuatro bandejas perforadas de serie y admite hasta ocho, aunque en la práctica cinco o seis niveles marcan el límite cómodo para que el peso no aplaste el humus inferior. Un acierto de diseño es la rampa texturizada en la bandeja colectora de lixiviados, que permite a las lombrices caídas subir de nuevo a la bandeja activa sin ahogarse. Su tapa incorpora nervaduras de ventilación pasiva que reducen la condensación interna y evitan el exceso de humedad.",
+      "queryES": "Worm Factory 360 vermicompostadora",
+      "queryUS": "Worm Factory 360 Worm Composter"
+    },
+    {
+      "name": "VermiHut Plus 5-Tray",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Quienes buscan 5 bandejas completas desde el primer día sin gastar de más",
+      "capacity": "5 bandejas de trabajo",
+      "method": "Torre compacta de 5 niveles",
+      "cycleTime": "2-3 meses por bandeja",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Incluye 5 bandejas de serie en un tamaño compacto de 40 x 40 cm",
+        "Placa M-Board bajo la tapa para regular humedad y evitar fugas",
+        "Rejilla de seguridad sobre el depósito de lixiviado"
+      ],
+      "pros": [
+        "Mayor número de bandejas por euro invertido",
+        "La placa superior absorbe condensación y calma a las lombrices",
+        "Ocupa poquísimo espacio en balcones estrechos o galerías"
+      ],
+      "cons": [
+        "Plástico ligeramente más delgado que el de la Worm Factory 360",
+        "El grifo requiere apretar bien la junta de goma al montarlo"
+      ],
+      "analysis": "La VermiHut Plus 5-Tray resuelve el principal inconveniente de muchas torres económicas: venir con solo dos o tres bandejas que se quedan cortas al tercer mes. Al entregar cinco bandejas desde el inicio en una huella cuadrada de apenas 40 cm de lado, permite mantener un ciclo continuo holgado para hogares de hasta cuatro personas. Incorpora un detalle técnico muy práctico llamado M-Board bajo la tapa, un tablero poroso y transpirable que absorbe el exceso de vapor y mantiene la oscuridad total, reduciendo el instinto de fuga de las lombrices en sus primeros días. Además, la malla protectora instalada sobre el colector líquido impide que las crías caigan al té de lixiviado.",
+      "queryES": "VermiHut Plus 5 bandejas",
+      "queryUS": "VermiHut Plus 5-Tray Worm Composter"
+    },
+    {
+      "name": "WormBox Modular 4 Bandejas",
+      "badge": "Mejor Opción Europea Reciclada",
+      "bestFor": "Pisos urbanos con reciclaje 100 % sostenible y accesorios integrados",
+      "capacity": "4 bandejas (60 L totales)",
+      "method": "Torre modular de polipropileno reciclado",
+      "cycleTime": "2-3 meses por bandeja",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Fabricada en Francia con plástico 100 % reciclado y reciclable",
+        "Tapa jardinera opcional para cultivar aromáticas encima",
+        "Ruedas integradas en la base para moverla sin esfuerzo al limpiar"
+      ],
+      "pros": [
+        "Las ruedas facilitan desplazar 25 kg de humus húmedo al fregar",
+        "Colores modernos personalizables y excelente ajuste entre módulos",
+        "Disponible en packs con 250 g o 500 g de lombrices en Europa"
+      ],
+      "cons": [
+        "Al añadir la bandeja jardinera superior aumenta el peso total",
+        "Disponibilidad limitada fuera de Europa frente a Worm Factory"
+      ],
+      "analysis": "La WormBox es una de las torres más populares en España y Francia por dos detalles prácticos pensados para apartamentos reales: sus ruedas ocultas en la base y la posibilidad de sustituir la tapa clásica por una bandeja-macetero superior. Quien haya intentado mover una torre llena de humus sabe que supera fácilmente los 20 kg; poder deslizarla suavemente para barrer debajo marca la diferencia en cocinas o terrazas pequeñas. Sus cuatro bandejas ofrecen 60 litros útiles con perforaciones de diámetro equilibrado que facilitan la migración vertical de Eisenia fetida sin que caigan restos grandes al fondo.",
+      "queryES": "WormBox vermicompostador 4 bandejas",
+      "queryUS": "WormBox Modular Worm Composter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-migracion-vertical",
+      "heading": "Cómo funciona la migración vertical por bandejas sin ensuciarte",
+      "level": 2,
+      "paragraphs": [
+        "El principio de una torre de bandejas apilables aprovecha el comportamiento natural de la lombriz roja californiana (Eisenia fetida), que vive y se alimenta en los primeros 15 cm superficiales de materia orgánica. Empiezas trabajando únicamente con la bandeja inferior llena de lecho de fibra de coco o cartón húmedo y tus primeros restos de cocina.",
+        "Cuando esa primera bandeja está llena hasta dos dedos del borde, colocas la segunda bandeja vacía justo encima de forma que su fondo perforado toque el compost inferior. Al depositar comida nueva exclusivamente en la bandeja superior, las lombrices migran hacia arriba en busca de alimento fresco, dejando la bandeja de abajo prácticamente libre de individuos y lista para cosechar."
+      ],
+      "bullets": [
+        "No llenes nunca la torre entera de golpe: trabaja una bandeja cada vez.",
+        "El contacto físico entre el fondo de la bandeja nueva y el material de la antigua es indispensable para que suban."
+      ]
+    },
+    {
+      "id": "gestion-lixiviados-y-ventilacion-en-piso",
+      "heading": "Control de olores, mosquitas y lixiviados dentro del apartamento",
+      "level": 2,
+      "paragraphs": [
+        "Una vermicompostera bien gestionada huele únicamente a tierra húmeda de bosque. El mal olor aparece cuando falta oxígeno o sobra agua, convirtiendo el fondo de la bandeja en una pasta anaerobia. Para evitarlo, añade siempre una parte de material marrón seco (cartón de huevera troceado, papel de cocina sin tintas o fibra de coco) por cada dos partes de restos húmedos de fruta y verdura.",
+        "El grifo inferior sirve para drenar el exceso de líquido que gotea desde las bandejas. Conviene dejar el grifo abierto sobre un frasco o vaciarlo cada semana: si se acumula líquido estancado en el depósito, fermenta y genera olor agrio. En cuanto a las mosquitas de la fruta, basta con enterrar siempre los restos nuevos bajo 3 cm de lecho húmedo o cubrirlos con un cartón húmedo ajustado al tamaño de la bandeja."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Sitúa la torre en un rincón interior entre 15 °C y 25 °C (galería, lavadero, cocina o balcón sombreado). Por encima de 30 °C al sol directo, las lombrices mueren en pocas horas."
+      }
+    },
+    {
+      "id": "cuantas-bandejas-necesitas-segun-tu-hogar",
+      "heading": "Cuántas bandejas necesitas según las personas en casa",
+      "level": 2,
+      "paragraphs": [
+        "El error más común al comprar una vermicompostera vertical es quedarse corto de niveles. Para una persona sola o una pareja que cocina poco, un sistema de 2 o 3 bandejas funciona con soltura. Sin embargo, una familia de 3 o 4 miembros que consume verdura fresca a diario genera entre 2 y 3 kg de peladuras semanales, lo que exige al menos 4 o 5 bandejas apilables.",
+        "Con cuatro niveles, mientras llenas la bandeja superior, las dos intermedias siguen en maduración y la inferior termina de secarse ligeramente para cosechar un humus suelto y fácil de tamizar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: qué detalles diferencian una buena torre de bandejas",
+    "paragraphs": [
+      "Al comparar modelos en Amazon, fíjate primero en la precisión del encaje entre bandejas y tapa. Las torres económicas con holguras de 2 o 3 milímetros dejan entrar moscas del vinagre y permiten que las lombrices escapen durante las primeras noches de adaptación. Modelos como Plastia Urbalive, Worm Factory 360 o WormBox destacan precisamente por su sellado limpio.",
+      "Revisa también el diámetro de las perforaciones y la protección del depósito inferior. Es muy recomendable que el colector de líquidos incluya una malla fina o una rampa texturizada para rescatar a las lombrices que bajan por curiosidad. Por último, calcula el espacio disponible: casi todas ocupan entre 40 x 40 cm y 50 x 38 cm, pero al crecer hasta 5 niveles alcanzan unos 70 cm de altura. Si buscas estética en el interior, elige Urbalive; si priorizas capacidad máxima y precio contenido, VermiHut Plus 5-Tray o Worm Factory 360 son las opciones más equilibradas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto humus producen al año las vermicompostadoras de bandejas?",
+      "answer": "Una torre de 4 bandejas bien poblada con 1.000 a 2.000 lombrices procesa entre 80 y 120 kg de restos orgánicos al año, produciendo de 25 a 40 kg de humus puro de alta concentración."
+    },
+    {
+      "question": "¿Puedo ponerla en un balcón abierto durante el invierno?",
+      "answer": "Solo si las temperaturas nocturnas no bajan de 5 °C durante varios días seguidos. Por debajo de 10 °C las lombrices reducen mucho su apetito y por debajo de 0 °C pueden morir congeladas en bandejas plásticas."
+    },
+    {
+      "question": "¿El líquido que sale por el grifo es té de compost?",
+      "answer": "No exactamente; es lixiviado de drenaje. Aunque aporta nutrientes, conviene diluirlo en proporción 1:10 con agua antes de regar y evitar aplicarlo sobre hojas comestibles sin haberlo aireado antes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-vermicompostadoras-domesticas-lombrices",
+    "plastia-urbalive-vermicompostador-analisis",
+    "worm-factory-360-vermicompostadora-bandejas",
+    "urban-worm-bag-version-2-analisis"
+  ]
+}

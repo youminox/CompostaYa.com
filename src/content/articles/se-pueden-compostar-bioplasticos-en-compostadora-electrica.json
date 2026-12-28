@@ -1,0 +1,201 @@
+{
+  "id": 150,
+  "slug": "se-pueden-compostar-bioplasticos-en-compostadora-electrica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "compostadoras-electricas",
+  "title": "¿Se Pueden Compostar Bioplásticos en Casa o Eléctricas?",
+  "metaDescription": "La verdad científica sobre el PLA, los envases 'compostables' industriales y qué sellos (OK Compost Home) sí se degradan fuera de plantas industriales.",
+  "primaryKeyword": "compostar bioplasticos en casa",
+  "secondaryKeywords": [
+    "pla compostable en casa",
+    "diferencia compostable industrial y domestico",
+    "bioplasticos lomi"
+  ],
+  "searchIntentSummary": "Aclaración técnica sobre bioplásticos y certificaciones reales.",
+  "amazonBrandsModels": [
+    "Pela Lomi Classic",
+    "BioBag Bolsas Compostables 10L"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "PLA industrial (> 58 °C) vs Home (< 30 °C)",
+    "methodOrPhase": "Certificaciones EN 13432 y OK Compost Home",
+    "cycleOrTemp": "30 a 180 días según polímero"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-11",
+  "publishedAt": "2027-02-11",
+  "updatedAt": "2027-02-11",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La mayoría de los bioplásticos rígidos como vasos o cubiertos de PLA llevan certificación industrial (EN 13432 / ASTM D6400) y NO se degradan en un compostador doméstico ni en un ciclo corto de compostadora eléctrica estándar, ya que requieren más de 58 °C constantes con alta humedad durante semanas. Solo los materiales con sello OK Compost Home se descomponen de forma fiable en casa.",
+  "comparisonTable": {
+    "caption": "Comportamiento real de los distintos bioplásticos en compostaje doméstico y eléctrico",
+    "headers": [
+      "Certificación / Material",
+      "Compostador jardín / lombriz",
+      "Compostadora eléctrica de encimera",
+      "Planta industrial / Contenedor marrón"
+    ],
+    "rows": [
+      [
+        "PLA rígido (EN 13432 / ASTM D6400)",
+        "No se degrada (persiste años intacto)",
+        "Solo en ciclos largos específicos (ej. Lomi Approved)",
+        "Sí, se composta en 60-90 días a > 58 °C"
+      ],
+      [
+        "Bolsas de almidón OK Compost Home",
+        "Sí, se deshacen en 30-90 días",
+        "No recomendado en carga pura (se enredan en cuchillas)",
+        "Sí, degradación rápida"
+      ],
+      [
+        "Plástico 'oxo-biodegradable'",
+        "No (genera microplásticos)",
+        "No (se funde y daña la cubeta)",
+        "No, prohibido en la UE"
+      ],
+      [
+        "Cartón y papel kraft sin plastificar",
+        "Sí (excelente fuente de carbono)",
+        "Sí, troceado en pequeñas cantidades",
+        "Sí (mejor reciclaje azul si está limpio)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pela Lomi Classic",
+      "badge": "Ciclo Especial Bioplásticos",
+      "bestFor": "Hogares que compran envases compatibles Lomi Approved y quieren procesarlos en encimera",
+      "capacity": "3 litros",
+      "method": "Calor, humedad, triturado y pastillas microbianas",
+      "cycleTime": "16 a 20 horas en modo Lomi Approved",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Modo Eco-Express (3-5 h), Lomi Approved (16-20 h) y Grow",
+        "Doble filtro de carbón activado recargable",
+        "Cuchillas diseñadas para fragmentar plásticos vegetales blandos"
+      ],
+      "pros": [
+        "Única gama doméstica con un programa largo específico para ciertos bioplásticos testados",
+        "Diseño limpio y silencioso para cocina",
+        "Reduce residuos de envases certificados por la marca"
+      ],
+      "cons": [
+        "Incluso en Lomi, muchos cubiertos gruesos de PLA genérico no se disuelven",
+        "El ciclo largo de 20 horas consume bastante más electricidad"
+      ],
+      "analysis": "La Pela Lomi Classic fue pionera en promocionar un modo específico llamado 'Lomi Approved' para procesar ciertos bioplásticos junto con restos de comida mediante un ciclo extendido de calor y molienda con cápsulas microbianas. Sin embargo, incluso con esta máquina conviene ser realista: funciona bien con películas finas y envases testados por el fabricante, pero un tenedor o tapa gruesa de PLA industrial seguirá dejando fragmentos rígidos si no está certificado específicamente para ese programa.",
+      "queryES": "Pela Lomi compostadora electrica",
+      "queryUS": "Lomi Kitchen Composter"
+    },
+    {
+      "name": "BioBag Bolsas Compostables 10L",
+      "badge": "Película Compostable Fina",
+      "bestFor": "Recoger restos de cocina para contenedor marrón o compostador de jardín caliente",
+      "capacity": "10 litros por bolsa",
+      "method": "Biopolímero Mater-Bi certificado EN 13432",
+      "cycleTime": "15 a 45 días en compostaje activo",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Película transpirable de origen vegetal sin polietileno",
+        "Certificación europea EN 13432 y OK Compost",
+        "Apta para compostaje industrial y pilas domésticas bien gestionadas"
+      ],
+      "pros": [
+        "Se degrada mucho más rápido que los envases rígidos de PLA",
+        "Evita goteos y reduce el mal olor en el cubo de cocina",
+        "Fácil de encontrar en Amazon"
+      ],
+      "cons": [
+        "En compostadoras eléctricas con cuchillas puede enrollarse en el eje si se mete entera",
+        "En vermicompostadores fríos tarda varios meses en desaparecer"
+      ],
+      "analysis": "Las bolsas BioBag de 10 litros ilustran la diferencia entre una película fina de almidón y un envase rígido de PLA. Mientras un vaso duro de ácido poliláctico permanece intacto meses en tu jardín, estas bolsas finas se reblandecen con la humedad y la actividad microbiana hasta fragmentarse en pocas semanas en un compostador exterior templado. Eso sí, si usas compostadora eléctrica de encimera, evita meter la bolsa entera: vacía los restos dentro y envía la bolsa al contenedor marrón municipal para no enrollar plástico blando en las cuchillas.",
+      "queryES": "BioBag bolsas compostables 10 litros",
+      "queryUS": "BioBag Compostable Bags 2.6 Gallon"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-el-pla-y-por-que-no-se-deshace-en-el-jardin",
+      "heading": "Qué es el PLA y por qué resiste intacto en un compostador doméstico",
+      "level": 2,
+      "paragraphs": [
+        "El PLA (ácido poliláctico) es el bioplástico más extendido en vasos transparentes, tapas de café, envases de ensalada y filamentos de impresión 3D. Aunque procede de almidón de maíz o caña de azúcar y lleva el sello 'compostable', su estructura molecular exige superar su temperatura de transición vítrea —alrededor de 58 a 60 °C— en presencia de humedad constante y bacterias termófilas.",
+        "Un compostador doméstico habitual de jardín rara vez mantiene 60 °C durante semanas seguidas, y un vermicompostador de lombrices trabaja por debajo de 25 °C. Por eso, si tiras un vaso de PLA a tu pila casera, lo encontrarás prácticamente igual un año después."
+      ]
+    },
+    {
+      "id": "que-pasa-si-metes-bioplasticos-en-una-compostadora-electrica",
+      "heading": "Bioplásticos dentro de compostadoras eléctricas de encimera",
+      "level": 2,
+      "paragraphs": [
+        "Las compostadoras eléctricas de cocina alcanzan entre 100 y 130 °C durante la fase de secado, pero lo hacen en un ambiente seco y durante apenas 3 a 6 horas. Ese calor sin humedad prolongada ni semanas de acción microbiana no composta el PLA: en el mejor de los casos lo tritura en microescamas duras y, en el peor, el plástico se reblandece y se funde sobre el revestimiento antiadherente de la cubeta.",
+        "Solo modelos concretos como Pela Lomi en su ciclo largo (16-20 horas con aditivo microbiano) están preparados para desmenuzar una lista limitada de bioplásticos aprobados por la marca. En equipos estándar tipo FoodCycler, VIVOSUN o Airthereal, los fabricantes desaconsejan introducir envases o bolsas bioplásticas."
+      ],
+      "callout": {
+        "label": "Regla práctica",
+        "text": "Si el envase no lleva específicamente el sello 'OK Compost HOME' (TÜV Austria) o no figura en la lista oficial de tu compostadora eléctrica, envíalo al contenedor marrón municipal y nunca lo metas en tu compost casero."
+      }
+    },
+    {
+      "id": "diferencia-entre-en-13432-y-ok-compost-home",
+      "heading": "Cómo leer los sellos: compostable industrial frente a OK Compost Home",
+      "level": 2,
+      "paragraphs": [
+        "La norma europea EN 13432 (y su equivalente estadounidense ASTM D6400) certifica únicamente la compostabilidad industrial: garantiza que el material se desintegra en al menos un 90 % tras 12 semanas en una planta controlada a 58-70 °C. No significa que sea apto para el jardín.",
+        "Para saber si un producto sí puede ir a tu compostador doméstico, busca el logotipo 'OK Compost HOME'. Esta certificación exige que el material se degrade a temperatura ambiente (20-30 °C) en un plazo máximo de 12 meses. Es habitual encontrarla en ciertas bolsas finas de fruta, cápsulas de café domésticas certificadas y papel de horno compostable."
+      ],
+      "bullets": [
+        "EN 13432 / OK Compost Industrial: solo para contenedor marrón y plantas industriales.",
+        "OK Compost HOME: apto para compostador de jardín (mejor troceado en tiras pequeñas).",
+        "Biodegradable / Oxo-degradable sin norma: evítalo, suele ser plástico convencional que se fragmenta."
+      ]
+    },
+    {
+      "id": "el-caso-de-las-bolsas-compostables-en-el-jardin",
+      "heading": "¿Qué hacer con las bolsas compostables de supermercado en casa?",
+      "level": 2,
+      "paragraphs": [
+        "Muchas personas acumulan bolsas compostables de fruta y verdura pensando que son ideales para el compostador de jardín. Aunque sean EN 13432 y más finas que un vaso rígido, si las tiras hechas un nudo con restos dentro tardarán meses en romperse y formarán bolsas anaerobias sin aire.",
+        "Si quieres compostarlas en casa, vacíalas primero en la pila, corta la bolsa en tiras con unas tijeras y mézclala en el centro de una pila activa que alcance al menos 45-50 °C."
+      ]
+    },
+    {
+      "id": "riesgos-de-introducir-microplasticos-en-el-huerto",
+      "heading": "Por qué no conviene arriesgarse con envases dudosos en el huerto",
+      "level": 2,
+      "paragraphs": [
+        "Muchos envases ecológicos mezclan cartón con una lámina interior impermeable que no siempre es compostable en casa, o llevan tintas y adhesivos sintéticos. Si tu objetivo es producir un abono limpio para hortalizas de consumo propio, la regla más segura es limitar tu compostador doméstico a restos vegetales puros, posos de café, cáscaras de huevo y cartón marrón sin impresiones brillantes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se pueden compostar cápsulas de café 'compostables' en una compostadora eléctrica?",
+      "answer": "La mayoría de compostadoras eléctricas de encimera no recomiendan meter cápsulas enteras porque su cuerpo rígido de bioplástico puede atascar o rayar la cubeta antiadherente."
+    },
+    {
+      "question": "¿Cuánto tarda en desaparecer una bolsa EN 13432 en un compostador de jardín?",
+      "answer": "Si está entera y la pila es fría, puede tardar entre 6 y 12 meses. Si la cortas en tiras dentro de una pila caliente (> 50 °C), puede degradarse en 1 a 3 meses."
+    },
+    {
+      "question": "¿Es cierto que el PLA contamina el contenedor amarillo de envases?",
+      "answer": "Sí, el PLA no debe tirarse al contenedor amarillo porque estropea el reciclado mecánico del PET y otros plásticos convencionales. Su lugar es el contenedor marrón (orgánica) si el municipio lo admite, o el resto según normativa local."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadoras-electricas-cocina",
+    "pela-lomi-compostadora-electrica-opiniones",
+    "reencle-prime-compostador-microbiano-analisis",
+    "mejores-compostadoras-domesticas-casa-piso-jardin"
+  ]
+}

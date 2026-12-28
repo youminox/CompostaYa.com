@@ -1,0 +1,195 @@
+{
+  "id": 178,
+  "slug": "como-evitar-ratas-y-ratones-en-el-compostador",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termometros-medidores-compost",
+  "title": "Cómo Evitar Ratas y Ratones en el Compostador de Jardín",
+  "metaDescription": "Malla galvanizada de 10 mm bajo la base, exclusión de cocinados/pan en pilas abiertas, volteo frecuente y cuándo cambiar a un tambor elevado.",
+  "primaryKeyword": "evitar ratas en el compostador",
+  "secondaryKeywords": [
+    "compostador anti ratas",
+    "roedores en composta jardin",
+    "proteger compostera ratones"
+  ],
+  "searchIntentSummary": "Guía práctica de exclusión segura de roedores.",
+  "amazonBrandsModels": [
+    "Graf Rejilla Base Thermo-King",
+    "Joraform Jora JK125"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Malla ≤ 10 mm acero",
+    "methodOrPhase": "Exclusión física total",
+    "cycleOrTemp": "Volteo cada 4-5 días"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-25",
+  "publishedAt": "2027-02-25",
+  "updatedAt": "2027-02-25",
+  "readTime": "6 min de lectura",
+  "wordCount": 990,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las ratas y ratones entran al compostador buscando tres cosas: comida cocinada o pan, refugio seco y un acceso sin barreras por la base abierta. Para excluirlos sin venenos ni trampas letales, instala una malla metálica galvanizada de cuadro inferior a 10–12 mm bajo la base del compostador, elimina restos cocinados, voltea la pila semanalmente y mantén la humedad al 55 %, o pasa a un tambor metálico elevado.",
+  "comparisonTable": {
+    "caption": "Nivel de protección frente a roedores según el tipo de compostador y barrera",
+    "headers": [
+      "Configuración",
+      "Resistencia a ratas/ratones",
+      "Punto vulnerable habitual",
+      "Solución definitiva"
+    ],
+    "rows": [
+      [
+        "Compostador plástico sobre tierra sin malla",
+        "Muy baja",
+        "Excavan túneles bajo el borde inferior",
+        "Instalar rejilla metálica galvanizada ≤ 10 mm"
+      ],
+      [
+        "Compostador plástico con malla de acero",
+        "Alta",
+        "Puertas mal cerradas o tapa floja",
+        "Bloquear trampillas + no echar cocinados"
+      ],
+      [
+        "Tambor giratorio elevado metálico (Joraform)",
+        "Total (100 %)",
+        "Ninguno si las puertas están cerradas",
+        "Apto incluso con presión alta de roedores"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Graf Rejilla Base Thermo-King",
+      "badge": "Barrera Física Oficial",
+      "bestFor": "Blindar el fondo de compostadores estáticos sin impedir el paso de lombrices",
+      "capacity": "Compatible 400-600 L",
+      "method": "Rejilla rígida anti-roedores",
+      "cycleTime": "Instalación única (años)",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Orificios calibrados que permiten el paso de lombrices pero bloquean ratones y topos",
+        "Estructura rígida resistente al peso de 400 kg de compost húmedo",
+        "Encaje exacto bajo la serie Thermo-King y Eco-King"
+      ],
+      "pros": [
+        "Se instala en dos minutos sin cortar alambre afilado",
+        "Mantiene el contacto directo con la microbiota del suelo",
+        "Durabilidad extrema sin oxidarse ni ceder"
+      ],
+      "cons": [
+        "Diseñada a medida para modelos Graf (en otras marcas usa malla metálica)",
+        "Se vende como accesorio separado"
+      ],
+      "analysis": "Colocar una rejilla rígida específica como la base de Graf —o en su defecto una malla metálica galvanizada soldada de 10 mm en cualquier otra marca— es la medida más rentable contra los roedores. El 95 % de las entradas de ratas y ratones en compostadores cerrados se producen excavando una galería de 5 cm bajo el borde inferior. Al blindar el suelo, los microorganismos y las lombrices siguen subiendo libremente pero el acceso físico queda cerrado para siempre.",
+      "queryES": "Graf rejilla base antiroedores compostador",
+      "queryUS": "Graf Composter Base Grid Rodent"
+    },
+    {
+      "name": "Joraform Jora JK125",
+      "badge": "Tambor Metálico Inexpugnable",
+      "bestFor": "Zonas rurales o huertos con plaga severa de ratas donde el plástico no basta",
+      "capacity": "125 litros (2 cámaras)",
+      "method": "Tambor elevado de acero galvanizado",
+      "cycleTime": "4-6 semanas",
+      "priceRange": "€€€€ / $$$$",
+      "keySpecs": [
+        "Elevado sobre patas de acero a más de 40 cm del suelo",
+        "Carcasa exterior de acero galvanizado que ninguna rata puede roer",
+        "Cierre mecánico firme con pestillos metálicos"
+      ],
+      "pros": [
+        "Imposible de roer o excavar a diferencia del plástico fino",
+        "Alcanza 60 °C permitiendo compostar restos cocinados sin atraer plagas",
+        "Limpio, hermético y de por vida"
+      ],
+      "cons": [
+        "Inversión económica muy alta",
+        "Capacidad limitada a 125 L frente a torres de jardín de 400 L"
+      ],
+      "analysis": "Cuando vives junto a un arroyo, una granja o un solar abandonado con alta presión de ratas de campo, las ratas hambrientas pueden llegar a roer esquinas de compostadores de plástico fino si perciben olor a pan o comida. El Joraform JK125 elimina ese riesgo por completo: está suspendido en el aire sobre un bastidor metálico y recubierto de chapa de acero galvanizado con cierre hermético.",
+      "queryES": "Joraform JK125 compostador",
+      "queryUS": "Joraform JK125 Insulated Composter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-atrae-a-ratas-y-ratones-al-compostador",
+      "heading": "Qué atrae exactamente a los roedores hacia tu compostador",
+      "level": 2,
+      "paragraphs": [
+        "Un compostador descuidado ofrece a los roedores el hotel perfecto: alimento fácil, calor en invierno y un techo seco donde criar sin depredadores. El primer imán olfativo son los restos impropios para pilas abiertas: pan, pasta, arroz, queso, carne, huesos, aceite o comida de mascotas.",
+        "El segundo factor es la sequedad y la falta de movimiento. Las ratas evitan anidar en pilas húmedas (55–60 % de humedad) que superan los 45 °C y se remueven cada pocos días; prefieren montones fríos, secos y olvidados llenos de paja o cartón seco donde construir nidos tranquilos."
+      ],
+      "bullets": [
+        "Nunca eches pan, cereales, carnes ni grasas en compostadores abiertos al suelo.",
+        "Entierra las frutas muy dulces (melón, higos, plátanos) bajo 10 cm de material marrón o compost previo."
+      ]
+    },
+    {
+      "id": "blindaje-con-malla-galvanizada-de-10-mm",
+      "heading": "Cómo instalar una malla metálica anti-roedores de 10 mm paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "La barrera física definitiva para cualquier compostador de jardín sin fondo cuesta menos de 15 euros en ferretería: malla electrosoldada de acero galvanizado (no plástico ni malla de gallinero hexagonal blanda) con abertura de cuadro de entre 6 y 10 milímetros.",
+        "Extiende la malla sobre la tierra nivelada dejando que sobresalga al menos 15 cm por fuera de todo el perímetro del compostador, o dóblala hacia arriba formando un faldón de 10 cm grapado o sujeto a las paredes inferiores. Al excavar junto al borde, el roedor choca con el acero y desiste en la primera noche."
+      ],
+      "callout": {
+        "label": "Dato Clave",
+        "text": "Descarta la malla plástica de jardín o la tela metálica fina de gallinero: las ratas adultas cortan el plástico y el alambre hexagonal fino con los incisivos en una sola noche."
+      }
+    },
+    {
+      "id": "humedad-y-volteo-como-disuasorios-naturales",
+      "heading": "Humedad al 55 % y volteo semanal: el ambiente que los roedores detestan",
+      "level": 2,
+      "paragraphs": [
+        "Si mantienes el compostador húmedo como una esponja escurrida y lo remueves cada cuatro o cinco días con un aireador helicoidal o una horca, destruyes cualquier intento de galería antes de que se establezca un nido.",
+        "Además, esa aireación frecuente dispara la temperatura del núcleo por encima de 50 °C, un calor insoportable para cualquier mamífero que intente refugiarse en el interior."
+      ]
+    },
+    {
+      "id": "que-hacer-si-ya-hay-un-nido-dentro",
+      "heading": "Cómo actuar si descubres un nido activo al abrir la tapa",
+      "level": 2,
+      "paragraphs": [
+        "Si al levantar la tapa ves un agujero redondo de entrada o sale corriendo un ratón, ponte guantes gruesos y mascarilla. Vacía el compostador con una pala en una lona al lado para exponer y deshacer el nido a plena luz del día (los roedores huyen al instante).",
+        "Aprovecha que el compostador está vacío para instalar la malla galvanizada de 10 mm en el suelo, vuelve a cargar la pila humedeciendo bien con manguera y retira cualquier resto de pan o comida cocinada que encuentres."
+      ]
+    },
+    {
+      "id": "cuando-cambiar-a-tambor-giratorio-o-bokashi",
+      "heading": "Cuándo pasarte a un tambor giratorio elevado o sistema Bokashi",
+      "level": 2,
+      "paragraphs": [
+        "Si tu jardín linda con acequias, gallineros o campos de cultivo con alta población de ratas, incluso un compostador estático bien protegido puede sufrir mordiscos en las tapas plásticas inferiores.",
+        "En ese escenario, la solución definitiva es fermentar los restos de cocina en cubos Bokashi herméticos dentro de casa (o usar un tambor giratorio metálico elevado como el Joraform JK125) y reservar el compostador de jardín únicamente para hojas secas, césped y ramas trituradas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Los ultrasonidos espanta-ratas funcionan en el compostador?",
+      "answer": "Su eficacia en exteriores es muy limitada y los roedores suelen acostumbrarse al sonido en pocas semanas. Una malla de acero galvanizado de 10 mm y la ausencia de comida cocinada son infinitamente más fiables."
+    },
+    {
+      "question": "¿La malla de 10 mm impide que entren las lombrices de tierra?",
+      "answer": "No. Las lombrices, escarabajos, cochinillas y microorganismos del suelo pasan sin dificultad por cuadros de 10 mm, mientras que ratas y ratones adultos quedan totalmente bloqueados."
+    },
+    {
+      "question": "¿Puedo usar raticidas alrededor del compostador?",
+      "answer": "Evita los cebos anticoagulantes en jardines domésticos: suponen un riesgo grave de envenenamiento secundario para mascotas, aves rapaces, erizos y gatos del vecindario."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termometros-medidores-humedad-compost",
+    "reotemp-termometro-compost-acero-inoxidable",
+    "por-que-mi-compost-huele-mal-solucion-rapida",
+    "como-eliminar-mosquitas-de-la-fruta-en-el-compost"
+  ]
+}

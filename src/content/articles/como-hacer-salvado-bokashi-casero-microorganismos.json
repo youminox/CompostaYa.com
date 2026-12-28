@@ -1,0 +1,202 @@
+{
+  "id": 49,
+  "slug": "como-hacer-salvado-bokashi-casero-microorganismos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bokashi-cubos-cocina",
+  "title": "Cómo Hacer Salvado Bokashi Casero con EM-1, Melaza y Trigo",
+  "metaDescription": "Receta probada para fabricar varios kilos de inoculante Bokashi en casa a una fracción del coste comercial, fermentado y secado correctamente.",
+  "primaryKeyword": "como hacer salvado bokashi casero",
+  "secondaryKeywords": [
+    "receta activador bokashi",
+    "suero leche bokashi casero",
+    "inocular salvado trigo"
+  ],
+  "searchIntentSummary": "Guía DIY de alta demanda en Google Trends.",
+  "amazonBrandsModels": [
+    "TeraGanix Bokashi Bran",
+    "Melaza Ecologica sin Azufre"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "5 kg salvado + 100 ml EM-1 + 100 ml melaza",
+    "methodOrPhase": "Fermentación en bolsa sellada (35% humedad)",
+    "cycleOrTemp": "14 días a 20-28 °C + secado"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1110,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer 5 kg de salvado Bokashi casero mezcla 100 ml de inoculante EM-1 y 100 ml de melaza sin azufre en 2 litros de agua sin cloro. Hidrata poco a poco 5 kg de salvado de trigo hasta que al apretar un puñado mantenga la forma sin gotear (35–40 % de humedad), sella la mezcla sin aire durante 14 días y sécala a la sombra antes de guardarla.",
+  "comparisonTable": {
+    "caption": "Proporciones exactas para fabricar 5 kg de salvado Bokashi casero",
+    "headers": [
+      "Ingrediente",
+      "Cantidad para 5 kg",
+      "Sustituto válido",
+      "Función en la mezcla"
+    ],
+    "rows": [
+      [
+        "Salvado de trigo fino",
+        "5 kg",
+        "Cascarilla de arroz molida o serrín fino sin tratar",
+        "Soporte carbonado poroso para alojar microbios"
+      ],
+      [
+        "Inoculante madre EM-1",
+        "100 ml (4 cucharadas grandes)",
+        "Suero de leche fresco o agua de kéfir de agua",
+        "Aporta Lactobacillus, levaduras y bacterias fototróficas"
+      ],
+      [
+        "Melaza negra ecológica sin azufre",
+        "100 ml",
+        "Azúcar moreno integral o panela disuelta",
+        "Alimento energético rápido para activar los microbios"
+      ],
+      [
+        "Agua sin cloro",
+        "1,8 a 2,2 litros (ajustar al tacto)",
+        "Agua reposada 24 h o agua de lluvia",
+        "Medio de hidratación (35–40 % humedad objetivo)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TeraGanix Bokashi Bran",
+      "badge": "Referencia EM-1",
+      "bestFor": "Comparar el aroma y textura ideal o usar como pie de cría",
+      "capacity": "2 kg / 4.4 lb",
+      "method": "Salvado inoculado con EM-1 original",
+      "cycleTime": "Listo para usar",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Formulado con cepa original EM-1 certificada",
+        "Secado a baja temperatura para preservar viabilidad celular",
+        "Envase sellado de larga conservación"
+      ],
+      "pros": [
+        "Sirve como estándar de olor y humedad si es tu primera receta DIY",
+        "Alta densidad de unidades formadoras de colonias",
+        "Sin rellenos inertes ni conservantes químicos"
+      ],
+      "cons": [
+        "Precio elevado por kilo si consumes mucho salvado al año",
+        "Disponibilidad variable en stock según país"
+      ],
+      "analysis": "TeraGanix fabrica uno de los inoculantes comerciales más consistentes del mercado al emplear la fórmula original EM-1 sobre salvado de trigo seleccionado. Para quien fabrica su propio salvado en casa, tener una bolsa comercial de referencia resulta muy útil: te permite comprobar exactamente cuál debe ser el aroma agridulce limpio y la textura seca suelta tras el secado. Además, si no consigues EM-1 líquido en tu zona, puedes utilizar 200 gramos de este salvado comercial remojado en agua tibia con melaza como cultivo iniciador para multiplicar tu propio lote casero de cinco kilos.",
+      "queryES": "TeraGanix Bokashi Bran",
+      "queryUS": "TeraGanix Bokashi Bran"
+    },
+    {
+      "name": "Melaza Ecologica sin Azufre",
+      "badge": "Alimento Microbiano",
+      "bestFor": "Alimentar bacterias lácticas y levaduras sin inhibidores",
+      "capacity": "1 L / 1,3 kg",
+      "method": "Melaza de caña negra sin sulfitos",
+      "cycleTime": "Disolución inmediata en agua tibia",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Libre de dióxido de azufre y conservantes antimicrobianos",
+        "Rica en sacarosa, potasio, calcio y hierro quelatado",
+        "Válida también para té de compost aireado y Bocashi agrícola"
+      ],
+      "pros": [
+        "Disparo rápido de reproducción microbiana en 24 horas",
+        "No mata las bacterias beneficiosas como ocurre con melazas sulfuradas",
+        "Rinde para más de 10 lotes de 5 kg de salvado"
+      ],
+      "cons": [
+        "Muy viscosa; conviene disolverla primero en agua a 30–35 °C",
+        "Si se usa en exceso en el cubo puede atraer hormigas si hay fugas"
+      ],
+      "analysis": "La elección de la melaza es el punto crítico que hace fracasar muchas recetas caseras. Las melazas industriales sulfuradas contienen dióxido de azufre como conservante, un compuesto diseñado precisamente para inhibir levaduras y bacterias. Usar una melaza ecológica de caña sin azufre (blackstrap unsulphured molasses) garantiza azúcares disponibles y oligoelementos esenciales para que el consorcio EM-1 colonice el salvado de trigo en pocos días. Un envase de un litro rinde para preparar hasta cincuenta kilos de salvado Bokashi y también te servirá para elaborar té de compost aireado o abono Bocashi de huerta.",
+      "queryES": "Melaza Ecologica sin Azufre",
+      "queryUS": "Unsulphured Blackstrap Molasses Organic"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-fabricar-tu-propio-salvado-bokashi",
+      "heading": "Por qué fabricar tu propio salvado reduce el coste hasta un 80 %",
+      "level": 2,
+      "paragraphs": [
+        "Comprar bolsas comerciales de 1 kg de salvado Bokashi resulta cómodo al principio, pero si compostas los restos diarios de una familia de cuatro personas gastarás entre 6 y 8 kg al año. Preparar un lote de 5 kg en casa con salvado de trigo de tienda agrícola o molino cuesta menos de la quinta parte por kilo.",
+        "Además, el inoculante recién fermentado en casa suele tener una actividad biológica altísima si se seca con suavidad a la sombra. Al almacenarlo en cubos herméticos lejos del sol, conserva su viabilidad microbiana durante 12 a 18 meses sin perder potencia."
+      ]
+    },
+    {
+      "id": "materiales-y-alternativas-al-em-1",
+      "heading": "Ingredientes necesarios y alternativas caseras al inoculante EM-1",
+      "level": 2,
+      "paragraphs": [
+        "El soporte clásico es el salvado de trigo porque ofrece gran superficie específica y almidones residuales fáciles de colonizar. Si eres celíaco o no encuentras salvado de trigo, funciona igual de bien la cascarilla de arroz triturada, avena molida gruesa o incluso serrín fino de madera sin tratar ni barnices.",
+        "Respecto al cultivo iniciador, el líquido EM-1 comercial es la vía más estable porque contiene las tres familias de microorganismos equilibradas. Si prefieres una alternativa 100 % casera sin comprar EM-1, puedes usar 150 ml de suero de leche fresco (el líquido que suelta el yogur natural o kéfir al colarlo) o agua de fermentación de arroz lavada y dejada 5 días con leche entera, aunque el espectro microbiano será principalmente láctico."
+      ],
+      "bullets": [
+        "Nunca uses agua del grifo recién salida con cloro: deja reposar el agua 24 horas en un cubo abierto o usa agua de lluvia.",
+        "Disuelve la melaza en 500 ml de agua tibia (máximo 35 °C) antes de mezclarla con el resto del agua y el EM-1.",
+        "A más de 45 °C mueren las bacterias lácticas y levaduras; comprueba la temperatura con la mano antes de inocular."
+      ]
+    },
+    {
+      "id": "hidratacion-y-prueba-del-puno-exacta",
+      "heading": "Cómo hidratar el salvado sin pasarse de agua: la prueba del puño",
+      "level": 2,
+      "paragraphs": [
+        "Vierte los 5 kg de salvado seco en un barreño amplio o sobre una lona limpia. Añade la solución de agua, melaza y EM-1 poco a poco mientras remueves con ambas manos para deshacer grumos secos. La cantidad exacta de agua varía según la sequedad previa del salvado, normalmente entre 1,8 y 2,2 litros.",
+        "Para saber si has alcanzado la humedad óptima del 35 al 40 %, realiza la prueba del puño: coge un puñado de salvado húmedo y apriétalo con fuerza. Debe compactarse formando un bloque sólido que se deshaga con facilidad al tocarlo con un dedo, y no debe escurrir ni una sola gota de agua entre los nudillos."
+      ],
+      "callout": {
+        "label": "Error Crítico",
+        "text": "Si aprietas el puñado y gotea agua, el exceso de humedad pudrirá el salvado durante las dos semanas de fermentación. Añade más salvado seco hasta corregir la textura."
+      }
+    },
+    {
+      "id": "fermentacion-anaerobica-de-14-dias",
+      "heading": "Fermentación anaeróbica de 14 días en bolsa sellada o cubo",
+      "level": 2,
+      "paragraphs": [
+        "Introduce la mezcla húmeda en una bolsa de plástico gruesa (tipo basura resistente o bolsa de vacío) o dentro de un cubo hermético limpio. Ve prensando por capas para expulsar todo el aire posible, ata la bolsa muy apretada o coloca una segunda bolsa exterior para asegurar estanqueidad.",
+        "Guarda el paquete en un lugar oscuro y templado entre 20 y 28 °C durante 14 días. A partir de la primera semana notarás al tacto que la bolsa se hincha ligeramente por el dióxido de carbono de las levaduras: es normal, pero no la abras. Al finalizar las dos semanas, al abrirla debe desprender un aroma intenso a pan de masa madre, sidra o yogur ácido, y a veces mostrar motas blancas en la superficie."
+      ]
+    },
+    {
+      "id": "secado-y-almacenamiento-a-largo-plazo",
+      "heading": "Secado a la sombra y conservación hasta 18 meses",
+      "level": 2,
+      "paragraphs": [
+        "Puedes usar el salvado húmedo recién fermentado de inmediato si lo gastas en 3 o 4 semanas, pero para guardarlo meses debes secarlo y poner a los microorganismos en estado de latencia. Extiende el salvado fermentado en una capa fina de 2 cm sobre bandejas, cartón limpio o una lona en un lugar ventilado y siempre a la sombra.",
+        "Evita el sol directo y el horno caliente: la radiación ultravioleta y las temperaturas superiores a 40 °C destruyen el cultivo microbiano. Remueve dos veces al día durante 48 a 72 horas hasta que quede completamente suelto y seco al tacto. Guárdalo en botes de cristal o cubos con tapa hermética en un armario fresco."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar el salvado Bokashi casero sin secarlo?",
+      "answer": "Sí. Si tienes mucha demanda o lo compartes con vecinos, puedes guardarlo húmedo en un cubo cerrado y usarlo durante las siguientes 4 a 6 semanas antes de que aparezca moho superficial."
+    },
+    {
+      "question": "¿Qué hago si tras 14 días el salvado huele a amoníaco o tiene moho verde?",
+      "answer": "Ese lote ha sufrido contaminación aeróbica por exceso de agua o entrada de aire. No lo uses en el cubo de cocina; entiérralo directamente en el jardín o añádelo a una pila de compost caliente exterior."
+    },
+    {
+      "question": "¿Sirve el salvado de avena o la harina integral en lugar de salvado de trigo?",
+      "answer": "El salvado de avena sirve bien, pero nunca uses harina fina porque al mojarse forma una masa pegajosa impermeable que impide la aireación y se pudre con facilidad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadoras-bokashi-cocina",
+    "mejores-cubos-compost-encimera-filtro-carbon",
+    "skaza-bokashi-organko-2-opiniones",
+    "hozelock-bokashi-kitchen-composter-16l"
+  ]
+}

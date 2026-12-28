@@ -1,0 +1,254 @@
+{
+  "id": 291,
+  "slug": "brabantia-sort-go-cubos-organicos-cocina",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "bokashi-cubos-cocina",
+  "title": "Brabantia Sort & Go (3L, 6L y 12L): Análisis para Orgánicos",
+  "metaDescription": "Revisamos la línea Sort & Go de Brabantia: soporte de pared incluido, bolsas PerfectFit compostables, asa ergonómica y 10 años de garantía.",
+  "primaryKeyword": "brabantia sort and go organico",
+  "secondaryKeywords": [
+    "brabantia sort go 6l opiniones",
+    "brabantia cubo compost 3l",
+    "cubo organico brabantia",
+    "brabantia reciclaje cocina"
+  ],
+  "searchIntentSummary": "Guía comercial de marca Brabantia para cubos orgánicos.",
+  "amazonBrandsModels": [
+    "Brabantia Sort & Go 6L",
+    "Brabantia Sort & Go 3L",
+    "Brabantia Bolsas Compostables"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "3 L / 6 L / 12 L",
+    "methodOrPhase": "Recogida cocina diaria",
+    "cycleOrTemp": "Garantía 10 años"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-23",
+  "publishedAt": "2027-04-23",
+  "updatedAt": "2027-04-23",
+  "readTime": "8 min de lectura",
+  "wordCount": 1745,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La gama Brabantia Sort & Go destaca por su polivalencia en cocina: todos los modelos incluyen soporte de pared, asa trasera de agarre y tapa abatible con posición abierta fija para pelar verduras encima. El de 6 litros es el punto dulce para familias de 2 a 4 personas; el de 3 litros encaja en encimeras mini o solteros, y el de 12 litros funciona mejor bajo fregadero.",
+  "comparisonTable": {
+    "caption": "Comparativa de la familia Brabantia Sort & Go y consumibles oficiales",
+    "headers": [
+      "Modelo / Consumible",
+      "Capacidad",
+      "Ubicación ideal",
+      "Soporte pared",
+      "Bolsa PerfectFit",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Brabantia Sort & Go 3L",
+        "3 litros",
+        "Encimera pequeña",
+        "Sí incluido",
+        "Código A (3 L)",
+        "€"
+      ],
+      [
+        "Brabantia Sort & Go 6L",
+        "6 litros",
+        "Encimera o puerta interior",
+        "Sí incluido",
+        "Código S (6 L)",
+        "€"
+      ],
+      [
+        "Brabantia Sort & Go 12L",
+        "12 litros",
+        "Bajo fregadero o cajón",
+        "Sí incluido",
+        "Código C (10–12 L)",
+        "€€"
+      ],
+      [
+        "Brabantia Bolsas Compostables",
+        "6 L (rollo 10–20 uds)",
+        "Cubo Sort & Go",
+        "No aplica",
+        "EN 13432 certificadas",
+        "€"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Brabantia Sort & Go 6L",
+      "badge": "Tamaño Más Equilibrado",
+      "bestFor": "Hogares de 2 a 4 personas que vacían el cubo orgánico cada 2 o 3 días",
+      "capacity": "6 litros",
+      "method": "Cubo de recogida selectiva de encimera o armario",
+      "cycleTime": "Vaciado cada 2–3 días",
+      "priceRange": "€",
+      "keySpecs": [
+        "Medidas compactas de 20 × 24,5 × 18,1 cm con asa integrada",
+        "Tapa que queda abierta en vertical sin caerse mientras cocinas",
+        "Incluye soporte de pared con tornillos y 10 años de garantía Brabantia"
+      ],
+      "pros": [
+        "Tamaño perfecto para pelar patatas o fruta directamente dentro",
+        "El borde superior oculta por completo los bordes de la bolsa",
+        "Fácil de limpiar en lavavajillas gracias a sus esquinas redondeadas"
+      ],
+      "cons": [
+        "No lleva filtro de carbón activo (la tapa ajusta bien pero no es hermética al vacío)",
+        "Si tardas más de 4 días en vaciarlo en verano pueden aparecer mosquitas"
+      ],
+      "analysis": "El Brabantia Sort & Go 6L es probablemente el cubo orgánico más versátil del mercado europeo si buscas funcionalidad sin adornos innecesarios. Su mayor acierto ergonómico es la tapa abatible con tope abierto: mientras preparas una ensalada o pelas zanahorias, dejas la tapa levantada a 90 grados y trabajas con las dos manos libres; al terminar, la bajas con un toque y queda alineada con el borde superior. Además, incluye una pletina de montaje para colgarlo dentro de la puerta del armario bajo el fregadero o en la pared de la despensa, liberando por completo la encimera. Conviene tener presente que Brabantia no usa filtros de carbón en esta gama, apostando por un vaciado frecuente y un lavado rápido semanal.",
+      "queryES": "Brabantia Sort Go 6L cubo organico",
+      "queryUS": "Brabantia Sort Go 6L waste bin"
+    },
+    {
+      "name": "Brabantia Sort & Go 3L",
+      "badge": "Compacto Encimera",
+      "bestFor": "Pisos pequeños, cocinas con encimera justa o uso individual",
+      "capacity": "3 litros",
+      "method": "Cubo mini de encimera",
+      "cycleTime": "Vaciado diario o cada 2 días",
+      "priceRange": "€",
+      "keySpecs": [
+        "Dimensiones mínimas de 13,9 × 18,8 × 18,1 cm",
+        "Asa trasera y hendidura inferior para vaciar sin mancharse",
+        "Fabricado en polipropileno resistente con certificación Cradle-to-Cradle"
+      ],
+      "pros": [
+        "Cabe literalmente en cualquier rincón junto al escurreplatos",
+        "Al vaciarlo a diario o cada dos días nunca llega a oler ni a fermentar",
+        "Incluye soporte de pared por si prefieres despejar la piedra"
+      ],
+      "cons": [
+        "Se queda corto en cuanto cocinas una comida grande con restos de verdura",
+        "Su boca estrecha exige algo más de puntería al pelar encima"
+      ],
+      "analysis": "El Brabantia Sort & Go 3L está pensado para quienes cocinan raciones individuales o disponen de una cocina mínima donde un cubo tradicional de 6 litros estorba. Su formato estrecho permite encajarlo entre la cafetera y la pared, recogiendo posos de café, bolsitas de té, cáscaras de huevo y peladuras ligeras del día. Gracias a su asa trasera y al rebaje en la base para apoyar los dedos, volcarlo dentro del compostador del jardín o de la vermicompostera resulta limpio y rápido. Es una excelente opción si prefieres vaciar poco volumen muy a menudo para mantener la cocina libre de olores.",
+      "queryES": "Brabantia Sort Go 3L cubo cocina",
+      "queryUS": "Brabantia Sort Go 3L bin"
+    },
+    {
+      "name": "Brabantia Sort & Go 12L",
+      "badge": "Formato Familiar",
+      "bestFor": "Familias numerosas o recogida conjunta bajo fregadero",
+      "capacity": "12 litros",
+      "method": "Cubo modular de armario o suelo",
+      "cycleTime": "Vaciado cada 3–4 días",
+      "priceRange": "€€",
+      "keySpecs": [
+        "Capacidad amplia de 12 L con medidas de 20 × 24,9 × 35,1 cm",
+        "Compatible con sistemas modulares bajo fregadero de Brabantia",
+        "Tapa desmontable para facilitar el cambio de bolsa y la limpieza"
+      ],
+      "pros": [
+        "Absorbe grandes tandas de peladuras, melón o restos de huerta casera",
+        "Ideal para combinar varios Sort & Go en fila (orgánico, plástico, papel)",
+        "Base estable con agarre inferior para volcado seguro"
+      ],
+      "cons": [
+        "Demasiado alto para dejarlo cómodamente sobre la encimera",
+        "Si se llena de restos muy húmedos y pesados requiere bolsa resistente"
+      ],
+      "analysis": "Cuando una familia de 4 o 5 miembros cocina en casa todos los días, un cubo de 3 o 6 litros puede llenarse en una sola jornada de fin de semana. El Brabantia Sort & Go 12L resuelve esa limitación manteniendo la misma anchura estrecha de 20 cm que el modelo de 6L, pero ganando altura hasta los 35 cm. Esa proporción estilizada permite alinearlo dentro del armario bajo el fregadero junto a otros cubos de reciclaje de vidrio o envases. Para compostaje doméstico es recomendable vaciarlo cada tres días como máximo, aunque no esté lleno del todo, para evitar que el peso de las capas superiores aplaste la fruta del fondo.",
+      "queryES": "Brabantia Sort Go 12L cubo",
+      "queryUS": "Brabantia Sort Go 12L bin"
+    },
+    {
+      "name": "Brabantia Bolsas Compostables",
+      "badge": "Consumible Certificado",
+      "bestFor": "Mantener el cubo Sort & Go limpio y tirar bolsa + restos al compostador o contenedor marrón",
+      "capacity": "Ajuste PerfectFit 6L / 10-12L",
+      "method": "Bioplástico certificado EN 13432",
+      "cycleTime": "Descomposición industrial / pila caliente",
+      "priceRange": "€",
+      "keySpecs": [
+        "Certificación europea EN 13432 de compostabilidad",
+        "Ajuste exacto sin pliegues sobrantes en cubos Sort & Go",
+        "Cinta de cierre rápido para transportar sin goteos"
+      ],
+      "pros": [
+        "Mantienen el interior del cubo impecable y sin restos pegados",
+        "No dejan jirones colgando por fuera gracias al tallaje PerfectFit"
+      ],
+      "cons": [
+        "En compostadores domésticos fríos o vermicomposteras tardan meses en degradarse",
+        "Si dejas restos muy calientes o húmedos más de 4 días empiezan a ablandarse"
+      ],
+      "analysis": "Las bolsas compostables Brabantia PerfectFit resuelven el ajuste estético y práctico de los cubos Sort & Go, evitando que los bordes de la bolsa asomen por fuera de la tapa. Su resistencia es adecuada para restos húmedos durante 2 o 3 días. Ahora bien, conviene hacer una aclaración técnica importante: aunque cumplen la norma EN 13432 para compostaje industrial y contenedor marrón municipal, en un compostador doméstico lento o en una vermicompostera de interior pueden tardar muchos meses en desaparecer. Si compostas en casa, lo ideal es vaciar el contenido de la bolsa en tu pila y reutilizarla un par de veces si está seca o reservarlas para el contenedor orgánico municipal.",
+      "queryES": "Brabantia bolsas compostables 6L PerfectFit",
+      "queryUS": "Brabantia compostable bin liners"
+    }
+  ],
+  "sections": [
+    {
+      "id": "soporte-pared-y-ergonomia-sort-go",
+      "heading": "El soporte de pared y el asa inferior: detalles que marcan el uso diario",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de muchos cubos genéricos de supermercado pensados solo para apoyarse en la encimera, toda la serie Brabantia Sort & Go incluye de fábrica un soporte de pared plano y sus tornillos de fijación. Puedes atornillarlo en el interior de la puerta del mueble bajo el fregadero o en la pared lateral de la despensa; el cubo se desliza sobre el raíl en un segundo y se descuelga igual de rápido para llevarlo al jardín.",
+        "Otro detalle muy cuidado es la combinación de asa trasera abatible y un rebaje moldeado en la base. Al vaciar el cubo en el compostador exterior, sujetas el asa con una mano y metes los dedos de la otra en el hueco inferior, logrando un volcado controlado sin tocar los restos húmedos."
+      ],
+      "bullets": [
+        "Tapa con bloqueo abierto a 90° ideal para pelar verduras directamente.",
+        "Borde interior oculto que sujeta la bolsa sin que sobresalga por fuera.",
+        "Plástico liso apto para lavado frecuente sin recovecos donde se acumule suciedad."
+      ],
+      "callout": {
+        "label": "Consejo de Higiene",
+        "text": "Si usas el cubo sin bolsa para evitar comprar consumibles, coloca una hoja de papel de periódico doblada o un trozo de cartón fino en el fondo: absorberá los jugos y todo saldrá de una pieza al volcarlo."
+      }
+    },
+    {
+      "id": "que-tamano-elegir-3l-6l-12l",
+      "heading": "Cómo elegir entre 3 litros, 6 litros y 12 litros según tu hogar",
+      "level": 2,
+      "paragraphs": [
+        "La regla práctica en recogida orgánica de cocina no es comprar el cubo más grande posible, sino el que te obligue a vaciarlo cada 48 a 72 horas antes de que aparezcan moscas de la fruta o fermentación ácida. Para una persona sola o pareja que come fuera a mediodía, el Sort & Go de 3 litros es suficiente y ocupa lo mismo que un bote de utensilios.",
+        "Para hogares de 2 a 4 personas que cocinan a diario, el Sort & Go de 6 litros ofrece el equilibrio óptimo entre capacidad para una cena abundante y frecuencia de vaciado saludable. El modelo de 12 litros solo compensa en familias grandes, cocinas con mucha preparación de fruta fresca o cuando se coloca bajo el fregadero integrado en un módulo de reciclaje."
+      ]
+    },
+    {
+      "id": "sin-filtro-de-carbon-ventajas-e-inconvenientes",
+      "heading": "Sin filtro de carbón activo: ¿es un problema para los olores?",
+      "level": 2,
+      "paragraphs": [
+        "Brabantia optó por diseñar la gama Sort & Go sin filtros de carbón en la tapa. A cambio, eliminas un gasto recurrente de recambios cada tres meses y puedes meter la tapa entera en el lavavajillas o bajo el grifo con agua caliente sin tener que desmontar rejillas.",
+        "En la práctica, el ajuste de la tapa contiene bien los olores durante dos o tres días en condiciones normales. Si en pleno agosto acumulas restos de pescado, melón o cebolla y tardas cinco días en salir al compostador, sí notarás olor al abrirlo; la solución más sencilla es vaciar cada dos días o espolvorear una cucharada de salvado Bokashi o posos de café secos encima."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué comprobar antes de comprar un Brabantia Sort & Go en Amazon",
+    "paragraphs": [
+      "Fíjate bien en el título y la ficha técnica del vendedor para confirmar el litraje exacto (3L, 6L o 12L), ya que las fotografías de estudio de los tres tamaños son prácticamente idénticas. Si planeas colgarlo dentro de la puerta de un armario bajo el fregadero, mide el fondo disponible teniendo en cuenta el sifón y las tuberías antes de elegir el de 12 litros.",
+      "Valora también los colores disponibles (blanco, gris menta, verde abeto o gris oscuro): elegir un color distinto para orgánicos frente al de envases agiliza la separación en casa incluso para niños o invitados. Por último, recuerda que la garantía de 10 años de Brabantia cubre roturas de plástico o bisagras en uso doméstico normal."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se pueden lavar los cubos Brabantia Sort & Go en el lavavajillas?",
+      "answer": "Sí, tanto el cuerpo como la tapa desmontable están fabricados en polipropileno resistente al calor y pueden lavarse en el lavavajillas o con agua caliente y jabón neutro."
+    },
+    {
+      "question": "¿El soporte de pared sirve para pegar sin taladrar?",
+      "answer": "El soporte incluido viene con tornillos y tacos para fijación firme, ya que un cubo de 6 o 12 litros lleno puede pesar varios kilos. En puertas de madera fina de armario puedes usar tornillos cortos para madera."
+    },
+    {
+      "question": "¿Sirven bolsas normales de supermercado en el Sort & Go 6L?",
+      "answer": "Sí, aunque las bolsas PerfectFit código S de Brabantia quedan ocultas bajo la tapa sin arrugas, también puedes usar bolsas compostables genéricas de 8–10 litros doblando el borde hacia dentro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadoras-bokashi-cocina",
+    "mejores-cubos-compost-encimera-filtro-carbon",
+    "skaza-bokashi-organko-2-opiniones",
+    "hozelock-bokashi-kitchen-composter-16l"
+  ]
+}

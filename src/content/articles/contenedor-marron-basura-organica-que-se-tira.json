@@ -1,0 +1,210 @@
+{
+  "id": 142,
+  "slug": "contenedor-marron-basura-organica-que-se-tira",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bokashi-cubos-cocina",
+  "title": "Contenedor Marrón de Orgánica: Guía de Qué Tirar y Qué NO",
+  "metaDescription": "Todo sobre el quinto contenedor obligatorio en España: restos admitidos, bolsas compostables obligatorias, errores que arruinan la planta y cómo separar.",
+  "primaryKeyword": "contenedor marron que se tira",
+  "secondaryKeywords": [
+    "quinto contenedor organica espana",
+    "que va al contenedor marron",
+    "bolsas contenedor organico"
+  ],
+  "searchIntentSummary": "Guía informativa de altísima tendencia en Google Trends España.",
+  "amazonBrandsModels": [
+    "BioBag Bolsas Compostables 10L",
+    "OXO Good Grips Easy-Clean"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Bolsas EN 13432 obligatorias",
+    "methodOrPhase": "Recogida selectiva fracción orgánica",
+    "cycleOrTemp": "Compostaje industrial / biometanización"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-07",
+  "publishedAt": "2027-02-07",
+  "updatedAt": "2027-02-07",
+  "readTime": "6 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Al contenedor marrón (quinto contenedor) van exclusivamente restos biodegradables de comida, posos de café, infusiones, servilletas de papel sucias de alimentos y pequeños restos vegetales de macetas. Debes depositarlos siempre dentro de bolsas compostables certificadas bajo la norma EN 13432, nunca en bolsas de plástico convencional ni mezclados con pañales, colillas o arena de gato.",
+  "comparisonTable": {
+    "caption": "Clasificación rápida de residuos para el contenedor marrón de orgánica",
+    "headers": [
+      "Categoría de residuo",
+      "¿Va al contenedor marrón?",
+      "Contenedor correcto si NO va al marrón",
+      "Motivo técnico en planta"
+    ],
+    "rows": [
+      [
+        "Restos de fruta, verdura, carne y pescado",
+        "Sí",
+        "-",
+        "Materia orgánica biodegradable apta para compostaje o biogás"
+      ],
+      [
+        "Servilletas y papel de cocina con aceite o comida",
+        "Sí",
+        "-",
+        "Aportan celulosa seca (carbono) y no son reciclables en azul"
+      ],
+      [
+        "Bolsas de plástico normal o 'oxo-biodegradables'",
+        "No",
+        "Contenedor amarillo (si es envase) o resto",
+        "Fragmentan en microplásticos y contaminan el compost final"
+      ],
+      [
+        "Pañales, compresas, toallitas y arena de gato",
+        "No",
+        "Contenedor gris (fracción resto)",
+        "Contienen plásticos sintéticos, celulosa tratada y patógenos"
+      ],
+      [
+        "Aceite de cocina usado líquido",
+        "No",
+        "Punto limpio o contenedor específico de aceite",
+        "Impermeabiliza la materia orgánica e impide la aireación"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "BioBag Bolsas Compostables 10L",
+      "badge": "Estándar Certificado EN 13432",
+      "bestFor": "Cubos domésticos de cocina para recoger la fracción orgánica sin romper ni gotear",
+      "capacity": "10 litros por bolsa",
+      "method": "Bioplástico Mater-Bi compostable en planta y compostador",
+      "cycleTime": "Degradación completa en 10 a 45 días en compostaje activo",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Certificación europea EN 13432 y sello OK Compost",
+        "Material transpirable que reduce condensación y malos olores",
+        "Rolleado práctico para cubos de encimera de 5 a 10 litros"
+      ],
+      "pros": [
+        "Permite que la humedad se evapore parcialmente sin reblandecer el fondo al instante",
+        "Aceptada en todos los sistemas municipales de contenedor marrón",
+        "Sin polietileno ni aditivos oxodegradables ocultos"
+      ],
+      "cons": [
+        "Si se dejan líquidos calientes dentro varios días, la base pierde resistencia",
+        "Coste superior al de las bolsas plásticas de supermercado"
+      ],
+      "analysis": "Las bolsas BioBag de 10 litros son una de las opciones más fiables para cumplir con la normativa del quinto contenedor sin sufrir roturas camino de la calle. Fabricadas con biopolímero de almidón vegetal certificado bajo la norma EN 13432, permiten que el aire atraviese microscópicamente la película, lo que reduce la condensación interna y retrasa la aparición de líquidos malolientes en la cocina. Frente a bolsas compostables muy baratas que se deshacen al tercer día si tiras posos de café húmedos, mantienen buena elasticidad durante 3 a 5 días si escurres bien los restos antes de echarlos.",
+      "queryES": "BioBag bolsas compostables 10 litros EN 13432",
+      "queryUS": "BioBag Compostable Bags 2.6 Gallon"
+    },
+    {
+      "name": "OXO Good Grips Easy-Clean",
+      "badge": "Cubo de Encimera Práctico",
+      "bestFor": "Separar restos de cocina sin olores antes de bajarlos al contenedor marrón",
+      "capacity": "6,6 litros (1,75 galones)",
+      "method": "Recipiente ventilado / sellado de apertura abatible",
+      "cycleTime": "Uso diario continuo",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Tapa abatible con cierre que contiene olores sin filtros caros",
+        "Interior liso sin rincones para vaciado limpio",
+        "Asa metálica abatible para transportar hasta el contenedor"
+      ],
+      "pros": [
+        "Tamaño idóneo para bolsas compostables de 10 litros",
+        "La tapa se queda abierta mientras pelas verduras y se cierra con un toque",
+        "Muy fácil de lavar en fregadero o lavavajillas"
+      ],
+      "cons": [
+        "No incorpora filtro de carbón activado",
+        "Capacidad pensada para vaciar cada 2 o 3 días"
+      ],
+      "analysis": "El cubo OXO Good Grips Easy-Clean de 6,6 litros encaja muy bien en cocinas españolas donde se separa la orgánica para el contenedor marrón municipal. Al no depender de filtros de carbón recambiables, su mantenimiento es cero euros al año: basta con ajustar una bolsa EN 13432 de 10 litros en el borde superior, usar la tapa abatible mientras cocinas y bajarla al contenedor de la calle cada dos o tres días. Su interior redondeado evita que queden restos pegados en esquinas.",
+      "queryES": "OXO Good Grips cubo compost encimera 6.6L",
+      "queryUS": "OXO Good Grips Easy-Clean Compost Bin"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-el-quinto-contenedor-y-por-que-es-obligatorio",
+      "heading": "Por qué existe el contenedor marrón y qué pasa con lo que tiras",
+      "level": 2,
+      "paragraphs": [
+        "La Ley de Residuos y Suelos Contaminados en España obliga a los municipios a implantar la recogida separada de biorresiduos mediante el contenedor marrón, conocido como quinto contenedor. Hasta su llegada, la materia orgánica acababa mezclada en el contenedor gris, donde representaba alrededor del 40 % del peso total de la bolsa doméstica y generaba lixiviados y gas metano en vertedero.",
+        "Cuando separas correctamente en origen, esos restos viajan a plantas de compostaje industrial o de digestión anaerobia. Allí se transforman en abono agrícola de calidad y en biogás aprovechable como energía. Sin embargo, si la tasa de impropios supera el 15-20 %, toda la partida pierde valor agronómico y encarece la limpieza mecánica."
+      ]
+    },
+    {
+      "id": "lista-completa-que-se-tira-al-contenedor-marron",
+      "heading": "Lista detallada de lo que SÍ debes depositar en el contenedor marrón",
+      "level": 2,
+      "paragraphs": [
+        "La regla práctica es sencilla: todo resto de origen animal o vegetal crudo o cocinado que pueda pudrirse en pocos días pertenece a este cubo. A diferencia del compostaje doméstico en jardín, donde solemos limitar carnes y pescados para no atraer roedores, las plantas industriales alcanzan temperaturas superiores a 60 °C durante semanas y digieren sin problema proteínas y espinas.",
+        "También entran pequeños materiales celulósicos manchados de comida que no pueden ir al contenedor azul de papel limpio."
+      ],
+      "bullets": [
+        "Restos de fruta, verdura, hortalizas, legumbres y pan duro.",
+        "Sobras de carne, pescado, marisco, huesos pequeños y cáscaras de huevo.",
+        "Posos de café, filtros de papel y bolsitas de infusión (retira la grapa metálica si lleva).",
+        "Servilletas de papel, manteles de papel y papel de cocina manchados de aceite o comida.",
+        "Tapones de corcho natural (sin plástico ni metal), palillos de madera y cerillas apagadas.",
+        "Hojas secas, flores marchitas y restos de poda doméstica de macetas."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-que-contaminan-la-organica",
+      "heading": "Los errores más comunes que arruinan el compost municipal",
+      "level": 2,
+      "paragraphs": [
+        "El fallo número uno en los municipios españoles es utilizar bolsas de plástico convencional o bolsas de supermercado mal llamadas 'biodegradables' que en realidad son polietileno con aditivos fragmentables. Esas bolsas no desaparecen en el túnel de compostaje: se rompen en miles de tiras plásticas difíciles de cribar que acaban en el suelo agrícola.",
+        "Otro error habitual es tirar cápsulas de café de aluminio o plástico, arena de gato aglomerante, toallitas húmedas (casi todas llevan fibras de poliéster) y colillas de tabaco, cuyos filtros contienen acetato de celulosa y metales pesados."
+      ],
+      "callout": {
+        "label": "Dato clave",
+        "text": "Verifica siempre que la bolsa lleve impreso el código EN 13432 o el logotipo OK Compost. Las bolsas de fruta y verdura compostables de muchos supermercados cumplen esta norma y puedes reutilizarlas perfectamente en tu cubo de cocina."
+      }
+    },
+    {
+      "id": "como-evitar-malos-olores-y-mosquitos-en-casa",
+      "heading": "Cómo organizar el cubo de orgánica en la cocina sin olores ni moscas",
+      "level": 2,
+      "paragraphs": [
+        "El miedo al mal olor y a la mosca de la fruta frena a muchos hogares a la hora de usar el contenedor marrón. La causa casi siempre es el exceso de agua libre en el fondo de la bolsa, que desencadena fermentación anaerobia. Escurrir bien los restos en el fregadero antes de echarlos y colocar un trozo de papel de cocina en la base de la bolsa resuelve el 80 % del problema.",
+        "También ayuda utilizar cubos ventilados o de tamaño contenido (entre 5 y 8 litros) para bajar la bolsa cada 2 o 3 días en verano, evitando que la materia orgánica pase una semana entera acumulando calor bajo el fregadero."
+      ]
+    },
+    {
+      "id": "contenedor-marron-o-compostaje-en-casa",
+      "heading": "Contenedor marrón frente a compostar en casa: ¿son compatibles?",
+      "level": 2,
+      "paragraphs": [
+        "Si ya tienes compostadora de jardín, vermicompostador de lombrices o cubo Bokashi en casa, el contenedor marrón sigue siendo un complemento excelente. Puedes destinar tus restos vegetales crudos, posos de café y hojas al compostador doméstico para obtener humus propio, y enviar al quinto contenedor municipal aquellos residuos más problemáticos en casa como huesos, restos de pescado, cítricos en gran cantidad o sobras muy aceitosas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede tirar la basura orgánica a granel sin bolsa al contenedor marrón?",
+      "answer": "En la mayoría de ordenanzas municipales no se permite tirarla suelta porque ensucia el contenedor y atrae insectos en verano. Debes usar siempre bolsa compostable certificada EN 13432."
+    },
+    {
+      "question": "¿Las cáscaras de marisco y los huesos van al contenedor marrón?",
+      "answer": "Sí, las plantas de compostaje industrial y biometanización aceptan huesos pequeños, conchas de mejillón o almeja y restos de carne y pescado cocinados."
+    },
+    {
+      "question": "¿Dónde tiro los excrementos de perro o la arena de gato?",
+      "answer": "Van al contenedor gris de fracción resto, nunca al marrón, incluso aunque la arena sea de origen vegetal, por motivos higiénicos y riesgo de parásitos en el compost final."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadoras-bokashi-cocina",
+    "mejores-cubos-compost-encimera-filtro-carbon",
+    "skaza-bokashi-organko-2-opiniones",
+    "hozelock-bokashi-kitchen-composter-16l"
+  ]
+}

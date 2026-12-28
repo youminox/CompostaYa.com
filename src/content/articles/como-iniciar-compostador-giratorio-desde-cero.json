@@ -1,0 +1,201 @@
+{
+  "id": 88,
+  "slug": "como-iniciar-compostador-giratorio-desde-cero",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "compostadores-giratorios",
+  "title": "Cómo Arrancar un Compostador Giratorio desde Cero (Inóculo)",
+  "metaDescription": "Al no tocar el suelo, un tambor elevado necesita un puñado de tierra de jardín o compost maduro para introducir bacterias y hongos desde el Día 1.",
+  "primaryKeyword": "como empezar compostador giratorio",
+  "secondaryKeywords": [
+    "activar tambor elevado",
+    "inocular compostador giratorio",
+    "primera carga tumbler"
+  ],
+  "searchIntentSummary": "Guía práctica de inoculación inicial para tambores elevados.",
+  "amazonBrandsModels": [
+    "Jobe's Organics Compost Starter",
+    "FCMP Outdoor IM4000"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "5–10 % Inóculo Inicial",
+    "methodOrPhase": "Tambor Elevado Aeróbico",
+    "cycleOrTemp": "C:N 30:1 / 50 % Humedad"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-11",
+  "publishedAt": "2027-01-11",
+  "updatedAt": "2027-01-11",
+  "readTime": "5 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "A diferencia de un compostador de jardín apoyado en el suelo, un tambor giratorio está aislado en el aire y no recibe bacterias ni hongos de la tierra de forma natural. Para arrancarlo desde cero sin que los restos se pudran ni formen bolas pegajosas, debes añadir desde el primer día un puñado generoso de tierra viva de jardín, compost maduro o un activador biológico junto con una base seca estructurante.",
+  "comparisonTable": {
+    "caption": "Opciones de inóculo inicial para arrancar un compostador giratorio",
+    "headers": [
+      "Tipo de inóculo",
+      "Cantidad por carga inicial (70 L)",
+      "Velocidad de arranque",
+      "Coste y disponibilidad"
+    ],
+    "rows": [
+      [
+        "Compost maduro sin esterilizar",
+        "2 – 3 litros (dos paladas)",
+        "Muy rápida (24–48 h)",
+        "Gratis si ya tienes o de vecino"
+      ],
+      [
+        "Tierra de bosque o jardín viva",
+        "1 – 2 litros (superficial, sin piedras)",
+        "Rápida (48–72 h)",
+        "Gratis (evitar sustrato estéril de saco)"
+      ],
+      [
+        "Activador comercial (Jobe's / EM)",
+        "Según dosis del fabricante (100–200 g)",
+        "Rápida y constante",
+        "Económico, útil en balcones sin jardín"
+      ],
+      [
+        "Sin ningún inóculo",
+        "0 g (solo bacterias de la fruta)",
+        "Lenta (10–14 días con riesgo de olor)",
+        "No recomendado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Jobe's Organics Compost Starter",
+      "badge": "Activador Biológico Concentrado",
+      "bestFor": "Terrazas y balcones urbanos sin acceso a tierra de jardín viva",
+      "capacity": "Envase de 1,8 kg (4 lb) en formato granular",
+      "method": "Inoculación de microorganismos y enzimas termófilas",
+      "cycleTime": "Acelera el arranque en 48–72 horas",
+      "priceRange": "€€",
+      "keySpecs": [
+        "Contiene cepas seleccionadas de bacterias Bacillus y enzimas orgánicas",
+        "Apto para agricultura ecológica (certificación OMRI)",
+        "Formato seco fácil de espolvorear por capas"
+      ],
+      "pros": [
+        "Ideal si vives en piso y solo tienes bolsas de sustrato comercial esterilizado",
+        "Aporta nitrógeno suave de arranque para activar pilas con mucha hoja seca"
+      ],
+      "cons": [
+        "Innecesario si ya dispones de tierra fértil de huerto o compost maduro",
+        "No corrige por sí solo un exceso grave de agua sin material marrón"
+      ],
+      "analysis": "Cuando montas un compostador giratorio en una terraza urbana, el error habitual es buscar tierra en una maceta vieja o usar sustrato universal de bolsa. Muchos sustratos comerciales vienen tratados térmicamente y apenas contienen microbiota activa. Un activador biológico específico como Jobe's Organics Compost Starter introduce millones de bacterias descomponedoras latentes que despiertan al entrar en contacto con la humedad de tus restos de cocina, reduciendo el periodo de latencia inicial y evitando la fermentación ácida de la primera semana.",
+      "queryES": "activador compost biologico",
+      "queryUS": "Jobe's Organics Compost Starter"
+    },
+    {
+      "name": "FCMP Outdoor IM4000",
+      "badge": "Tambor Doble de Referencia",
+      "bestFor": "Iniciar con el método continuo de dos cámaras",
+      "capacity": "140 litros totales (2 cámaras de 70 L)",
+      "method": "Compostaje giratorio por lotes alternos",
+      "cycleTime": "4–8 semanas por cámara",
+      "priceRange": "€€",
+      "keySpecs": [
+        "Dos cámaras independientes con puertas deslizantes",
+        "Aletas internas mezcladoras que rompen grumos al girar",
+        "Orificios de ventilación regulables en los laterales"
+      ],
+      "pros": [
+        "Permite usar el compost maduro de la cámara 1 para inocular la cámara 2",
+        "Tamaño manejable que gira con poco esfuerzo incluso lleno"
+      ],
+      "cons": [
+        "Requiere montaje paciente de paneles al recibirlo",
+        "No tiene aislamiento térmico para inviernos bajo cero"
+      ],
+      "analysis": "Los tambores de doble cámara como el FCMP Outdoor IM4000 son los más fáciles de mantener una vez superado el primer ciclo. Solo necesitas inóculo externo el primer día en la cámara A; cuando esa cámara completa su ciclo y pasas a llenar la cámara B, basta con traspasar un par de paladas del compost recién hecho para sembrar la nueva tanda con microorganismos ya adaptados a tu clima y dieta.",
+      "queryES": "FCMP Outdoor IM4000 compostador giratorio",
+      "queryUS": "FCMP Outdoor IM4000 Dual Chamber Tumbling Composter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-necesita-inoculo-un-tambor-elevado",
+      "heading": "Por qué un tambor elevado no arranca igual que una pila en el suelo",
+      "level": 2,
+      "paragraphs": [
+        "Una pila tradicional apoyada sobre el césped o la tierra está en contacto con miles de millones de bacterias, actinomicetos, hongos y lombrices por centímetro cuadrado que colonizan los restos en cuestión de horas. Un compostador giratorio, en cambio, es un cilindro de plástico aislado sobre patas metálicas.",
+        "Si echas directamente peladuras de verdura y cartón dentro de un tambor nuevo sin inocularlo, los únicos microbios presentes serán las levaduras y bacterias de la piel de la fruta. Esa población limitada suele provocar una fermentación lenta, húmeda y maloliente antes de que el proceso aeróbico arranque de verdad."
+      ]
+    },
+    {
+      "id": "receta-exacta-primera-carga",
+      "heading": "La receta exacta de la primera carga (Día 1)",
+      "level": 2,
+      "paragraphs": [
+        "No empieces un compostador giratorio echando un cuenco pequeño de peladuras diarias en un tambor vacío. Un volumen minúsculo no retiene calor ni humedad y se seca o se apelmaza. Junta primero restos suficientes para llenar al menos un tercio de la cámara (unos 20–25 litros en un tambor de 70 L).",
+        "Combina los ingredientes en capas o mézclalos directamente antes de cerrar la puerta:"
+      ],
+      "bullets": [
+        "2 partes de material marrón seco troceado (cartón ondulado en tiras, hojas secas, paja o fibra de coco).",
+        "1 parte de material verde fresco picado pequeño (restos vegetales, posos de café, hierba).",
+        "1 a 2 litros de tierra viva de jardín, hojarasca húmeda de bosque o compost maduro (o 150 g de activador).",
+        "Humedad ajustada hasta tacto de esponja escurrida (45–60 %)."
+      ]
+    },
+    {
+      "id": "regla-de-giro-y-prevencion-de-bolas",
+      "heading": "Frecuencia de giro correcta para evitar las temidas bolas de barro",
+      "level": 2,
+      "paragraphs": [
+        "Un fallo clásico de principiante consiste en girar el tambor veinte veces cada día por entusiasmo. El volteo excesivo impide que los hongos desarrollen sus filamentos y, si la mezcla está húmeda, hace rodar los restos pegajosos formando bolas compactas del tamaño de pelotas de tenis cuyo interior se vuelve anaeróbico.",
+        "En la fase inicial, da solo 5 a 8 vueltas lentas cada 2 o 3 días, lo justo para despegar el material de las paredes y oxigenar el núcleo. Si ves que empiezan a formarse grumos redondos, añade de inmediato un par de puñados de serrín sin tratar, viruta de madera o cartón picado y rompe las bolas con una paleta."
+      ],
+      "callout": {
+        "label": "Dato Clave",
+        "text": "Si tu tambor tiene dos cámaras, llena la primera hasta el 75 % de su volumen máximo para dejar espacio libre de caída al girar; si la llenas al 100 %, el material no se mezclará."
+      }
+    },
+    {
+      "id": "temperatura-y-cuando-dejar-de-anadir",
+      "heading": "Cuándo dejar de añadir restos nuevos para cosechar",
+      "level": 2,
+      "paragraphs": [
+        "En los tambores giratorios de una sola cámara nunca obtendrás compost uniforme si sigues añadiendo restos frescos cada día: siempre habrá cáscaras sin digerir mezcladas con abono maduro. Cuando la cámara alcance el 75 % de capacidad, cierra el aporte de materia fresca y déjala madurar durante 3 a 5 semanas girándola un par de veces por semana.",
+        "Durante los primeros días notarás que el tambor se entibia (35–50 °C en modelos medianos) y desprende vapor al abrir la trampilla; cuando la temperatura baje a nivel ambiente y el material tenga color café oscuro y olor a tierra húmeda, estará listo para vaciar."
+      ]
+    },
+    {
+      "id": "cuidados-primeras-semanas-clima",
+      "heading": "Ajustes según clima: sol directo, lluvia y frío",
+      "level": 2,
+      "paragraphs": [
+        "Al estar suspendidos en el aire, los compostadores giratorios pierden calor más rápido que las pilas apoyadas en el suelo. En verano, colócalo en semisombra para que el plástico negro no supere los 65 °C y reseque la mezcla en dos días; en invierno, muévelo a una pared orientada al sur donde reciba sol de mediodía para mantener activas las bacterias.",
+        "Si llueve con intensidad varios días seguidos, orienta las puertas hacia abajo o asegúrate de que las rejillas no acumulen agua estancada."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo meter lombrices rojas dentro de un compostador giratorio?",
+      "answer": "No es recomendable durante la fase activa de giro porque las caídas constantes las estresan y la temperatura del tambor puede superar los 35 °C y matarlas. Si quieres vermicompostar, hazlo en bandejas estáticas o añade lombrices solo cuando el tambor esté frío y sin girar."
+    },
+    {
+      "question": "¿Qué hago si tras dos semanas mi tambor giratorio no se calienta?",
+      "answer": "En tambores pequeños (menos de 100 L por cámara) es normal que no alcancen 55 °C porque pierden calor rápido; aun así compostan bien. Si está totalmente frío y los restos siguen intactos, añade más nitrógeno (posos de café, césped) y un poco de humedad."
+    },
+    {
+      "question": "¿Cuánto compost maduro se obtiene de un tambor de 70 litros?",
+      "answer": "Al descomponerse, la materia orgánica pierde entre un 50 % y un 60 % de su volumen inicial por evaporación de agua y CO₂, así que obtendrás unos 25 a 35 litros de compost tamizado por lote."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadores-giratorios-tambor",
+    "fcmp-outdoor-im4000-compostador-giratorio",
+    "joraform-jora-jk125-compostador-termico-giratorio",
+    "vivosun-compostador-giratorio-160l-analisis"
+  ]
+}

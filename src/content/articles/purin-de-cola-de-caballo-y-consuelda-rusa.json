@@ -1,0 +1,194 @@
+{
+  "id": 68,
+  "slug": "purin-de-cola-de-caballo-y-consuelda-rusa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-aceleradores-compost",
+  "title": "Purín de Consuelda Rusa (Potasio) y Cola de Caballo (Sílice)",
+  "metaDescription": "Cómo elaborar y aplicar estos dos biofertilizantes y fungicidas preventivos ecológicos para potenciar floración, engorde de tomates y resistencia a hongos.",
+  "primaryKeyword": "purin cola de caballo y consuelda",
+  "secondaryKeywords": [
+    "abono potasio casero consuelda",
+    "cola de caballo fungicida ecologico",
+    "receta purines huerta"
+  ],
+  "searchIntentSummary": "Guía complementaria de biofertilizantes botánicos.",
+  "amazonBrandsModels": [
+    "Bolsa Filtro 400 Micras",
+    "Melaza Ecologica sin Azufre"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "1 kg planta / 10 L agua",
+    "methodOrPhase": "Fermentación y Decocción",
+    "cycleOrTemp": "Dilución 1:10 a 1:20"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-01",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "readTime": "6 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El purín de consuelda rusa (Symphytum x uplandicum Bocking 14) y la decocción de cola de caballo (Equisetum arvense) forman la pareja botánica más eficaz del huerto ecológico junto al compost. La consuelda aporta potasio (K) asimilable en proporción 1:10 para floración y engorde de frutos como tomates y pimientos, mientras que la cola de caballo aporta ácido silícico que engrosa la cutícula vegetal y previene oídio, mildiu y roya.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica entre purín de consuelda rusa y preparación de cola de caballo",
+    "headers": [
+      "Extracto botánico",
+      "Nutriente clave",
+      "Método ideal",
+      "Dilución de uso",
+      "Aplicación principal"
+    ],
+    "rows": [
+      [
+        "Consuelda rusa (Bocking 14)",
+        "Potasio (K) y alantoína",
+        "Fermentación 10-14 días",
+        "1:10 en riego (10 %)",
+        "Cuajado y engorde de frutos"
+      ],
+      [
+        "Cola de caballo",
+        "Sílice (SiO2) y saponinas",
+        "Macerado 24 h + hervor 20 min",
+        "1:5 a 1:10 foliar",
+        "Refuerzo celular y prevención fúngica"
+      ],
+      [
+        "Purín de ortiga (referencia)",
+        "Nitrógeno (N) y hierro",
+        "Fermentación 10-14 días",
+        "1:10 riego / 1:20 foliar",
+        "Crecimiento vegetativo inicial"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bolsa Filtro 400 Micras (Nylon Reutilizable)",
+      "badge": "Imprescindible",
+      "bestFor": "Colar purines sin atascar boquillas de mochilas pulverizadoras",
+      "capacity": "Malla de 400 micras con cordón de cierre",
+      "method": "Maceración contenida dentro del bidón",
+      "cycleTime": "Reutilizable cientos de ciclos",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Retiene fragmentos vegetales evitando obstrucciones en regaderas y lanzas",
+        "Costuras reforzadas resistentes a inmersión prolongada",
+        "Fácil lavado bajo el grifo tras el escurrido"
+      ],
+      "pros": [
+        "Permite sacar todo el resto vegetal de golpe para echarlo al compostador"
+      ],
+      "cons": [
+        "Requiere enjuague inmediato tras usar para no resecar restos en la malla"
+      ],
+      "analysis": "Colar un purín fermentado con un colador de cocina convencional es lento y sucio. Introducir las hojas troceadas dentro de una bolsa de 400 micras convierte el filtrado en un gesto de diez segundos y protege las boquillas finas del pulverizador.",
+      "queryES": "bolsa filtro 400 micras compost",
+      "queryUS": "400 micron compost tea filter bag"
+    },
+    {
+      "name": "Melaza Ecológica sin Azufre",
+      "badge": "Opcional Fermentación",
+      "bestFor": "Acelerar la actividad microbiana y suavizar el olor en purines",
+      "capacity": "Envase de 1 litro",
+      "method": "Fuente de carbono rápido (5 ml/L)",
+      "cycleTime": "Reduce fermentación 2-3 días",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Melaza negra sin dióxido de azufre ni conservantes",
+        "Rica en oligoelementos y azúcares fermentables",
+        "Válida también para té de compost aireado (AACT)"
+      ],
+      "pros": [
+        "Aporta energía extra a bacterias lácticas que moderan el mal olor del purín"
+      ],
+      "cons": [
+        "Debe guardarse bien cerrada para evitar hormigas"
+      ],
+      "analysis": "Aunque los purines fermentan por sí solos, añadir una cucharada de melaza sin azufre por cada 5 litros de agua favorece una fermentación más limpia y menos maloliente.",
+      "queryES": "melaza ecologica sin azufre agricultura",
+      "queryUS": "unsulphured blackstrap molasses garden"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-consuelda-y-cola-de-caballo",
+      "heading": "Por qué se complementan con el compost y el purín de ortiga",
+      "level": 2,
+      "paragraphs": [
+        "El compost maduro aporta estructura y un equilibrio nutricional de fondo, pero durante la fase de floración y engorde de hortalizas exigentes (tomates, pimientos, berenjenas, calabacines) la demanda de potasio se dispara. Mientras el purín de ortiga es rico en nitrógeno para el desarrollo foliar de primavera, el de consuelda rusa destaca por su altísima concentración de potasio y calcio.",
+        "Por su parte, la cola de caballo no actúa como abono de engorde sino como escudo mecánico: sus tallos estériles acumulan hasta un 10 % de sílice en peso seco. Al pulverizarla sobre las hojas, el silicio refuerza las paredes celulares de la epidermis, dificultando la penetración de hifas de oídio, mildiu y botritis."
+      ]
+    },
+    {
+      "id": "receta-purin-consuelda-rusa",
+      "heading": "Receta paso a paso del purín de consuelda rusa (potasio líquido)",
+      "level": 2,
+      "paragraphs": [
+        "Utiliza preferentemente la variedad estéril Bocking 14, que no produce semillas invasoras y concentra mayor nivel de potasio en sus hojas largas. Corta 1 kg de hojas frescas en trozos de 5 cm, mételas en una bolsa filtro dentro de un bidón plástico (nunca metálico sin recubrir) y añade 10 litros de agua de lluvia o agua reposada sin cloro.",
+        "Cubre el bidón con una tela transpirable o tapa suelta para que escapen los gases y remueve con un palo cada dos días. A temperaturas de 20-25 °C estará listo en 10 a 14 días, cuando deje de hacer espuma al remover y adquiera un tono pardo oscuro. Cuela y guarda en garrafas opacas en lugar fresco."
+      ],
+      "bullets": [
+        "Proporción base: 1 kg de hoja fresca por cada 10 litros de agua",
+        "Dilución en riego: 1 litro de purín por 10 litros de agua limpia (1:10)",
+        "Frecuencia: cada 10-15 días desde el inicio de la floración"
+      ]
+    },
+    {
+      "id": "decoccion-cola-de-caballo",
+      "heading": "Cómo preparar la decocción de cola de caballo para extraer el sílice",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de la consuelda, la cola de caballo tiene tejidos muy duros y cerosos; una simple maceración fría apenas extrae un porcentaje bajo de ácido silícico. Para liberar todo su potencial protector conviene realizar una decocción térmica.",
+        "Remoja 1 kg de planta fresca (o 150 g de planta seca) en 10 litros de agua durante 24 horas. Después, hierve esa misma mezcla a fuego suave durante 20 a 30 minutos con olla tapada, deja enfriar por completo y filtra con la malla de 400 micras. Al no estar fermentada en putrefacción, apenas huele y se conserva 2 semanas en frío."
+      ],
+      "callout": {
+        "label": "Momento de Aplicación",
+        "text": "Pulveriza la cola de caballo diluida al 1:5 o 1:10 siempre al atardecer o en días nublados, mojando tanto el haz como el envés de las hojas."
+      }
+    },
+    {
+      "id": "residuos-al-compostador",
+      "heading": "Qué hacer con los restos vegetales tras el filtrado",
+      "level": 2,
+      "paragraphs": [
+        "La pulpa vegetal que queda dentro de la bolsa tras colar el purín de consuelda o la decocción de cola de caballo es un activador excelente para tu compostador de jardín. Al estar ya pre-digerida y cargada de bacterias, acelera la descomposición de capas secas de hojas o serrín.",
+        "Basta con enterrar esa masa húmeda en el centro de la pila y cubrirla con un par de paladas de material seco para equilibrar la humedad."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-al-aplicar",
+      "heading": "Errores comunes de dosificación que conviene evitar",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más frecuente es aplicar el purín de consuelda sin diluir o repetir dosis cada tres días pensando que duplicará la cosecha. Un exceso de potasio líquido puede bloquear la absorción de magnesio y calcio en el suelo, provocando podredumbre apical en tomates a pesar de haber abonado.",
+        "Tampoco conviene mezclar cola de caballo con tratamientos alcalinos como jabón potásico muy concentrado en la misma cuba sin hacer una prueba previa de compatibilidad en un vaso."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿La cola de caballo cura el oídio cuando ya ha cubierto la hoja?",
+      "answer": "Su acción es principalmente preventiva y de contención en brotes iniciales. Si el hongo ya está muy extendido, ayuda a frenar el avance hacia hojas nuevas, pero conviene retirar antes las hojas más afectadas."
+    },
+    {
+      "question": "¿Puedo cultivar consuelda rusa en maceta grande si no tengo huerto?",
+      "answer": "Sí, en un macetón de al menos 35-40 litros con buen drenaje produce 3 a 4 cortes al año. Sus raíces son profundas y vigorosas, por lo que conviene no plantarla en suelo directo si no quieres que permanezca ahí décadas."
+    },
+    {
+      "question": "¿Cuánto tiempo se conserva el purín de consuelda embotellado?",
+      "answer": "Bien filtrado y guardado en garrafas opacas a la sombra (sin cerrar a presión los primeros días), mantiene sus propiedades minerales entre 4 y 6 meses."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-aireadores-tamices-aceleradores-compost",
+    "como-hacer-te-de-compost-aireado-aact",
+    "diferencia-te-de-compost-extracto-y-lixiviado",
+    "purin-de-ortigas-casero-receta-y-dilucion"
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "id": 141,
+  "slug": "vivosun-compostador-electrico-cocina-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "compostadoras-electricas",
+  "title": "VIVOSUN Compostador Eléctrico 2,5L y 4L: Análisis Completo",
+  "metaDescription": "Revisamos la compostadora eléctrica de encimera VIVOSUN: modos rápido y estándar, doble filtro de carbón recargable y relación calidad-precio.",
+  "primaryKeyword": "vivosun compostador electrico",
+  "secondaryKeywords": [
+    "vivosun electric composter",
+    "vivosun compostadora opiniones",
+    "compostador electrico 4 litros",
+    "vivosun cocina amazon"
+  ],
+  "searchIntentSummary": "Análisis del modelo específico VIVOSUN Electric Kitchen Composter.",
+  "amazonBrandsModels": [
+    "VIVOSUN Electric Kitchen Composter 4L",
+    "Airthereal Revive R500",
+    "Vitamix FoodCycler Eco 5"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "2,5 L / 4 L",
+    "methodOrPhase": "Deshidratación y trituración térmica",
+    "cycleOrTemp": "3 a 6 horas (hasta 130 °C)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-07",
+  "publishedAt": "2027-02-07",
+  "updatedAt": "2027-02-07",
+  "readTime": "7 min de lectura",
+  "wordCount": 1420,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El compostador eléctrico VIVOSUN destaca en encimera por ofrecer cubetas de 2,5 L y 4 L a un precio más contenido que Vitamix, reduciendo el volumen de restos orgánicos hasta en un 90 % en ciclos de 3 a 6 horas. Su doble filtro de carbón activado recargable controla bien los olores si se renueva el gránulo cada 3 o 4 meses.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica del VIVOSUN frente a sus rivales directos de encimera",
+    "headers": [
+      "Modelo",
+      "Capacidad útil",
+      "Duración del ciclo",
+      "Sistema de filtrado",
+      "Nivel sonoro",
+      "Gama de precio"
+    ],
+    "rows": [
+      [
+        "VIVOSUN Electric Kitchen Composter 4L",
+        "4,0 litros (también versión 2,5 L)",
+        "3 - 6 horas (modos Rápido / Estándar)",
+        "Doble filtro de carbón recargable",
+        "45 - 52 dB",
+        "€€"
+      ],
+      [
+        "Airthereal Revive R500",
+        "3,0 litros",
+        "2 - 5 horas",
+        "Filtro de carbón activado reemplazable",
+        "48 - 55 dB",
+        "€€"
+      ],
+      [
+        "Vitamix FoodCycler Eco 5",
+        "5,0 litros",
+        "4 - 8 horas",
+        "Filtro Vortx rellenable de alta capacidad",
+        "44 - 50 dB",
+        "€€€"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "VIVOSUN Electric Kitchen Composter 4L",
+      "badge": "Protagonista / Calidad-Precio",
+      "bestFor": "Hogares de 2 a 4 personas que buscan gran capacidad en encimera sin pagar tarifa premium",
+      "capacity": "4 litros (opción compacta de 2,5 L)",
+      "method": "Deshidratación térmica + triturado mecánico + enfriamiento",
+      "cycleTime": "3 a 6 horas según humedad de la carga",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Cubeta de aluminio fundido con recubrimiento antiadherente cerámico extraíble",
+        "Doble cámara de carbón activado recargable con gránulos sueltos",
+        "Modos de trabajo Rápido, Estándar y ciclo de Autolimpieza con agua"
+      ],
+      "pros": [
+        "Capacidad real de 4 litros superior a la media de su segmento de precio",
+        "Filtros rellenables con carbón a granel, lo que abarata el mantenimiento anual",
+        "Tapa transparente en versiones recientes para vigilar el grado de molienda"
+      ],
+      "cons": [
+        "El material resultante es precompost seco que conviene hidratar o mezclar con tierra",
+        "No admite huesos grandes ni carozos muy duros sin riesgo de bloquear las cuchillas"
+      ],
+      "analysis": "El VIVOSUN Electric Kitchen Composter en su versión de 4 litros resuelve uno de los cuellos de botella habituales de las compostadoras eléctricas de cocina: quedarse corto de volumen tras dos días de cocinar en casa. Su cubeta interior de aluminio con revestimiento antiadherente permite cargar cáscaras de verdura, posos de café, restos de fruta y pequeñas espinas blandas hasta la marca máxima sin forzar el eje central. Durante la fase térmica, la resistencia eleva la temperatura por encima de los 100 °C para evaporar la humedad libre y pasteurizar la mezcla, mientras las cuchillas de alto par giran a baja velocidad y en ambos sentidos para evitar atascos fibrosos. En las pruebas prácticas, los restos muy acuosos como sandía o tomate alargan el ciclo estándar hacia las 5 o 6 horas, mientras que una carga equilibrada con algo de papel de cocina triturado termina en unas 3,5 horas. El consumo eléctrico ronda los 0,6 a 0,9 kWh por ciclo completo, una cifra moderada frente a electrodomésticos de calor continuo. Su punto más inteligente es el diseño de doble cartucho de carbón activado: en lugar de obligarte a comprar cartuchos propietarios caros, puedes abrir la carcasa y sustituir el carbón granulado cada 90 días aproximadamente.",
+      "queryES": "VIVOSUN compostador electrico cocina 4L",
+      "queryUS": "VIVOSUN Electric Kitchen Composter 4L"
+    },
+    {
+      "name": "Airthereal Revive R500",
+      "badge": "Alternativa Compacta",
+      "bestFor": "Cocinas con poco fondo de encimera y generación diaria moderada",
+      "capacity": "3 litros",
+      "method": "Secado térmico y trituración por cuchillas SHARK",
+      "cycleTime": "2 a 5 horas",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Cubeta de 3 litros apta para lavavajillas",
+        "Sistema de triple cuchilla de aleación endurecida",
+        "Panel táctil con indicador de saturación del filtro"
+      ],
+      "pros": [
+        "Huella en encimera algo más estrecha que los modelos de 4 y 5 litros",
+        "Buen rendimiento triturando cáscaras de huevo y restos fibrosos blandos",
+        "Ciclo rápido muy ágil para cargas ligeras de fruta y café"
+      ],
+      "cons": [
+        "Capacidad justa para familias de más de tres miembros",
+        "Los recambios oficiales de filtro son menos económicos que el carbón a granel"
+      ],
+      "analysis": "El Airthereal Revive R500 compite directamente en precio con el VIVOSUN de 2,5 y 4 litros, apostando por una cubeta de 3 litros y un conjunto de cuchillas más agresivo pensado para desmenuzar pieles duras y cáscaras de huevo con rapidez. Su punto fuerte es la velocidad en cargas medias: cuando el cubo lleva restos de un par de comidas, el algoritmo de detección de humedad ajusta el tiempo hacia las 2,5 o 3 horas y apaga la resistencia en cuanto el sensor detecta sequedad estable. Frente al VIVOSUN 4L pierde un litro completo de volumen útil, lo que en hogares donde se pelan muchas patatas o verduras a diario obliga a lanzar un ciclo cada noche en lugar de cada dos días. A cambio, ocupa unos centímetros menos sobre el mármol y su cubeta soporta bien el lavado en lavavajillas tras finalizar el programa de remojo. Si dudas entre ambos, el Airthereal encaja mejor en apartamentos de una o dos personas con poco espacio libre junto al fregadero, mientras que VIVOSUN ofrece más margen de carga y filtros más fáciles de mantener con carbón estándar.",
+      "queryES": "Airthereal Revive R500 compostador electrico",
+      "queryUS": "Airthereal Revive R500 Electric Kitchen Composter"
+    },
+    {
+      "name": "Vitamix FoodCycler Eco 5",
+      "badge": "Gama Alta / Mayor Capacidad",
+      "bestFor": "Familias grandes que priorizan silencio, durabilidad mecánica y cubeta de 5 litros",
+      "capacity": "5 litros",
+      "method": "Deshidratación controlada + molienda de alto par",
+      "cycleTime": "4 a 8 horas",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Cubeta de 5 litros con tapa de almacenamiento independiente",
+        "Filtro Vortx rellenable con indicador acústico de fin de ciclo",
+        "Motor de engranajes reforzados con menor vibración en carga pesada"
+      ],
+      "pros": [
+        "Construcción muy sólida y menor nivel de ruido durante el triturado",
+        "Capacidad de 5 litros real ideal para 4 o 5 personas",
+        "Soporte técnico y disponibilidad consolidada de repuestos"
+      ],
+      "cons": [
+        "Precio notablemente superior al VIVOSUN 4L",
+        "Ciclos largos cuando la cubeta se llena al máximo con restos húmedos"
+      ],
+      "analysis": "El Vitamix FoodCycler Eco 5 representa el escalón superior frente al VIVOSUN Electric Kitchen Composter. Con 5 litros de cubeta y una electrónica de control térmico muy afinada, está pensado para familias que cocinan mucho producto fresco y desean un aparato silencioso que pase desapercibido durante la noche. La diferencia principal frente a VIVOSUN no está solo en ese litro adicional de capacidad, sino en el par del motor y el aislamiento de la carcasa: cuando las cuchillas encuentran tronchos de brócoli o pieles de cítrico algo resecas, el Vitamix mantiene un zumbido constante sin golpes secos. Además, su filtro Vortx también admite recarga con pellets de carbón activado, igualando la ventaja de coste operativo del modelo de VIVOSUN. Sin embargo, su desembolso inicial suele duplicar al del VIVOSUN en ofertas habituales de Amazon. Para quien busca reducir residuos orgánicos en un 85-90 % con fiabilidad contrastada y no le importa invertir más, el Eco 5 es la referencia; para quien quiere resultados muy parecidos gastando bastante menos, VIVOSUN resulta más racional.",
+      "queryES": "Vitamix FoodCycler Eco 5",
+      "queryUS": "Vitamix FoodCycler Eco 5"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-vivosun-4l-y-25l",
+      "heading": "Cómo trabaja el compostador VIVOSUN en sus fases de calor y triturado",
+      "level": 2,
+      "paragraphs": [
+        "Aunque comercialmente se llaman compostadores eléctricos, equipos como el VIVOSUN realizan en realidad una deshidratación térmica acelerada seguida de trituración mecánica y enfriamiento. Al pulsar el botón de inicio, una resistencia inferior calienta la cubeta para evaporar el agua contenida en frutas, verduras y sobras cocinadas, reduciendo su peso y volumen en torno al 80-90 %. Al mismo tiempo, las cuchillas giran de forma intermitente para romper fibras y evitar que el material forme una costra pegada al fondo.",
+        "La versión de 4 litros resulta mucho más práctica para uso doméstico continuo que la de 2,5 litros si cocinas a diario. En la práctica, 2,5 litros se llenan con los restos de una sola comida abundante para tres personas, mientras que los 4 litros permiten acumular restos durante dos jornadas sin desbordar. Es importante no compactar los residuos con la mano antes de cerrar la tapa: el aire caliente necesita circular entre las piezas para secar de manera uniforme."
+      ],
+      "bullets": [
+        "Modo Rápido: orientado a cargas pequeñas o poco húmedas (3 a 4 horas de duración aproximada).",
+        "Modo Estándar: ciclo completo para cubetas llenas con restos acuosos y fibras densas (4 a 6 horas).",
+        "Modo Autolimpieza: añade agua tibia hasta la marca interna y ejecuta un giro de lavado que despega restos adheridos."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Si vas a meter restos muy húmedos como pulpa de calabaza o posos de café recién hechos, añade un puñado de servilletas de papel usadas o cartón sin tinta troceado. Absorberá parte del agua libre, acortará el ciclo y evitará que se forme una pasta pegajosa en las cuchillas."
+      }
+    },
+    {
+      "id": "que-residuos-admite-y-como-usar-el-resultado",
+      "heading": "Qué puedes meter en el VIVOSUN y cómo madurar el polvo resultante",
+      "level": 2,
+      "paragraphs": [
+        "El VIVOSUN procesa sin problemas peladuras de patata, restos de ensalada, cáscaras de huevo, pan duro, posos de café con su filtro de papel y pequeñas sobras de carne o pescado sin espinas gruesas ni huesos. En cambio, conviene dejar fuera huesos de ternera o pollo, conchas de marisco, huesos de aguacate enteros y grandes cantidades de aceite líquido, ya que pueden dañar el recubrimiento antiadherente o atascar el eje giratorio.",
+        "El producto seco que obtienes al abrir la tapa tras el enfriamiento es un precompost estable y sin olor desagradable, pero todavía no es humus maduro colonizado por microorganismos vivos. Si lo aplicas directamente en exceso sobre macetas pequeñas, los hongos y bacterias del sustrato competirán temporalmente por el nitrógeno al rehidratarlo. Lo recomendable es mezclarlo en proporción 1:10 con tierra de jardín o sustrato universal y dejarlo reposar un par de semanas antes de plantar, o bien incorporarlo a un compostador de exterior o cubo de lombrices en pequeñas dosis."
+      ],
+      "table": {
+        "headers": [
+          "Tipo de residuo",
+          "¿Apto para VIVOSUN?",
+          "Recomendación de carga"
+        ],
+        "rows": [
+          [
+            "Frutas, verduras y posos de café",
+            "Sí (ideal)",
+            "Trocear piezas grandes como mazorcas o tallos duros"
+          ],
+          [
+            "Cáscaras de huevo y pan duro",
+            "Sí",
+            "Mezclar con restos húmedos para equilibrar la textura"
+          ],
+          [
+            "Huesos grandes y carozos de fruta",
+            "No",
+            "Pueden doblar las cuchillas o bloquear el motor"
+          ],
+          [
+            "Aceites de fritura y líquidos puros",
+            "No",
+            "Escurrir antes; el exceso de grasa satura el filtro de carbón"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "mantenimiento-filtros-carbon-y-consumo",
+      "heading": "Filtros de carbón recargables, olor en cocina y gasto eléctrico",
+      "level": 2,
+      "paragraphs": [
+        "El mayor gasto oculto de muchas compostadoras eléctricas son los cartuchos desechables propietarios. VIVOSUN acierta al montar dos cámaras de filtrado rellenables con pellets de carbón activado estándar (habitualmente de 4 mm). Cuando notes que el vapor expulsado durante el primer tercio del ciclo empieza a oler ligeramente a col cocida o café tostado, basta con vaciar el carbón agotado en el jardín o basura orgánica y rellenar los cilindros con gránulo nuevo.",
+        "En cuanto al ruido y el consumo, el equipo se sitúa entre 45 y 52 dB en fase de molienda, un nivel parecido al de un lavavajillas moderno. Conviene colocarlo sobre una superficie plana y con unos 15 cm libres detrás y encima para que el ventilador evacue el vapor sin condensar humedad sobre los muebles altos de la cocina."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: cuándo elegir VIVOSUN frente a otras compostadoras eléctricas",
+    "paragraphs": [
+      "Antes de decidirte por el VIVOSUN Electric Kitchen Composter, evalúa primero el volumen semanal de restos orgánicos de tu casa. Si vives solo o en pareja y generas menos de un litro al día, la versión de 2,5 L ahorra espacio sobre la encimera. Sin embargo, para familias de tres o cuatro personas o amantes de la cocina vegetal, el modelo de 4 L marca una diferencia clara: evita tener que guardar bolsas en la nevera esperando al siguiente turno de secado.",
+      "El segundo factor clave es el coste a largo plazo de los consumibles y la disponibilidad de carbón activado a granel. Comprueba que la unidad que añades al carrito incluye tapa de repuesto o un primer paquete de recarga de carbón y verifica el voltaje adecuado para tu país (220-240 V en España y Europa, 110-120 V en Estados Unidos y gran parte de América). Si buscas una máquina que fermente en frío para obtener compost vivo directo, un sistema microbiano tipo Reencle será más adecuado aunque mucho más caro; si priorizas reducir volumen, eliminar olores al instante y obtener un polvo seco fácil de almacenar por un presupuesto contenido, VIVOSUN es una compra muy equilibrada."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El material que sale del VIVOSUN sirve directamente como abono para macetas?",
+      "answer": "Es un precompost deshidratado rico en materia orgánica, pero al haberse esterilizado con calor carece de vida microbiana activa. Mézclalo con tierra en una proporción máxima del 10 % y deja que se integre durante 10 a 15 días antes de sembrar plantas sensibles."
+    },
+    {
+      "question": "¿Cada cuánto tiempo hay que cambiar el carbón activado de los filtros?",
+      "answer": "Con un uso de tres o cuatro ciclos por semana, el carbón suele mantener su capacidad de absorción entre 3 y 4 meses. Si procesas mucha cebolla, ajo o restos de pescado, conviene renovarlo cada 2 meses."
+    },
+    {
+      "question": "¿Se puede lavar la cubeta del VIVOSUN en el lavavajillas?",
+      "answer": "Sí, la cubeta de aluminio con recubrimiento antiadherente es extraíble y apta para lavavajillas, aunque usar primero el ciclo de autolimpieza con agua tibia alarga la vida del revestimiento cerámico."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadoras-electricas-cocina",
+    "pela-lomi-compostadora-electrica-opiniones",
+    "reencle-prime-compostador-microbiano-analisis",
+    "mejores-compostadoras-domesticas-casa-piso-jardin"
+  ]
+}

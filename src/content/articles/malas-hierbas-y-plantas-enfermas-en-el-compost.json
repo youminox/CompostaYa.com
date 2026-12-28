@@ -1,0 +1,208 @@
+{
+  "id": 266,
+  "slug": "malas-hierbas-y-plantas-enfermas-en-el-compost",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "compostadores-jardin",
+  "title": "Malas Hierbas y Plantas con Hongos en el Compost: Reglas Clave",
+  "metaDescription": "A qué temperatura exacta mueren las semillas invasoras, rizomas de grama y esporas de oídio o mildiu, y qué plantas debes descartar siempre.",
+  "primaryKeyword": "compostar malas hierbas plantas enfermas",
+  "secondaryKeywords": [
+    "compostar plantas con oidio",
+    "semillas malas hierbas compost",
+    "temperatura matar patogenos"
+  ],
+  "searchIntentSummary": "Guía fitosanitaria para evitar propagar plagas al huerto.",
+  "amazonBrandsModels": [
+    "REOTEMP Backyard 20\"",
+    "Graf Garantia Thermo-King 400L"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "55-65 °C durante 3-5 días",
+    "methodOrPhase": "Higienización térmica aeróbica",
+    "cycleOrTemp": "Muerte de semillas > 60 °C"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-10",
+  "publishedAt": "2027-04-10",
+  "updatedAt": "2027-04-10",
+  "readTime": "5 min de lectura",
+  "wordCount": 990,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Solo puedes echar malas hierbas con semillas y restos leves de oídio si tu compostador alcanza compostaje caliente (entre 55 y 65 °C durante al menos 3 a 5 días consecutivos) y volteas los bordes hacia el centro. En pilas frías o vermicompostadores, las semillas sobreviven y germinarán al abonar. Descarta siempre rizomas de grama o corregüela, tizón tardío de tomatera y plantas con virus persistentes.",
+  "comparisonTable": {
+    "caption": "Umbrales térmicos de destrucción de semillas, rizomas y patógenos en compostaje doméstico",
+    "headers": [
+      "Elemento problemático",
+      "Temperatura mínima mortal",
+      "Tiempo necesario en núcleo",
+      "Recomendación en pila doméstica"
+    ],
+    "rows": [
+      [
+        "Malas hierbas sin semilla (verdes)",
+        "40 - 45 °C (o secado previo)",
+        "48 horas",
+        "Seguras en cualquier compostador si están limpias"
+      ],
+      [
+        "Semillas de hierbas anuales",
+        "58 - 63 °C (en húmedo)",
+        "72 horas continuas",
+        "Solo en compostador térmico caliente con volteo"
+      ],
+      [
+        "Rizomas (grama, juncia, corregüela)",
+        "> 65 °C o desecación total",
+        "5 - 7 días",
+        "Descartar al contenedor marrón o secar al sol semanas"
+      ],
+      [
+        "Oídio y mildiu superficial",
+        "55 - 60 °C",
+        "3 - 4 días",
+        "Aceptable solo en pila caliente bien aireada"
+      ],
+      [
+        "Tizón tardío (Phytophthora), hernia de la col, virus",
+        "Inactivación poco fiable en casa",
+        "No garantizado",
+        "Prohibido compostar en casa: retirar de la finca"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "REOTEMP Backyard 20\"",
+      "badge": "Termómetro Esencial",
+      "bestFor": "Confirmar si la pila ha superado los 58-60 °C necesarios para esterilizar semillas",
+      "capacity": "Sonda de 50 cm",
+      "method": "Medición analógica directa en núcleo",
+      "cycleTime": "Lectura en < 1 minuto",
+      "priceRange": "€€",
+      "keySpecs": [
+        "Vástago de acero inoxidable de 50 cm para llegar al corazón del montón",
+        "Rango de 0 a 200 °F / -18 a 93 °C con zonas codificadas por color",
+        "Dial sellado resistente a condensación y lluvia exterior"
+      ],
+      "pros": [
+        "Evita adivinar a ojo si tu compostador realmente ha higienizado la mezcla",
+        "Construcción muy sólida que no se dobla con facilidad",
+        "Calibración precisa de fábrica con tornillo trasero de ajuste"
+      ],
+      "cons": [
+        "Solo mide el punto donde pinchas; conviene medir en 3 alturas distintas",
+        "No mide humedad ni pH"
+      ],
+      "analysis": "Sin un termómetro largo de vástago es imposible saber si un compostador de jardín ha matado las semillas de diente de león o cenizo. Al tocar la superficie con la mano, la tapa casi siempre está fría aunque el centro arda a 60 °C, o viceversa. El REOTEMP Backyard de 50 cm te permite comprobar durante tres días seguidos si el núcleo mantiene la zona 'Hot' (55-70 °C) antes de voltear las esquinas hacia el interior para asegurar que todo el lote queda higienizado.",
+      "queryES": "REOTEMP Backyard termometro compost",
+      "queryUS": "REOTEMP Backyard Compost Thermometer 20 Inch"
+    },
+    {
+      "name": "Graf Garantia Thermo-King 400L",
+      "badge": "Aislamiento Térmico",
+      "bestFor": "Alcanzar fase termófila real en jardines medios para neutralizar semillas",
+      "capacity": "400 litros",
+      "method": "Compostador estático de paredes aislantes Thermolen",
+      "cycleTime": "3 a 5 meses según estación",
+      "priceRange": "€€€",
+      "keySpecs": [
+        "Paredes gruesas de Thermolen espumado que retienen el calor microbiano",
+        "Sistema de ventilación integrado en los laterales sin perder temperatura",
+        "Tapa abatible con bloqueo anti-viento en dos posiciones"
+      ],
+      "pros": [
+        "Alcanza temperaturas altas mucho antes que un compostador de pared fina",
+        "Capacidad de 400 L ideal para generar suficiente masa térmica",
+        "Muy estable frente a rachas de viento y heladas suaves"
+      ],
+      "cons": [
+        "Requiere un aireador o horca para remover las esquinas periódicamente",
+        "Precio superior a los modelos básicos de polipropileno fino"
+      ],
+      "analysis": "Para compostar con tranquilidad restos de deshierbe, necesitas un contenedor que no pierda el calor hacia el exterior en cuanto refresca por la noche. El Graf Garantia Thermo-King 400L está fabricado en Thermolen, un polipropileno expandido con microburbujas de aire que actúa como aislante térmico. Al llenar al menos dos tercios de su volumen con una mezcla equilibrada de restos verdes y estructurante seco, alcanza con facilidad los 55-65 °C necesarios para inactivar la mayoría de semillas anuales.",
+      "queryES": "Graf Garantia Thermo-King 400L",
+      "queryUS": "Graf Thermo-King 400L composter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-entre-hierbas-jovenes-y-con-semilla",
+      "heading": "Hierbas tiernas sin flor frente a hierbas espigadas con semilla",
+      "level": 2,
+      "paragraphs": [
+        "No todas las malas hierbas suponen el mismo riesgo. Si arrancas ortigas jóvenes, verdolaga tierna o pamplina antes de que florezcan, son un excelente material verde rico en nitrógeno y minerales que se deshace en pocas semanas sin dejar rastro.",
+        "El peligro real llega cuando las plantas ya han formado cápsulas o cabezuelas de semillas (como el diente de león, el amaranto o el cenizo). Muchas semillas siguen madurando incluso después de arrancar la planta si conservan savia en el tallo; si caen a un compostador frío, permanecerán latentes hasta que extiendas el abono sobre tus bancales."
+      ]
+    },
+    {
+      "id": "rizomas-y-estolones-enemigos-del-compost-frio",
+      "heading": "Rizomas y estolones: por qué la grama y la corregüela sobreviven",
+      "level": 2,
+      "paragraphs": [
+        "Las plantas invasoras perennes como la grama (Cynodon dactylon), la juncia (Cyperus rotundus), la cola de caballo o la corregüela (Convolvulus arvensis) no dependen solo de semillas: poseen raíces subterráneas carnosas llenas de reservas.",
+        "Un solo trozo de 3 cm de rizoma enterrado en un compostador húmedo y tibio puede brotar con fuerza buscando la luz. Para usarlas en casa sin riesgo, déjalas extendidas al sol sobre cemento o una lona durante dos semanas hasta que queden crujientes y completamente muertas, o sumérgelas en un cubo cerrado con agua durante 15 días para ahogarlas y hacer purín."
+      ],
+      "bullets": [
+        "Sacude siempre la tierra adherida a las raíces antes de secar o tirar malas hierbas.",
+        "Nunca metas rizomas frescos directamente en una vermicompostadora de lombrices.",
+        "La técnica del cubo con agua convierte raíces invasoras en fertilizante líquido seguro."
+      ]
+    },
+    {
+      "id": "hongos-foliares-oidio-mildiu-y-roya",
+      "heading": "Hongos comunes: cuándo puedes compostar oídio, mildiu o roya",
+      "level": 2,
+      "paragraphs": [
+        "Las hojas con oídio (polvo blanco en calabacines o rosales) o roya contienen esporas fúngicas que viven en tejido vegetal vivo. Si tu compostador alcanza 55-60 °C durante varios días, esas esporas quedan destruidas por el calor y por la competencia brutal de las bacterias termófilas.",
+        "Además, el oídio es un hongo parásito obligado que muere en cuanto la hoja se descompone por completo. Eso sí, si tu compostador funciona siempre en frío (30-35 °C) o si usas restos de poda superficial como acolchado sin compostar, estarás devolviendo las esporas al huerto."
+      ]
+    },
+    {
+      "id": "patogenos-prohibidos-tizon-hernia-y-marchitez",
+      "heading": "Enfermedades prohibidas que nunca deben entrar al compostador",
+      "level": 2,
+      "paragraphs": [
+        "Existen patógenos de suelo extremadamente persistentes cuyas estructuras de resistencia (esclerocios, oosporas o esporas de reposo) soportan temperaturas superiores a las que logra un compostador doméstico medio.",
+        "Debes descartar por completo al contenedor de basura o punto limpio: tomateras y patatas atacadas por tizón tardío (Phytophthora infestans), coles con hernia de la col (Plasmodiophora brassicae), cultivos afectados por Fusarium o Verticillium, y cualquier planta con síntomas claros de virosis (mosaicos amarillos deformantes)."
+      ],
+      "callout": {
+        "label": "Seguridad Fitosanitaria",
+        "text": "Si dudas de qué enfermedad tiene una planta de tu huerto, no la compostes. Es mejor perder un cubo de materia orgánica que contaminar todo tu compost del año."
+      }
+    },
+    {
+      "id": "como-higienizar-correctamente-un-lote-sospechoso",
+      "heading": "Protocolo en cuatro pasos para higienizar un lote con semillas",
+      "level": 2,
+      "paragraphs": [
+        "Si ya has echado malas hierbas con semilla al compostador, todavía estás a tiempo de esterilizar el lote aplicando un volteo térmico. Junta al menos un metro cúbico (o llena el compostador térmico) alternando capas húmedas de césped y restos de cocina con material seco picado.",
+        "Cuando el termómetro marque 58-65 °C en el centro durante 3 días seguidos, vacía o remueve la pila llevando las capas exteriores frías hacia el núcleo caliente y humedece ligeramente si se ve seco. Tras otros 3 días por encima de 55 °C, la inmensa mayoría de semillas habrá perdido su viabilidad."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El método Bokashi mata las semillas de malas hierbas?",
+      "answer": "La fermentación ácida del Bokashi (pH 3,5-4,0) debilita e inactiva muchas semillas blandas tras dos semanas, pero algunas semillas de cubierta muy dura (como el tomate o ciertas hierbas silvestres) pueden sobrevivir y germinar al enterrarlas."
+    },
+    {
+      "question": "¿Las semillas de tomate y calabaza mueren en el compostador?",
+      "answer": "En un compostador frío o en una vermicompostadora no mueren; de hecho, es habitual que nazcan decenas de tomateras espontáneas al usar el abono. Solo mueren si la pila supera los 58-60 °C durante varios días."
+    },
+    {
+      "question": "¿Puedo compostar hojas caídas de árboles frutales que tuvieron hongos?",
+      "answer": "Sí, siempre que las tritures y las sometas a un compostaje caliente de al menos 4-6 meses para destruir las hojas infectadas donde hibernan hongos como el moteado o la abolladura."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadores-jardin-exterior",
+    "graf-garantia-thermo-king-compostador-termico",
+    "keter-mega-composter-650l-analisis",
+    "prosperplast-compogreen-380l-analisis"
+  ]
+}

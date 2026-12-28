@@ -1,0 +1,221 @@
+{
+  "id": 143,
+  "slug": "envirocycle-compost-tumbler-te-compost",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "compostadores-giratorios",
+  "title": "Envirocycle Original y Mini: Tambor con Base de Té de Compost",
+  "metaDescription": "Revisamos el Envirocycle sobre base rodante: diseño libre de BPA, recogida integrada de lixiviado/té de compost y comodidad para terrazas.",
+  "primaryKeyword": "envirocycle compost tumbler",
+  "secondaryKeywords": [
+    "envirocycle opiniones",
+    "envirocycle mini amazon",
+    "compostador rodante suelo",
+    "compostador con recolector te"
+  ],
+  "searchIntentSummary": "Reseña del modelo específico Envirocycle Original/Mini.",
+  "amazonBrandsModels": [
+    "Envirocycle Original",
+    "Hozelock EasyMix 2-in-1",
+    "FCMP Outdoor IM4000"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "132 L (Original) / 64 L (Mini)",
+    "methodOrPhase": "Tambor rodante + recogida de lixiviado",
+    "cycleOrTemp": "4 a 8 semanas por lote"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-08",
+  "publishedAt": "2027-02-08",
+  "updatedAt": "2027-02-08",
+  "readTime": "7 min de lectura",
+  "wordCount": 1410,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Envirocycle (en versiones Original de 132 L y Mini de 64 L) destaca por su base fija con rodillos que sirve al mismo tiempo de depósito recolector de té de compost o lixiviado líquido. Es un tambor libre de BPA, fácil de girar sin esfuerzo de espalda y muy práctico en patios pavimentados o terrazas amplias.",
+  "comparisonTable": {
+    "caption": "Envirocycle Original frente a otros tambores giratorios populares",
+    "headers": [
+      "Modelo",
+      "Capacidad",
+      "Sistema de giro",
+      "Recogida de líquido",
+      "Material",
+      "Gama de precio"
+    ],
+    "rows": [
+      [
+        "Envirocycle Original / Mini",
+        "132 L (Original) / 64 L (Mini)",
+        "Tambor apoyado sobre base con rodillos",
+        "Sí, integrada en la base inferior (hasta 19 L)",
+        "Polietileno reciclado libre de BPA y UV protegido",
+        "€€€"
+      ],
+      [
+        "Hozelock EasyMix 2-in-1",
+        "100 L",
+        "Tambor rodante en el suelo + base opcional",
+        "Sí, con depósito Click & Spray acoplable",
+        "Plástico reciclado resistente",
+        "€€"
+      ],
+      [
+        "FCMP Outdoor IM4000",
+        "140 L (doble cámara)",
+        "Eje metálico elevado sobre patas",
+        "No (drenaje directo por ranuras)",
+        "Polipropileno reciclado + acero pintado",
+        "€€"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Envirocycle Original",
+      "badge": "Protagonista / Diseño 2 en 1",
+      "bestFor": "Patios, terrazas y jardines medianos que quieren aprovechar fertilizante líquido sin manchas en el suelo",
+      "capacity": "132 litros (versión Mini de 64 litros disponible)",
+      "method": "Compostaje aeróbico en tambor cerrado de una cámara",
+      "cycleTime": "4 a 8 semanas",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Llega montado de fábrica en una sola pieza, listo para usar",
+        "Base con drenaje que recoge el lixiviado oscuro en un depósito de hasta 19 litros",
+        "Puerta con cierre de seguridad a prueba de mascotas y roedores"
+      ],
+      "pros": [
+        "Cero montaje complicado: lo sacas de la caja y empiezas a compostar",
+        "Evita manchas de lixiviado en baldosas o tarimas gracias a la bandeja base",
+        "Giro suave sobre rodillos incluso cuando el tambor supera los 40 kg de carga"
+      ],
+      "cons": [
+        "Al ser de cámara única, debes parar de añadir restos frescos para madurar el lote",
+        "Precio elevado frente a tambores de doble cámara montables"
+      ],
+      "analysis": "El Envirocycle Original rompe con la estética habitual de los compostadores de patas metálicas al apoyar un barril negro estriado sobre una base baja equipada con cuatro rodillos de alta carga. Esa arquitectura resuelve dos problemas de golpe: primero, el tambor nunca se tambalea ni dobla un eje cuando lo llenas con restos húmedos de jardín; segundo, cualquier exceso de humedad que drene por los orificios de aireación cae directamente al depósito inferior, donde se almacena como té de compost concentrado con un tapón lateral para vaciarlo. En uso real, la boca de carga es cómoda para cubos de cocina, aunque al vaciar el compost terminado en el suelo conviene volcar el barril o usar una pala pequeña. La versión Mini de 64 litros mantiene exactamente la misma filosofía en un formato compacto para balcones soleados. Eso sí, al contar con una sola cámara, funciona por lotes: cuando llenas el tambor al 75 %, dejas de añadir restos verdes durante 3 o 4 semanas mientras giras cada dos días para homogeneizar la temperatura. Si buscas cero bricolaje y limpieza en terraza, pocos diseños le hacen sombra.",
+      "queryES": "Envirocycle compostador giratorio",
+      "queryUS": "Envirocycle Original Compost Tumbler"
+    },
+    {
+      "name": "Hozelock EasyMix 2-in-1",
+      "badge": "Alternativa Económica con Riego",
+      "bestFor": "Jardines con césped donde rodar el tambor por el suelo y usar el pulverizador incluido",
+      "capacity": "100 litros",
+      "method": "Tambor rodante en suelo con depósito de lixiviado",
+      "cycleTime": "6 a 8 semanas",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Incluye depósito Click & Spray para conectar a la manguera",
+        "Tapa giratoria de cierre rápido y cuerpo resistente a impactos",
+        "Posibilidad de rodar libremente sobre el césped o girar en su base"
+      ],
+      "pros": [
+        "Mucho más asequible que el Envirocycle en el mercado europeo",
+        "Sistema muy ingenioso para diluir el fertilizante líquido al regar",
+        "Compacto y ligero cuando está vacío"
+      ],
+      "cons": [
+        "Menor capacidad útil (100 L frente a 132 L del Envirocycle Original)",
+        "Requiere montaje inicial de las piezas plásticas"
+      ],
+      "analysis": "El Hozelock EasyMix 2-in-1 comparte con el Envirocycle el concepto de tambor sin eje metálico alto y el aprovechamiento del líquido drenado, pero enfocado claramente al usuario europeo con jardín de césped. Su base recoge el lixiviado en un recipiente que se desacopla y se conecta directamente a una manguera estándar mediante el conector Click & Spray, diluyendo automáticamente el nutriente durante el riego. Frente al Envirocycle Original pierde algo de volumen (100 litros frente a 132) y requiere un montaje previo de unos 20 minutos, pero su precio suele ser bastante más bajo en Amazon España y Europa. Para jardines pequeños o terrazas con acceso a manguera es el competidor más directo.",
+      "queryES": "Hozelock EasyMix 2 en 1 compostador",
+      "queryUS": "Hozelock EasyMix 2-in-1 Composter"
+    },
+    {
+      "name": "FCMP Outdoor IM4000",
+      "badge": "Mejor Flujo Continuo",
+      "bestFor": "Quienes producen residuos orgánicos todos los días y necesitan dos cámaras",
+      "capacity": "140 litros (2 x 70 L)",
+      "method": "Tambor elevado de doble cámara sobre estructura metálica",
+      "cycleTime": "4 a 6 semanas en fase activa",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Dos compartimentos independientes con puertas deslizantes",
+        "Aletas internas de aireación para romper grumos al girar",
+        "Estructura de acero tubular con recubrimiento anticorrosión"
+      ],
+      "pros": [
+        "Permite llenar una cámara mientras la otra termina de madurar",
+        "Altura ergonómica para descargar directamente sobre una carretilla",
+        "Relación capacidad-precio muy competitiva"
+      ],
+      "cons": [
+        "Montaje lento con decenas de tornillos y tuercas",
+        "No recoge el té de compost; si gotea, mancha el suelo inferior"
+      ],
+      "analysis": "El FCMP Outdoor IM4000 representa la alternativa clásica de doble cámara frente al diseño monocámara del Envirocycle. Al dividir sus 140 litros en dos compartimentos de 70 litros, resuelve la gran limitación de cualquier tambor único: nunca tienes que guardar restos en un cubo aparte mientras esperas que el primer lote madure. Sin embargo, exige dedicar cerca de una hora al ensamblaje de sus paneles octogonales y carece de bandeja inferior para recoger líquidos, por lo que si lo colocas sobre baldosas claras tendrás que vigilar la humedad o poner un plato debajo. Para tierra o césped con flujo diario constante es excelente; para terraza limpia y cero montaje, Envirocycle gana en comodidad.",
+      "queryES": "FCMP Outdoor IM4000 compostador giratorio",
+      "queryUS": "FCMP Outdoor IM4000 Dual Chamber Tumbling Composter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "original-132l-o-mini-64l-cual-elegir",
+      "heading": "Envirocycle Original (132 L) frente a Envirocycle Mini (64 L)",
+      "level": 2,
+      "paragraphs": [
+        "Elegir entre el tamaño Original y el Mini depende directamente del espacio disponible y de cuántas personas viven en casa. El Envirocycle Original ofrece 132 litros (35 galones), suficiente para una familia de 3 a 4 personas que combine restos de cocina con hojas secas y recortes suaves de jardín. Su peso vacío ronda los 13 kg y ocupa aproximadamente 70 cm de diámetro.",
+        "El Envirocycle Mini baja a 64 litros (17 galones) y es la versión pensada para balcones, patios estrechos o parejas que solo compostan residuos vegetales de cocina y posos de café. Gira con un par de dedos incluso lleno y resulta fácil de mover por una sola persona si necesitas reubicarlo según el sol de la temporada."
+      ],
+      "bullets": [
+        "Original (132 L): recomendado para jardines pequeños/medianos y 3-4 personas.",
+        "Mini (64 L): ideal para terrazas urbanas, pisos con balcón amplio y 1-2 personas.",
+        "Ambos comparten plástico libre de BPA con protección frente a rayos UV y rodillos de apoyo."
+      ]
+    },
+    {
+      "id": "como-funciona-la-base-de-te-de-compost",
+      "heading": "La base recolectora: ¿es verdadero té de compost o lixiviado?",
+      "level": 2,
+      "paragraphs": [
+        "El fabricante comercializa el líquido acumulado en la base como 'té de compost', pero desde el punto de vista técnico conviene distinguir conceptos. Lo que drena por gravedad desde el tambor durante la descomposición es un lixiviado rico en nutrientes solubles y algo de materia orgánica fina. No es un té aireado preparado con bomba de acuario a partir de compost ya maduro.",
+        "Esto significa que nunca debes aplicarlo puro sobre raíces jóvenes. Si la mezcla dentro del tambor está bien oxigenada y no huele a podrido, puedes diluir ese líquido oscuro en proporción 1:10 con agua de riego para nutrir plantas ornamentales o el césped. Si en algún momento notas olor ácido o amoniacal en la base, significa que el tambor tiene exceso de humedad y falta de material seco: añade cartón triturado o hojas secas y desecha ese líquido."
+      ],
+      "callout": {
+        "label": "Regla de dilución",
+        "text": "Diluye siempre el líquido extraído del tapón de la base en una proporción mínima de 1 parte de lixiviado por 10 partes de agua limpia antes de regar tus macetas."
+      }
+    },
+    {
+      "id": "trucos-para-compostar-por-lotes-en-camara-unica",
+      "heading": "Cómo gestionar un tambor de una sola cámara sin acumular restos",
+      "level": 2,
+      "paragraphs": [
+        "La única pega real de Envirocycle frente a un modelo doble es que, cuando el barril alcanza el 75-80 % de su capacidad, necesitas dejar de alimentarlo durante unas semanas para que los microorganismos terminen el trabajo y puedas cosechar compost homogéneo sin trozos crudos de ayer.",
+        "Para no quedarte bloqueado durante ese mes de maduración, muchos usuarios mantienen un cubo auxiliar de Bokashi o un segundo Envirocycle Mini en paralelo. Otra opción práctica es llenar el tambor por tandas intensivas en primavera y otoño, girando tres vueltas completas cada dos días para mantener la mezcla aireada y sin apelmazamientos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: ¿merece la pena invertir en el Envirocycle?",
+    "paragraphs": [
+      "El Envirocycle no es un compostador barato, y su precio suele situarse por encima de modelos montables de doble cámara fabricados en polipropileno fino. Lo que pagas aquí es durabilidad estructural, plástico grueso libre de BPA fabricado en una pieza y la comodidad absoluta de sacarlo de la caja sin necesitar destornillador ni perder una tarde encajando paneles.",
+      "Es una compra excelente si tienes terraza pavimentada o patio donde no puedes permitir que caigan chorreones oscuros al suelo, si sufres de espalda y necesitas un tambor que gire sin esfuerzo sobre rodillos bajos, o si valoras mucho el aprovechamiento del fertilizante líquido. En cambio, si tienes un huerto grande con mucho volumen de poda diaria y suelo de tierra, un compostador estático de 400 litros o un tambor doble de gran capacidad te dará mayor rendimiento por cada euro invertido."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Envirocycle aguanta heladas e inviernos duros en el exterior?",
+      "answer": "Sí, el polietileno de alta densidad con protección UV resiste heladas sin agrietarse. Solo conviene vaciar el depósito inferior de líquido antes de temperaturas bajo cero para evitar que el agua congelada expanda el tapón."
+    },
+    {
+      "question": "¿Entran ratas o animales en el tambor?",
+      "answer": "No, la puerta cuenta con cierre atornillado seguro y los orificios de ventilación son estrechos, impidiendo el acceso a roedores y mascotas."
+    },
+    {
+      "question": "¿Cuántas veces a la semana hay que girarlo?",
+      "answer": "Lo ideal es darle 2 o 3 vueltas completas cada 2 o 3 días. Girarlo en exceso cada pocas horas puede enfriar el núcleo térmico si intentas compostar en caliente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadores-giratorios-tambor",
+    "fcmp-outdoor-im4000-compostador-giratorio",
+    "joraform-jora-jk125-compostador-termico-giratorio",
+    "vivosun-compostador-giratorio-160l-analisis"
+  ]
+}

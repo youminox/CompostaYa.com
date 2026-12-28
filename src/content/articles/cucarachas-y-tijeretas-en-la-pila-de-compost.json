@@ -1,0 +1,203 @@
+{
+  "id": 194,
+  "slug": "cucarachas-y-tijeretas-en-la-pila-de-compost",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termometros-medidores-compost",
+  "title": "Cucarachas y Tijeretas en el Compost: Causas y Solución",
+  "metaDescription": "Qué diferencia a las cucarachas de jardín inofensivas de las domésticas, por qué buscan calor seco y cómo mantener cerrado y caliente el compostador.",
+  "primaryKeyword": "cucarachas en el compostador",
+  "secondaryKeywords": [
+    "evitar cucarachas composta",
+    "tijeretas compostador jardin",
+    "plagas nocturnas compost"
+  ],
+  "searchIntentSummary": "Guía de control higiénico en patios cálidos.",
+  "amazonBrandsModels": [
+    "FCMP Outdoor IM4000",
+    "Keter e-Composter 470L"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Humedad 50-60 %",
+    "methodOrPhase": "Barrera física + calor",
+    "cycleOrTemp": "Control higiénico"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-05",
+  "publishedAt": "2027-03-05",
+  "updatedAt": "2027-03-05",
+  "readTime": "6 min de lectura",
+  "wordCount": 1015,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Encontrar tijeretas o cucarachas de campo en un compostador de patio cálido es frecuente cuando el montón está demasiado seco, frío y lleno de huecos bajo la tapa. Las tijeretas son descomponedoras beneficiosas, y muchas cucarachas exteriores (como Ectobius) no invaden viviendas, pero si ves cucarachas americanas o alemanas cerca de casa debes hidratar el compost al 55 %, enterrar restos dulces, alcanzar >50 °C o pasar a un tambor giratorio elevado.",
+  "comparisonTable": {
+    "caption": "Cómo distinguir insectos habituales de jardín frente a plagas que requieren acción",
+    "headers": [
+      "Insecto",
+      "Aspecto y hábito",
+      "¿Entra en casa?",
+      "Qué indica en el compost"
+    ],
+    "rows": [
+      [
+        "Tijeretas (Dermaptera)",
+        "Cuerpo alargado con pinzas traseras",
+        "Raramente; prefieren exterior",
+        "Refugio seco bajo la tapa; inofensivas"
+      ],
+      [
+        "Cucaracha de bosque (Ectobius)",
+        "Pequeña (8-12 mm), marrón claro, diurna",
+        "No sobrevive en interiores",
+        "Descomposición normal de hojarasca"
+      ],
+      [
+        "Cucaracha americana / oriental",
+        "Grande (25-40 mm), marrón rojizo o negra",
+        "Sí, si el compostador pega a la fachada",
+        "Restos expuestos, grasa o falta de cierre"
+      ],
+      [
+        "Cochinillas de la humedad",
+        "Grises ovaladas, se hacen bola",
+        "No",
+        "Compost saludable rico en celulosa"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "FCMP Outdoor IM4000",
+      "badge": "Barrera Elevada",
+      "bestFor": "Patios cálidos donde se quiere aislar el compost del suelo para evitar cucarachas y roedores",
+      "capacity": "140 litros (doble cámara)",
+      "method": "Tambor giratorio elevado sobre estructura metálica",
+      "cycleTime": "4 a 8 semanas",
+      "priceRange": "€€€",
+      "keySpecs": [
+        "Patas de acero tubular que elevan el tambor 40 cm sobre el pavimento",
+        "Puertas correderas ajustadas que cierran los restos de cocina",
+        "El volteo frecuente rompe refugios tranquilos de insectos nocturnos"
+      ],
+      "pros": [
+        "Dificulta enormemente el acceso desde el suelo frente a arcones abiertos",
+        "Al girar cada 2-3 días impide que tijeretas o cucarachas aniden",
+        "Cámara doble limpia para patios pavimentados"
+      ],
+      "cons": [
+        "Los orificios de ventilación pueden dejar pasar insectos muy pequeños si hay restos dulces",
+        "Capacidad moderada frente a arcones de 400 L"
+      ],
+      "analysis": "Cambiar de una pila abierta en el suelo a un tambor giratorio elevado como el FCMP Outdoor IM4000 resuelve de raíz el problema de las cucarachas en patios urbanos. Al no haber contacto con la tierra ni rincones inmóviles donde esconderse durante semanas, los insectos nocturnos pierden su refugio y la mezcla se airea de forma limpia.",
+      "queryES": "FCMP Outdoor IM4000 compostador giratorio",
+      "queryUS": "FCMP Outdoor IM4000 tumbling composter"
+    },
+    {
+      "name": "Keter e-Composter 470L",
+      "badge": "Cierre Estanco",
+      "bestFor": "Jardines grandes que necesitan gran volumen con tapa y base protegida",
+      "capacity": "470 litros",
+      "method": "Compostador estático cerrado de polipropileno reciclado",
+      "cycleTime": "3 a 5 meses",
+      "priceRange": "€€",
+      "keySpecs": [
+        "Paredes rígidas negras con cierre de tapa firme contra viento",
+        "Incluye base inferior o se combina fácilmente con malla metálica",
+        "Sistema de ventilación oculto bajo nervaduras superiores"
+      ],
+      "pros": [
+        "Alcanza temperaturas más altas que alejan a insectos de sangre fría",
+        "Sin rendijas laterales anchas por donde entren cucarachas grandes",
+        "Fácil de limpiar y reubicar lejos de la vivienda"
+      ],
+      "cons": [
+        "Necesita volteo manual con horca para mantener la humedad uniforme",
+        "Sin mantenimiento se puede resecar en veranos muy cálidos"
+      ],
+      "analysis": "El Keter e-Composter 470L ofrece un recinto cerrado de paredes lisas que retiene el calor interno y evita los huecos típicos de los listones de madera. Si se mantiene bien hidratado al 50-60 % y alejado unos metros de las puertas de la casa, permite compostar grandes cantidades de restos sin convertirse en refugio de plagas nocturnas.",
+      "queryES": "Keter e-Composter 470L compostador",
+      "queryUS": "Keter 470L eco composter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-aparecen-cucarachas-y-tijeretas",
+      "heading": "Por qué buscan tu compostador: calor moderado, oscuridad y sequedad",
+      "level": 2,
+      "paragraphs": [
+        "Tanto las tijeretas como las cucarachas buscan exactamente el mismo microhábitat: un espacio oscuro, templado (entre 20 °C y 32 °C), resguardado de depredadores y con comida accesible. Curiosamente, una pila de compost bien gestionada y caliente (por encima de 50 °C) es demasiado calurosa y húmeda para ellas.",
+        "Cuando aparecen en abundancia bajo la tapa o entre las tablas laterales, casi siempre es síntoma de dos errores: el compostador está demasiado seco (por debajo del 40 % de humedad) y frío, o quedan restos de fruta dulce, pan y comida cocinada expuestos en la superficie sin enterrar."
+      ],
+      "bullets": [
+        "Las tijeretas son omnívoras útiles: ayudan a triturar restos y comen pulgones, aunque si hay miles pueden morder brotes tiernos cercanos.",
+        "Las cucarachas de campo pequeñas (Ectobius) forman parte de la fauna natural del jardín y no colonizan cocinas.",
+        "Si ves cucarachas grandes oscuras (americanas u orientales), revisa arquetas cercanas y sella el compostador."
+      ]
+    },
+    {
+      "id": "calor-y-humedad-como-repelente-natural",
+      "heading": "Subir la humedad al 55 % y activar el calor termófilo",
+      "level": 2,
+      "paragraphs": [
+        "El agua y el calor son tus mejores aliados sin usar insecticidas químicos que matarían también a lombrices y bacterias beneficiosas. Si al abrir la tapa notas el material polvoriento y seco, riega mientras remueves con una horca hasta lograr la textura de una esponja escurrida.",
+        "Añadir una buena tanda de posos de café, césped fresco o restos vegetales triturados reactivará la fase termófila por encima de 50 °C en 48 horas. Ninguna cucaracha ni tijereta soporta permanecer dentro de un núcleo a 55 °C."
+      ]
+    },
+    {
+      "id": "entierra-restos-y-evita-grasas-o-pan",
+      "heading": "Reglas de alimentación limpia: enterrar y tapar siempre con marrón",
+      "level": 2,
+      "paragraphs": [
+        "Nunca dejes peladuras de melón, restos de fruta madura, pan o comida cocinada visibles en la capa superior del compostador. Cada vez que añadas residuos de cocina, haz un hueco de 15 cm en el centro de la pila, deposítalos ahí y cúbrelos con una capa de 5 cm de hojas secas, serrín o compost viejo.",
+        "Evita por completo carnes, lácteos, aceites y comida de mascotas en compostadores abiertos o de suelo; su olor atrae cucarachas desde decenas de metros de distancia."
+      ],
+      "callout": {
+        "label": "No Uses Insecticidas",
+        "text": "Nunca pulverices sprays químicos contra cucarachas dentro del compostador: contaminarás el humus final con piretroides y matarás a toda la microfauna descomponedora."
+      }
+    },
+    {
+      "id": "ubicacion-y-sellado-fisico-del-compostador",
+      "heading": "Distancia a la vivienda y barreras físicas en la base",
+      "level": 2,
+      "paragraphs": [
+        "Si vives en una zona cálida del Mediterráneo, sur de España o Latinoamérica con presencia habitual de cucarachas urbanas, coloca el compostador al menos a 4 o 5 metros de puertas, ventanas bajas y desagües de la casa, preferiblemente en una zona soleada durante parte del día.",
+        "Revisa también las juntas inferiores: colocar una malla mosquitera metálica fina en los respiraderos de un compostador cerrado y apoyar la base sobre una loseta nivelada reduce drásticamente las visitas nocturnas sin cortar la entrada de aire."
+      ]
+    },
+    {
+      "id": "cuando-pasar-a-tambor-giratorio-o-bokashi",
+      "heading": "Cuándo conviene cambiar a tambor giratorio o sistema Bokashi",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes un patio pequeño pavimentado pegado a la cocina y los arcones estáticos siguen atrayendo cucarachas de alcantarilla del vecindario, la solución definitiva es eliminar el acceso físico.",
+        "Un tambor giratorio elevado sobre patas metálicas (como el FCMP IM4000) o una pre-fermentación hermética en cubo Bokashi seguida de enterramiento profundo en el jardín cortan de raíz cualquier olor atractivo y dejan a las plagas sin refugio."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Las tijeretas estropean el compost o son malas para las plantas?",
+      "answer": "En el compost son beneficiosas porque aceleran la fragmentación de materia vegetal. Solo conviene reducir su población si el compostador está pegado a un semillero de lechugas o dalias, donde podrían mordisquear brotes muy tiernos."
+    },
+    {
+      "question": "¿La tierra de diatomeas sirve para controlar cucarachas en el compost?",
+      "answer": "Solo funciona en seco alrededor de la base exterior o patas del compostador. Si la echas dentro del compost húmedo pierde su efecto y puede dañar también a insectos beneficiosos y ácaros descomponedores."
+    },
+    {
+      "question": "¿Puedo usar un compostador donde hubo cucarachas para mi huerto?",
+      "answer": "Sí, una vez que el compost madura y completa su ciclo térmico, es completamente seguro. Si quieres mayor tranquilidad en compost de restos animales o plagas, deja curar la mezcla 2 meses adicionales antes de usarla en hojas crudas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termometros-medidores-humedad-compost",
+    "reotemp-termometro-compost-acero-inoxidable",
+    "por-que-mi-compost-huele-mal-solucion-rapida",
+    "como-eliminar-mosquitas-de-la-fruta-en-el-compost"
+  ]
+}

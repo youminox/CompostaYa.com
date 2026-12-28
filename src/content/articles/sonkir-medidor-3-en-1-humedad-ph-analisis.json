@@ -1,0 +1,225 @@
+{
+  "id": 121,
+  "slug": "sonkir-medidor-3-en-1-humedad-ph-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "termometros-medidores-compost",
+  "title": "Sonkir 3-en-1 (Humedad, pH y Luz): Análisis Honesto en Compost",
+  "metaDescription": "Evaluamos el superventas económico Sonkir 3-en-1: qué mide bien (humedad orientativa), qué imprecisiones tiene en pH y cuándo subir a Bluelab.",
+  "primaryKeyword": "sonkir 3 en 1 humedad ph",
+  "secondaryKeywords": [
+    "sonkir 3 en 1 opiniones",
+    "medidor ph barato amazon",
+    "sonkir sustrato compost",
+    "medidor 3 en 1 plantas"
+  ],
+  "searchIntentSummary": "Reseña comercial del modelo Sonkir 3-in-1.",
+  "amazonBrandsModels": [
+    "Sonkir 3-in-1",
+    "XLUX T10",
+    "Bluelab Soil pH Pen"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Sonda dual 17,5 cm",
+    "methodOrPhase": "Humedad / pH / Luz sin pilas",
+    "cycleOrTemp": "Lectura en 60 segundos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-28",
+  "publishedAt": "2027-01-28",
+  "updatedAt": "2027-01-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1882,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El medidor Sonkir 3-en-1 es una herramienta analógica sin pilas útil para vigilar de forma orientativa si tu compost o sustrato está seco o encharcado, gracias a su sonda metálica de 17,5 cm. Sin embargo, su escala de pH tiene un margen de error de hasta ±0,8 puntos en materia orgánica porosa. Úsalo como detector rápido de humedad, pero no para ajustar pH crítico.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Sonkir 3-en-1 frente a sus rivales directos",
+    "headers": [
+      "Modelo",
+      "Variables medidas",
+      "Longitud de sonda",
+      "Precisión de pH",
+      "Alimentación",
+      "Perfil de usuario"
+    ],
+    "rows": [
+      [
+        "Sonkir 3-in-1",
+        "Humedad, pH y Luz",
+        "17,5 cm",
+        "Orientativa (±0,8 pH)",
+        "Sin pilas (célula galvánica)",
+        "Principiante / Macetas y compost doméstico"
+      ],
+      [
+        "XLUX T10",
+        "Humedad exclusivamente",
+        "17 cm",
+        "No mide pH",
+        "Sin pilas",
+        "Vermicomposteras y control de riego"
+      ],
+      [
+        "Bluelab Soil pH Pen",
+        "pH y Temperatura (°C/°F)",
+        "Electrodo directo lanza",
+        "Profesional (±0,1 pH)",
+        "1 pila AAA incluida",
+        "Bokashi, humus premium y cultivo técnico"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sonkir 3-in-1",
+      "badge": "Superventas Económico",
+      "bestFor": "Control orientativo de humedad en macetas, huerto y compostadores pequeños",
+      "capacity": "Escala humedad 1–10 / pH 3,5–8 / Luz 0–2000 lux",
+      "method": "Sonda bimetálica analógica sin baterías",
+      "cycleTime": "Lectura estabilizada en 30–60 s",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Doble varilla metálica (cobre y aluminio/zinc) de 17,5 cm",
+        "Selector deslizante frontal de 3 posiciones",
+        "Funcionamiento 100 % autónomo sin pilas ni calibración líquida"
+      ],
+      "pros": [
+        "Precio muy bajo, accesible para cualquier presupuesto inicial",
+        "No depende de baterías ni soluciones tampón que caducan",
+        "Sonda suficientemente larga para alcanzar el núcleo de macetas profundas o bandejas de vermicompostaje"
+      ],
+      "cons": [
+        "El sensor de pH pierde precisión en compost fibroso con muchas bolsas de aire",
+        "La carcasa plástica no es hermética y no debe quedar clavada bajo la lluvia"
+      ],
+      "analysis": "El Sonkir 3-en-1 funciona mediante el principio de pila galvánica: las dos varillas de metales distintos generan una microcorriente eléctrica proporcional a la conductividad del medio húmedo. Cuando el sustrato o el compost está por debajo del 30 % de humedad, la aguja apenas se mueve hacia la zona roja (Dry), avisando de que las bacterias termófilas o las lombrices necesitan agua. Su punto débil aparece en el modo pH: en tierra compacta de jardín ofrece una referencia aceptable para saber si un suelo es claramente ácido o alcalino, pero en compost fresco con restos de cocina, cortezas y huecos de aire, el contacto eléctrico es irregular y la aguja suele quedarse fija cerca de 6,5–7,0 aunque el material esté a pH 5,2. Tampoco tolera fuerzas laterales: si lo clavas en una pila con ramas sin triturar, las varillas se doblan con facilidad. Para aprovecharlo bien, limpia siempre las puntas con un estropajo suave antes de cada medición y humedece ligeramente la zona si el compost está seco.",
+      "queryES": "Sonkir medidor 3 en 1 humedad ph luz",
+      "queryUS": "Sonkir Soil pH Meter 3-in-1"
+    },
+    {
+      "name": "XLUX T10",
+      "badge": "Más Fiable en Humedad",
+      "bestFor": "Quienes solo necesitan saber cuándo regar el vermicompostador o las macetas",
+      "capacity": "Escala de humedad 1–10 (Seco / Húmedo / Mojado)",
+      "method": "Sonda única de sensor único sin pilas",
+      "cycleTime": "Lectura instantánea en 10–15 s",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Una sola varilla robusta que reduce el riesgo de doblado",
+        "Dial grande de lectura clara con códigos de color",
+        "Diseño simplificado sin selector mecánico propenso a fallos"
+      ],
+      "pros": [
+        "Al tener una sola sonda, daña menos las raíces y penetra mejor en humus denso",
+        "Sin partes móviles ni conmutadores que se llenen de polvo orgánico",
+        "Repetibilidad muy consistente en mediciones de humedad"
+      ],
+      "cons": [
+        "No incluye medición de pH ni de intensidad lumínica",
+        "Sigue siendo inútil en mezclas completamente secas o con exceso de sales"
+      ],
+      "analysis": "El XLUX T10 renuncia deliberadamente al pH y a la luz para centrarse en lo único que una sonda pasiva sin pilas hace de forma fiable: estimar la humedad relativa del sustrato. Al eliminar el conmutador deslizante frontal —el punto donde suele entrar humedad y polvo en el Sonkir— gana durabilidad. En vermicompostadoras de bandejas como la Worm Factory 360 o la Plastia Urbalive, una lectura constante en la franja verde (valores 5 a 7) garantiza el 75–80 % de humedad que necesitan las lombrices Eisenia fetida para respirar a través de su piel. Si tu prioridad no es medir acidez sino evitar el encharcamiento que genera malos olores anaeróbicos, el XLUX T10 resulta más robusto y directo que el Sonkir 3-en-1.",
+      "queryES": "XLUX T10 medidor humedad suelo",
+      "queryUS": "XLUX Soil Moisture Meter T10"
+    },
+    {
+      "name": "Bluelab Soil pH Pen",
+      "badge": "Precisión Profesional",
+      "bestFor": "Medir pH real en compost maduro, Bokashi neutralizado y sustratos de huerto",
+      "capacity": "Rango 0,0 a 14,0 pH y temperatura 0–50 °C",
+      "method": "Electrodo digital con unión de referencia doble y compensación térmica",
+      "cycleTime": "Lectura estable en 15–30 s",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Resolución de 0,1 pH con calibración en dos puntos (pH 4,0 y 7,0)",
+        "Cuerpo resistente al agua con pantalla retroiluminada",
+        "Punta de lanza diseñada para inserción directa en medios húmedos"
+      ],
+      "pros": [
+        "Exactitud real de laboratorio portátil incluso en humus rico en sales",
+        "Mide simultáneamente la temperatura del núcleo del sustrato",
+        "Electrodo reemplazable y capuchón de almacenamiento con solución KCl"
+      ],
+      "cons": [
+        "Precio entre 8 y 10 veces superior al Sonkir 3-en-1",
+        "Requiere mantenimiento estricto: calibración mensual y punta siempre hidratada en KCl"
+      ],
+      "analysis": "El Bluelab Soil pH Pen juega en otra liga técnica frente a cualquier medidor analógico de jardín. Utiliza un bulbo de vidrio y una unión de referencia real que mide la actividad de los iones hidrógeno sin depender de la conductividad bruta del abono. Esto es decisivo cuando trabajas con fermentado Bokashi (que sale ácido, alrededor de pH 3,8–4,2, y necesita neutralizarse antes de tocar raíces) o cuando preparas té de compost aireado y mezclas de sustrato para tomates y arándanos. Su desventaja es la disciplina que exige: si dejas secar el bulbo fuera de su capuchón con solución de cloruro potásico (KCl), el sensor se degrada rápidamente. No es un aparato para dejar tirado en un cajón del cobertizo, sino un instrumento de precisión para quien quiere datos reales.",
+      "queryES": "Bluelab Soil pH Pen medidor",
+      "queryUS": "Bluelab Soil pH Pen"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-realmente-el-sonkir-en-compost",
+      "heading": "Cómo funciona realmente el Sonkir 3-en-1 dentro de un compostador",
+      "level": 2,
+      "paragraphs": [
+        "Para entender por qué el Sonkir 3-en-1 recibe opiniones tan divididas en Amazon, hay que observar su construcción física. Sus dos varillas paralelas —una de aleación de cobre y otra de zinc/aluminio— actúan como los electrodos de una batería elemental. El compost o la tierra húmeda hacen de electrolito. Cuanta más agua y sales disueltas hay entre ambas varillas, mayor es la corriente que circula hacia el galvanómetro analógico de la carcasa.",
+        "En un compostador de jardín o una vermicompostera, ese mecanismo sirve bien para detectar extremos de humedad. Si acabas de añadir restos de cocina secos, cartón y hojas de otoño, la aguja caerá a la zona roja (valores 1 a 3), indicándote que debes pulverizar agua. Si por el contrario el fondo de la bandeja está saturado y compacto, la aguja subirá al extremo azul (8 a 10). Ese aviso temprano evita la putrefacción anaeróbica mucho antes de que aparezca el olor a amoníaco o ácido sulfhídrico."
+      ],
+      "bullets": [
+        "Zona óptima para compostador de jardín: valores 4 a 6 en la escala de humedad (equivalente aproximado al 50–60 % de humedad gravimétrica).",
+        "Zona óptima para vermicompostera: valores 6 a 7 (equivalente al 70–80 % de humedad, textura de esponja escurrida).",
+        "Profundidad útil: introduce al menos 12 cm de sonda para no leer solo la capa superficial evaporada."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Nunca dejes el Sonkir 3-en-1 clavado permanentemente en el compost. Los ácidos húmicos y el amoníaco corroen las varillas metálicas en pocos días, oxidando la superficie y falseando todas las lecturas futuras."
+      }
+    },
+    {
+      "id": "por-que-falla-el-modo-ph-en-compost-fresco",
+      "heading": "Por qué falla la lectura de pH en compost poroso y cómo interpretarla",
+      "level": 2,
+      "paragraphs": [
+        "El mayor punto de fricción con el Sonkir 3-en-1 es esperar que mida el pH de un montón de compost con exactitud de laboratorio. En compostaje doméstico coexisten fragmentos de cáscara, virutas de madera, posos de café y bolsas de aire. Si una de las varillas toca una cáscara seca y la otra un resto húmedo, la lectura se bloquea en torno a pH 7,0, que es simplemente la posición de reposo mecánico de la aguja.",
+        "Si necesitas verificar la acidez real de tu humus o de un compost maduro con este aparato, no lo pinches directamente en seco. Toma un puñado de compost ya tamizado, colócalo en un vaso, añade agua destilada o de lluvia en proporción 1:1 hasta formar un barro espeso, remueve y deja reposar 10 minutos. Al introducir las varillas limpias en ese lodo homogéneo sin aire, la lectura orientativa mejora notablemente."
+      ],
+      "bullets": [
+        "Limpia siempre las dos varillas con un estropajo seco o papel de lija muy fino antes de medir pH.",
+        "No uses agua del grifo muy dura (con cal) para hacer la pasta de prueba, ya que elevará artificialmente el pH."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-que-estropean-la-sonda",
+      "heading": "Errores frecuentes de uso que estropean la sonda en semanas",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios desechan el Sonkir pensando que venía defectuoso de fábrica cuando en realidad sufrió un mal uso en la primera semana. El error número uno es clavarlo haciendo fuerza en pilas de compost compactadas o con ramas gruesas de poda. Las varillas son huecas o de aleación blanda y se doblan en la unión con la carcasa plástica.",
+        "El segundo fallo habitual es sumergir el cabezal analógico al regar o dejarlo bajo la lluvia. El dial no tiene junta tórica estanca; cuando entra condensación detrás del cristal acrílico, la aguja se pega por tensión superficial o se oxida el muelle interno. Limpia la sonda con un paño seco tras cada uso y guárdala en interior."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo comprar el Sonkir 3-en-1 y cuándo elegir otra herramienta",
+    "paragraphs": [
+      "El Sonkir 3-en-1 es una compra lógica si tienes un presupuesto ajustado, manejas macetas o un compostador doméstico pequeño y buscas una referencia visual rápida para no quedarte corto ni pasarte con el agua. Su gran ventaja frente a los medidores digitales baratos es que nunca te dejará tirado por falta de pilas de botón ni te obligará a comprar sobres de calibración.",
+      "Sin embargo, si tu objetivo principal es controlar la temperatura de higienización de un compostador térmico de jardín (55–65 °C para eliminar semillas de malas hierbas), el Sonkir no te servirá porque carece de termómetro: en ese caso necesitas una sonda bimetálica larga como el Reotemp de 50 cm. Y si produces Bokashi, cultivas en hidroponía o vendes humus de lombriz y requieres saber con certeza si estás en pH 6,4 o en pH 7,3, ahorra directamente para un Bluelab Soil pH Pen o utiliza tiras reactivas de laboratorio mezclando el compost en agua destilada."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Sonkir 3-en-1 mide la temperatura del compost?",
+      "answer": "No. Este modelo mide únicamente humedad relativa del sustrato, pH orientativo y nivel de luz ambiental mediante una pequeña fotocélula frontal. Para controlar la fase termófila del compost necesitas un termómetro de sonda larga específico."
+    },
+    {
+      "question": "¿Por qué la aguja de pH no se mueve del número 7 al pinchar el compost?",
+      "answer": "Ocurre por dos motivos: el compost está demasiado seco (sin agua libre no hay conductividad eléctrica entre las varillas) o tiene demasiados huecos de aire. Humedece la muestra con agua destilada hasta formar una pasta y limpia las varillas metálicas antes de repetir."
+    },
+    {
+      "question": "¿Sirve para controlar la humedad en una vermicompostera?",
+      "answer": "Sí, es una de las aplicaciones donde mejor rinde. Permite comprobar la humedad en las bandejas inferiores sin revolver todo el lecho ni molestar en exceso a las lombrices, manteniéndola siempre entre los valores 6 y 7 de la escala."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termometros-medidores-humedad-compost",
+    "reotemp-termometro-compost-acero-inoxidable",
+    "por-que-mi-compost-huele-mal-solucion-rapida",
+    "como-eliminar-mosquitas-de-la-fruta-en-el-compost"
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "id": 256,
+  "slug": "gusanos-blancos-de-mosca-comun-cresas-en-compost",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termometros-medidores-compost",
+  "title": "Gusanos Blancos de Mosca (Cresas) en el Compost: Cómo Quitarlos",
+  "metaDescription": "Por qué aparecen cuando hay carne, lácteos o restos húmedos destapados, diferencia con larvas de mosca soldado y plan de cobertura con cal o cartón.",
+  "primaryKeyword": "gusanos blancos mosca en compost",
+  "secondaryKeywords": [
+    "larvas mosca domestica composta",
+    "quitar gusanos blancos basura",
+    "evitar moscas en compostera"
+  ],
+  "searchIntentSummary": "Guía de saneamiento rápido ante larvas de mosca común.",
+  "amazonBrandsModels": [
+    "Skaza Bokashi Organko 2",
+    "Luster Leaf Compost Crank"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Humedad > 70 % + proteína",
+    "methodOrPhase": "Saneamiento con carbono seco",
+    "cycleOrTemp": "Eliminación en 48–72 h"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-05",
+  "publishedAt": "2027-04-05",
+  "updatedAt": "2027-04-05",
+  "readTime": "5 min de lectura",
+  "wordCount": 985,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los gusanos blancos pequeños (cresas de mosca común o moscarda) aparecen cuando la pila está demasiado húmeda (> 70 %), huele a putrefacción o tiene restos proteicos (carne, pescado, lácteos o comida cocinada) expuestos en la superficie. Para eliminarlos en 48–72 horas, entierra los restos, airea el núcleo y cubre la superficie con una capa de 10 cm de cartón picado, serrín o hojas secas.",
+  "comparisonTable": {
+    "caption": "Cómo distinguir las cresas de mosca común de las larvas beneficiosas de mosca soldado negra",
+    "headers": [
+      "Rasgo visual",
+      "Cresa de mosca común / azul",
+      "Larva de mosca soldado negra (BSFL)",
+      "Qué hacer"
+    ],
+    "rows": [
+      [
+        "Tamaño y color",
+        "Blanco crema liso, 5–12 mm",
+        "Marrón/grisáceo segmentado, 15–25 mm",
+        "Identificar antes de actuar"
+      ],
+      [
+        "Piel y forma",
+        "Blanda, cilíndrica, muy brillante",
+        "Piel dura, cuerpo aplanado y anillado",
+        "BSFL es inofensiva y gran descomponedora"
+      ],
+      [
+        "Causa de aparición",
+        "Carne, lácteos o restos destapados",
+        "Restos vegetales y cocina húmedos en calor",
+        "Retirar carne/lácteos si hay cresas"
+      ],
+      [
+        "Impacto sanitario",
+        "Vector de moscas domésticas molestas",
+        "No pica, el adulto no come ni entra en casa",
+        "Secar y cubrir si son cresas blancas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Skaza Bokashi Organko 2",
+      "badge": "Solución para carne y lácteos",
+      "bestFor": "Fermentar restos de comida cocinada, carne y lácteos sin acceso de moscas",
+      "capacity": "9,6 litros herméticos",
+      "method": "Fermentación anaeróbica sellada con salvado EM",
+      "cycleTime": "14 días sin insectos",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Tapa hermética que impide por completo la puesta de huevos de mosca",
+        "Permite procesar restos proteicos prohibidos en compostadores abiertos",
+        "Drenaje inferior limpio para retirar el exceso de líquido"
+      ],
+      "pros": [
+        "Cero moscas y cero cresas blancas aunque eches restos de pescado o queso",
+        "El precompost fermentado ya no atrae moscas domésticas al enterrarlo"
+      ],
+      "cons": [
+        "Requiere enterrar el contenido en tierra o compostador maduro tras dos semanas"
+      ],
+      "analysis": "Si las cresas blancas aparecen una y otra vez en tu compostador de jardín porque en casa queréis aprovechar restos de comida cocinada, carne o lácteos, la mejor estrategia no es pelearse con la pila abierta, sino desviar esos restos proteicos a un cubo hermético Skaza Bokashi Organko 2. Al fermentar en ausencia de oxígeno y con cierre estanco, las moscas no pueden depositar huevos ni el contenido se pudre.",
+      "queryES": "Skaza Bokashi Organko 2",
+      "queryUS": "Skaza Bokashi Organko 2"
+    },
+    {
+      "name": "Luster Leaf Compost Crank",
+      "badge": "Aireación profunda rápida",
+      "bestFor": "Romper bolsas anaeróbicas húmedas y mezclar capas secas en el núcleo",
+      "capacity": "Espiral de acero inoxidable de ~84 cm",
+      "method": "Aireador manual tipo sacacorchos",
+      "cycleTime": "Volteo completo en 2–3 minutos",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Penetra hasta el fondo del compostador sin desmontar las paredes",
+        "Mango giratorio cómodo para mezclar cartón o serrín hacia el centro",
+        "Acero inoxidable resistente a ácidos y humedad"
+      ],
+      "pros": [
+        "Airea al instante la zona encharcada donde proliferan las cresas",
+        "Ayuda a disparar la fase termófila (> 55 °C) que elimina larvas y huevos"
+      ],
+      "cons": [
+        "Si hay ramas enteras largas dentro de la pila, la espiral puede engancharse"
+      ],
+      "analysis": "El Compost Crank de Luster Leaf es la herramienta más práctica para corregir un compostador encharcado sin vaciarlo al suelo. Al introducir la espiral y tirar hacia arriba en cinco o seis puntos, abres chimeneas de oxígeno y mezclas el material seco de la superficie con las capas húmedas inferiores, cortando el olor a putrefacción que atrae a las moscas en menos de 48 horas.",
+      "queryES": "aireador espiral compost acero inoxidable",
+      "queryUS": "Luster Leaf Compost Crank Aerator"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-aparecen-cresas-blancas-en-el-compost",
+      "heading": "Por qué aparecen cresas de mosca común en tu compostador",
+      "level": 2,
+      "paragraphs": [
+        "Las moscas domésticas (Musca domestica) y las moscardas azules o verdes (Calliphoridae) no ponen huevos en compost sano, seco y bien aireado: necesitan humedad alta, oscuridad superficial y, sobre todo, compuestos volátiles derivados de la descomposición anaeróbica o de proteínas animales.",
+        "Cuando dejas pieles de fruta muy madura, restos de pescado, carne, salsas o comida cocinada expuestos en la capa superior sin tapar, una sola mosca puede depositar más de 100 huevos que eclosionan en gusanos blancos en apenas 12 a 24 horas con calor de verano."
+      ],
+      "bullets": [
+        "Restos destapados en superficie = invitación directa a la puesta de huevos.",
+        "Humedad superior al 70 % = falta de oxígeno y olor atractivo para moscardas."
+      ]
+    },
+    {
+      "id": "diferencia-con-larvas-de-mosca-soldado-negra",
+      "heading": "No las confundas con la larva de mosca soldado negra (BSFL)",
+      "level": 2,
+      "paragraphs": [
+        "Antes de aplicar medidas drásticas, fíjate bien en el aspecto de los gusanos. Las cresas de mosca común son pequeñas (menos de 1 cm), completamente blancas o crema, lisas y muy activas en zonas malolientes. En cambio, las larvas de mosca soldado negra (Hermetia illucens) son más grandes (1,5 a 2,5 cm), de color grisáceo o marrón tostado, aplanadas y con anillos bien marcados.",
+        "Las larvas de mosca soldado negra son aliadas extraordinarias del compostaje: devoran restos vegetales a gran velocidad, no transmiten enfermedades y sus secreciones repelen activamente a las moscas domésticas comunes. Si ves larvas marrones segmentadas, déjalas trabajar."
+      ]
+    },
+    {
+      "id": "plan-de-choque-48-horas-con-carton-y-cal",
+      "heading": "Plan de saneamiento en 48 horas: carbono seco y cobertura",
+      "level": 2,
+      "paragraphs": [
+        "Para erradicar un brote de gusanos blancos sin usar insecticidas químicos (que matarían también a las lombrices y bacterias buenas de tu compost), aplica este protocolo inmediato. Primero, retira con una pala los trozos evidentes de carne, queso o huesos si los hubiera. Segundo, airea bien la pila con una horca o aireador de espiral mezclando abundante material seco (cartón roto, serrín sin tratar u hojas secas) para bajar la humedad al 50–55 %.",
+        "Por último, sella toda la superficie con una capa de 8 a 10 cm de material marrón seco limpio (hojas secas, paja o cartón húmedo tapado con serrín). Al desaparecer el olor y bajar la humedad superficial, las moscas dejan de poner huevos y las larvas existentes mueren o no logran completar su ciclo."
+      ],
+      "callout": {
+        "label": "Uso correcto de cal o tierra de diatomeas",
+        "text": "Espolvorear una fina capa de tierra de diatomeas o una pizca moderada de caliza agrícola (carbonato cálcico) ayuda a secar la superficie y frenar olores, pero nunca uses cal viva ni lejía dentro de un compostador biológico."
+      }
+    },
+    {
+      "id": "como-evitar-que-vuelvan-en-verano",
+      "heading": "Hábitos preventivos para no volver a ver cresas",
+      "level": 2,
+      "paragraphs": [
+        "La prevención es mucho más cómoda que el saneamiento. Acostúmbrate a aplicar siempre la regla del 'entierro y manta': cada vez que vacíes el cubo de cocina en el compostador exterior, abre un pequeño hueco en el centro, vuelca los restos y cúbrelos inmediatamente con 5 cm de material marrón seco o compost medio hecho.",
+        "Revisa también las juntas de la tapa y las rejillas de ventilación de tu compostador: si la tapa está deformada por el sol y deja rendijas de medio centímetro, las moscas entrarán incluso con la tapa cerrada."
+      ]
+    },
+    {
+      "id": "que-hacer-si-aparecen-en-un-vermicompostador",
+      "heading": "Qué hacer si aparecen en un vermicompostador de interior",
+      "level": 2,
+      "paragraphs": [
+        "Si ves gusanos blancos pequeños en una torre de lombrices, suele deberse a que echaste demasiada fruta dulce sin enterrarla bajo fibra de coco o papel. No vuelques la bandeja: cubre toda la superficie con dos capas de papel de periódico o cartón húmedo bien pegado a las paredes (sin dejar huecos), suspende la alimentación durante 7 días y coloca una trampa sencilla con vinagre de manzana cerca si salen adultos."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Los gusanos blancos del compost son peligrosos para las plantas?",
+      "answer": "No dañan directamente a las plantas del huerto cuando el compost madura, pero indican que la pila está en desequilibrio anaeróbico y producen moscas domésticas molestas y poco higiénicas cerca de casa."
+    },
+    {
+      "question": "¿Puedo echar agua hirviendo al compostador para matar los gusanos blancos?",
+      "answer": "No es buena idea: aunque matarás algunas larvas en superficie, añadirás mucha más agua caliente a una pila que ya peca de exceso de humedad, agravando el problema de fondo en menos de dos días."
+    },
+    {
+      "question": "¿Las gallinas pueden comerse las larvas del compostador?",
+      "answer": "Sí, si tienes gallinas en el jardín, las larvas de mosca y de mosca soldado son un aporte proteico excelente para ellas y limpiarán la capa superficial en minutos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termometros-medidores-humedad-compost",
+    "reotemp-termometro-compost-acero-inoxidable",
+    "por-que-mi-compost-huele-mal-solucion-rapida",
+    "como-eliminar-mosquitas-de-la-fruta-en-el-compost"
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "id": 288,
+  "slug": "como-calcular-cuanto-compost-necesita-tu-huerto-m2",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-aceleradores-compost",
+  "title": "Cuánto Compost Aplicar por Metro Cuadrado en tu Huerto",
+  "metaDescription": "Cálculo exacto en litros y kilos por m² para bancales nuevos (5–8 cm) frente a mantenimiento anual (2–3 cm) según la exigencia de cada cultivo.",
+  "primaryKeyword": "cuanto compost aplicar por metro cuadrado",
+  "secondaryKeywords": [
+    "litros compost por m2",
+    "dosis abonado bancal elevado",
+    "calcular abono huerta"
+  ],
+  "searchIntentSummary": "Guía cuantitativa de aplicación en superficie.",
+  "amazonBrandsModels": [
+    "Fiskars Xact Horca",
+    "Graf Garantia Thermo-King 600L"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "10–30 L/m² (2–3 cm)",
+    "methodOrPhase": "Abonado de fondo/cobertera",
+    "cycleOrTemp": "1–2 veces al año"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-21",
+  "publishedAt": "2027-04-21",
+  "updatedAt": "2027-04-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1202,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La fórmula rápida para calcular tu dosis es sencilla: 1 centímetro de espesor equivale exactamente a 10 litros de compost por metro cuadrado (unos 5–6 kg). Para mantenimiento anual de bancales productivos aplica de 2 a 3 cm (20–30 L/m²); para arrancar un bancal nuevo o suelo pobre sube a 5–8 cm (50–80 L/m²).",
+  "comparisonTable": {
+    "caption": "Tabla de dosificación exacta de compost maduro por metro cuadrado",
+    "headers": [
+      "Escenario o cultivo",
+      "Espesor recomendado",
+      "Litros por m²",
+      "Peso aprox. por m²"
+    ],
+    "rows": [
+      [
+        "Recebo de césped",
+        "0,5–1 cm",
+        "5–10 L/m²",
+        "3–6 kg/m²"
+      ],
+      [
+        "Cultivos poco exigentes (ajos, legumbres)",
+        "1–1,5 cm",
+        "10–15 L/m²",
+        "5–9 kg/m²"
+      ],
+      [
+        "Mantenimiento anual estándar",
+        "2–3 cm",
+        "20–30 L/m²",
+        "11–17 kg/m²"
+      ],
+      [
+        "Cultivos muy exigentes (tomate, calabaza)",
+        "3–4 cm",
+        "30–40 L/m²",
+        "17–23 kg/m²"
+      ],
+      [
+        "Bancal nuevo o tierra arcillosa pobre",
+        "5–8 cm",
+        "50–80 L/m²",
+        "28–45 kg/m²"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Fiskars Xact Horca",
+      "badge": "Herramienta de Incorporación",
+      "bestFor": "Airear el bancal e integrar el compost superficial sin voltear el perfil del suelo",
+      "capacity": "4 púas acero al boro",
+      "method": "Laboreo mínimo sin inversión",
+      "cycleTime": "Uso estacional",
+      "priceRange": "€€",
+      "keySpecs": [
+        "Púas forjadas de acero al boro resistentes a suelos compactados",
+        "Mango ergonómico FiberComp con empuñadura Push-Pull",
+        "Ángulo diseñado para palanca cómoda sin forzar lumbares"
+      ],
+      "pros": [
+        "Descompacta la tierra mientras permite que el compost baje por las grietas",
+        "Respeta las micorrizas y lombrices nativas al no voltear los terrones"
+      ],
+      "cons": [
+        "Precio superior a una horca básica de hierro pintado",
+        "No sirve para cavar zanjas profundas en terreno pedregoso"
+      ],
+      "analysis": "La Fiskars Xact Horca es la compañera ideal una vez que has repartido tus litros calculados de compost sobre el bancal. En lugar de enterrar el abono a 25 cm con una pala plana —lo que destruye la estructura natural de los hongos del suelo—, basta con clavar la horca cada 20 cm, moverla adelante y atrás unos grados y dejar que el compost maduro se integre en los 10 cm superiores con ayuda del riego y las lombrices.",
+      "queryES": "Fiskars Xact horca jardin",
+      "queryUS": "Fiskars Xact digging fork"
+    },
+    {
+      "name": "Graf Garantia Thermo-King 600L",
+      "badge": "Producción Anual",
+      "bestFor": "Producir suficiente volumen anual para un huerto familiar de 15 a 25 m²",
+      "capacity": "600 litros",
+      "method": "Compostaje térmico aislado",
+      "cycleTime": "3 a 5 meses",
+      "priceRange": "€€€",
+      "keySpecs": [
+        "Capacidad real para generar 250–350 litros de compost terminado por ciclo",
+        "Paredes de Thermolen aislante para mantener actividad en invierno",
+        "Dos compuertas inferiores de fácil acceso"
+      ],
+      "pros": [
+        "Dos ciclos al año cubren un huerto completo de 20 m² a dosis de 25 L/m²",
+        "Muy duradero y estable frente a cambios térmicos"
+      ],
+      "cons": [
+        "Requiere acumular suficiente materia marrón para aprovechar sus 600 L",
+        "Inversión inicial más alta que modelos de 380 L"
+      ],
+      "analysis": "Calcular cuánto compost necesita tu huerto revela pronto si tu compostador actual se queda corto. Como la materia orgánica pierde entre un 50 % y un 60 % de volumen al madurar, un depósito de 600 litros como el Graf Thermo-King 600L entrega unos 250 litros reales de abono tamizado por tanda. Haciendo dos ciclos bien gestionados al año obtendrás 500 litros anuales, la cifra exacta para abonar 20 m² de bancales a razón de 25 L/m².",
+      "queryES": "Graf Garantia Thermo-King 600L",
+      "queryUS": "Graf Thermo-King 600L composter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "formula-litros-por-metro-cuadrado",
+      "heading": "La regla matemática exacta: centímetros, litros y kilos",
+      "level": 2,
+      "paragraphs": [
+        "Calcular el volumen de compost necesario es pura geometría básica: 1 metro cuadrado tiene 100 cm × 100 cm = 10.000 cm². Si cubres esa superficie con 1 centímetro de altura de compost, obtienes 10.000 cm³, que equivalen exactamente a 10 litros. Multiplica el área de tu huerto en m² por los centímetros deseados y por 10 para saber los litros exactos.",
+        "Por ejemplo, un bancal de 3 metros × 1,2 metros mide 3,6 m². Si aplicas una capa de mantenimiento de 2,5 cm, necesitas 3,6 × 2,5 × 10 = 90 litros de compost maduro. Como un cubo doméstico estándar suele tener 10 litros, necesitarás exactamente 9 cubos rasos para cubrir ese bancal de forma uniforme."
+      ],
+      "bullets": [
+        "1 cm de espesor = 10 litros/m².",
+        "Densidad media del compost doméstico maduro: 0,55 a 0,65 kg por litro.",
+        "Una carretilla estándar de jardín carga entre 65 y 85 litros."
+      ]
+    },
+    {
+      "id": "dosis-bancal-nuevo-vs-mantenimiento",
+      "heading": "Diferencia entre crear un bancal nuevo y el abonado anual",
+      "level": 2,
+      "paragraphs": [
+        "Al estrenar un huerto sobre tierra compactada, pobre en materia orgánica o muy arcillosa, una capa fina apenas modifica la textura física. En esa primera puesta en marcha se recomienda aportar entre 5 y 8 cm de compost maduro (50 a 80 L/m²) e integrarlo suavemente en los primeros 15 cm de suelo.",
+        "Una vez que el bancal ya está vivo y equilibrado, aplicar 8 cm cada año sería excesivo y desperdiciaría fósforo y potasio. A partir del segundo año basta con un aporte anual de mantenimiento de 2 a 3 cm (20 a 30 L/m²) en superficie antes de la plantación de primavera, sin necesidad de cavar profundo."
+      ]
+    },
+    {
+      "id": "dosis-segun-exigencia-del-cultivo",
+      "heading": "Ajustar la cantidad según la familia de hortalizas",
+      "level": 2,
+      "paragraphs": [
+        "No todas las plantas responden igual a una cama rica en compost. Las hortalizas muy exigentes en nutrientes —tomates, pimientos, berenjenas, calabacines, pepinos y coles— agradecen dosis altas de 30 a 40 L/m² (3–4 cm) e incluso un puñado extra dentro del hoyo de trasplante.",
+        "En cambio, zanahorias, rabanitos y remolachas pueden bifurcar sus raíces si encuentran exceso de nitrógeno fresco; y las leguminosas (guisantes, habas, judías) fijan su propio nitrógeno atmosférico. Para estos cultivos de exigencia media o baja basta con 10 a 15 L/m² (1–1,5 cm) o aprovechar los restos de la fertilización del cultivo anterior en rotación."
+      ],
+      "callout": {
+        "label": "Atención en Macetas",
+        "text": "Nunca plantes directamente en 100 % compost puro: la mezcla ideal para macetas de terraza lleva entre un 20 % y un 30 % de compost maduro mezclado con fibra de coco, turba o sustrato base y perlita."
+      }
+    },
+    {
+      "id": "como-incorporar-compost-sin-arar",
+      "heading": "Cómo repartirlo en el suelo sin destruir la vida edáfica",
+      "level": 2,
+      "paragraphs": [
+        "El método más respetuoso con los hongos micorrícicos y las lombrices consiste en extender el compost de manera uniforme con un rastrillo sobre la tierra ligeramente húmeda, formando una manta oscura superficial (método no-till o sin laboreo).",
+        "Si el suelo está muy apelmazado tras las lluvias de invierno, clava una horca de doble mango o una horca clásica cada 20 cm y muévela suavemente sin voltear el terrón. Luego riega suavemente o cubre con 3 cm de paja limpia para proteger el compost del sol directo y de la desecación."
+      ]
+    },
+    {
+      "id": "dimensionar-tu-compostador-segun-huerto",
+      "heading": "Cómo dimensionar tu compostador según los metros de tu huerto",
+      "level": 2,
+      "paragraphs": [
+        "Muchos hortelanos calculan mal la capacidad de su compostador porque olvidan la merma natural del proceso: de cada 100 litros de restos vegetales y hojas que metes en el contenedor, cosechas finalmente entre 35 y 45 litros de compost maduro tamizado.",
+        "Si tu huerto mide 15 m² y aplicas 25 L/m² al año, necesitas 375 litros de compost terminado. Eso significa procesar unos 850 a 950 litros de materia orgánica bruta al año, lo que encaja perfectamente con un compostador de 400–600 litros realizando dos ciclos anuales."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo quemar las plantas si aplico demasiado compost maduro?",
+      "answer": "El compost verdaderamente maduro y frío rara vez quema las raíces, a diferencia del estiércol fresco. Sin embargo, capas mayores a 8–10 cm pueden retener demasiada agua en superficie o desequilibrar la aireación en plántulas muy jóvenes."
+    },
+    {
+      "question": "¿Cuántos sacos comerciales de 40 litros necesito para 10 m²?",
+      "answer": "Para una capa estándar de mantenimiento de 2 cm (20 L/m²) en 10 m² necesitas 200 litros totales, es decir, exactamente 5 sacos de 40 litros."
+    },
+    {
+      "question": "¿Es mejor aplicar el compost en otoño o en primavera?",
+      "answer": "Ambos momentos funcionan bien: en otoño protege el suelo del invierno y se integra con las lluvias; en primavera aporta nutrientes frescos justo antes de los cultivos exigentes de verano. En climas muy lluviosos, la primavera evita el lavado de nitratos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-aireadores-tamices-aceleradores-compost",
+    "como-hacer-te-de-compost-aireado-aact",
+    "diferencia-te-de-compost-extracto-y-lixiviado",
+    "purin-de-ortigas-casero-receta-y-dilucion"
+  ]
+}

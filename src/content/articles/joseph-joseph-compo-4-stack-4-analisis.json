@@ -1,0 +1,217 @@
+{
+  "id": 133,
+  "slug": "joseph-joseph-compo-4-stack-4-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "bokashi-cubos-cocina",
+  "title": "Joseph Joseph Compo 4 y Stack 4: Análisis de Cubos Orgánicos",
+  "metaDescription": "Comparamos los dos cubos de cocina de 4L de Joseph Joseph: soporte para puerta de armario, ventilación antihumedad y filtro de olor reemplazable.",
+  "primaryKeyword": "joseph joseph compo 4",
+  "secondaryKeywords": [
+    "joseph joseph compo 4 opiniones",
+    "joseph joseph stack 4",
+    "cubo organico puerta armario",
+    "joseph joseph compost amazon"
+  ],
+  "searchIntentSummary": "Análisis comercial de Joseph Joseph Compo 4 / Stack 4.",
+  "amazonBrandsModels": [
+    "Joseph Joseph Compo 4",
+    "Joseph Joseph Stack 4",
+    "OXO Good Grips Easy-Clean"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "4 litros (uso diario cocina)",
+    "methodOrPhase": "Acopio ventilado + Filtro carbón",
+    "cycleOrTemp": "Vaciado cada 2–4 días"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-03",
+  "publishedAt": "2027-02-03",
+  "updatedAt": "2027-02-03",
+  "readTime": "7 min de lectura",
+  "wordCount": 1526,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los cubos Joseph Joseph Compo 4 y Stack 4 (ambos de 4 litros) son dos de las soluciones de acopio mejor diseñadas para cocinas urbanas: el Compo 4 destaca por su boca ancha abatible y soporte para colgar en la puerta del armario, mientras que el Stack 4 integra filtro de carbón activo y diseño apilable modular. Ninguno composta por sí solo; sirven para guardar restos sin olor antes de llevarlos al compostador.",
+  "comparisonTable": {
+    "caption": "Comparativa de cubos de cocina: Joseph Joseph Compo 4 vs Stack 4 vs OXO Easy-Clean",
+    "headers": [
+      "Modelo",
+      "Capacidad",
+      "Filtro de carbón",
+      "Montaje en puerta",
+      "Apertura de tapa",
+      "Ventilación antihumedad"
+    ],
+    "rows": [
+      [
+        "Joseph Joseph Compo 4",
+        "4 litros",
+        "No (ventilación regulable)",
+        "Sí (soporte incluido)",
+        "Abatible frontal ancho",
+        "Rejilla ajustable en tapa"
+      ],
+      [
+        "Joseph Joseph Stack 4",
+        "4 litros",
+        "Sí (reemplazable en tapa)",
+        "No (sobremesa / apilable)",
+        "Tapa superior abatible",
+        "Cámara ventilada con filtro"
+      ],
+      [
+        "OXO Good Grips Easy-Clean",
+        "2,8 litros",
+        "No",
+        "No (asa de transporte)",
+        "Tapa abatible desmontable",
+        "Sellado suave sin rejilla"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Joseph Joseph Compo 4",
+      "badge": "Mejor para Puerta de Armario",
+      "bestFor": "Cocinas con poca encimera libre que quieren colgar el cubo dentro del mueble del fregadero",
+      "capacity": "4 litros",
+      "method": "Acopio temporal con ventilación regulable para reducir humedad y olores",
+      "cycleTime": "Vaciado cada 2–3 días",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Incluye soporte de montaje para fijar en el interior de la puerta del armario",
+        "Tapa abatible de boca extragrande para barrer peladuras directo desde la tabla",
+        "Orificio de ventilación ajustable en la tapa que reduce la condensación"
+      ],
+      "pros": [
+        "Libera por completo la encimera gracias al soporte de puerta incluido",
+        "Boca muy ancha que evita manchar los bordes al pelar patatas o verduras",
+        "Anillo oculto que sujeta la bolsa compostable sin que asome por fuera"
+      ],
+      "cons": [
+        "No incluye filtro de carbón activo (la ventilación abierta exige vaciado cada 2–3 días)",
+        "Si lo llenas demasiado, el peso en puertas de mueble con bisagras flojas puede notarse"
+      ],
+      "analysis": "El Joseph Joseph Compo 4 está pensado al milímetro para el gesto real de cocinar. Su apertura abatible ancha permite colocarlo justo debajo de la tabla de cortar o colgarlo en la puerta del armario bajo el fregadero para despejar la zona de trabajo. A diferencia de los cubos herméticos cerrados —donde la humedad se condensa en el fondo y genera olor agrio en 24 horas—, el Compo 4 apuesta por una rejilla de ventilación regulable en la tapa: cuando dejas la ventilación abierta, el aire circula ligeramente y evita la fermentación anaeróbica de las peladuras; en verano, si aparecen mosquitas de la fruta, giras la pestaña para cerrarla por completo. Su acabado plástico liso se limpia en segundos bajo el grifo.",
+      "queryES": "Joseph Joseph Compo 4 cubo organico",
+      "queryUS": "Joseph Joseph Compo 4 Food Waste Caddy"
+    },
+    {
+      "name": "Joseph Joseph Stack 4",
+      "badge": "Con Filtro de Olor",
+      "bestFor": "Quienes dejan el cubo sobre la encimera o lo integran en un sistema modular de reciclaje",
+      "capacity": "4 litros",
+      "method": "Acopio con filtro de carbón activo reemplazable en la tapa",
+      "cycleTime": "Vaciado cada 3–4 días",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Compartimento en la tapa para filtro de carbón activo reemplazable",
+        "Diseño apilable compatible con la gama de reciclaje Totem / Stack",
+        "Asa de acero inoxidable resistente para llevarlo al compostador del jardín"
+      ],
+      "pros": [
+        "El filtro de carbón retiene muy bien los olores de restos cocinados o café",
+        "Asa metálica robusta mucho más cómoda para transportar al exterior que la del Compo 4"
+      ],
+      "cons": [
+        "Requiere comprar filtros de repuesto cada 3 meses",
+        "No incluye soporte para colgar en la puerta del armario"
+      ],
+      "analysis": "El Joseph Joseph Stack 4 comparte los 4 litros de capacidad del Compo 4, pero cambia el enfoque: en lugar de colgarse en una puerta, está diseñado para descansar sobre la encimera o apilarse con otros cubos de reciclaje gracias a su tapa plana superior con asa frontal. La presencia del filtro de carbón activo marca una diferencia clara si vacías el cubo cada 4 días en lugar de cada 2, o si acumulas restos más aromáticos como pieles de cebolla o posos de café calientes. Su asa de acero inoxidable también facilita salir al jardín o a la terraza sin riesgo de que se suelte con el peso.",
+      "queryES": "Joseph Joseph Stack 4 cubo compost",
+      "queryUS": "Joseph Joseph Stack 4 Food Waste Caddy"
+    },
+    {
+      "name": "OXO Good Grips Easy-Clean",
+      "badge": "Alternativa Compacta",
+      "bestFor": "Cocinas pequeñas de 1–2 personas que vacían el cubo casi a diario",
+      "capacity": "2,8 litros",
+      "method": "Acopio sin filtro en cubo liso apto para lavavajillas",
+      "cycleTime": "Vaciado cada 1–2 días",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Interior completamente liso sin pestañas ni retenedores de bolsa complejos",
+        "Tapa que se mantiene abierta en vertical mientras cocinas",
+        "Apto para lavavajillas completo"
+      ],
+      "pros": [
+        "El más rápido de lavar al no tener recovecos ni rejillas",
+        "Tamaño muy discreto junto al fregadero"
+      ],
+      "cons": [
+        "Sin filtro de carbón y menor capacidad (2,8 L frente a 4 L)"
+      ],
+      "analysis": "El OXO Good Grips Easy-Clean es la alternativa directa para quienes prefieren no gastar dinero en filtros de carbón ni usar bolsas compostables. Con 2,8 litros te obliga a vaciarlo más a menudo en el compostador exterior o la vermicompostera, pero a cambio su limpieza en el lavavajillas es impecable.",
+      "queryES": "OXO Good Grips cubo compost",
+      "queryUS": "OXO Good Grips Easy-Clean Compost Bin"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-clave-compo-4-vs-stack-4",
+      "heading": "Diferencias prácticas entre Compo 4 y Stack 4 en el día a día",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambos modelos comparten la marca, el volumen de 4 litros y una estética minimalista en tonos piedra o grafito, responden a hábitos de cocina distintos. El Compo 4 prioriza la ergonomía durante la preparación de la comida: su tapa abatible deja una boca enorme orientada hacia delante, ideal para colgarlo en la puerta interior del armario bajo el fregadero o apoyarlo junto a la tabla de cortar.",
+        "El Stack 4, en cambio, funciona como un contenedor de estación fija o de transporte: tiene asa metálica robusta, tapa superior con filtro de carbón activo y un diseño pensado para quedar a la vista sobre la encimera o apilado bajo el mueble."
+      ],
+      "bullets": [
+        "Elige Compo 4 si quieres colgarlo en la puerta del armario y vaciarlo cada 2 días sin gastar en filtros.",
+        "Elige Stack 4 si lo dejarás sobre la encimera y quieres bloqueo de olores con carbón activo y asa metálica."
+      ]
+    },
+    {
+      "id": "bolsas-compostables-vs-uso-sin-bolsa",
+      "heading": "¿Usar bolsas compostables EN 13432 o llevar los restos sueltos?",
+      "level": 2,
+      "paragraphs": [
+        "Tanto el Compo 4 como el Stack 4 incorporan un aro interior para sujetar bolsas pequeñas de 4 a 6 litros. Si utilizas bolsas certificadas EN 13432 (de fécula de maíz), asegúrate de saber dónde irá el residuo: en un compostador térmico de jardín de 400–800 litros se degradan en 2–4 meses si las rompes un poco al vaciar, pero en una vermicompostera de interior las lombrices tardan muchísimo en comer la bolsa entera.",
+        "Si tienes la vermicompostera o el compostador a pocos pasos de la cocina, usar el cubo sin bolsa —poniendo un trozo de papel de cocina en el fondo para absorber líquidos— ahorra dinero y facilita el vaciado limpio."
+      ],
+      "callout": {
+        "label": "Nota Importante",
+        "text": "Ni el Compo 4 ni el Stack 4 son compostadores Bokashi ni deshidratadores eléctricos. Son cubos de acopio temporal para guardar peladuras limpiamente antes de llevarlas al compostador principal o al contenedor marrón municipal."
+      }
+    },
+    {
+      "id": "mantenimiento-de-filtros-y-limpieza-de-olores",
+      "heading": "Mantenimiento del filtro de carbón y control de mosquitas en verano",
+      "level": 2,
+      "paragraphs": [
+        "En el Stack 4, el filtro de carbón activo pierde eficacia cuando se humedece con el vapor de restos calientes o cuando pasan más de 3 meses de uso. Nunca eches café recién hecho o verduras humeantes dentro del cubo cerrado: deja que se enfríen 10 minutos para no saturar el filtro.",
+        "En el Compo 4, durante los meses de verano conviene cerrar la rejilla de ventilación si ves mosquitas de la fruta en la cocina y lavar el interior con agua tibia y un chorro de vinagre blanco una vez por semana."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: cuál de los dos cubos Joseph Joseph te conviene",
+    "paragraphs": [
+      "Compra el Joseph Joseph Compo 4 si tu prioridad es despejar la encimera de la cocina colgando el cubo dentro de la puerta del mueble bajo el fregadero, o si buscas la boca más ancha posible para barrer peladuras sin manchar. Es muy práctico si vacías los restos cada dos días en tu vermicompostera o compostador de jardín.",
+      "Elige el Joseph Joseph Stack 4 si necesitas dejar el cubo a la vista sobre la encimera, prefieres contar con filtro de carbón activo para neutralizar olores hasta 4 días y valoras un asa metálica sólida para bajar los residuos hasta el jardín o el contenedor orgánico."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los cubos Joseph Joseph Compo 4 y Stack 4 hacen compost dentro?",
+      "answer": "No. Son cubos de acopio para cocina pensados para almacenar restos orgánicos durante unos días sin olores ni mosquitas antes de llevarlos a un compostador, vermicompostera o contenedor orgánico."
+    },
+    {
+      "question": "¿El soporte para puerta del Compo 4 sirve para cualquier armario?",
+      "answer": "Incluye soporte de montaje con tornillos para la cara interior de la puerta (también puede fijarse con cinta de doble cara de alta resistencia si no quieres taladrar), siempre que haya al menos 20 cm de fondo libre frente a las tuberías del fregadero."
+    },
+    {
+      "question": "¿Cada cuánto tiempo hay que cambiar el filtro del Stack 4?",
+      "answer": "La marca recomienda cambiarlo cada 3 meses aproximadamente, aunque si dejas enfriar los restos antes de tirarlos y vacías el cubo cada 2–3 días puede durar hasta 4–5 meses."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadoras-bokashi-cocina",
+    "mejores-cubos-compost-encimera-filtro-carbon",
+    "skaza-bokashi-organko-2-opiniones",
+    "hozelock-bokashi-kitchen-composter-16l"
+  ]
+}

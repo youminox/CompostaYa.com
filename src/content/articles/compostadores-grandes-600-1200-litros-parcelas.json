@@ -1,0 +1,251 @@
+{
+  "id": 209,
+  "slug": "compostadores-grandes-600-1200-litros-parcelas",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "compostadores-jardin",
+  "title": "Compostadores Grandes (600 a 1.200L) para Parcelas y Fincas",
+  "metaDescription": "Comparativa de contenedores de gran volumen para hogares con mucho césped, setos y árboles: módulos dobles, hexagonales y cilindros expandibles.",
+  "primaryKeyword": "compostador grande 800 1000 litros",
+  "secondaryKeywords": [
+    "compostador 1000 litros amazon",
+    "compostador 800l jardin",
+    "compostera gran capacidad",
+    "compostador parcela grande"
+  ],
+  "searchIntentSummary": "Guía comercial por capacidad XL (600–1200L).",
+  "amazonBrandsModels": [
+    "Prosperplast Compogreen Module 800L",
+    "AL-KO Jumbo 800",
+    "Graf Garantia Thermo-King 900L",
+    "Geobin 246 Gal"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "800 a 930 litros",
+    "methodOrPhase": "Estático de gran volumen",
+    "cycleOrTemp": "55–68 °C en núcleo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-13",
+  "publishedAt": "2027-03-13",
+  "updatedAt": "2027-03-13",
+  "readTime": "8 min de lectura",
+  "wordCount": 1440,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para parcelas de más de 400 m² con pradera, setos y árboles frutales, un compostador estándar de 300 L se queda corto en la primera poda. El Graf Garantia Thermo-King 900L lidera en aislamiento térmico y rigidez estructural, el Prosperplast Compogreen Module 800L ofrece el mejor sistema de doble compartimento económico y el Geobin 246 Gal (930 L) es la solución más rápida y barata para hojas y restos de jardín.",
+  "comparisonTable": {
+    "caption": "Comparativa de compostadores grandes de 800 a +900 litros para parcelas",
+    "headers": [
+      "Modelo",
+      "Capacidad",
+      "Configuración",
+      "Material",
+      "Mejor uso en parcela"
+    ],
+    "rows": [
+      [
+        "Graf Garantia Thermo-King 900L",
+        "900 litros",
+        "Único módulo hexagonal",
+        "Thermolen aislado UV",
+        "Compostaje termófilo rápido todo el año"
+      ],
+      [
+        "Prosperplast Compogreen Module 800L",
+        "800 litros",
+        "2 módulos conectados (2x400 L)",
+        "Polipropileno reciclado",
+        "Rotación continua: llenar uno y madurar otro"
+      ],
+      [
+        "AL-KO Jumbo 800",
+        "800 litros",
+        "Cámara amplia rectangular",
+        "Polipropileno reciclado",
+        "Jardines familiares con mucho césped"
+      ],
+      [
+        "Geobin 246 Gal",
+        "Hasta 930 litros",
+        "Cilindro abierto expandible",
+        "Lámina HDPE perforada",
+        "Acumular grandes montañas de hojas secas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Graf Garantia Thermo-King 900L",
+      "badge": "Líder Térmico XL",
+      "bestFor": "Parcelas que buscan máxima velocidad de compostaje y durabilidad de más de 10 años",
+      "capacity": "900 litros",
+      "method": "Compostaje termófilo aislado en paredes de Thermolen",
+      "cycleTime": "6 a 10 semanas en temporada cálida",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Paredes espumadas de Thermolen con alto aislamiento térmico",
+        "Sistema de montaje Easy-Lock sin herramientas",
+        "Dos tapas superiores grandes y doble compuerta de extracción inferior"
+      ],
+      "pros": [
+        "Conserva el calor incluso en noches frías acelerando la descomposición",
+        "Plástico mucho más grueso y rígido que las gamas económicas",
+        "Posición de tapa regulable para ventilación verano/invierno"
+      ],
+      "cons": [
+        "Precio notablemente superior a los modelos de plástico fino",
+        "Sin separador interno (aunque su gran ancho permite voltear dentro)"
+      ],
+      "analysis": "El Graf Garantia Thermo-King 900L juega en otra liga constructiva frente a los compostadores económicos de grandes superficies. Está fabricado en Alemania con Thermolen, un polipropileno reciclado con microcámaras de aire internas que actúa como aislante térmico. En un volumen de 900 litros, ese aislamiento permite que el núcleo alcance los 60–65 °C con facilidad y mantenga la actividad microbiana durante el otoño sin que las paredes laterales disipen el calor. Su diseño con dos trampillas inferiores amplias facilita extraer el compost maduro con pala sin tener que desmontar el cuerpo, y el cierre superior cuenta con pestillo de seguridad para que el viento fuerte no arranque la tapa.",
+      "queryES": "Graf Garantia Thermo-King 900L",
+      "queryUS": "Graf Thermo-King 900L composter"
+    },
+    {
+      "name": "Prosperplast Compogreen Module 800L",
+      "badge": "Mejor Doble Cámara",
+      "bestFor": "Quienes prefieren separar la pila fresca de la pila en maduración sin gastar mucho",
+      "capacity": "800 litros (dos módulos de 400 L)",
+      "method": "Sistema modular bicámara en línea",
+      "cycleTime": "3 a 5 meses por módulo",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Doble depósito independiente con tapas superiores con bisagra",
+        "Rejillas de ventilación repartidas en todos los paneles",
+        "Compuertas inferiores deslizantes para cosecha directa"
+      ],
+      "pros": [
+        "Permite llenar un módulo mientras el otro termina de curarse",
+        "Excelente relación litros por euro invertido",
+        "Fácil de ampliar añadiendo un tercer módulo en el futuro"
+      ],
+      "cons": [
+        "Paredes de grosor medio que conviene montar sobre terreno bien nivelado",
+        "Las bisagras plásticas deben abrirse con suavidad si hace mucho frío"
+      ],
+      "analysis": "El Prosperplast Compogreen Module 800L resuelve el gran problema práctico de los contenedores de un solo bloque: cuando tienes 800 litros en una sola torre, siempre estás echando peladuras frescas encima del compost que lleva tres meses madurando. Al dividir esos 800 litros en dos cámaras contiguas de 400 litros, llenas primero el compartimento izquierdo hasta arriba, lo dejas reposar para que las lombrices del suelo completen la maduración y empiezas a llenar el derecho. Su sistema de ventilación lateral evita que el césped se pudra con facilidad, aunque conviene anclar la base con piquetas si tu parcela está muy expuesta al viento.",
+      "queryES": "Prosperplast Compogreen Module 800L",
+      "queryUS": "Prosperplast Compogreen 800L"
+    },
+    {
+      "name": "AL-KO Jumbo 800",
+      "badge": "Estructura Robusta",
+      "bestFor": "Jardines familiares con abundante poda verde y restos de huerto",
+      "capacity": "800 litros",
+      "method": "Compostador estático de cámara única con aireación perimetral",
+      "cycleTime": "3 a 4 meses",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Base amplia (aprox. 117 x 117 cm) que da gran estabilidad",
+        "Paredes rígidas con ranuras verticales de oxigenación",
+        "Tapa dividida para cargar desde distintos ángulos"
+      ],
+      "pros": [
+        "Su gran anchura facilita remover el interior con horca o aireador",
+        "Material reciclado muy resistente a golpes de carretilla",
+        "Buena retención térmica por masa crítica"
+      ],
+      "cons": [
+        "Ocupa bastante superficie en planta (más de 1,3 m²)",
+        "Al ser de una sola cámara requiere vaciar o apartar la capa superior al cosechar"
+      ],
+      "analysis": "El AL-KO Jumbo 800 destaca por su huella ancha y estable, pensada para trabajar cómodamente con herramientas de jardín de mango largo. Muchos compostadores altos y estrechos dificultan meter una horca para voltear las esquinas; en cambio, la base cuadrada ancha de este modelo permite abrir la tapa superior y remover la pila sin golpear los paneles. Sus ranuras laterales ofrecen un flujo de aire constante ideal para parcelas donde predomina el césped y los restos blandos de huerto. Si buscas un depósito único sencillo, espacioso y más sólido que los modelos desmontables básicos, cumple con nota.",
+      "queryES": "AL-KO Jumbo 800 compostador",
+      "queryUS": "AL-KO Jumbo 800 composter"
+    },
+    {
+      "name": "Geobin 246 Gal",
+      "badge": "Máxima Capacidad Económica",
+      "bestFor": "Hojas de otoño, paja y restos vegetales de jardín sin residuos de cocina",
+      "capacity": "Expandible hasta 930 litros (246 galones)",
+      "method": "Malla cilíndrica perforada abierta arriba y abajo",
+      "cycleTime": "4 a 8 meses según volteos",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Diámetro ajustable de 60 cm a 120 cm mediante llaves de cierre",
+        "Lámina continua de HDPE reciclado perforada al 100 %",
+        "Montaje en 3 minutos sin herramientas y fácil de desarmar para voltear"
+      ],
+      "pros": [
+        "El coste por litro más bajo del mercado con diferencia",
+        "Para voltear la pila solo sueltas las llaves, mueves el aro al lado y paleas dentro",
+        "Aireación extrema ideal para pilas gigantes de hojas secas"
+      ],
+      "cons": [
+        "Sin tapa superior: entra lluvia directa y no protege frente a roedores",
+        "No recomendado para restos de cocina atractivos para ratas"
+      ],
+      "analysis": "El Geobin 246 Gal es el favorito de muchos horticultores experimentados porque elimina el mayor incordio de los compostadores cerrados: vaciar y voltear 800 kilos de compost a través de una ventanita inferior. Al ser un cilindro flexible sujeto con cinco llaves de plástico, cuando quieres airear la pila entera simplemente abres el aro, lo plantas un metro al lado y paleas el material de vuelta invirtiendo las capas en diez minutos. Eso sí, al carecer de tapa y tener perforaciones grandes, está pensado exclusivamente para restos de jardín (hojas, césped, malas hierbas, poda triturada), nunca para restos cocinados ni comida que atraiga animales.",
+      "queryES": "Geobin compostador expandible 246",
+      "queryUS": "Geobin Compost Bin 246 Gallon"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-necesitas-mas-de-600-litros",
+      "heading": "Cuándo necesitas un compostador de 600 a 1.200 litros (y cuándo dos)",
+      "level": 2,
+      "paragraphs": [
+        "Como regla práctica, una parcela de 400 a 800 m² con césped, setos y varios árboles frutales genera entre 1.500 y 3.000 litros de materia verde y seca al año. Aunque el volumen se reduce a la mitad durante la fase activa, un compostador de 350 litros se desborda en primavera.",
+        "Pasar a la franja de 800–900 litros aporta además una ventaja biológica decisiva: la masa crítica térmica. Una pila de menos de 1 m³ pierde calor rápido por los bordes; en cambio, un bloque de 800–900 litros mantiene el núcleo a 55–65 °C durante días, esterilizando semillas de malas hierbas y acelerando la degradación de fibras leñosas."
+      ],
+      "bullets": [
+        "Parcelas de 300–500 m²: 1 compostador de 800–900 L o sistema bicámara 2x400 L.",
+        "Parcelas de +800 m² con muchos árboles: combina un modelo cerrado (Thermo-King) para cocina/césped con un Geobin para hojas de otoño.",
+        "Recuerda dejar 1 metro libre alrededor para maniobrar con la carretilla."
+      ]
+    },
+    {
+      "id": "preparacion-del-suelo-y-anclaje-contra-viento",
+      "heading": "Preparación del suelo, drenaje y protección de la base",
+      "level": 2,
+      "paragraphs": [
+        "Nunca instales un compostador de 900 litros sobre una pendiente ni sobre cemento liso sin drenaje. El contacto directo con tierra nivelada y removida permite que las lombrices nativas y los escarabajos suban libremente a colonizar la pila y asegura que el exceso de lluvia drene sin encharcar el fondo.",
+        "Si en tu finca hay topos o ratas de campo, extiende antes una malla metálica galvanizada de cuadrícula fina (10–12 mm) fijada al suelo bajo el perímetro del compostador: deja pasar a las lombrices y microorganismos mientras bloquea cualquier túnel de roedores."
+      ],
+      "callout": {
+        "label": "Tip de Estabilidad",
+        "text": "Antes de llenar un compostador XL, coloca una cama inicial de 15 cm de ramas gruesas o poda sin triturar en el fondo: actúa como falso suelo drenante y permite que entre aire desde abajo."
+      }
+    },
+    {
+      "id": "gestion-de-cosecha-en-grandes-volumenes",
+      "heading": "Cómo cosechar y voltear 800 litros sin dejarte la espalda",
+      "level": 2,
+      "paragraphs": [
+        "Sacar compost maduro por las trampillas inferiores de un contenedor de 900 litros funciona bien cuando el material está seco y suelto, pero si la pila está compacta puede formar un puente arriba y no bajar solo.",
+        "La técnica más cómoda en fincas es trabajar por ciclos estacionales: dedica el otoño e invierno a llenar el depósito con capas alternas, voltéalo una sola vez en marzo levantando el cuerpo ligero (si es de paneles Easy-Lock o Geobin) o usando un aireador largo, y cosecha el compost entero a finales de primavera para los bancales."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida para acertar con tu compostador XL",
+    "paragraphs": [
+      "Valora primero qué porcentaje de tus residuos viene de la cocina frente al jardín. Si mezclas peladuras de casa con césped y buscas el compost en el menor tiempo posible incluso en climas frescos, el Graf Garantia Thermo-King 900L justifica cada euro gracias a sus paredes aislantes de Thermolen y sus cierres robustos. Si prefieres un sistema ordenado de llenado y reposo sin tener que mover la estructura para cosechar, el Prosperplast Compogreen Module 800L en dos cámaras te da esa separación por un precio muy competitivo.",
+      "Por último, si tu problema principal son montañas estacionales de hojas secas de robles, plátanos o frutales en otoño, no malgastes espacio en un contenedor cerrado caro: un cilindro abierto Geobin de 930 litros cuesta una fracción y te permite voltear la pila entera en minutos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es mejor un compostador de 900 litros o dos de 450 litros?",
+      "answer": "En términos térmicos, uno de 900 litros alcanza más temperatura en invierno. Sin embargo, dos de 400–450 litros (o un módulo bicámara de 800 L) son mucho más prácticos para no mezclar residuos frescos de esta semana con el compost que ya está madurando."
+    },
+    {
+      "question": "¿Hace falta poner tapa en un compostador grande de parcela?",
+      "answer": "En zonas lluviosas o si añades restos de cocina, sí: la tapa evita que la lluvia lave los nutrientes y mantiene la humedad bajo control. En climas secos y usando solo hojas y hierba, los cilindros abiertos como Geobin funcionan perfectamente."
+    },
+    {
+      "question": "¿Cuánto compost terminado sale de un contenedor de 800 litros lleno?",
+      "answer": "La materia orgánica pierde entre un 50 % y un 65 % de su volumen al descomponerse. De un compostador de 800 litros lleno obtendrás entre 280 y 380 litros de compost maduro tamizado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadores-jardin-exterior",
+    "graf-garantia-thermo-king-compostador-termico",
+    "keter-mega-composter-650l-analisis",
+    "prosperplast-compogreen-380l-analisis"
+  ]
+}

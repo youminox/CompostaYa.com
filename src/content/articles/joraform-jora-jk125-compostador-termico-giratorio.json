@@ -1,0 +1,239 @@
+{
+  "id": 6,
+  "slug": "joraform-jora-jk125-compostador-termico-giratorio",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "compostadores-giratorios",
+  "title": "Joraform Jora JK125: Análisis del Tambor Térmico Sueco",
+  "metaDescription": "Todo sobre el Joraform JK125 (125L): aislamiento de polietileno de alta densidad, acero galvanizado, compostaje activo bajo cero y cierre anti-ratas.",
+  "primaryKeyword": "joraform jora jk125",
+  "secondaryKeywords": [
+    "jora jk125 opiniones",
+    "joraform compostador termico",
+    "compostador giratorio aislado",
+    "jora jk125 amazon"
+  ],
+  "searchIntentSummary": "Análisis de modelo premium Joraform Jora JK125.",
+  "amazonBrandsModels": [
+    "Joraform Jora JK125",
+    "Joraform Jora JK270",
+    "FCMP Outdoor IM4000"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "125 litros (2 x 62,5 L)",
+    "methodOrPhase": "Tambor térmico aislado",
+    "cycleOrTemp": "4 - 6 semanas (hasta 70 °C)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1460,
+  "requiresImage": true,
+  "image": "/images/articles/joraform-jora-jk125-compostador-termico-giratorio.webp",
+  "imageAlt": "Compostador térmico giratorio Joraform Jora JK125 de acero galvanizado sobre terraza de piedra rodeado de hojas secas de otoño",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "El Joraform Jora JK125 es el mejor compostador giratorio aislado para climas fríos y para quienes buscan higienizar restos de cocina durante todo el año sin plagas. Su carcasa de acero galvanizado con 50 mm de aislamiento térmico alcanza entre 55 °C y 70 °C incluso en invierno, aunque su precio elevado y sus 34 kg de peso lo sitúan en la gama profesional doméstica.",
+  "comparisonTable": {
+    "caption": "Joraform Jora JK125 frente a JK270 y FCMP Outdoor IM4000",
+    "headers": [
+      "Modelo",
+      "Capacidad",
+      "Aislamiento térmico",
+      "Material exterior",
+      "Temperatura pico"
+    ],
+    "rows": [
+      [
+        "Joraform Jora JK125",
+        "125 L (2 x 62,5 L)",
+        "50 mm polietileno HDPE",
+        "Acero galvanizado pintado",
+        "55 °C - 70 °C"
+      ],
+      [
+        "Joraform Jora JK270",
+        "270 L (2 x 135 L)",
+        "50 mm polietileno HDPE",
+        "Acero galvanizado pintado",
+        "60 °C - 75 °C"
+      ],
+      [
+        "FCMP Outdoor IM4000",
+        "140 L (2 x 70 L)",
+        "Sin aislamiento (pared simple)",
+        "Polipropileno reciclado",
+        "40 °C - 55 °C"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Joraform Jora JK125",
+      "badge": "Modelo Analizado",
+      "bestFor": "Hogares de 1 a 4 personas en climas fríos o con exigencia total anti-roedores",
+      "capacity": "125 litros (2 x 62,5 L)",
+      "method": "Compostaje termófilo aislado en doble cámara",
+      "cycleTime": "4 a 6 semanas",
+      "priceRange": "€€€€ / $$$$",
+      "keySpecs": [
+        "Aislamiento interno de 50 mm en todas las paredes, tapa y tabique central",
+        "Estructura elevada de acero galvanizado con altura libre para carretilla",
+        "Cierres metálicos herméticos que bloquean el acceso a ratas y mapaches"
+      ],
+      "pros": [
+        "Mantiene la fase termófila activa incluso cuando nieva o hiela en el exterior",
+        "Destruye semillas de malas hierbas y acelera la digestión de restos cocinados",
+        "Vida útil superior a 15 años sin degradación por radiación solar"
+      ],
+      "cons": [
+        "Inversión inicial alta frente a tambores de plástico estándar",
+        "Si se sobrealimenta sin material seco, el cierre hermético retiene condensación excesiva"
+      ],
+      "analysis": "El Joraform Jora JK125 es ingeniería sueca aplicada al compostaje doméstico. A diferencia de los tambores de plástico negro que pierden calor en cuanto cae el sol, el JK125 rodea sus dos cámaras de 62,5 litros con un forro de polietileno expandido de 50 mm de espesor protegido por chapa de acero galvanizado. Esa barrera térmica retiene el calor generado por los microorganismos aeróbicos, permitiendo que la masa alcance con facilidad los 60 °C en pocos días. Gracias a ello, los restos de cocina se descomponen en unas 4 a 6 semanas durante casi todo el año y sin generar olores molestos. Las dos tapas superiores abren de par en par con pestillos metálicos seguros y dejan el tambor a una altura ideal para descargar el compost terminado directamente sobre una carretilla o capazo.",
+      "queryES": "Joraform Jora JK125 compostador",
+      "queryUS": "Joraform JK125 compost tumbler"
+    },
+    {
+      "name": "Joraform Jora JK270",
+      "badge": "Versión Gran Tamaño",
+      "bestFor": "Familias numerosas, huertos grandes o uso compartido entre dos viviendas",
+      "capacity": "270 litros (2 x 135 L)",
+      "method": "Compostaje termófilo aislado de alta capacidad",
+      "cycleTime": "4 a 6 semanas",
+      "priceRange": "€€€€ / $$$$",
+      "keySpecs": [
+        "Más del doble de capacidad que el JK125 con el mismo grosor aislante",
+        "Apto para absorber restos de cocina y podas trituradas de jardín",
+        "Chasis reforzado para soportar más de 180 kg de carga húmeda"
+      ],
+      "pros": [
+        "Mayor inercia térmica por su volumen de 135 L por cámara",
+        "Ideal si generas más de 10 litros de residuos orgánicos a la semana"
+      ],
+      "cons": [
+        "Muy pesado y voluminoso (más de 50 kg en vacío)",
+        "Requiere bastante fuerza al girarlo cuando ambas cámaras están llenas"
+      ],
+      "analysis": "El Joraform JK270 comparte exactamente la misma filosofía constructiva que el JK125 pero duplica la capacidad hasta los 270 litros. Para una vivienda unifamiliar estándar sin mucho jardín, el JK125 suele resultar más manejable al girar y suficiente para los restos diarios de cocina. El JK270 cobra sentido si tienes un huerto productivo, gallinas o una familia de cinco o más personas donde el tambor pequeño se llenaría demasiado rápido.",
+      "queryES": "Joraform Jora JK270",
+      "queryUS": "Joraform JK270 composter"
+    },
+    {
+      "name": "FCMP Outdoor IM4000",
+      "badge": "Alternativa Económica",
+      "bestFor": "Climas templados o mediterráneos sin heladas prolongadas",
+      "capacity": "140 litros (2 x 70 L)",
+      "method": "Compostaje aeróbico en polipropileno simple",
+      "cycleTime": "4 a 8 semanas",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Pared simple de plástico reciclado negro",
+        "Peso ligero de 12,7 kg fácil de mover por una sola persona",
+        "Cuesta menos de la tercera parte que el Joraform JK125"
+      ],
+      "pros": [
+        "Ahorro económico muy importante manteniendo doble cámara",
+        "En zonas cálidas funciona casi igual de rápido durante nueve meses al año"
+      ],
+      "cons": [
+        "Se detiene o ralentiza mucho en inviernos fríos",
+        "Menos hermético y robusto que el acero galvanizado"
+      ],
+      "analysis": "Comparar el FCMP Outdoor IM4000 con el Joraform JK125 deja clara la diferencia entre un producto de consumo bien resuelto y un equipo térmico de larga duración. Si vives en la costa mediterránea o en una zona donde rara vez hiela, el IM4000 cumple sobradamente por una fracción del precio. En cambio, en zonas de interior, montaña o climas húmedos y fríos, el aislamiento del JK125 marca la diferencia entre tener compost activo en enero o un bloque congelado.",
+      "queryES": "FCMP Outdoor IM4000",
+      "queryUS": "FCMP Outdoor IM4000"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-aislamiento-de-50-mm-cambia-el-compostaje",
+      "heading": "Por qué el aislamiento de 50 mm cambia por completo el compostaje",
+      "level": 2,
+      "paragraphs": [
+        "Un compostador pequeño de 60 o 70 litros por cámara tiene una relación superficie-volumen desfavorable: pierde calor muy rápido por las paredes en cuanto baja la temperatura exterior. En un tambor de plástico fino, la fase termófila apenas dura unas horas tras el volteo antes de enfriarse por la noche.",
+        "El Joraform Jora JK125 bloquea esa fuga térmica mediante planchas internas de polietileno de alta densidad de 50 mm de grosor. Al conservar el calor metabólico de las bacterias, la temperatura sube por encima de 55 °C de forma sostenida. Esto no solo acelera la descomposición a la mitad de tiempo, sino que higieniza el compost eliminando semillas de tomate, calabaza o malas hierbas que de otro modo germinarían en tus macetas."
+      ],
+      "bullets": [
+        "Fase termófila real: entre 55 °C y 70 °C con carga equilibrada.",
+        "Higienización: inactiva patógenos y semillas adventicias en 3 a 5 días por encima de 55 °C.",
+        "Continuidad invernal: sigue activo aunque en el jardín haga -5 °C."
+      ],
+      "callout": {
+        "label": "Dato Técnico",
+        "text": "Al retener tanta humedad y calor dentro de un cuerpo sellado, el JK125 exige añadir siempre pellets de madera o serrín fino en cada carga de restos de cocina para evitar condensación excesiva."
+      }
+    },
+    {
+      "id": "montaje-ubicacion-y-uso-de-pellets-en-el-jk125",
+      "heading": "Montaje, ubicación y el truco de los pellets en el JK125",
+      "level": 2,
+      "paragraphs": [
+        "A pesar de su aspecto robusto, el montaje del Joraform JK125 es más limpio que el de muchos tambores de plástico porque el acero viene preplegado con precisión y utiliza menos piezas pequeñas. Con dos personas se arma en unos 40 minutos. Una vez montado, el bastidor deja el tambor suficientemente alto para meter debajo una carretilla estándar o un cubo grande al vaciar.",
+        "El propio manual de Joraform recomienda usar pellets de madera blanda o serrín seco como fuente de carbono principal cuando se composta exclusivamente basura de cocina. Los pellets absorben hasta tres veces su peso en agua, aportan carbono limpio y evitan que el exceso de humedad sature la cámara aislada. Con dos puñados de pellets por cada cubo de cocina, el resultado sale suelto, oscuro y con olor a bosque húmedo."
+      ],
+      "table": {
+        "headers": [
+          "Parámetro operativo",
+          "Valor recomendado en Jora JK125",
+          "Efecto en el resultado"
+        ],
+        "rows": [
+          [
+            "Proporción restos cocina / pellets o serrín",
+            "1 parte restos : 0,3 partes pellets",
+            "Controla la humedad al 50 % sin apelmazar"
+          ],
+          [
+            "Llenado máximo por cámara",
+            "75 % - 80 % de su volumen",
+            "Permite aireación completa al girar"
+          ],
+          [
+            "Frecuencia de volteo",
+            "2 - 3 vueltas cada 2 días",
+            "Mantiene oxígeno y temperatura homogénea"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cierre-anti-ratas-y-uso-en-comunidades-o-huertos",
+      "heading": "Cierre anti-ratas y durabilidad a largo plazo",
+      "level": 2,
+      "paragraphs": [
+        "En entornos urbanos o rurales donde hay presencia de roedores, los compostadores de plástico en contacto con el suelo acaban mordidos por la base tarde o temprano. El Joraform Jora JK125 elimina ese riesgo por completo: su cuerpo exterior de acero galvanizado es impenetrable para dientes de rata, está elevado sobre patas lisas y sus pestillos metálicos impiden que animales curiosos abran las compuertas.",
+        "Además, como el aislamiento interno es de polietileno de célula cerrada no absorbente, no se pudre ni retiene olores con el paso de los años. Es habitual ver unidades de Joraform funcionando sin holguras después de diez o quince años a la intemperie."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: ¿cuándo compensa pagar por el Joraform JK125?",
+    "paragraphs": [
+      "El Joraform Jora JK125 no es un capricho estético: es la solución técnica más fiable para quienes viven en zonas frías, quieren compostar restos cocinados con seguridad térmica o buscan olvidarse de cambiar de compostador cada cinco años. Su capacidad de 125 litros rinde mucho más de lo que parece sobre el papel porque digiere los residuos casi al doble de velocidad que un tambor sin aislar.",
+      "Si tu presupuesto es ajustado o vives en una zona cálida donde rara vez baja de 10 °C, un modelo como el FCMP IM4000 te dará un servicio excelente por mucho menos dinero. Pero si valoras la ingeniería duradera, el compostaje invernal activo y el blindaje total frente a roedores, el JK125 es una inversión difícil de superar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Joraform JK125 necesita añadir lombrices?",
+      "answer": "No. Al ser un compostador termófilo que supera con facilidad los 55 °C, las lombrices no sobrevivirían dentro. El proceso lo realizan bacterias y hongos termófilos naturales."
+    },
+    {
+      "question": "¿Se puede colocar bajo techo o en un garaje ventilado?",
+      "answer": "Sí, aunque al abrir la tapa durante la fase caliente saldrá vapor de agua templado. Lo ideal es situarlo en exterior bajo un porche, terraza o rincón del jardín."
+    },
+    {
+      "question": "¿Cuántos restos semanales admite el JK125?",
+      "answer": "Entre 8 y 12 litros de restos orgánicos de cocina a la semana combinados con su correspondiente aporte de material seco absorbente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadores-giratorios-tambor",
+    "fcmp-outdoor-im4000-compostador-giratorio",
+    "vivosun-compostador-giratorio-160l-analisis",
+    "como-usar-compostador-giratorio-paso-a-paso"
+  ]
+}

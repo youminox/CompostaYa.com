@@ -1,0 +1,201 @@
+{
+  "id": 270,
+  "slug": "cuanta-basura-organica-genera-familia-co2-evitado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bokashi-cubos-cocina",
+  "title": "Cuánta Basura Orgánica Genera tu Hogar y Cuánto CO₂ Evitas",
+  "metaDescription": "Datos reales de kilos anuales de materia orgánica por persona en España y Latinoamérica y cálculo del metano evitado al compostar en casa.",
+  "primaryKeyword": "cuanta basura organica genera una persona",
+  "secondaryKeywords": [
+    "peso residuos organicos hogar",
+    "huella carbono compostaje",
+    "metano vertederos compost"
+  ],
+  "searchIntentSummary": "Guía de impacto cuantitativo y economía circular doméstica.",
+  "amazonBrandsModels": [
+    "Compostador Bokashi Skaza",
+    "FCMP Outdoor IM4000"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "140-200 kg/persona/año",
+    "methodOrPhase": "Reducción de metano en vertedero",
+    "cycleOrTemp": "0,5-0,9 kg CO₂e evitados por kg compostado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-12",
+  "publishedAt": "2027-04-12",
+  "updatedAt": "2027-04-12",
+  "readTime": "5 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una persona genera de media entre 150 y 210 kg de residuos orgánicos al año (aproximadamente el 40-50 % del peso total de la bolsa de basura doméstica). Una familia de cuatro miembros produce entre 600 y 800 kg anuales. Compostar esa materia en casa en lugar de enviarla al vertedero evita la emisión de unos 450 a 650 kg de CO₂ equivalente al año al impedir la generación de gas metano.",
+  "comparisonTable": {
+    "caption": "Estimación anual de residuos orgánicos por tamaño de hogar y volumen de compostador recomendado",
+    "headers": [
+      "Tamaño del hogar",
+      "Orgánico estimado al año",
+      "CO₂e evitado vs vertedero*",
+      "Compostador recomendado"
+    ],
+    "rows": [
+      [
+        "1 persona",
+        "150 - 200 kg/año (~3-4 kg/sem)",
+        "~110 - 150 kg CO₂e/año",
+        "Bokashi 9,6 L doble o vermicompostador 2 bandejas"
+      ],
+      [
+        "2 personas",
+        "300 - 400 kg/año (~6-8 kg/sem)",
+        "~220 - 300 kg CO₂e/año",
+        "Bokashi 16 L doble o tambor 140 L"
+      ],
+      [
+        "3-4 personas",
+        "550 - 750 kg/año (~11-14 kg/sem)",
+        "~400 - 560 kg CO₂e/año",
+        "Tambor 160-245 L o compostador jardín 380-400 L"
+      ],
+      [
+        "4+ personas con jardín",
+        "800 - 1.200 kg/año (con césped/poda)",
+        "~600 - 900 kg CO₂e/año",
+        "Compostador jardín 600-800 L"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Compostador Bokashi Skaza",
+      "badge": "Ideal Pisos Urbanos",
+      "bestFor": "Desviar el 100 % de los restos de cocina (incluidos cocinados) sin espacio exterior",
+      "capacity": "9,6 L o 16 L por cubo",
+      "method": "Fermentación anaeróbica sin pérdida de carbono",
+      "cycleTime": "14 días por cubo",
+      "priceRange": "€€",
+      "keySpecs": [
+        "Admite peladuras, posos, pan, lácteos y pequeños restos cocinados",
+        "Retiene el carbono y el nitrógeno dentro del cubo sin emitir metano",
+        "Genera abono líquido y pre-compost de rápida incorporación al suelo"
+      ],
+      "pros": [
+        "Permite aprovechar prácticamente el 100 % del cubo orgánico de cocina",
+        "Cero consumo eléctrico",
+        "Reduce a menos de la mitad las visitas al contenedor de basura general"
+      ],
+      "cons": [
+        "Necesitas macetas grandes, compostador comunitario o jardín para enterrarlo",
+        "Requiere comprar salvado Bokashi periódicamente"
+      ],
+      "analysis": "Para quien vive en un piso y quiere maximizar el impacto climático sin complicaciones, el set doble de Compostador Bokashi Skaza es la herramienta más eficiente. A diferencia de una vermicompostadora que rechaza cítricos, cebollas o restos cocinados, el Bokashi acepta prácticamente toda la fracción orgánica de la cocina, evitando que esos kilos acaben en el vertedero generando metano.",
+      "queryES": "Skaza Bokashi compostador",
+      "queryUS": "Skaza Bokashi Organko"
+    },
+    {
+      "name": "FCMP Outdoor IM4000",
+      "badge": "Ideal Casas y Terrazas",
+      "bestFor": "Hogares de 2 a 4 personas que generan 6-12 kg semanales de restos vegetales",
+      "capacity": "140 litros (doble cámara)",
+      "method": "Compostaje aeróbico giratorio",
+      "cycleTime": "5 a 8 semanas",
+      "priceRange": "€€",
+      "keySpecs": [
+        "Doble cámara de 70 litros para rotación continua",
+        "Fabricado con polipropileno 100 % reciclado posconsumo",
+        "Aireación rápida girando el tambor sin usar horca"
+      ],
+      "pros": [
+        "Transforma cientos de kilos de restos al año en decenas de kilos de compost",
+        "Aislado del suelo frente a roedores",
+        "Fácil de dimensionar para una familia media"
+      ],
+      "cons": [
+        "Necesitas aportar material seco (cartón u hojas) para equilibrar los restos de cocina",
+        "En climas muy fríos el ritmo invernal disminuye"
+      ],
+      "analysis": "El FCMP Outdoor IM4000 está dimensionado justo para absorber los 300 a 600 kg anuales de restos de cocina y hojas secas de una familia media. Como la materia orgánica pierde entre un 60 % y un 70 % de su volumen por evaporación de agua y respiración aeróbica, sus dos cámaras de 70 litros trabajan de forma continua sin saturarse.",
+      "queryES": "FCMP Outdoor IM4000",
+      "queryUS": "FCMP Outdoor IM4000"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuantos-kilos-genera-una-persona-espana-latam",
+      "heading": "Cifras reales: cuántos kilos de orgánica genera una persona al año",
+      "level": 2,
+      "paragraphs": [
+        "Según los datos agregados de residuos municipales en España y las principales áreas urbanas de Latinoamérica, cada habitante genera alrededor de 450 a 490 kg de basura doméstica total al año. De esa cifra, la fracción orgánica (restos de fruta, verdura, comida preparada, posos de café y pequeñas podas) representa entre el 40 % y el 50 % del peso total.",
+        "Esto sitúa la generación real en unos 150 a 210 kg anuales por persona, es decir, entre 3 y 4 kg a la semana. Si en casa cocináis con productos frescos a diario y evitáis ultraprocesados envasados, es muy fácil acercarse a los 4-5 kg semanales por adulto."
+      ],
+      "bullets": [
+        "Hogar de 1 persona: ~3,5 kg de restos orgánicos a la semana.",
+        "Hogar de 4 personas: ~12 a 15 kg de restos orgánicos a la semana.",
+        "El 75-80 % de ese peso es simplemente agua atrapada en tejidos vegetales."
+      ]
+    },
+    {
+      "id": "por-que-el-vertedero-genera-metano-y-el-compost-no",
+      "heading": "Por qué la basura orgánica en el vertedero dispara el metano",
+      "level": 2,
+      "paragraphs": [
+        "Cuando tiras peladuras de patata o restos de ensalada dentro de una bolsa de plástico cerrada al contenedor gris, esa materia acaba enterrada bajo toneladas de otros residuos sin nada de oxígeno. En esas condiciones anaeróbicas, las arqueas metanogénicas descomponen la comida liberando gas metano (CH₄).",
+        "El metano tiene un potencial de calentamiento global unas 28 veces superior al del CO₂ en un horizonte de 100 años (y más de 80 veces en un horizonte de 20 años). En cambio, en un compostador doméstico bien aireado, los microorganismos respiran oxígeno y liberan principalmente CO₂ biogénico neutro y vapor de agua, reteniendo el carbono estable en forma de humus."
+      ]
+    },
+    {
+      "id": "cuanto-co2-evitas-compostando-en-casa",
+      "heading": "Cálculo del CO₂ equivalente evitado y transporte ahorrado",
+      "level": 2,
+      "paragraphs": [
+        "Los inventarios de emisiones y calculadoras de ciclo de vida estiman que desviar 1 kg de residuo orgánico del vertedero mediante compostaje doméstico evita entre 0,5 y 0,9 kg de CO₂ equivalente, dependiendo de si el vertedero cuenta o no con sistemas de captura de biogás.",
+        "Si una familia de cuatro personas composta 650 kg al año en su jardín o terraza, evita aproximadamente media tonelada de CO₂e anual. A eso hay que sumar el ahorro en bolsas de basura, camiones recolectores transportando agua pesada y sacos de turba o fertilizantes sintéticos que dejas de comprar."
+      ],
+      "callout": {
+        "label": "Dato de Reducción",
+        "text": "En 100 kg de restos de cocina compostados obtendrás entre 25 y 35 kg de compost maduro rico en humus; el resto se evapora limpiamente como agua."
+      }
+    },
+    {
+      "id": "como-dimensionar-tu-compostador-segun-tu-peso-semanal",
+      "heading": "Cómo dimensionar tu compostador según tu cubo de cocina",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al empezar es comprar un compostador demasiado pequeño para los kilos reales de la familia. Si generas 12 kg semanales (unos 20-25 litros de volumen suelto antes de compactar) y compras un cubo de 100 litros sin rotación rápida, lo llenarás en apenas un mes.",
+        "Calcula siempre multiplicar tu volumen semanal por 8 o 10 semanas de ciclo activo para conocer la capacidad mínima recomendada de tu compostador de jardín o tambor."
+      ]
+    },
+    {
+      "id": "el-valor-del-humus-en-el-suelo-urbano",
+      "heading": "Secuestro de carbono en el suelo: el beneficio invisible",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de evitar el metano, aplicar compost maduro en macetas, parterres o huertos devuelve carbono orgánico estable al suelo. Un suelo rico en humus retiene hasta un 20-30 % más de agua de riego, reduce la erosión y alimenta la red trófica subterránea sin depender de nitratos derivados del gas natural."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El compostaje doméstico emite algún gas de efecto invernadero?",
+      "answer": "Emite CO₂ biogénico procedente de la respiración natural de los microbios (neutro dentro del ciclo corto del carbono), pero prácticamente cero metano si mantienes la pila aireada y sin encharcar."
+    },
+    {
+      "question": "¿Cuántos kilos de compost saco al año si vivo solo?",
+      "answer": "Con unos 160-180 kg de restos anuales más algo de cartón o hojas secas, obtendrás alrededor de 45 a 55 kg de compost maduro al año, más que suficiente para todas las macetas de una terraza."
+    },
+    {
+      "question": "¿Qué pasa si en mi ciudad ya hay contenedor marrón?",
+      "answer": "Usar el contenedor marrón es mucho mejor que el gris, pero compostar en casa evita además el transporte en camión, las bolsas compostables de un solo uso y te entrega el abono gratis para tus propias plantas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadoras-bokashi-cocina",
+    "mejores-cubos-compost-encimera-filtro-carbon",
+    "skaza-bokashi-organko-2-opiniones",
+    "hozelock-bokashi-kitchen-composter-16l"
+  ]
+}

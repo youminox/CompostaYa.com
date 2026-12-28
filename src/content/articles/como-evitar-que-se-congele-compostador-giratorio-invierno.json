@@ -1,0 +1,203 @@
+{
+  "id": 184,
+  "slug": "como-evitar-que-se-congele-compostador-giratorio-invierno",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "compostadores-giratorios",
+  "title": "Cómo Mantener Activo un Compostador Giratorio en Invierno",
+  "metaDescription": "Aislamiento, tamaño mínimo de masa crítica, carga rica en nitrógeno y qué hacer cuando la mezcla se congela en tambores no aislados.",
+  "primaryKeyword": "compostador giratorio en invierno",
+  "secondaryKeywords": [
+    "compostar con heladas",
+    "tambor congelado solucion",
+    "compostaje clima frio"
+  ],
+  "searchIntentSummary": "Guía estacional para climas fríos con tambores giratorios.",
+  "amazonBrandsModels": [
+    "Joraform Jora JK125",
+    "REOTEMP Backyard 20\""
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Masa mínima 60-70%",
+    "methodOrPhase": "Aislamiento y relación C:N",
+    "cycleOrTemp": "Protección bajo 0 °C"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-28",
+  "publishedAt": "2027-02-28",
+  "updatedAt": "2027-02-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un compostador giratorio al aire libre tiende a congelarse en invierno porque está elevado del suelo y pierde el calor geotérmico de la tierra. Para mantenerlo activo bajo cero necesitas llenar el tambor al menos al 65 % de su capacidad para conservar masa térmica, enriquecer la mezcla con nitrógeno rápido (posos de café, restos vegetales frescos) y reducir la frecuencia de volteo cuando el núcleo está caliente.",
+  "comparisonTable": {
+    "caption": "Comportamiento del compostador giratorio según temperatura exterior",
+    "headers": [
+      "Temperatura exterior",
+      "Estado habitual del tambor",
+      "Frecuencia de volteo",
+      "Acción recomendada"
+    ],
+    "rows": [
+      [
+        "5 °C a 12 °C",
+        "Actividad mesófila moderada",
+        "2 veces por semana",
+        "Mantener relación C:N 25:1 y humedad 50 %"
+      ],
+      [
+        "0 °C a 5 °C",
+        "Riesgo de enfriamiento nocturno",
+        "1 vez por semana",
+        "Llenar al 70 % y añadir carga rica en N"
+      ],
+      [
+        "-5 °C a 0 °C",
+        "Bordes helados en tambor sin aislar",
+        "No voltear si el centro está tibio",
+        "Aislar o usar modelo térmico tipo Joraform"
+      ],
+      [
+        "Inferior a -5 °C",
+        "Latencia invernal en plástico simple",
+        "Pausar giros",
+        "Seguir añadiendo capas; reactivará en primavera"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Joraform Jora JK125",
+      "badge": "Rey del Invierno",
+      "bestFor": "Climas de montaña y zonas con heladas frecuentes que requieren compostaje todo el año",
+      "capacity": "125 litros (doble cámara)",
+      "method": "Tambor giratorio térmico aislado con polietileno expandido",
+      "cycleTime": "6 a 8 semanas incluso en frío",
+      "priceRange": "€€€€",
+      "keySpecs": [
+        "Paredes de acero galvanizado con aislamiento térmico interior de 35 mm",
+        "Doble cámara independiente para llenar una mientras madura la otra",
+        "Soporte elevado robusto apto para nieve y viento"
+      ],
+      "pros": [
+        "Mantiene temperaturas de 50-65 °C incluso con heladas exteriores",
+        "A prueba de roedores y animales hambrientos en invierno",
+        "Durabilidad de más de una década a la intemperie"
+      ],
+      "cons": [
+        "Precio muy superior al de los tambores de plástico sin aislar",
+        "Capacidad moderada para jardines muy grandes"
+      ],
+      "analysis": "El Joraform Jora JK125 es el referente absoluto cuando el invierno trae heladas continuas. Su revestimiento interior de espuma aislante evita que el calor generado por los microorganismos escape a través de las paredes del tambor, permitiendo alcanzar fases termófilas reales mientras nieva fuera. Su doble cámara te permite seguir aportando restos de cocina en invierno sin enfriar la tanda que ya está madurando.",
+      "queryES": "Joraform Jora JK125 compostador termico",
+      "queryUS": "Joraform JK125 insulated composter"
+    },
+    {
+      "name": "REOTEMP Backyard 20\"",
+      "badge": "Control Térmico",
+      "bestFor": "Comprobar si el núcleo del tambor sigue activo o ha entrado en latencia invernal",
+      "capacity": "Sonda de 50 cm (20 pulgadas)",
+      "method": "Termómetro bimetálico de lectura analógica",
+      "cycleTime": "Lectura en 30-45 segundos",
+      "priceRange": "€€",
+      "keySpecs": [
+        "Vástago de acero inoxidable de 5 mm de grosor",
+        "Esfera sellada resistente a humedad y heladas",
+        "Zonas de actividad marcadas (Steady, Active, Hot)"
+      ],
+      "pros": [
+        "Permite medir el centro exacto del tambor sin abrirlo del todo",
+        "Sin pilas que se agoten con el frío intenso",
+        "Construcción robusta calibrable"
+      ],
+      "cons": [
+        "No mide humedad, solo temperatura",
+        "Requiere cuidado para no doblar la sonda contra palas internas"
+      ],
+      "analysis": "En invierno es fácil confundir un tambor frío en superficie con uno muerto. El REOTEMP Backyard de 50 cm alcanza el corazón de la masa orgánica para confirmar si las bacterias siguen trabajando a 25-45 °C. Saber la temperatura real del núcleo te evita voltear el tambor innecesariamente cuando hace frío y liberar el poco calor acumulado.",
+      "queryES": "REOTEMP termometro compost 50 cm",
+      "queryUS": "REOTEMP Backyard 20 inch compost thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-enfria-antes-un-tambor",
+      "heading": "Por qué un compostador giratorio se congela antes que una pila en suelo",
+      "level": 2,
+      "paragraphs": [
+        "Una pila abierta sobre tierra recibe cierta estabilidad térmica del suelo y permite que lombrices e insectos bajen a capas profundas cuando hiela. En cambio, un tambor giratorio está suspendido en el aire, rodeado por corrientes frías por los 360 grados de su superficie.",
+        "Si el tambor es de polipropileno simple de 3 a 4 mm de espesor y además está lleno solo a un tercio de su capacidad, la pérdida de calor supera rápidamente a la energía que generan las bacterias. En cuanto la temperatura interna baja de 5 °C, la actividad microbiana se frena casi por completo."
+      ],
+      "bullets": [
+        "Superficie expuesta al viento: acelera el enfriamiento nocturno.",
+        "Volumen bajo: menos de 50 litros de mezcla húmeda rara vez retienen calor propio.",
+        "Orificios de ventilación abiertos: dejan escapar vapor tibio si se gira en exceso."
+      ]
+    },
+    {
+      "id": "masa-critica-y-ubicacion-soleada",
+      "heading": "Masa crítica del 65 % y ubicación estratégica al sol",
+      "level": 2,
+      "paragraphs": [
+        "La medida más efectiva para pasar el invierno sin congelación es llegar a noviembre con las cámaras del tambor llenas al menos al 65-70 %. Una masa compacta y bien estructurada conserva mucho mejor su núcleo térmico que un tambor medio vacío.",
+        "Coloca el soporte en el punto más soleado y resguardado del viento norte de tu jardín o terraza. Los tambores de plástico negro absorben radiación solar incluso en días despejados de enero, elevando varios grados la temperatura de la capa exterior."
+      ]
+    },
+    {
+      "id": "ajustar-relacion-carbono-nitrogeno-en-frio",
+      "heading": "Más nitrógeno rápido y menos agua en las cargas de invierno",
+      "level": 2,
+      "paragraphs": [
+        "En climas fríos conviene ajustar ligeramente la receta hacia una relación C:N de 20:1 a 25:1, aportando algo más de nitrógeno fácilmente asimilable. Los posos de café, restos de verduras cocidas sin grasa y estiércol de ave o conejo seco actúan como combustible rápido para despertar el calor microbiano.",
+        "A la inversa, evita añadir agua libre o restos muy empapados. El exceso de humedad ocupa los poros de aire y, si llega una helada fuerte, convierte la mezcla en un bloque sólido de hielo difícil de girar."
+      ],
+      "callout": {
+        "label": "Truco Invernal",
+        "text": "Tritura o pica en trozos pequeños (2-3 cm) los restos de cocina antes de echarlos al tambor en invierno: las bacterias los atacan antes de que se enfríen."
+      }
+    },
+    {
+      "id": "menos-volteos-y-aislamiento-casero",
+      "heading": "Reduce los volteos y protege las paredes si no tienes modelo térmico",
+      "level": 2,
+      "paragraphs": [
+        "Durante el verano giramos el tambor cada 2 o 3 días para oxigenar. En invierno, cada vuelta completa expone el núcleo tibio al aire helado y disipa el calor acumulado. Limita los giros a una vez por semana o solo cuando añadas una tanda grande de restos frescos.",
+        "Si vives en una zona con heladas puntuales y tienes un tambor de plástico estándar, puedes envolverlo temporalmente con una manta térmica de jardinería o aislante reflectante sujeto con pulpos elásticos, dejando libres los respiraderos inferiores."
+      ]
+    },
+    {
+      "id": "que-hacer-si-el-tambor-ya-se-ha-congelado",
+      "heading": "Qué hacer si la mezcla ya se ha convertido en un bloque de hielo",
+      "level": 2,
+      "paragraphs": [
+        "Si al intentar girar la manivela notas un bloque sólido que golpea contra la pared interna, no fuerces los engranajes ni la puerta corredera, ya que el plástico quebradizo por el frío puede rajarse. La congelación no mata el proceso de compostaje: simplemente deja las bacterias en estado latente.",
+        "Puedes seguir añadiendo capas finas de restos de cocina mezclados con cartón troceado o serrín seco encima del bloque helado. En cuanto suban las temperaturas primaverales, las células vegetales rotas por el hielo se descompondrán el doble de rápido."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Se mueren los microorganismos si el compostador se congela?",
+      "answer": "No. Las bacterias y hongos del compostaje entran en latencia cuando la mezcla se congela y vuelven a multiplicarse en cuanto la temperatura supera los 5-10 °C. De hecho, el hielo rompe las fibras vegetales y acelera la descomposición al descongelarse."
+    },
+    {
+      "question": "¿Puedo echar agua caliente para descongelar el tambor?",
+      "answer": "No es buena idea. El agua caliente descongelará solo la capa superficial y aportará demasiada humedad; esa misma noche volverá a helarse formando una costra aún más dura."
+    },
+    {
+      "question": "¿Vale la pena un compostador giratorio aislado como el Joraform?",
+      "answer": "Sí si vives en zonas donde las temperaturas nocturnas pasan de 0 °C durante más de dos meses al año y quieres seguir sacando compost maduro en invierno."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadores-giratorios-tambor",
+    "fcmp-outdoor-im4000-compostador-giratorio",
+    "joraform-jora-jk125-compostador-termico-giratorio",
+    "vivosun-compostador-giratorio-160l-analisis"
+  ]
+}

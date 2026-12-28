@@ -1,0 +1,205 @@
+{
+  "id": 280,
+  "slug": "que-no-echar-nunca-en-el-compost-lista-roja",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "compostadores-jardin",
+  "title": "Qué NO Echar Nunca en el Compost de Jardín (Lista Roja)",
+  "metaDescription": "Heces de perro o gato, arena sanitaria, aceites fritos, carne cruda, carbón mineral y plásticos: riesgos de parásitos, plagas y contaminación del suelo.",
+  "primaryKeyword": "que no echar en el compost",
+  "secondaryKeywords": [
+    "residuos prohibidos composta",
+    "heces perro en compost",
+    "aceite cocina en compostador"
+  ],
+  "searchIntentSummary": "Guía esencial de seguridad sanitaria en compostaje doméstico.",
+  "amazonBrandsModels": [
+    "Skaza Bokashi Organko 2",
+    "Keter e-Composter 470L"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Cero patógenos ni metales pesados",
+    "methodOrPhase": "Seguridad sanitaria en compostaje doméstico",
+    "cycleOrTemp": "Solo orgánica limpia y biodegradable real"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-17",
+  "publishedAt": "2027-04-17",
+  "updatedAt": "2027-04-17",
+  "readTime": "5 min de lectura",
+  "wordCount": 990,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Nunca eches en tu compostador de jardín heces de perro o gato, arena sanitaria, aceites de fritura, carne o pescado crudo, carbón mineral o madera barnizada ni plásticos 'biodegradables' sin certificación compostable doméstica. Estos residuos atraen ratas, generan olores putrefactos, impermeabilizan las raíces o introducen parásitos peligrosos (como Toxoplasma) y metales pesados directamente en tus hortalizas.",
+  "comparisonTable": {
+    "caption": "Lista roja de residuos prohibidos en el compostador doméstico y su motivo técnico",
+    "headers": [
+      "Residuo prohibido",
+      "Riesgo principal",
+      "¿Admitido en Bokashi?",
+      "Destino correcto"
+    ],
+    "rows": [
+      [
+        "Heces de perro / gato y arena sanitaria",
+        "Parásitos (Toxoplasma, Toxocara) y patógenos humanos",
+        "No (nunca en huerto comestible)",
+        "Contenedor gris / resto"
+      ],
+      [
+        "Aceite de cocina usado y grasas",
+        "Asfixia microbios, impermeabiliza tierra y atrae ratas",
+        "No en cantidad (solo trazas de plato)",
+        "Punto limpio / contenedor aceite"
+      ],
+      [
+        "Carne, pescado y lácteos en cantidad",
+        "Putrefacción, gusanos de mosca y roedores",
+        "Sí, en pequeñas porciones",
+        "Bokashi o contenedor marrón"
+      ],
+      [
+        "Ceniza de carbón mineral / barbacoa química",
+        "Azufre y metales pesados tóxicos",
+        "No",
+        "Contenedor gris (solo ceniza de leña virgen en dosis baja)"
+      ],
+      [
+        "Madera tratada, pintada o aglomerado",
+        "Colas sintéticas, cobre, cromo y barnices",
+        "No",
+        "Punto limpio"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Skaza Bokashi Organko 2",
+      "badge": "Solución Restos Cocinados",
+      "bestFor": "Fermentar de forma segura pequeños restos de carne, pescado, queso y pan que el jardín rechaza",
+      "capacity": "9,6 litros",
+      "method": "Fermentación anaeróbica sellada con EM",
+      "cycleTime": "14 días de reposo",
+      "priceRange": "€€",
+      "keySpecs": [
+        "Cierre hermético que impide la entrada de moscas y olores putrefactos",
+        "Cubeta interior extraíble con asa muy fácil de higienizar",
+        "Grifo de drenaje para aprovechar el té de Bokashi diluido"
+      ],
+      "pros": [
+        "Amplía lo que puedes reciclar en casa incluyendo comida cocinada",
+        "Acelera la descomposición sin atraer ratas al jardín",
+        "Tamaño ideal para encimera o bajo fregadero"
+      ],
+      "cons": [
+        "Requiere enterrar el fermentado bajo tierra o en macetón grande tras 14 días",
+        "Sigue prohibiendo heces de mascotas, aceites líquidos y plásticos"
+      ],
+      "analysis": "Muchas dudas sobre qué no echar nacen de los restos del plato diario: un trozo de queso, espinas de pescado o restos de guiso. En un compostador abierto de jardín atraerían ratas en 24 horas, pero el Skaza Bokashi Organko 2 los fermenta en ambiente ácido sellado sin putrefacción. Después, al enterrar ese pre-compost bajo 20 cm de tierra, desaparece en semanas sin despertar el olfato de los roedores.",
+      "queryES": "Skaza Bokashi Organko 2",
+      "queryUS": "Skaza Bokashi Organko 2"
+    },
+    {
+      "name": "Keter e-Composter 470L",
+      "badge": "Compostador Jardín",
+      "bestFor": "Procesar de forma limpia peladuras vegetales, posos, hojas, césped y cartón",
+      "capacity": "470 litros",
+      "method": "Compostaje estático aeróbico",
+      "cycleTime": "4 a 6 meses",
+      "priceRange": "€€",
+      "keySpecs": [
+        "470 litros en cubo de 79 cm de altura muy cómodo para remover",
+        "Resina reciclada mate resistente al sol y lluvia",
+        "Tapa superior con cierre y puerta inferior de extracción"
+      ],
+      "pros": [
+        "Mantiene alejados a animales domésticos curiosos gracias a su tapa",
+        "Volumen ideal para mezclar restos de cocina limpios con hojas y poda",
+        "Montaje rápido en 15 minutos"
+      ],
+      "cons": [
+        "No tiene base cerrada: respeta la lista roja para no atraer ratas desde el suelo",
+        "Requiere aporte de material seco para evitar olores"
+      ],
+      "analysis": "El Keter e-Composter 470L es un caballo de batalla fantástico para el jardín siempre que respetes qué entra por su tapa. Si lo alimentas exclusivamente con restos vegetales de cocina, posos de café, cáscaras de huevo, cartón sin tinta, césped y hojas secas, tendrás un compostador completamente limpio, sin olores desagradables y libre de plagas durante todo el año.",
+      "queryES": "Keter e-Composter 470L",
+      "queryUS": "Keter e-Composter 470L"
+    }
+  ],
+  "sections": [
+    {
+      "id": "heces-de-perros-y-gatos-peligro-biologico",
+      "heading": "Heces de perro, gato y arena sanitaria: el riesgo sanitario número uno",
+      "level": 2,
+      "paragraphs": [
+        "Es la regla más estricta del compostaje doméstico: nunca eches excrementos de perros, gatos ni hurones en el compostador que luego usarás en el huerto o macetas. Como animales carnívoros u omnívoros, sus heces pueden portar huevos de ascáridos (Toxocara) y quistes de Toxoplasma gondii extremadamente resistentes.",
+        "Un compostador doméstico rara vez mantiene de forma uniforme en todo su volumen los 60-65 °C necesarios durante días para esterilizar esos parásitos. Tampoco eches arenas de sílice o bentonita (son arcillas minerales que no se descomponen) ni arenas vegetales usadas por el gato."
+      ],
+      "bullets": [
+        "Excrementos prohibidos: perro, gato, cerdo y cualquier animal carnívoro.",
+        "Excrementos permitidos (tras curado): conejo, gallina, caballo, vaca, oveja y cobaya."
+      ]
+    },
+    {
+      "id": "aceites-fritos-grasas-carne-y-lacteos",
+      "heading": "Aceites de fritura, grasas, carne cruda y lácteos",
+      "level": 2,
+      "paragraphs": [
+        "Verter aceite usado de sartén o mantequilla derretida en el compostador recubre las partículas vegetales con una película hidrófoba que impide el paso del agua y del oxígeno, asfixiando a las bacterias aeróbicas y generando un olor rancio persistente.",
+        "Por su parte, la carne cruda, las vísceras de pescado y los restos grandes de queso atraen moscas verdes, larvas y ratas capaces de excavar túneles bajo cualquier compostador de jardín."
+      ]
+    },
+    {
+      "id": "ceniza-carbon-madera-tratada-y-colillas",
+      "heading": "Carbón mineral, madera barnizada, ceniza excesiva y colillas",
+      "level": 2,
+      "paragraphs": [
+        "No confundas la ceniza de leña natural sin tratar (que puede añadirse en cantidades muy pequeñas, un puñado cada mes, para aportar potasio) con las cenizas de carbón mineral o briquetas con acelerantes químicos, que concentran metales pesados y azufre tóxico.",
+        "Igualmente, quedan prohibidos el serrín de tableros aglomerados (DM, melamina), maderas pintadas o tratadas para exterior en autoclave, papel satinado de revistas con tintas pesadas y colillas de tabaco (la nicotina y el acetato de celulosa del filtro contaminan el sustrato)."
+      ],
+      "callout": {
+        "label": "Ojo con los 'Bioplásticos'",
+        "text": "Muchas bolsas etiquetadas como 'biodegradables' o 'compostables industriales' (norma EN 13432) necesitan hornos industriales a 60-70 °C durante semanas; en un compostador doméstico frío permanecen enteras meses. Busca solo el sello 'OK Compost HOME'."
+      }
+    },
+    {
+      "id": "plantas-enfermas-y-rizomas-persistentes",
+      "heading": "Plantas con enfermedades graves y malas hierbas invasoras",
+      "level": 2,
+      "paragraphs": [
+        "Como regla preventiva, deja fuera del compostador las tomateras o patatas atacadas por tizón tardío, las raíces con nematodos o hernia de la col y los rizomas vivos de grama o corregüela. Si no alcanzas temperaturas profesionales en todo el lote, estarás sembrando la enfermedad por todo tu huerto la temporada siguiente."
+      ]
+    },
+    {
+      "id": "que-pasa-si-echaste-algo-prohibido-por-error",
+      "heading": "Qué hacer si ya echaste alguno de estos residuos por error",
+      "level": 2,
+      "paragraphs": [
+        "Si se te coló un poco de carne o algo de aceite, retira la zona afectada con una pala, añade abundante cartón troceado o serrín limpio para absorber la grasa y airea bien. Si echaste heces de mascota o madera tratada con barniz, no uses ese lote para cultivos comestibles; resérvalo exclusivamente para plantas ornamentales no comestibles o árboles."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se pueden echar cáscaras de cítricos y cebolla en el compostador de jardín?",
+      "answer": "Sí, en un compostador de jardín tradicional se descomponen perfectamente si se mezclan con otros restos y material seco. Solo conviene moderarlos en vermicompostadoras de lombrices."
+    },
+    {
+      "question": "¿Puedo echar el polvo de la bolsa del aspirador al compost?",
+      "answer": "Mejor no. El polvo doméstico actual está lleno de microplásticos de alfombras, fibras sintéticas de ropa y restos químicos de limpieza."
+    },
+    {
+      "question": "¿Las cáscaras de nuez, almendra o huesos de aguacate se compostan?",
+      "answer": "No son tóxicos, pero son tan duros que tardan años en deshacerse enteros. Si los machacas o trituras un poco antes, ayudan a airear la pila; si no, simplemente volverás a verlos al tamizar el compost."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadores-jardin-exterior",
+    "graf-garantia-thermo-king-compostador-termico",
+    "keter-mega-composter-650l-analisis",
+    "prosperplast-compogreen-380l-analisis"
+  ]
+}

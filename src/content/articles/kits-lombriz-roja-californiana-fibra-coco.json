@@ -1,0 +1,241 @@
+{
+  "id": 195,
+  "slug": "kits-lombriz-roja-californiana-fibra-coco",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "vermicompostadoras-lombrices",
+  "title": "Kits de Inicio de Lombriz Roja Californiana y Lecho de Coco",
+  "metaDescription": "Qué necesitas para arrancar tu vermicompostera el Día 1: bloques de fibra de coco lavada sin sales, núcleos de Eisenia fetida y sustratos iniciales.",
+  "primaryKeyword": "comprar lombriz roja californiana amazon",
+  "secondaryKeywords": [
+    "pie de cria lombriz californiana",
+    "fibra de coco vermicompostera",
+    "kit inicio lombricultura",
+    "donde comprar lombrices compost"
+  ],
+  "searchIntentSummary": "Guía comercial de insumos de arranque para lombricultura en Amazon.",
+  "amazonBrandsModels": [
+    "Bloque Fibra de Coco sin Sales",
+    "Nucleo Eisenia Fetida 500 Lombrices",
+    "Manta Humedad Canamo"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "500 a 1.000 lombrices",
+    "methodOrPhase": "Eisenia fetida + coco lavado",
+    "cycleOrTemp": "Arranque en 24 horas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-06",
+  "publishedAt": "2027-03-06",
+  "updatedAt": "2027-03-06",
+  "readTime": "8 min de lectura",
+  "wordCount": 1410,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para arrancar una vermicompostera con éxito el primer día necesitas un núcleo vivo de 500 a 1.000 lombrices rojas californianas (Eisenia fetida) y un lecho húmedo esponjoso libre de sales. Los bloques prensados de fibra de coco lavada (bajo EC), combinados con una manta de cáñamo superior para conservar el 80 % de humedad, ofrecen el entorno más estable y sin malos olores para iniciar la colonia.",
+  "comparisonTable": {
+    "caption": "Insumos esenciales para arrancar una vermicompostera doméstica",
+    "headers": [
+      "Producto / Formato",
+      "Función",
+      "Cantidad inicial",
+      "Ventaja clave",
+      "Mercado"
+    ],
+    "rows": [
+      [
+        "Núcleo Eisenia Fetida 500 Lombrices",
+        "Pie de cría vivo",
+        "500 individuos (~250 g)",
+        "Procesan ~250 g/día al aclimatarse",
+        "España / Europa"
+      ],
+      [
+        "Uncle Jim's Worm Farm 500 Red Wigglers",
+        "Pie de cría vivo",
+        "500 lombrices rojas",
+        "Líder en envíos vivos garantizados",
+        "Estados Unidos"
+      ],
+      [
+        "Bloque Fibra de Coco sin Sales (650 g)",
+        "Lecho base esponjoso",
+        "1 bloque = 8-9 litros",
+        "pH neutro y sin salinidad tóxica",
+        "Global (ES / USA)"
+      ],
+      [
+        "Manta Humedad Cáñamo Urbalive",
+        "Cubierta reguladora",
+        "1 a 2 mantas",
+        "Evita fugas iniciales y mosquitas",
+        "Global (ES / USA)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Núcleo Eisenia Fetida 500 Lombrices",
+      "badge": "Arranque España",
+      "bestFor": "Vermicompostadoras domésticas de 1 a 3 personas en pisos y casas",
+      "capacity": "500 lombrices adultas y juveniles + cocones",
+      "method": "Envío vivo en sustrato orgánico transpirable",
+      "cycleTime": "Duplican población cada 60-90 días",
+      "priceRange": "€€",
+      "keySpecs": [
+        "Especie pura Eisenia fetida (lombriz roja californiana) adaptada a cautiverio",
+        "Incluye mezcla de adultas reproductoras, crías y huevos (cocones)",
+        "Envasado en bolsa o caja de tela transpirable con humus húmedo"
+      ],
+      "pros": [
+        "Cantidad ideal para equilibrar una bandeja estándar de 35x45 cm sin saturarla",
+        "Se reproducen rápido si la temperatura se mantiene entre 18 °C y 24 °C",
+        "Consumen hasta la mitad o su propio peso diario en restos blandos"
+      ],
+      "cons": [
+        "Evita pedir envíos en olas de calor (>35 °C) o heladas extremas",
+        "Pueden tardar 5-7 días en adaptarse antes de comer a pleno ritmo"
+      ],
+      "analysis": "Empezar con un pie de cría de 500 lombrices rojas californianas es el punto dulce para casi cualquier vermicompostador doméstico de bandejas. Con 250 lombrices el arranque resulta muy lento si cocinas a diario, mientras que meter 2.000 de golpe en un lecho nuevo puede provocar intentos de fuga si falta espacio. Las lombrices comerciales de calidad llegan mezcladas con su propio humus inoculado de bacterias beneficiosas, lo que acelera la colonización del nuevo lecho. Al recibir el paquete, ábrelo de inmediato, comprueba que están activas y deposítalas suavemente sobre el sustrato húmedo bajo una luz encendida durante las primeras dos horas para animarlas a enterrarse.",
+      "queryES": "lombriz roja californiana 500 lombrices vivas",
+      "queryUS": "Eisenia fetida 500 live composting worms"
+    },
+    {
+      "name": "Uncle Jim's Worm Farm 500 Red Wigglers",
+      "badge": "Líder USA",
+      "bestFor": "Usuarios en Estados Unidos que buscan envío garantizado de lombrices vivas",
+      "capacity": "500 Red Wigglers (~0,5 lb)",
+      "method": "Envío vivo en turba húmeda con instrucciones",
+      "cycleTime": "Aclimatación en 3-5 días",
+      "priceRange": "$$",
+      "keySpecs": [
+        "Cría especializada en Estados Unidos con garantía de llegada viva",
+        "Incluye mezcla de Red Wigglers (Eisenia fetida) listas para compostar",
+        "Formato compacto de 500 unidades ideal para Worm Factory o Urban Worm Bag"
+      ],
+      "pros": [
+        "Alta tasa de supervivencia en envíos por correo postal",
+        "Excelente vigor reproductivo en bandejas domésticas",
+        "Fácil disponibilidad todo el año en Amazon.com"
+      ],
+      "cons": [
+        "Llegan ligeramente deshidratadas a propósito para viajar seguras: hay que hidratarlas al llegar",
+        "Disponible solo para mercado norteamericano"
+      ],
+      "analysis": "En Estados Unidos, Uncle Jim's Worm Farm es el proveedor más consolidado para iniciar cualquier vermicompostador doméstico. Sus lombrices viajan en un sustrato semi-seco de turba para evitar recalentamientos durante el transporte, por lo que al abrir la bolsa parecen más pequeñas y quietas de lo normal. No es motivo de alarma: en cuanto las colocas sobre fibra de coco bien hidratada y espolvoreas un poco de agua sin cloro, recuperan su tamaño y movilidad en menos de dos horas. Para familias de 4 o más personas, conviene optar por el formato de 1.000 unidades desde el inicio.",
+      "queryES": "Uncle Jims Worm Farm lombrices",
+      "queryUS": "Uncle Jims Worm Farm 500 Red Wigglers"
+    },
+    {
+      "name": "Bloque Fibra de Coco sin Sales (650 g)",
+      "badge": "Lecho Imprescindible",
+      "bestFor": "Preparar en 10 minutos una cama limpia, sin mosquitas y con pH neutro (6,0-6,8)",
+      "capacity": "650 g prensados = 8 a 9 litros expandidos",
+      "method": "Fibra de coco lavada de baja conductividad eléctrica (EC)",
+      "cycleTime": "Hidratación en 10 minutos",
+      "priceRange": "€",
+      "keySpecs": [
+        "Fibra de coco tamizada y lavada en agua dulce (baja en sodio/cloro)",
+        "Retiene hasta 8 veces su peso en agua sin encharcar el fondo",
+        "Libre de semillas de malas hierbas, hongos patógenos y huevos de mosca"
+      ],
+      "pros": [
+        "Mucho más limpio y esponjoso que recoger tierra de jardín",
+        "Equilibra la humedad de los restos de cocina durante semanas",
+        "Se almacena en un ladrillo diminuto hasta que lo necesitas"
+      ],
+      "cons": [
+        "No aporta nutrientes por sí sola: hay que acompañarla con algo de cartón y restos",
+        "Cuidado con ladrillos muy baratos no lavados: pueden traer exceso de sal marina"
+      ],
+      "analysis": "La fibra de coco lavada sin sales es el mejor lecho inicial para estrenar una vermicompostera en casa. A diferencia de la tierra de maceta normal —que suele llevar fertilizantes químicos o compactarse como barro— o del cartón puro que tarda días en ablandarse, un bloque de 650 g se hidrata en un cubo con 3-4 litros de agua tibia y genera al instante 9 litros de sustrato esponjoso y aireado. Es fundamental elegir fibra de coco marcada como «lavada» o de «bajo EC» (conductividad eléctrica menor de 0,5 mS/cm), ya que el coco sin lavar conserva sales de agua de mar que queman la piel sensible de las lombrices.",
+      "queryES": "bloque fibra de coco sin sales sustrato",
+      "queryUS": "coco coir brick low EC organic bedding"
+    },
+    {
+      "name": "Manta Humedad Cáñamo (Urbalive / Worm Blanket)",
+      "badge": "Anti-Fugas",
+      "bestFor": "Evitar que las lombrices trepen por las paredes los primeros días y bloquear mosquitas",
+      "capacity": "1 a 2 mantas recortables",
+      "method": "Tejido natural de fibra de cáñamo 100 % biodegradable",
+      "cycleTime": "Dura 3 a 4 meses por manta",
+      "priceRange": "€",
+      "keySpecs": [
+        "Fibra natural prensada sin resinas sintéticas ni blanqueantes",
+        "Mantiene la oscuridad y el 80 % de humedad en la superficie",
+        "Actúa como barrera física frente a la mosca de la fruta"
+      ],
+      "pros": [
+        "Reduce drásticamente los intentos de fuga durante la primera semana",
+        "Facilita pulverizar agua sin encharcar las esquinas",
+        "Totalmente compostable: las lombrices la consumen con el tiempo"
+      ],
+      "cons": [
+        "Es un consumible que hay que reponer cada pocos meses",
+        "Puede sustituirse parcialmente por cartón húmedo, aunque dura menos"
+      ],
+      "analysis": "Muchos principiantes se sorprenden al ver lombrices subiendo por las paredes interiores de la tapa durante los primeros días. La causa suele ser la falta de oscuridad húmeda en la superficie del lecho. Colocar una manta de cáñamo húmeda encima de la fibra de coco crea el techo protector perfecto: mantiene la humedad uniforme, impide que las moscas pongan huevos sobre la comida y da seguridad a las lombrices para subir a alimentarse justo debajo de la tela.",
+      "queryES": "manta humedad canamo vermicompost",
+      "queryUS": "hemp worm blanket composter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-preparar-el-lecho-dia-uno",
+      "heading": "Paso a paso: cómo montar el lecho perfecto antes de soltar las lombrices",
+      "level": 2,
+      "paragraphs": [
+        "Antes de que llegue el paquete con las lombrices, hidrata el bloque de fibra de coco de 650 g en un cubo limpio con unos 3,5 litros de agua sin cloro (agua reposada 24 horas o filtrada). Mezcla bien con un puñado generoso de cartón ondulado sin tintas rasgado en tiras y medio vaso de cáscara de huevo molida fina (aporta calcio y ayuda a las lombrices a triturar la comida en su molleja).",
+        "Aprieta un puñado de la mezcla para comprobar la humedad: deben caer solo 1 o 2 gotas. Coloca este lecho en la bandeja de trabajo formando una cama de 8 a 10 cm de espesor y deja las lombrices en el centro sin añadir demasiada comida el primer día."
+      ],
+      "bullets": [
+        "Día 1: solo lecho húmedo + el sustrato en el que venían las lombrices.",
+        "Día 3: entierra una ración pequeña (100 g) de peladura blanda en una esquina.",
+        "Semana 2: aumenta gradualmente la ración según veas que desaparece la comida anterior."
+      ]
+    },
+    {
+      "id": "errores-tipicos-al-comprar-lombrices-online",
+      "heading": "Tres errores al pedir lombrices vivas por internet",
+      "level": 2,
+      "paragraphs": [
+        "El primer error es comprar lombrices de tierra comunes recogidas en el parque o en tiendas de pesca (Lumbricus terrestris). Las lombrices de tierra cavan galerías profundas verticales y mueren rápidamente encerradas en una bandeja de plástico; necesitas específicamente Eisenia fetida o Eisenia andrei, que son lombrices epigeas de superficie.",
+        "El segundo fallo es no vigilar la previsión meteorológica de la semana de envío: pedir en agosto con 38 °C o en enero bajo cero aumenta la mortalidad en almacenes de mensajería. Por último, evita dejar el paquete cerrado en la entrada de casa más de unas horas tras la entrega."
+      ],
+      "callout": {
+        "label": "Truco de Luz",
+        "text": "Deja la tapa quitada bajo una lámpara durante la primera hora tras soltar las lombrices: como huyen de la luz (fototaxia negativa), se enterrarán en el lecho de coco en lugar de trepar por las paredes."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: cuántas lombrices pedir según tu hogar",
+    "paragraphs": [
+      "Una regla práctica fiable es calcular unas 500 lombrices adultas para hogares de 1 a 2 personas (generan unos 150-250 g de restos diarios al cabo de un mes) y 1.000 lombrices para familias de 3 o más miembros. Como Eisenia fetida se reproduce con rapidez cuando tiene espacio y alimento equilibrado, empezar con 500 individuos sanos suele ser suficiente en casi todos los casos y evita problemas de sobrepoblación inicial.",
+      "Acompaña siempre el pedido con un bloque de fibra de coco lavada sin sales y una manta de cáñamo: gastar unos 15 euros adicionales en un buen lecho inicial marca la diferencia entre una vermicompostera estable sin olores y una fuga masiva de lombrices la primera noche."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar fibra de coco normal de jardinería si no dice «sin sales»?",
+      "answer": "Si no especifica que está lavada o que tiene bajo EC (<0,5 mS/cm), lávala tú mismo en un colador grande o saco de tela con agua abundante antes de usarla para arrastrar cualquier resto de salinidad."
+    },
+    {
+      "question": "¿Cuánto tardan 500 lombrices en llenar una bandeja de humus?",
+      "answer": "En condiciones óptimas (18-24 °C y humedad del 80 %), la primera bandeja suele estar lista para cosechar en unos 3 a 4 meses mientras la colonia va creciendo."
+    },
+    {
+      "question": "¿Qué hago si llegan algunas lombrices muertas en el envío?",
+      "answer": "Es normal que haya un porcentaje mínimo de bajas si el viaje fue largo. Retira las que no se muevan al tacto ni con la luz, hidrata bien a las demás sobre el lecho y contacta con el vendedor si la pérdida supera el 20 %."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-vermicompostadoras-domesticas-lombrices",
+    "plastia-urbalive-vermicompostador-analisis",
+    "worm-factory-360-vermicompostadora-bandejas",
+    "urban-worm-bag-version-2-analisis"
+  ]
+}

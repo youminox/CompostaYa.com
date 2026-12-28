@@ -1,0 +1,196 @@
+{
+  "id": 124,
+  "slug": "por-que-se-escapan-las-lombrices-de-la-vermicompostera",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "vermicompostadoras-lombrices",
+  "title": "Por Qué Se Escapan las Lombrices y Suben a la Tapa (Soluciones)",
+  "metaDescription": "Las 6 causas reales (acidez, exceso de humedad, calor >30 °C, falta de oxígeno, estrés inicial o tormenta) y cómo calmarlas en menos de 2 horas.",
+  "primaryKeyword": "por que se escapan las lombrices",
+  "secondaryKeywords": [
+    "lombrices suben a la tapa",
+    "evitar fuga lombrices californianas",
+    "luz encendida vermicompostera"
+  ],
+  "searchIntentSummary": "Solución urgente a la incidencia más buscada en lombricultura.",
+  "amazonBrandsModels": [
+    "XLUX T10",
+    "Harina Concha Ostras pH"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "pH óptimo 6,5–7,5",
+    "methodOrPhase": "Humedad 75–80 % / Oxigenación",
+    "cycleOrTemp": "Rango térmico 15–25 °C"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-29",
+  "publishedAt": "2027-01-29",
+  "updatedAt": "2027-01-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1289,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las lombrices californianas (Eisenia fetida) solo intentan escapar o suben en masa a la tapa cuando el lecho se vuelve hostil: exceso de humedad sin oxígeno, acidificación por debajo de pH 6,0, calor superior a 28–30 °C o estrés durante las primeras 48 horas de mudanza. Deja una luz encendida sobre la bandeja abierta 2 horas mientras corriges el sustrato con cartón seco y calcio.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido según el síntoma que observas en la vermicompostera",
+    "headers": [
+      "Síntoma visible",
+      "Causa más probable",
+      "Acción correctiva inmediata",
+      "Tiempo de estabilización"
+    ],
+    "rows": [
+      [
+        "Lombrices en la tapa y paredes el día 1–3",
+        "Estrés de adaptación al nuevo hábitat",
+        "Dejar luz LED encendida encima 24–48 h",
+        "48 a 72 horas"
+      ],
+      [
+        "Lecho muy mojado, olor agrio y fuga masiva",
+        "Falta de oxígeno y exceso de agua (>85 %)",
+        "Mezclar cartón troceado seco y remover suave",
+        "2 a 4 horas"
+      ],
+      [
+        "Lombrices agrupadas en las esquinas superiores",
+        "Acidez (cítricos, café, tomate) o calor (>28 °C)",
+        "Añadir polvo de cáscara de huevo y mover a sombra",
+        "3 a 6 horas"
+      ],
+      [
+        "Subida puntual antes de lluvia fuerte",
+        "Caída de presión atmosférica (instinto natural)",
+        "Mantener tapa cerrada con buena ventilación",
+        "Pasa al terminar la tormenta"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "XLUX T10",
+      "badge": "Control Preventivo de Humedad",
+      "bestFor": "Detectar exceso de agua en el fondo antes de que falte oxígeno",
+      "capacity": "Escala humedad 1–10 (sonda 17 cm)",
+      "method": "Medición directa sin pilas",
+      "cycleTime": "Lectura en 10 segundos",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Varilla única fina que no daña a las lombrices",
+        "Indica claramente la franja de encharcamiento (8–10)",
+        "Sin baterías ni calibración"
+      ],
+      "pros": [
+        "Evita la asfixia del lecho por exceso de restos líquidos",
+        "Lectura inmediata a cualquier profundidad de la bandeja"
+      ],
+      "cons": [
+        "No mide pH ni temperatura"
+      ],
+      "analysis": "La causa número uno de fuga en vermicompostadoras de principiantes es regar o añadir demasiada fruta jugosa hasta convertir el fondo en un barro sin oxígeno. Con el medidor XLUX T10 puedes pinchar las cuatro esquinas de la bandeja activa en diez segundos: si la aguja entra en la zona azul (valores 8–10), sabes de inmediato que debes parar de aportar humedad y mezclar cartón corrugado seco antes de que las lombrices empiecen a trepar por las paredes.",
+      "queryES": "XLUX T10 medidor humedad sustrato",
+      "queryUS": "XLUX Soil Moisture Meter T10"
+    },
+    {
+      "name": "Harina Concha Ostras pH",
+      "badge": "Estabilizador de pH",
+      "bestFor": "Frenar la acidificación rápida y aportar calcio mineral (grit)",
+      "capacity": "Envase 1–2 kg según fabricante",
+      "method": "Espolvoreo superficial (1 cucharada por lote)",
+      "cycleTime": "Neutralización progresiva en 24–48 h",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Carbonato cálcico natural de liberación sostenida",
+        "Granulometría fina apta para la molleja de la lombriz",
+        "Sin químicos cáusticos como la cal viva"
+      ],
+      "pros": [
+        "Nunca quema a las lombrices aunque te pases un poco de dosis",
+        "Mejora la reproducción y formación de cocones"
+      ],
+      "cons": [
+        "Más cara que moler cáscaras de huevo caseras"
+      ],
+      "analysis": "Cuando una vermicompostera se vuelve ácida por exceso de posos de café, restos fermentados o fruta, las lombrices sufren irritación cutánea y buscan la salida de inmediato. La harina de concha de ostras triturada —al igual que el polvo fino de cáscara de huevo— actúa como un tampón mineral seguro que devuelve el pH hacia 6,8–7,0 sin producir los picos alcalinos peligrosos de la cal agrícola.",
+      "queryES": "harina concha ostras calcio jardin",
+      "queryUS": "oyster shell flour garden lime"
+    }
+  ],
+  "sections": [
+    {
+      "id": "estres-inicial-primeras-48-horas",
+      "heading": "1. Estrés de mudanza durante las primeras 48 horas",
+      "level": 2,
+      "paragraphs": [
+        "Si acabas de recibir tu núcleo de lombrices por mensajería y al día siguiente las encuentras pegadas a la tapa o intentando salir por los orificios de ventilación, no significa necesariamente que el sustrato esté mal. Las lombrices han sufrido vibraciones, cambios de temperatura en el transporte y la pérdida de su lecho original.",
+        "Su instinto de supervivencia ante un entorno desconocido es explorar hacia arriba y hacia los bordes. Para frenar este comportamiento, deja la tapa quitada durante las dos primeras noches y coloca una lámpara LED encendida justo encima. Como son fotofóbicas (huyen de la luz porque seca su piel), se enterrarán en el sustrato húmedo hasta acostumbrarse."
+      ]
+    },
+    {
+      "id": "exceso-de-humedad-y-falta-de-oxigeno",
+      "heading": "2. Exceso de humedad y asfixia anaeróbica",
+      "level": 2,
+      "paragraphs": [
+        "Las lombrices respiran a través de la piel, por lo que necesitan humedad constante, pero si el agua llena todos los poros de aire del sustrato, el oxígeno disuelto se agota en cuestión de horas y aparecen bacterias anaeróbicas que liberan gases tóxicos.",
+        "Haz la prueba del puño: toma un poco de lecho y apriétalo con fuerza. Si caen varias gotas seguidas o un chorro, está demasiado mojado. La solución urgente es incorporar cartón corrugado rasgado, fibra de coco seca o hueveras de cartón troceadas, removiendo con delicadeza para crear cámaras de aire."
+      ]
+    },
+    {
+      "id": "acidez-del-lecho-y-alimentos-prohibidos",
+      "heading": "3. Acidez del sustrato (pH inferior a 6,0) y alimentos irritantes",
+      "level": 2,
+      "paragraphs": [
+        "El rango confortable de Eisenia fetida se sitúa entre pH 6,5 y 7,5. Cuando añadimos de golpe muchas pieles de naranja, tomate fermentado, piña, vinagre o grandes cantidades de posos de café sin equilibrar con cartón, el pH cae por debajo de 5,8 y la acidez quema literalmente su epidermis.",
+        "Retira de inmediato los restos ácidos visibles, espolvorea dos cucharadas de harina de cáscara de huevo o concha de ostras triturada y cubre con una capa de 3 centímetros de papel de periódico húmedo o fibra de coco neutra."
+      ],
+      "callout": {
+        "label": "Alerta de Alimentos",
+        "text": "Evita también cebolla, ajo, pimiento picante y restos salados en lotes grandes: contienen compuestos sulfurados o sales que repelen a las lombrices y provocan fugas nocturnas."
+      }
+    },
+    {
+      "id": "calor-excesivo-y-fermentacion-termofila",
+      "heading": "4. Calor superior a 28 °C o fermentación oculta en la bandeja",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de un compostador de jardín, la vermicompostera es un sistema mesófilo frío. Si la tienes en un balcón soleado en verano o si has echado demasiados restos verdes juntos (como césped recién cortado), la temperatura interna puede superar los 30–35 °C. Por encima de 32 °C, las lombrices mueren si no logran huir.",
+        "Toca el centro de la bandeja con la mano: si notas calor o ves vapor al destapar, traslada la vermicompostera a un lugar fresco y sombreado, retira el exceso de comida fresca y coloca una botella de agua congelada envuelta en un paño sobre una esquina del sustrato para bajar la temperatura."
+      ]
+    },
+    {
+      "id": "cambios-de-presion-y-sobrepoblacion",
+      "heading": "5. Tormentas eléctricas y sobrepoblación del núcleo",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con un lecho perfecto, es habitual ver decenas de lombrices en las paredes internas justo antes de una tormenta fuerte. Responden a la caída de presión barométrica y a las vibraciones, un reflejo evolutivo heredado para no ahogarse en galerías subterráneas inundadas.",
+        "Por último, si llevas más de 6 meses sin cosechar el humus y la bandeja está saturada de ejemplares sin apenas alimento nuevo, la competencia por el espacio empuja a parte de la población hacia arriba. Cosecha el humus maduro y divide el núcleo en dos bandejas."
+      ],
+      "bullets": [
+        "Protocolo de emergencia en 2 horas: 1) Enciende luz LED sobre la bandeja abierta; 2) Retira restos ácidos o calientes; 3) Mezcla cartón seco + 1 cucharada de calcio; 4) Deja respirar sin tapa hasta que todas bajen."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué aparecen lombrices muertas y secas en el suelo alrededor de la vermicompostera?",
+      "answer": "Cuando salen del lecho por estrés o acidez durante la noche y logran escapar por las rendijas, la luz del amanecer y el aire seco de la casa las deshidratan en menos de una hora antes de que encuentren el camino de regreso."
+    },
+    {
+      "question": "¿Puedo poner vaselina en el borde superior para que no se escapen?",
+      "answer": "No es recomendable como solución principal. Aunque la vaselina dificulta que trepen, no corrige la causa real (acidez, falta de oxígeno o calor). Si el lecho es tóxico y les impides salir, morirán dentro de la bandeja."
+    },
+    {
+      "question": "¿Cuántos días tarda en normalizarse una población recién instalada?",
+      "answer": "Con luz artificial durante las dos primeras noches y una capa inicial de fibra de coco húmeda con muy poca comida (solo un puñado pequeño enterrado en una esquina), suelen asentarse por completo en 48 a 72 horas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-vermicompostadoras-domesticas-lombrices",
+    "plastia-urbalive-vermicompostador-analisis",
+    "worm-factory-360-vermicompostadora-bandejas",
+    "urban-worm-bag-version-2-analisis"
+  ]
+}

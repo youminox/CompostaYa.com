@@ -1,0 +1,208 @@
+{
+  "id": 45,
+  "slug": "como-preparar-cama-lecho-inicial-lombrices",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "vermicompostadoras-lombrices",
+  "title": "Cómo Preparar la Cama o Lecho Inicial para tus Lombrices",
+  "metaDescription": "Receta exacta con fibra de coco hidratada sin sales, cartón marrón triturado, un puñado de arena fina (molleja) y pH neutro para evitar fugas.",
+  "primaryKeyword": "como preparar cama lombrices californianas",
+  "secondaryKeywords": [
+    "sustrato inicial vermicompostera",
+    "fibra de coco para lombrices",
+    "armar primer piso vermicompost"
+  ],
+  "searchIntentSummary": "Guía paso a paso de puesta en marcha de vermicompostera.",
+  "amazonBrandsModels": [
+    "Bloque Fibra de Coco sin Sales",
+    "Worm Factory 360"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "50 % Coco + 50 % Cartón",
+    "methodOrPhase": "Humedad 75-80 % · pH 7,0",
+    "cycleOrTemp": "8 - 10 cm de espesor inicial"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1302,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar la cama inicial de una vermicompostera sin que las lombrices huyan, mezcla a partes iguales (50/50) fibra de coco hidratada lavada sin sales y cartón marrón ondulado en trozos húmedos hasta lograr 8-10 cm de espesor. Añade un puñado de tierra o arena fina (para su molleja), una cucharada de cáscara de huevo molida (pH 6,5-7,5) y ajusta la humedad al 75-80 % antes de soltarlas.",
+  "comparisonTable": {
+    "caption": "Ingredientes de la receta estándar para una bandeja de 20-25 litros",
+    "headers": [
+      "Componente",
+      "Cantidad aproximada",
+      "Función biológica",
+      "Precaución clave"
+    ],
+    "rows": [
+      [
+        "Fibra de coco hidratada",
+        "4 a 5 litros (medio ladrillo 650 g)",
+        "Retiene humedad uniforme y da textura suelta",
+        "Usar coco lavado bajo en sales (EC < 0,5 mS/cm)"
+      ],
+      [
+        "Cartón marrón troceado / hueveras",
+        "4 a 5 litros húmedos",
+        "Aporta carbono, aireación y refugio estructural",
+        "Sin cintas plásticas ni tintas brillantes"
+      ],
+      [
+        "Tierra de jardín o compost maduro",
+        "2 puñados (200 g)",
+        "Inocula bacterias y hongos digestivos",
+        "No usar tierra tratada con pesticidas"
+      ],
+      [
+        "Arena fina lavada (silícea)",
+        "1 cucharada sopera",
+        "Abrasivo mineral para la molleja trituradora",
+        "Nunca usar arena de playa salada"
+      ],
+      [
+        "Cáscara de huevo pulverizada",
+        "1 cucharada rasa",
+        "Tampona la acidez y aporta calcio",
+        "Moler fina en mortero o molinillo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bloque Fibra de Coco sin Sales",
+      "badge": "Base Limpia Recomendada",
+      "bestFor": "Preparar una cama esponjosa sin patógenos ni exceso de sodio",
+      "capacity": "Ladrillo prensado de 650 g (rinde 8-9 litros hidratado)",
+      "method": "Rehidratación en cubo con agua tibia en 15 minutos",
+      "cycleTime": "Uso inmediato tras escurrir",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Fibra de coco lavada de baja conductividad eléctrica (bajo en sales)",
+        "pH equilibrado entre 6,0 y 6,8 de fábrica",
+        "Libre de semillas de malas hierbas y larvas de mosca del sustrato"
+      ],
+      "pros": [
+        "Retiene hasta 8 veces su peso en agua sin encharcarse",
+        "Ocupa muy poco espacio almacenado antes de hidratar",
+        "No se apelmaza ni huele mal con el paso de los meses"
+      ],
+      "cons": [
+        "Es inerte nutricionalmente: necesita el inóculo de tierra o compost",
+        "Si compras coco agrícola barato sin lavar puede quemar a las lombrices por salinidad"
+      ],
+      "analysis": "La fibra de coco de baja salinidad es la base preferida por los criadores profesionales frente a la turba rubia (que suele ser demasiado ácida, con pH 4,0-4,5) o el papel periódico solo (que tiende a apelmazarse en láminas impermeables). Con medio bloque de 650 gramos hidratado en 2,5 litros de agua obtienes un sustrato aireado y limpio que protege la piel húmeda de la Eisenia fetida desde el primer minuto.",
+      "queryES": "bloque fibra de coco sin sales sustrato",
+      "queryUS": "coco coir brick low EC worm bedding"
+    },
+    {
+      "name": "Worm Factory 360",
+      "badge": "Incluye Kit de Cama Inicial",
+      "bestFor": "Principiantes que quieren recibir el recipiente y materiales de cama juntos",
+      "capacity": "4 bandejas apilables",
+      "method": "Vermicompostaje vertical modular",
+      "cycleTime": "Montaje de cama en 20 minutos",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Incluye bloque de fibra de coco, papel triturado y piedra pómez",
+        "Malla inferior o papel protector en la primera bandeja",
+        "Manual paso a paso para hidratar y equilibrar el primer piso"
+      ],
+      "pros": [
+        "Trae la piedra pómez fina ya medida para la molleja",
+        "Bandejas diseñadas para drenar exceso de agua al depósito base",
+        "Minimiza errores de arranque habituales en principiantes"
+      ],
+      "cons": [
+        "No incluye las lombrices vivas (se compran aparte)",
+        "Solo trae material para la primera cama; luego usarás tu propio cartón"
+      ],
+      "analysis": "Uno de los aciertos de la Worm Factory 360 es incluir en la caja los componentes básicos para armar la primera cama: fibra de coco, tiras de papel y polvo mineral volcánico (pumita). Esto evita que el usuario novato cometa el error clásico de echar las lombrices directamente sobre restos de fruta cruda en una bandeja vacía, lo que provoca fermentación ácida y fuga masiva en la primera noche.",
+      "queryES": "Worm Factory 360 vermicompostadora",
+      "queryUS": "Worm Factory 360 worm composter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-una-buena-cama",
+      "heading": "Por qué la cama inicial decide si tus lombrices se quedan o huyen",
+      "level": 2,
+      "paragraphs": [
+        "La cama o lecho es al mismo tiempo el hogar, el pulmón y el regulador químico de tus lombrices. Si metes 500 Eisenia fetida directamente sobre restos de cocina o sobre tierra arcillosa pesada, no tienen refugio húmedo donde esconderse de la luz ni microflora que predigiera la comida.",
+        "Un lecho bien estructurado ofrece miles de microespacios de aire entre fibras vegetales, mantiene la humedad en torno al 75-80 % y amortigua cualquier pico de acidez durante las primeras semanas de adaptación."
+      ]
+    },
+    {
+      "id": "preparacion-paso-a-paso-del-lecho",
+      "heading": "Receta paso a paso para montar la primera bandeja",
+      "level": 2,
+      "paragraphs": [
+        "Coloca primero una hoja doble de cartón marrón fino o papel periódico en el fondo perforado de la bandeja activa para evitar que el sustrato suelto caiga al depósito de lixiviados (las lombrices lo digerirán en unas semanas). A continuación, prepara la mezcla en un cubo aparte:"
+      ],
+      "bullets": [
+        "1. Hidrata medio ladrillo de fibra de coco (unos 325 g) con 2 litros de agua sin cloro (agua reposada 24 h o de lluvia) hasta que se deshaga esponjoso.",
+        "2. Trocea cajas de cartón marrón o hueveras en tiras de 2 x 5 cm, remójalas 5 minutos en agua y escúrrelas bien.",
+        "3. Mezcla el coco y el cartón húmedo a partes iguales y añade 2 puñados de tierra viva de jardín, 1 cucharada de arena fina y 1 cucharada de cáscara de huevo molida.",
+        "4. Realiza la prueba del puño: aprieta un puñado con fuerza; deben caer solo 2 o 3 gotas entre los dedos."
+      ]
+    },
+    {
+      "id": "el-papel-de-la-arena-y-el-calcio",
+      "heading": "Para qué sirven la arena fina y la cáscara de huevo",
+      "level": 2,
+      "paragraphs": [
+        "Las lombrices no tienen dientes. Engullen partículas blandas descompuestas junto con pequeños granos minerales que almacenan en su molleja muscular; al contraerse, esos granitos de arena actúan como un molino interno que tritura las fibras vegetales.",
+        "Por su parte, el carbonato cálcico de la cáscara de huevo pulverizada cumple dos funciones esenciales: neutraliza los ácidos orgánicos generados al descomponerse la fruta (manteniendo el pH cerca de 7,0) y aporta calcio necesario para la formación de cocones (huevos) y la salud de las lombrices."
+      ],
+      "callout": {
+        "label": "Precaución",
+        "text": "Si usas agua del grifo con mucho cloro, déjala reposar 24 horas en un cubo abierto antes de hidratar la cama; el cloro irrita la piel mucosa de las lombrices."
+      }
+    },
+    {
+      "id": "primeras-48-horas-y-primer-alimento",
+      "heading": "Cómo introducir las lombrices y qué hacer las primeras 48 horas",
+      "level": 2,
+      "paragraphs": [
+        "Extiende la cama en la bandeja dejando una altura de 8 a 10 cm bien esponjada (nunca la aplastes). Volca en el centro el núcleo de lombrices junto con el sustrato en el que venían del criadero, sin separarlas a la fuerza.",
+        "Deja la tapa abierta bajo una lámpara o luz natural indirecta durante las primeras 2 o 3 horas: el instinto fotofóbico hará que todas se entierren hacia el fondo húmedo. Si alguna sube por las paredes las primeras dos noches, es normal por exploración; dejar una luz tenue encendida cerca de la vermicompostera las disuade de salir."
+      ]
+    },
+    {
+      "id": "materiales-prohibidos-para-la-cama",
+      "heading": "Materiales que nunca debes usar como cama inicial",
+      "level": 2,
+      "paragraphs": [
+        "Evita a toda costa la turba ácida pura sin tamponar (pH < 4,5), el serrín de maderas resinosas como pino fresco, cedro o eucalipto (contienen aceites esenciales tóxicos para anélidos), las virutas con barniz o pegamento de aglomerado y las hojas verdes frescas de césped que se calientan al fermentar.",
+        "Tampoco utilices papel de revista satinado ni cartón encerado o con tintas metálicas. Ante la duda, fibra de coco lavada y cartón marrón ondulado sencillo siguen siendo la combinación más segura."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo preparar la cama solo con cartón y papel sin fibra de coco?",
+      "answer": "Sí, aunque el papel periódico solo tiende a compactarse en láminas húmedas y retiene menos aire. Si no tienes fibra de coco, mezcla cartón ondulado troceado con un 20-30 % de hojas secas desmenuzadas y algo de tierra."
+    },
+    {
+      "question": "¿Por qué algunas lombrices suben por la tapa la primera noche?",
+      "answer": "Un pequeño porcentaje explora por el cambio de entorno o por vibraciones. Si suben muchas en masa, revisa tres cosas: exceso de humedad (charco abajo), falta de ventilación o fibra de coco con demasiada sal."
+    },
+    {
+      "question": "¿Cada cuánto tiempo hay que rehacer la cama?",
+      "answer": "Solo se prepara una cama completa al arrancar la bandeja inicial. Después, cada vez que echas restos de cocina, basta con cubrirlos con un puñado de cartón húmedo troceado para ir reponiendo el carbono."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-vermicompostadoras-domesticas-lombrices",
+    "plastia-urbalive-vermicompostador-analisis",
+    "worm-factory-360-vermicompostadora-bandejas",
+    "urban-worm-bag-version-2-analisis"
+  ]
+}

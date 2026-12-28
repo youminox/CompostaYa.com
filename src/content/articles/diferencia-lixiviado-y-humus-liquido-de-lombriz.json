@@ -1,0 +1,214 @@
+{
+  "id": 108,
+  "slug": "diferencia-lixiviado-y-humus-liquido-de-lombriz",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "vermicompostadoras-lombrices",
+  "title": "Lixiviado de Vermicompostera vs Humus Líquido: Cómo Usarlo",
+  "metaDescription": "Aprende a distinguir un drenaje sano de un lixiviado anaeróbico tóxico, cuándo diluirlo 1:10 para riego y cómo hacer té de humus aireado seguro.",
+  "primaryKeyword": "lixiviado de lombriz vs humus liquido",
+  "secondaryKeywords": [
+    "como diluir lixiviado lombriz",
+    "liquido del grifo vermicompostera",
+    "humus liquido dosis plantas"
+  ],
+  "searchIntentSummary": "Guía crítica de seguridad y dilución del líquido de vermicompost.",
+  "amazonBrandsModels": [
+    "Plastia Urbalive Worm Farm",
+    "Bomba Aire Acuario 45L/min"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "Dilución 1:10 a 1:20",
+    "methodOrPhase": "Drenaje pasivo vs Té aireado",
+    "cycleOrTemp": "24-48 h de oxigenación (AACT)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-21",
+  "publishedAt": "2027-01-21",
+  "updatedAt": "2027-01-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1335,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El líquido que sale por el grifo de una vermicompostera es lixiviado (agua de drenaje de restos frescos), no humus líquido verdadero. Si huele a tierra húmeda, puede diluirse al 1:10 para plantas ornamentales; si huele a huevo podrido o alcantarilla, es anaeróbico y debe desecharse o airearse. El humus líquido seguro es el té de humus aireado hecho con vermicompost maduro.",
+  "comparisonTable": {
+    "caption": "Diferencias técnicas entre lixiviado de grifo y té de humus líquido aireado",
+    "headers": [
+      "Parámetro",
+      "Lixiviado sano (grifo)",
+      "Lixiviado anaeróbico (mal olor)",
+      "Té de humus líquido aireado"
+    ],
+    "rows": [
+      [
+        "Origen",
+        "Drenaje natural por gravedad",
+        "Estancamiento sin oxígeno",
+        "Infusión de humus maduro + bomba de aire"
+      ],
+      [
+        "Olor característico",
+        "Tierra húmeda o neutro",
+        "Putrefacción, amoníaco o azufre",
+        "Bosque fresco y dulce"
+      ],
+      [
+        "Microbiología",
+        "Variable, baja en benéficos",
+        "Bacterias anaeróbicas y patógenos",
+        "Muy alta en bacterias y hongos aeróbicos"
+      ],
+      [
+        "Uso en hortalizas",
+        "Solo en suelo alejado de hojas (1:15)",
+        "Prohibido en huerto y macetas",
+        "Seguro en riego y pulverización foliar"
+      ],
+      [
+        "Dilución recomendada",
+        "1:10 a 1:15 en agua sin cloro",
+        "Desechar en pila exterior o desagüe",
+        "Directo o 1:5 según receta"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Plastia Urbalive Worm Farm",
+      "badge": "Drenaje Controlado",
+      "bestFor": "Evitar estancamientos de lixiviado gracias a su base colectora con grifo elevado",
+      "capacity": "40 litros",
+      "method": "Vermicompostaje vertical con cámara colectora inferior",
+      "cycleTime": "Vaciado semanal de grifo",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Grifo frontal de apertura rápida",
+        "Rejilla de paso que separa lombrices del depósito líquido",
+        "Buena ventilación perimetral"
+      ],
+      "pros": [
+        "Permite drenar el exceso de agua antes de que se vuelva anaeróbico",
+        "Fácil limpieza de la cubeta inferior",
+        "Estética limpia para interiores"
+      ],
+      "cons": [
+        "Si se olvida vaciar durante semanas, el líquido estancado igualmente fermenta",
+        "Conviene colocar un puñado de fibra de coco en la base para rescatar lombrices caídas"
+      ],
+      "analysis": "La Plastia Urbalive Worm Farm facilita distinguir y gestionar el drenaje porque su grifo permite extraer pequeñas cantidades cada pocos días. Manteniendo la cubeta inferior vacía o con drenaje semanal, reduces al mínimo el riesgo de que el lixiviado se pudra.",
+      "queryES": "Plastia Urbalive vermicompostador",
+      "queryUS": "Urbalive Worm Farm"
+    },
+    {
+      "name": "Bomba Aire Acuario 45L/min",
+      "badge": "Para Té de Humus Real",
+      "bestFor": "Preparar té de humus líquido aireado (AACT) en cubos de 15 a 20 litros en 24-36 horas",
+      "capacity": "Flujo 45 L/min (salida múltiple)",
+      "method": "Oxigenación forzada con piedra difusora",
+      "cycleTime": "24 a 36 horas de elaboración",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Caudal potente para mantener oxígeno disuelto por encima de 6 mg/L",
+        "Incluye distribuidor para conectar mangueras y difusores",
+        "Cuerpo metálico con disipación térmica"
+      ],
+      "pros": [
+        "Convierte humus sólido maduro en millones de microorganismos activos",
+        "Apto para riego foliar en tomates, frutales y rosales",
+        "Coste muy bajo frente a fertilizantes líquidos comerciales"
+      ],
+      "cons": [
+        "Genera ruido continuo durante las 24-36 horas de aireación",
+        "Requiere limpiar mangueras y difusores con agua oxigenada tras cada tanda"
+      ],
+      "analysis": "Una bomba de aire tipo acuario de 45 L/min es la pieza clave para fabricar verdadero humus líquido en casa. Al inyectar burbujas finas de oxígeno en un cubo con agua declorada, humus maduro en bolsa de malla y melaza, multiplicas la flora aeróbica sin riesgo de toxicidad.",
+      "queryES": "bomba aire acuario 45L min",
+      "queryUS": "commercial air pump 45L min compost tea"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-realmente-el-liquido-del-grifo",
+      "heading": "Qué es realmente el líquido que sale por el grifo de la vermicompostera",
+      "level": 2,
+      "paragraphs": [
+        "Muchas tiendas venden la idea de que el grifo inferior de una vermicompostera produce automáticamente oro líquido listo para fertilizar. En realidad, ese fluido es lixiviado: agua liberada por frutas y verduras en descomposición que atraviesa las bandejas arrastrando materia orgánica parcialmente digerida, sales minerales y restos de excrementos de lombriz.",
+        "De hecho, en una vermicompostera perfectamente equilibrada con suficiente cartón seco y fibra de coco, apenas debería salir lixiviado por el grifo. Cuando gotea en abundancia suele ser señal de que estás añadiendo demasiada materia húmeda (sandía, calabacín, lechuga) sin suficiente material absorbente."
+      ],
+      "bullets": [
+        "Lixiviado = agua de drenaje de restos en proceso (calidad variable).",
+        "Humus líquido verdadero = extracto o té preparado a partir de humus sólido ya maduro.",
+        "El lixiviado nunca debe guardarse en botellas cerradas herméticamente: fermenta y puede reventar el envase."
+      ]
+    },
+    {
+      "id": "como-distinguir-lixiviado-sano-de-toxico",
+      "heading": "La prueba del olfato: cómo distinguir un drenaje sano de uno tóxico",
+      "level": 2,
+      "paragraphs": [
+        "Tu nariz es el instrumento más fiable para evaluar el lixiviado. Un lixiviado sano tiene un color ámbar o té negro translúcido y huele a tierra mojada o prácticamente a nada. Esto indica que atravesó un lecho oxigenado y bien drenado.",
+        "Por el contrario, si el líquido es turbio, espumoso y desprende olor a huevo podrido (ácido sulfhídrico), vinagre rancio o alcantarilla, significa que ha pasado tiempo estancado sin oxígeno o proviene de una zona encharcada. Ese fluido contiene ácidos orgánicos volátiles, alcoholes y bacterias anaeróbicas capaces de quemar raíces finas e introducir patógenos en hortalizas de consumo crudo."
+      ],
+      "callout": {
+        "label": "Regla de Seguridad",
+        "text": "Si el lixiviado huele mal, no lo uses ni diluido en tus macetas de tomate o lechuga. Viértelo en una pila de compost exterior o deséchalo."
+      }
+    },
+    {
+      "id": "dosis-y-dilucion-segura-del-lixiviado",
+      "heading": "Cuándo y cómo diluir el lixiviado sano (proporción 1:10 a 1:15)",
+      "level": 2,
+      "paragraphs": [
+        "Incluso cuando el lixiviado huele limpio, su concentración de sales y compuestos orgánicos disueltos puede variar mucho de una semana a otra. Nunca lo apliques puro directamente sobre el sustrato de una maceta.",
+        "La dilución segura estándar es 1 parte de lixiviado por 10 partes de agua (color té claro) para plantas ornamentales, arbustos y césped. Si lo aplicas en huerto comestible, dilúyelo al 1:15 o 1:20, riégalo siempre sobre la tierra alrededor de la base —nunca sobre las hojas de lechugas, espinacas o fresas— y úsalo en las primeras 24 horas tras extraerlo del grifo."
+      ]
+    },
+    {
+      "id": "como-hacer-humus-liquido-aireado-seguro",
+      "heading": "Cómo preparar verdadero humus líquido aireado (té de humus) en casa",
+      "level": 2,
+      "paragraphs": [
+        "Para obtener un biofertilizante líquido de máxima calidad y seguridad microbiológica, parte siempre de humus de lombriz sólido ya cosechado y maduro. Llena un cubo con 15 litros de agua sin cloro (dejándola reposar 24 horas si es de grifo). Introduce 500 gramos de humus maduro dentro de una bolsa de malla fina de 400 micras o una media limpia, y añade una cucharada sopera de melaza negra sin azufre como alimento para las bacterias beneficiosas.",
+        "Sumerge la piedra difusora conectada a una bomba de aire de acuario y deja burbujear de forma continua durante 24 a 36 horas a temperatura ambiente (18-24 °C). El resultado es un té de humus rico en bacterias y protozoos aeróbicos que puedes aplicar sin riesgo tanto en el riego como pulverizado sobre las hojas para fortalecer la planta frente a hongos."
+      ],
+      "bullets": [
+        "Agua declorada: el cloro del grifo mata las bacterias beneficiosas del humus.",
+        "Aireación continua: sin burbujeo activo, la melaza provoca fermentación anaeróbica.",
+        "Uso inmediato: aplica el té dentro de las 4 horas posteriores a apagar la bomba."
+      ]
+    },
+    {
+      "id": "alternativa-rapida-extracto-sin-bomba",
+      "heading": "Alternativa sin bomba: el extracto de humus por agitación",
+      "level": 2,
+      "paragraphs": [
+        "Si no tienes bomba de aire, puedes preparar un extracto rápido de humus en diez minutos. Mezcla 1 kg de humus sólido maduro en 10 litros de agua declorada dentro de un cubo, remueve enérgicamente con un palo o chorro de manguera durante cinco minutos para despegar los microorganismos y los ácidos húmicos de las partículas sólidas, deja reposar cinco minutos para que decante la arena y riega de inmediato.",
+        "Este extracto no multiplica las bacterias como el té aireado, pero transfiere nutrientes solubles y flora viva del humus al suelo de tus macetas con cero riesgo anaeróbico y sin ningún equipamiento eléctrico."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Puedo guardar el lixiviado de lombriz en garrafas cerradas durante meses?",
+      "answer": "No es recomendable. Al contener materia orgánica en suspensión y poca oxigenación, las bacterias consumen el oxígeno en pocas horas, el líquido se vuelve anaeróbico, genera gases que hinchan la botella y pierde su valor agronómico."
+    },
+    {
+      "question": "¿Por qué mi vermicompostera no produce nada de líquido por el grifo?",
+      "answer": "Es una excelente señal. Indica que estás equilibrando bien los restos húmedos de cocina con material seco absorbente (cartón, papel o fibra de coco) y manteniendo la humedad justa sin encharcar."
+    },
+    {
+      "question": "¿El humus líquido comercial de botella es igual que el lixiviado?",
+      "answer": "El humus líquido comercial de calidad se obtiene por extracción alcalina o lavado controlado de humus maduro estabilizado y filtrado, con NPK y contenido húmico garantizado. No equivale al lixiviado crudo de una bandeja doméstica."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-vermicompostadoras-domesticas-lombrices",
+    "plastia-urbalive-vermicompostador-analisis",
+    "worm-factory-360-vermicompostadora-bandejas",
+    "urban-worm-bag-version-2-analisis"
+  ]
+}

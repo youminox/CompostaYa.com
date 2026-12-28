@@ -1,0 +1,211 @@
+{
+  "id": 275,
+  "slug": "urbalive-worm-farm-vs-wormbox-modular",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "vermicompostadoras-lombrices",
+  "title": "Plastia Urbalive vs WormBox Modular: ¿Cuál Elegir en Europa?",
+  "metaDescription": "Enfrentamos los dos vermicompostadores más vendidos en Amazon.es: estética de salón de Urbalive frente a la mayor capacidad y ruedas de WormBox.",
+  "primaryKeyword": "urbalive vs wormbox",
+  "secondaryKeywords": [
+    "urbalive o wormbox",
+    "comparativa urbalive wormbox",
+    "mejor vermicompostador espana",
+    "wormbox vs plastia"
+  ],
+  "searchIntentSummary": "Comparativa directa Urbalive vs WormBox.",
+  "amazonBrandsModels": [
+    "Plastia Urbalive Worm Farm",
+    "WormBox Modular 4 Bandejas"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "2 bandejas (40 L) vs 4 bandejas (64 L)",
+    "methodOrPhase": "Vermicompostaje vertical doméstico",
+    "cycleOrTemp": "15-25 °C / Cosecha cada 3-4 meses"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-15",
+  "publishedAt": "2027-04-15",
+  "updatedAt": "2027-04-15",
+  "readTime": "7 min de lectura",
+  "wordCount": 1350,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Plastia Urbalive Worm Farm es la mejor opción si vas a colocar el vermicompostador dentro de casa (cocina, galería o salón) gracias a su diseño elegante con patas de madera maciza y su tamaño contenido. El WormBox Modular de 4 bandejas gana claramente en capacidad familiar (64 L frente a 40 L), facilidad para moverlo cargado gracias a sus ruedas giratorias y relación litros-precio para terrazas o balcones.",
+  "comparisonTable": {
+    "caption": "Plastia Urbalive Worm Farm frente a WormBox Modular 4 Bandejas",
+    "headers": [
+      "Característica",
+      "Plastia Urbalive Worm Farm",
+      "WormBox Modular (4 bandejas)"
+    ],
+    "rows": [
+      [
+        "Capacidad útil estándar",
+        "~40 litros (2 bandejas de 20 L)",
+        "~64 litros (4 bandejas de 16 L)"
+      ],
+      [
+        "Posibilidad de ampliación",
+        "Sí (bandejas extra por separado)",
+        "Sí (hasta 5-6 bandejas)"
+      ],
+      [
+        "Movilidad y base",
+        "4 patas fijas de madera maciza",
+        "Base con 4 ruedas giratorias 360°"
+      ],
+      [
+        "Dimensiones aprox. (cm)",
+        "50,5 x 38 x 60,5 cm",
+        "42 x 42 x 74 cm"
+      ],
+      [
+        "Grifo de lixiviado",
+        "Sí, incluido",
+        "Sí, incluido"
+      ],
+      [
+        "Estética y ubicación ideal",
+        "Interior de vivienda / cocina",
+        "Balcón, terraza, garaje o cocina amplia"
+      ],
+      [
+        "Extra destacado",
+        "Diseño premiado + rastrillo/pala",
+        "Macetero superior opcional en tapa"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Plastia Urbalive Worm Farm",
+      "badge": "Ganador en Diseño Interior",
+      "bestFor": "Pisos sin terraza, parejas o 1-3 personas que buscan estética de mueble",
+      "capacity": "2 bandejas de 20 L (40 L totales)",
+      "method": "Vermicompostaje vertical con lombriz roja",
+      "cycleTime": "3 a 4 meses hasta la primera cosecha",
+      "priceRange": "€€€",
+      "keySpecs": [
+        "Patas altas de madera natural que facilitan colocar un vaso bajo el grifo",
+        "Cuerpo en plástico mate de alta calidad disponible en varios colores",
+        "Rejilla protectora de tela geotextil en el fondo para evitar que caigan lombrices"
+      ],
+      "pros": [
+        "No parece un cubo de basura: encaja perfectamente en una cocina o pasillo",
+        "Bandejas de 20 L amplias y muy cómodas para repartir la comida",
+        "Incluye juego de palita/rastrillo y vaso medidor"
+      ],
+      "cons": [
+        "Sin ruedas: moverlo cuando está lleno de humus húmedo exige levantarlo",
+        "Con solo 2 bandejas de serie se queda algo justo para familias de 4+ personas"
+      ],
+      "analysis": "El Plastia Urbalive Worm Farm, diseñado en República Checa por Jiří Pelcl, cambió por completo la imagen de las vermicompostadoras domésticas. Sus patas de madera maciza, sus líneas redondeadas y sus acabados mate en tonos beige, verde o antracita permiten tenerlo dentro del piso sin que parezca un contenedor industrial. A nivel técnico funciona de maravilla: las dos bandejas de 20 litros tienen buena superficie horizontal (algo que las lombrices agradecen mucho porque viven y comen en los primeros 15 cm), incluyen una malla textil en el depósito inferior para rescatar lombrices despistadas y un grifo bien sellado. Su única limitación frente al WormBox es la movilidad y el volumen inicial: si sois cuatro en casa y cocináis mucha verdura, pronto te pedirás una tercera bandeja adicional.",
+      "queryES": "Plastia Urbalive vermicompostador",
+      "queryUS": "Plastia Urbalive Worm Farm"
+    },
+    {
+      "name": "WormBox Modular 4 Bandejas",
+      "badge": "Ganador en Capacidad y Ruedas",
+      "bestFor": "Familias de 3-5 personas y usuarios que necesitan mover el equipo para limpiar",
+      "capacity": "64 litros (4 bandejas de 16 L)",
+      "method": "Vermicompostaje vertical modular",
+      "cycleTime": "3 a 4 meses por bandeja",
+      "priceRange": "€€€",
+      "keySpecs": [
+        "Base con 4 ruedas robustas para desplazarlo sin esfuerzo",
+        "Cuatro bandejas de 16 litros con asas integradas y ventilación perimetral",
+        "Posibilidad de añadir tapa jardinera para plantar aromáticas encima"
+      ],
+      "pros": [
+        "Mayor capacidad de serie (4 bandejas) para hogares con más residuos",
+        "Las ruedas son comodísimas para barrer debajo o apartarlo del sol en verano",
+        "Fabricado en plástico reciclado muy resistente a golpes y UV"
+      ],
+      "cons": [
+        "Estética más funcional/cuadrada que la del Urbalive",
+        "Con 4 bandejas llenas alcanza bastante peso y altura (74 cm)"
+      ],
+      "analysis": "El WormBox Modular es el gran referente fabricado en Francia pensado para quien prioriza la funcionalidad pura y el volumen familiar. Al venir de serie con cuatro bandejas de 16 litros, ofrece un ciclo de rotación mucho más holgado para familias de tres a cinco miembros sin tener que comprar ampliaciones al mes de empezar. Pero su ventaja más aplaudida en el día a día son las cuatro ruedas giratorias de la base: una vermicompostadora llena con humus húmedo pesa fácilmente entre 25 y 35 kg, y poder deslizarla con un dedo para fregar el suelo de la cocina o meterla a la sombra cuando llega una ola de calor en julio marca una diferencia enorme. Además, sus bandejas tienen un patrón de orificios que favorece una buena aireación lateral.",
+      "queryES": "WormBox vermicompostador 4 bandejas",
+      "queryUS": "WormBox modular worm composter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "capacidad-bandejas-40l-vs-64l",
+      "heading": "Capacidad real y ritmo de rotación: 2 bandejas de 20 L frente a 4 de 16 L",
+      "level": 2,
+      "paragraphs": [
+        "En el vermicompostaje por bandejas, necesitas al menos una bandeja activa donde echas comida y otra ya llena donde las lombrices terminan de afinar el humus antes de migrar hacia arriba. Con las 2 bandejas del Urbalive estándar trabajas justo en ese ciclo mínimo de dos pisos, ideal para 1 a 3 personas.",
+        "Las 4 bandejas del WormBox permiten tener una bandeja madurando abajo, una o dos en fase intermedia y la superior recibiendo restos frescos. Esa holgura absorbe sin problemas semanas en las que cocinas más fruta o verdura de lo habitual."
+      ],
+      "bullets": [
+        "1-2 personas: Plastia Urbalive (2 bandejas) va sobrado.",
+        "3-4+ personas: WormBox (4 bandejas) o Urbalive ampliado a 3-4 bandejas.",
+        "Recuerda no llenar nunca la bandeja hasta el borde: deja 3 cm de aire bajo la siguiente."
+      ]
+    },
+    {
+      "id": "movilidad-y-ubicacion-en-casa-o-terraza",
+      "heading": "Patas de madera vs ruedas: dónde encaja mejor cada una",
+      "level": 2,
+      "paragraphs": [
+        "El Urbalive brilla dentro de casa: sus patas de madera le dan aspecto de mueble nórdico y la altura libre inferior permite dejar una regadera o botella debajo del grifo. Sin embargo, si lo tienes en una terraza soleada y debes moverlo según la época del año, echarás de menos tener ruedas.",
+        "El WormBox sacrifica el diseño escandinavo por un bloque cuadrado con ruedas muy práctico. Es ideal para balcones, terrazas cubiertas, garajes o despensas donde quieres apartarlo fácilmente para limpiar o protegerlo de corrientes de aire."
+      ]
+    },
+    {
+      "id": "ventilacion-y-control-de-humedad-y-moscas",
+      "heading": "Ventilación, fugas de lombrices y control de mosquitas",
+      "level": 2,
+      "paragraphs": [
+        "Ambos modelos gestionan bien la humedad si añades cartón troceado o fibra de coco junto a los restos de cocina. El Urbalive incluye una tela geotextil en la bandeja colectora inferior para evitar que las lombrices caigan al depósito de lixiviado y se ahoguen.",
+        "En el WormBox conviene colocar un trozo de cartón húmedo o una manta de cáñamo cubriendo la bandeja superior para mantener la oscuridad y frenar a las mosquitas de la fruta (Drosophila)."
+      ],
+      "callout": {
+        "label": "Consejo de Arranque",
+        "text": "En ambos modelos, deja el grifo de lixiviado abierto con un tarro debajo durante las primeras semanas o revísalo cada 3 días; así evitarás acumulaciones de líquido si te pasas regando."
+      }
+    },
+    {
+      "id": "veredicto-urbalive-o-wormbox",
+      "heading": "Veredicto final: ¿Plastia Urbalive o WormBox Modular?",
+      "level": 2,
+      "paragraphs": [
+        "Elige el Plastia Urbalive Worm Farm si vives en un piso, el vermicompostador va a estar a la vista dentro de la vivienda y generas un volumen moderado de restos vegetales (1 a 3 personas).",
+        "Elige el WormBox Modular de 4 bandejas si sois una familia numerosa, buscas la máxima capacidad por euro invertido o vas a tenerlo en terraza o cocina donde moverlo sobre ruedas te ahorrará esfuerzos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué comprobar antes de comprar tu vermicompostador en Amazon.es",
+    "paragraphs": [
+      "Fíjate bien si el paquete que estás comprando incluye las lombrices (Eisenia fetida) y el bloque de fibra de coco inicial o si solo incluye la estructura plástica. En Amazon.es muchos vendedores ofrecen el equipo vacío, lo cual es perfectamente normal porque las lombrices vivas suelen enviarse aparte en cajas transpirables con entrega 24 horas para que no sufran calor en almacenes.",
+      "Calcula también la temperatura del lugar donde lo instalarás: tanto el Urbalive como el WormBox son de plástico y trabajan con seres vivos que rinden mejor entre 15 °C y 25 °C. Si en agosto tu balcón supera los 35 °C al sol, deberás meterlo dentro de casa o buscarle sombra total."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Huele mal tener un Urbalive o un WormBox dentro de la cocina?",
+      "answer": "No. Cuando el sistema está equilibrado con cartón seco y no echas carne, lácteos ni exceso de comida podrida, huele únicamente a tierra húmeda de bosque al levantar la tapa."
+    },
+    {
+      "question": "¿Se escapan las lombrices por las rendijas de ventilación?",
+      "answer": "Solo intentan escapar las primeras 48 horas mientras se adaptan al nuevo lecho (dejar una luz encendida cerca la primera noche las mantiene dentro) o si la bandeja está demasiado ácida, caliente o encharcada."
+    },
+    {
+      "question": "¿Cuánto humus producen al año?",
+      "answer": "Un Urbalive de 2 bandejas bien alimentado produce entre 15 y 25 kg de humus sólido al año; un WormBox de 4 bandejas en una familia de 4 personas puede alcanzar 30 a 45 kg anuales."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-vermicompostadoras-domesticas-lombrices",
+    "plastia-urbalive-vermicompostador-analisis",
+    "worm-factory-360-vermicompostadora-bandejas",
+    "urban-worm-bag-version-2-analisis"
+  ]
+}

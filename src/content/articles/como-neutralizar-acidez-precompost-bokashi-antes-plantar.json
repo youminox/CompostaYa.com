@@ -1,0 +1,198 @@
+{
+  "id": 254,
+  "slug": "como-neutralizar-acidez-precompost-bokashi-antes-plantar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bokashi-cubos-cocina",
+  "title": "Cómo Neutralizar la Acidez del Bokashi Antes de Plantar Raíces",
+  "metaDescription": "El fermentado sale a pH 3,5–4,0: regla de las 2 semanas bajo tierra antes de trasplantar plántulas para aprovechar sus nutrientes sin quemar raíces.",
+  "primaryKeyword": "neutralizar acidez bokashi antes plantar",
+  "secondaryKeywords": [
+    "ph bokashi fermentado",
+    "cuando plantar sobre bokashi",
+    "espera enterrado bokashi"
+  ],
+  "searchIntentSummary": "Guía técnica de seguridad vegetal tras fase Bokashi.",
+  "amazonBrandsModels": [
+    "Bluelab Soil pH Pen",
+    "Skaza Bokashi Organko 2"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "pH inicial 3,5–4,0",
+    "methodOrPhase": "Neutralización edáfica aeróbica",
+    "cycleOrTemp": "Espera mínima 14–21 días"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-04",
+  "publishedAt": "2027-04-04",
+  "updatedAt": "2027-04-04",
+  "readTime": "5 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El precompost que sale de un cubo Bokashi tras dos semanas de fermentación anaeróbica tiene un pH muy ácido (3,5 a 4,0) debido al ácido láctico y acético, lo que quemaría cualquier raíz tierna si plantas encima de inmediato. Para neutralizarlo de forma natural, entiérralo en el suelo o en una maceta grande mezclándolo 1:3 con tierra y espera entre 14 y 21 días antes de sembrar o trasplantar.",
+  "comparisonTable": {
+    "caption": "Evolución del pH y seguridad radicular tras enterrar el precompost Bokashi",
+    "headers": [
+      "Días bajo tierra",
+      "pH aproximado de la zona",
+      "Estado biológico",
+      "¿Es seguro plantar?"
+    ],
+    "rows": [
+      [
+        "Día 0 (recién sacado del cubo)",
+        "3,5 – 4,0",
+        "Fermentado ácido encurtido",
+        "No (quema raíces y frena germinación)"
+      ],
+      [
+        "Días 5 – 7",
+        "4,8 – 5,5",
+        "Colonización rápida por hongos y bacterias del suelo",
+        "No (aún hay actividad ácida intensa)"
+      ],
+      [
+        "Días 14 – 21 (verano / suelo templado)",
+        "6,2 – 6,8",
+        "Neutralización casi completa; llegan lombrices",
+        "Sí (seguro para trasplantes y siembra)"
+      ],
+      [
+        "Días 25 – 30 (invierno < 10 °C)",
+        "6,3 – 6,9",
+        "Degradación más lenta por frío",
+        "Sí (esperar 4 semanas en suelo frío)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bluelab Soil pH Pen",
+      "badge": "Control exacto del pH",
+      "bestFor": "Verificar en segundos si la zanja o maceta con Bokashi ya alcanzó pH 6,0–6,8",
+      "capacity": "Electrodo digital directo en tierra húmeda",
+      "method": "Medición potenciométrica de alta precisión",
+      "cycleTime": "Lectura en 10–15 segundos",
+      "priceRange": "€€€ / $$$",
+      "keySpecs": [
+        "Resolución de 0,1 pH directamente en sustrato húmedo",
+        "Evita trasplantar a ciegas antes de que el suelo tamponado neutralice el ácido láctico",
+        "Cuerpo resistente al agua con pantalla retroiluminada"
+      ],
+      "pros": [
+        "Te da certeza absoluta cuando haces rotación rápida en bancales de huerto",
+        "Sirve también para ajustar el pH del té de Bokashi diluido antes de regar"
+      ],
+      "cons": [
+        "Inversión superior a unas tiras reactivas de papel"
+      ],
+      "analysis": "Cuando trabajas con Bokashi en macetones o bancales intensivos donde quieres plantar en cuanto termina la digestión, adivinar por calendario puede jugar malas pasadas si hizo frío. El Bluelab Soil pH Pen permite pinchar la tierra húmeda sobre la zanja enterrada: si marca pH 5,0 todavía debes esperar unos días; en cuanto sube a 6,2 o más, tus plántulas de tomate o lechuga pueden entrar sin riesgo alguno de choque ácido.",
+      "queryES": "Bluelab Soil pH Pen",
+      "queryUS": "Bluelab Soil pH Pen"
+    },
+    {
+      "name": "Skaza Bokashi Organko 2",
+      "badge": "Fermentación limpia",
+      "bestFor": "Fermentar restos de cocina en encimera con drenaje eficiente de lixiviado ácido",
+      "capacity": "9,6 litros",
+      "method": "Fermentación anaeróbica con salvado inoculado EM",
+      "cycleTime": "14 días de fermentación cerrada",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Prensa compactadora integrada para expulsar oxígeno",
+        "Diseño premiado para tener a la vista en cocina sin malos olores",
+        "Grifo inferior para extraer el líquido ácido cada 3–5 días"
+      ],
+      "pros": [
+        "Drenar bien el lixiviado evita que el precompost salga demasiado ácido y encharcado",
+        "Tamaño ideal para pisos que entierran en jardineras o huertos"
+      ],
+      "cons": [
+        "Su capacidad de 9,6 L se llena rápido en familias de 4 personas (mejor comprar el pack de 2 cubos)"
+      ],
+      "analysis": "Una de las causas por las que el precompost Bokashi tarda más de lo normal en neutralizarse bajo tierra es enterrarlo empapado de líquido fermentado. El Skaza Bokashi Organko 2 facilita enormemente drenar el té ácido cada pocos días y prensar los restos sin oxígeno, entregando un fermentado más escurrido que se integra en la tierra en apenas dos semanas.",
+      "queryES": "Skaza Bokashi Organko 2",
+      "queryUS": "Skaza Bokashi Organko 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-sale-tan-acido-el-bokashi",
+      "heading": "Por qué el Bokashi terminado tiene pH 3,5–4,0 y huele a encurtido",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia del compostaje aeróbico tradicional, el método Bokashi es una fermentación láctica anaeróbica impulsada por microorganismos eficientes (Lactobacillus, levaduras y bacterias fotosintéticas). Durante las dos semanas con el cubo cerrado, estas bacterias convierten los azúcares de los restos en ácido láctico y ácido acético.",
+        "Ese descenso brusco hasta pH 3,5–4,0 es precisamente lo que impide la putrefacción, mata patógenos y evita los malos olores en tu cocina. Sin embargo, también deja los alimentos 'encurtidos' y químicamente demasiado ácidos para el contacto directo con pelos absorbentes de raíces jóvenes."
+      ],
+      "bullets": [
+        "Olor normal al abrir el cubo: agridulce, similar a sidra, encurtidos o masa madre.",
+        "El moho blanco algodonoso en la superficie es señal de fermentación sana; el moho negro o verde putrefacto indica entrada de aire o exceso de líquido."
+      ]
+    },
+    {
+      "id": "regla-de-las-2-semanas-en-tierra",
+      "heading": "La regla de las 2 semanas bajo tierra: cómo ocurre la neutralización",
+      "level": 2,
+      "paragraphs": [
+        "El suelo vivo tiene una enorme capacidad tampón gracias a sus carbonatos, arcillas y millones de bacterias y hongos aeróbicos. En cuanto entierras el precompost Bokashi en una zanja de 20–25 cm de profundidad y lo mezclas ligeramente con tierra húmeda, los microorganismos del suelo devoran el ácido láctico como fuente rápida de energía.",
+        "En primavera o verano (con el suelo por encima de 15 °C), en apenas 14 a 21 días el pH sube de 3,8 a 6,5, los restos se deshacen por completo y las lombrices de tierra acuden en masa a terminar de humificar la zona. En invierno frío, ese mismo proceso puede requerir de 3 a 4 semanas."
+      ],
+      "callout": {
+        "label": "Regla de distancia",
+        "text": "Si ya tienes plantas establecidas en el bancal, puedes enterrar Bokashi en los pasillos o a un mínimo de 20–25 cm de distancia de los tallos principales sin esperar: las raíces crecerán hacia el foco justo cuando ya esté neutralizado."
+      }
+    },
+    {
+      "id": "metodo-fabrica-de-tierra-para-balcones",
+      "heading": "Fábrica de tierra en macetas o contenedores para pisos sin huerto",
+      "level": 2,
+      "paragraphs": [
+        "Si vives en un piso y solo tienes macetas en el balcón, no necesitas un jardín para neutralizar el Bokashi. El método llamado 'fábrica de tierra' consiste en usar un macetón grande o una caja plástica con agujeros de drenaje.",
+        "Pon una capa de 8–10 cm de sustrato viejo o tierra usada en el fondo, vuelca encima el contenido del cubo Bokashi mezclado 1:1 con más tierra vieja, cubre con otros 10 cm de tierra limpia (para bloquear olores y moscas) y tapa ligeramente. En 2 a 3 semanas tendrás un sustrato negro, esponjoso y neutro listo para plantar tomates, pimientos o flores."
+      ]
+    },
+    {
+      "id": "acelerar-la-neutralizacion-con-caliza-o-compostador",
+      "heading": "¿Conviene añadir cal, ceniza o pasarlo por compostador tradicional?",
+      "level": 2,
+      "paragraphs": [
+        "No hace falta añadir cal agrícola ni bicarbonato sódico si vas a enterrar el Bokashi en tierra durante dos semanas: la microbiota del suelo neutraliza la acidez de forma natural y gratuita sin riesgo de salinizar el sustrato.",
+        "La única excepción es si quieres echar el Bokashi dentro de un vermicompostador de lombrices en un balcón: en ese caso, añádelo poco a poco en una esquina mezclado con cartón húmedo y una pizca de cáscara de huevo molida (carbonato cálcico) para que el pH no baje de 6,0 y las lombrices puedan acercarse sin irritarse."
+      ]
+    },
+    {
+      "id": "como-neutralizar-el-lixiviado-liquido-de-bokashi",
+      "heading": "Cómo usar el líquido (té de Bokashi) sin acidificar tus macetas",
+      "level": 2,
+      "paragraphs": [
+        "El líquido que drena por el grifo inferior del cubo Bokashi también es ácido (pH 3,5–4,2) y muy concentrado en nutrientes disueltos y bacterias lácticas. Jamás lo apliques puro sobre la tierra de una maceta.",
+        "Para usarlo como fertilizante líquido seguro, dilúyelo siempre al 1:100 (10 ml de líquido por cada litro de agua de riego) y aplícalo el mismo día sobre la base de las plantas cada 10 o 15 días. A esa dilución, el agua corriente tampona la acidez al instante."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Puedo mezclar el Bokashi con ceniza de madera justo antes de enterrarlo?",
+      "answer": "En dosis muy pequeñas (una cucharada por cubo) no pasa nada, pero no es necesario. Un exceso de ceniza puede subir el pH de golpe y generar pérdidas de amonio; la tierra húmeda hace el trabajo mucho mejor en 14 días."
+    },
+    {
+      "question": "¿Qué pasa si planto semillas directamente sobre Bokashi recién enterrado?",
+      "answer": "Las semillas probablemente no germinarán o las raíces recién salidas se quemarán por la acidez extrema y la alta actividad microbiana inicial. Respeta siempre el margen de 2 a 3 semanas."
+    },
+    {
+      "question": "¿Las cáscaras de cítricos del Bokashi también se neutralizan en 2 semanas?",
+      "answer": "Las cáscaras de naranja y limón tardan algo más en desaparecer físicamente (3–5 semanas), pero su acidez superficial ya queda neutralizada en el suelo tras las primeras 2 semanas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadoras-bokashi-cocina",
+    "mejores-cubos-compost-encimera-filtro-carbon",
+    "skaza-bokashi-organko-2-opiniones",
+    "hozelock-bokashi-kitchen-composter-16l"
+  ]
+}

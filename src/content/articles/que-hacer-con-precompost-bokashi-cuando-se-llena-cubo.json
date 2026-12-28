@@ -1,0 +1,201 @@
+{
+  "id": 62,
+  "slug": "que-hacer-con-precompost-bokashi-cuando-se-llena-cubo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bokashi-cubos-cocina",
+  "title": "Qué Hacer con el Bokashi Fermentado Cuando Se Llena el Cubo",
+  "metaDescription": "Las 4 salidas prácticas incluso sin jardín: fábrica de tierra en macetón en balcón, enterrado en zanja, paso a vermicompostera o compostador exterior.",
+  "primaryKeyword": "que hacer con bokashi fermentado",
+  "secondaryKeywords": [
+    "fabrica de tierra bokashi",
+    "enterrar bokashi maceta",
+    "fase 2 bokashi en piso"
+  ],
+  "searchIntentSummary": "Guía clave de segunda fase (el mayor bloqueo de principiantes Bokashi).",
+  "amazonBrandsModels": [
+    "Skaza Bokashi Organko 2",
+    "Plastia Urbalive Bokashi"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "1:1 a 1:2 con tierra",
+    "methodOrPhase": "Fase 2 Aeróbica",
+    "cycleOrTemp": "2 - 4 semanas (pH 3,5 -> 6,5)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1335,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando llenas el cubo Bokashi y termina la fermentación de 14 días, los restos siguen enteros pero encurtidos (pH 3,5 a 4,0) y aún no son tierra lista para raíces. Para completar la Fase 2 en piso o jardín tienes cuatro salidas: crear una fábrica de tierra en un macetón grande en el balcón mezclando 1 parte de bokashi por 1-2 partes de sustrato, enterrarlo en zanja en el huerto, pasarlo poco a poco a una vermicompostera o integrarlo en un compostador exterior.",
+  "comparisonTable": {
+    "caption": "Las 4 salidas prácticas para el precompost Bokashi fermentado",
+    "headers": [
+      "Método Fase 2",
+      "Espacio necesario",
+      "Tiempo hasta neutralizar",
+      "Recomendado para"
+    ],
+    "rows": [
+      [
+        "Fábrica de tierra en macetón",
+        "Balcón o terraza pequeña",
+        "3 a 4 semanas",
+        "Pisos sin jardín"
+      ],
+      [
+        "Enterrado directo en zanja",
+        "Huerto o parterre",
+        "2 a 3 semanas",
+        "Jardines y huertos en suelo"
+      ],
+      [
+        "Paso a vermicompostera",
+        "Interior o balcón",
+        "2 a 4 semanas (por capas)",
+        "Quienes ya crían lombrices"
+      ],
+      [
+        "Compostador de jardín",
+        "Exterior",
+        "3 a 6 semanas",
+        "Acelerar pilas con poco nitrógeno"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Skaza Bokashi Organko 2",
+      "badge": "Sistema Dual Recomendado",
+      "bestFor": "Rotar dos cubos sin interrupciones mientras uno fermenta 14 días",
+      "capacity": "9,6 litros",
+      "method": "Fermentación anaeróbica con salvado EM",
+      "cycleTime": "14 días de fermentación",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Diseño estanco premiado que evita olores en encimera de cocina",
+        "Incluye prensador manual y grifo inferior para extraer té de bokashi",
+        "Fabricado con plástico reciclado posconsumo de alta durabilidad"
+      ],
+      "pros": [
+        "Tamaño muy manejable para tener dos unidades en paralelo bajo el fregadero",
+        "La tapa interior de presión expulsa el aire de forma muy eficiente",
+        "Fácil de limpiar entre ciclos sin rincones difíciles"
+      ],
+      "cons": [
+        "Capacidad algo justa para familias de cuatro o más personas",
+        "Necesitas comprar salvado inoculado aparte tras agotar la bolsa inicial"
+      ],
+      "analysis": "Trabajar con un solo cubo Bokashi bloquea la cocina durante las dos semanas de reposo anaeróbico. El Skaza Bokashi Organko 2 está pensado precisamente para usarse en pareja: mientras el primer cubo fermenta cerrado durante 14 días tras llenarse, empiezas a acumular los restos diarios en el segundo. Su grifo inferior permite drenar cada dos o tres días el líquido fermentado (diluible al 1:100 como fertilizante o puro como desatascador biológico de tuberías) manteniendo el sólido en condiciones óptimas para la Fase 2.",
+      "queryES": "Skaza Bokashi Organko 2 cubo compostaje",
+      "queryUS": "Skaza Bokashi Organko 2 composter"
+    },
+    {
+      "name": "Plastia Urbalive Bokashi",
+      "badge": "Alternativa Compacta",
+      "bestFor": "Cocinas modernas que buscan cubo de encimera con grifo integrado",
+      "capacity": "10,6 litros",
+      "method": "Fermentación anaeróbica Bokashi",
+      "cycleTime": "14 días de fermentación",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Volumen útil de 10,6 litros con rejilla separadora de líquidos",
+        "Incluye dosificador para salvado y espátula compactadora",
+        "Acabado mate fácil de integrar en cocinas actuales"
+      ],
+      "pros": [
+        "Un litro extra de capacidad frente al Organko 2 en formato similar",
+        "Cierre hermético fiable sin fugas de aroma avinagrado",
+        "Buena relación capacidad-precio en Amazon"
+      ],
+      "cons": [
+        "El grifo requiere enjuague con agua tibia tras vaciar cada lote",
+        "Al igual que cualquier Bokashi, exige espacio para la Fase 2"
+      ],
+      "analysis": "El Plastia Urbalive Bokashi ofrece una entrada muy cómoda al método anaeróbico con 10,6 litros de capacidad y una rejilla elevada que separa bien el lixiviado ácido del fondo. Es una opción sólida si buscas un cubo estanco con buena ergonomía para compactar los restos antes de pasar a la fábrica de tierra en balcón.",
+      "queryES": "Plastia Urbalive Bokashi cubo",
+      "queryUS": "Plastia Urbalive Bokashi bin"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-bokashi-sale-entero-y-acido",
+      "heading": "Por qué el Bokashi sale entero y ácido (y por qué NO debes plantarlo directo)",
+      "level": 2,
+      "paragraphs": [
+        "El mayor susto de quien abre su primer cubo Bokashi tras 14 días de fermentación es ver que las peladuras de patata, los cítricos y los posos siguen conservando su forma original. Es completamente normal: el método Bokashi no descompone la fibra, sino que la encurte mediante bacterias ácido lácticas a un pH cercano a 3,5-4,0 y con un olor suave a vinagre o sidra.",
+        "Si plantas semillas o trasplantas una maceta directamente encima de ese material recién salido del cubo, la acidez temporal quemará las raíces jóvenes. En contacto con el suelo vivo y el oxígeno (Fase 2), los hongos y bacterias aeróbicas del sustrato consumen ese ácido en apenas 2 a 4 semanas, llevando el pH a un rango neutro (6,5-7,0) y desintegrando los restos a gran velocidad."
+      ],
+      "callout": {
+        "label": "Señal de Éxito",
+        "text": "Es habitual ver un velo fino de moho blanco sobre la superficie al abrir el cubo: son hongos beneficiosos de la fermentación. Solo debes preocuparte si aparece moho negro o verde oscuro acompañado de olor putrefacto."
+      }
+    },
+    {
+      "id": "opcion-1-fabrica-de-tierra-en-balcon",
+      "heading": "Opción 1: Fábrica de tierra en un macetón grande (ideal si vives en piso)",
+      "level": 2,
+      "paragraphs": [
+        "Si no tienes jardín ni huerto, la solución más limpia es montar una 'fábrica de tierra' en un macetón o caja plástica con tapa aireada de entre 35 y 60 litros en el balcón. El secreto está en reutilizar tierra vieja de macetas agotadas o sustrato de coco barato como esponja biológica.",
+        "Coloca primero una base de 10 cm de tierra en el fondo del contenedor. Vuelca encima el contenido del cubo Bokashi y mézclalo bien con una pala de mano junto a un volumen equivalente o doble de tierra (proporción 1:1 a 1:2). Por último, sella toda la superficie con una capa limpia de 8 a 10 cm de tierra seca sin restos visibles para bloquear olores y moscas."
+      ],
+      "bullets": [
+        "Riega muy ligeramente solo si el sustrato está completamente seco; el bokashi ya aporta humedad.",
+        "En 3 a 4 semanas (un poco más en invierno), al remover con la mano los restos habrán desaparecido y tendrás sustrato fértil listo para plantar."
+      ]
+    },
+    {
+      "id": "opcion-2-enterrado-en-zanja-huerto",
+      "heading": "Opción 2: Enterrado directo en zanja en huerto o jardín",
+      "level": 2,
+      "paragraphs": [
+        "Si dispones de tierra libre en un parterre o bancal de huerto, cava una zanja de entre 20 y 30 cm de profundidad entre líneas de cultivo o en una zona en descanso. Extiende el precompost Bokashi en el fondo procurando que la capa no supere los 10 cm de grosor y mézclalo ligeramente con la tierra removida.",
+        "Cubre la zanja con al menos 15 cm de tierra compactada suavemente para evitar que perros o roedores escarben atraídos por el olor fermentado. Espera dos semanas antes de sembrar justo encima de esa franja; a partir del día 15 el pH ya se habrá estabilizado y las lombrices del terreno acudirán en masa."
+      ]
+    },
+    {
+      "id": "opcion-3-vermicompostera",
+      "heading": "Opción 3: Pasarlo poco a poco a una vermicompostera con lombrices",
+      "level": 2,
+      "paragraphs": [
+        "Las lombrices rojas californianas (Eisenia fetida) devoran el bokashi fermentado mucho más rápido que los restos crudos porque los tejidos vegetales ya vienen pre-ablandados por el ácido láctico. Sin embargo, nunca debes volcar un cubo entero de golpe sobre la bandeja de trabajo.",
+        "Añade el bokashi en una esquina de la bandeja o en capas finas (máximo 20 % del volumen semanal) mezclado con cartón húmedo troceado o fibra de coco para amortiguar la acidez inicial. Así las lombrices pueden alejarse si el pH local baja demasiado y acercarse conforme se neutraliza."
+      ]
+    },
+    {
+      "id": "opcion-4-compostador-exterior",
+      "heading": "Opción 4: Integrarlo en un compostador tradicional de jardín",
+      "level": 2,
+      "paragraphs": [
+        "Si ya tienes un compostador exterior con hojas secas, ramas trituradas o restos de poda pobres en nitrógeno, el precompost Bokashi actúa como un acelerador biológico de primer orden. Vuelca el cubo en el centro de la pila y cúbrelo de inmediato con material marrón seco para equilibrar la humedad.",
+        "Esta vía permite además aprovechar en el jardín restos cocinados, pan o pequeñas cantidades de lácteos que normalmente se evitan en el compostador abierto, ya que al estar previamente fermentados y enterrados en el núcleo caliente de la pila se integran en pocas semanas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos cubos Bokashi necesito tener en casa para no quedarme bloqueado?",
+      "answer": "Lo ideal es trabajar con dos cubos en rotación. Mientras el cubo lleno reposa cerrado durante 14 días para completar la fermentación anaeróbica, vas llenando el segundo cubo en la cocina sin tener que tirar restos orgánicos a la basura normal."
+    },
+    {
+      "question": "¿Puedo enterrar Bokashi fermentado en una maceta que ya tiene una planta viva?",
+      "answer": "Solo si es una maceta muy grande (más de 40 litros) y entierras una pequeña porción en el borde alejado del tallo principal. En macetas pequeñas o medianas es mucho más seguro completar las 3 semanas en una fábrica de tierra aparte antes de usar el sustrato."
+    },
+    {
+      "question": "¿Cuánto tiempo puede esperar el cubo lleno antes de hacer la Fase 2?",
+      "answer": "Una vez completados los 14 días mínimos de fermentación, el contenido encurtido se conserva estable dentro del cubo bien cerrado durante varias semanas o incluso un par de meses si te vas de vacaciones, siempre que sigas drenando el líquido inferior."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadoras-bokashi-cocina",
+    "mejores-cubos-compost-encimera-filtro-carbon",
+    "skaza-bokashi-organko-2-opiniones",
+    "hozelock-bokashi-kitchen-composter-16l"
+  ]
+}

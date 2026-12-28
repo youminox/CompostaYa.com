@@ -1,0 +1,207 @@
+{
+  "id": 202,
+  "slug": "como-compostar-cesped-cortado-sin-mal-olor",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "compostadores-jardin",
+  "title": "Cómo Compostar Césped Recién Cortado sin Olor a Amoníaco",
+  "metaDescription": "Los recortes de pasto fresco tienen C:N 15:1 y se apelmazan rápido: cómo orearlos 24 horas y mezclarlos con capas finas de hojas o cartón triturado.",
+  "primaryKeyword": "compostar cesped cortado",
+  "secondaryKeywords": [
+    "pasto cortado en compost",
+    "cesped podrido compostador",
+    "herbicidas cesped compost"
+  ],
+  "searchIntentSummary": "Guía práctica para evitar pudrición por recortes de césped.",
+  "amazonBrandsModels": [
+    "Keter Mega Composter 650L",
+    "Luster Leaf Compost Crank"
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "C:N 15:1 | Mezcla 1:3 con marrón",
+    "methodOrPhase": "Aireación y capas finas",
+    "cycleOrTemp": "55–65 °C en 48 h"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-09",
+  "publishedAt": "2027-03-09",
+  "updatedAt": "2027-03-09",
+  "readTime": "6 min de lectura",
+  "wordCount": 1080,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El césped recién cortado contiene un 80 % de agua y una relación Carbono:Nitrógeno muy baja (15:1), por lo que si lo vuelcas en bloque dentro del compostador se apelmaza, bloquea el oxígeno y desprende amoníaco en 24 horas. La solución es dejarlo orear al sol un día entero o mezclarlo en capas finas de máximo 5 cm con tres partes de material marrón seco (hojas otoñales, cartón picado o serrín sin tratar).",
+  "comparisonTable": {
+    "caption": "Proporciones recomendadas para equilibrar recortes de césped fresco en la compostera",
+    "headers": [
+      "Material marrón acompañante",
+      "Relación C:N",
+      "Proporción por cada cubo de césped",
+      "Efecto en la estructura"
+    ],
+    "rows": [
+      [
+        "Hojas secas trituradas",
+        "50:1 – 60:1",
+        "2 a 3 cubos",
+        "Crea huecos de aire y evita costras verdes"
+      ],
+      [
+        "Cartón corrugado picado",
+        "350:1",
+        "1,5 a 2 cubos",
+        "Absorbe el exceso de agua superficial al instante"
+      ],
+      [
+        "Astilla fina de poda o viruta",
+        "150:1 – 400:1",
+        "1 cubo",
+        "Aporta rigidez mecánica y canales de oxígeno"
+      ],
+      [
+        "Paja seca troceada",
+        "80:1",
+        "2 cubos",
+        "Mantiene la pila esponjosa durante semanas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Keter Mega Composter 650L",
+      "badge": "Ideal Jardines con Césped",
+      "bestFor": "Absorber grandes segadas semanales en parcelas medianas y grandes",
+      "capacity": "650 litros",
+      "method": "Compostaje térmico estático con ventilación en paredes",
+      "cycleTime": "3 a 5 meses según volteos",
+      "priceRange": "€€ / $$",
+      "keySpecs": [
+        "Volumen de 650 L que admite capas amplias de césped y hojas",
+        "Ranuras de ventilación laterales para disipar vapor de amoníaco",
+        "Puertas inferiores deslizantes para cosechar compost maduro"
+      ],
+      "pros": [
+        "Gran capacidad para no saturarse tras dos cortes de primavera",
+        "Estructura rígida en polipropileno reciclado resistente al sol",
+        "Base abierta para contacto directo con lombrices del suelo"
+      ],
+      "cons": [
+        "Su altura exige un aireador largo para remover el fondo",
+        "Requiere montaje cuidadoso de los paneles de unión"
+      ],
+      "analysis": "Cuando tienes un jardín de 150 a 400 m² de pradera, un compostador pequeño de 300 litros se colapsa en apenas dos segadas primaverales. El Keter Mega Composter 650L ofrece el volumen necesario para alternar capas finas de césped oreado con reservas de hojas secas o cartón sin quedarte sin espacio en abril. Sus paredes oscuras retienen bien el calor generado por el nitrógeno del pasto cuando alcanza la fase termófila (55–65 °C), mientras las aberturas laterales permiten evacuar el exceso de humedad que suele condensarse bajo la tapa. Al tener tapa superior abatible de boca ancha, facilita volcar el recogedor del cortacésped de forma repartida en lugar de amontonarlo en un solo rincón.",
+      "queryES": "Keter Mega Composter 650L compostador",
+      "queryUS": "Keter Mega Composter 650L"
+    },
+    {
+      "name": "Luster Leaf Compost Crank",
+      "badge": "Imprescindible Anti-Apelmazado",
+      "bestFor": "Romper tortas de césped compactado en el centro de la pila",
+      "capacity": "Longitud útil de 84 cm",
+      "method": "Aireación helicoidal manual en espiral",
+      "cycleTime": "2 minutos de volteo por sesión",
+      "priceRange": "€ / $",
+      "keySpecs": [
+        "Varilla de acero inoxidable resistente a la corrosión por lixiviados",
+        "Punta en sacacorchos que levanta material del fondo hacia arriba",
+        "Empuñadura ergonómica giratoria que reduce el esfuerzo de espalda"
+      ],
+      "pros": [
+        "Deshace capas de pasto pegado sin vaciar el compostador",
+        "Introduce aire hasta el núcleo anaeróbico en segundos",
+        "No se oxida aunque trabajes con pilas muy húmedas"
+      ],
+      "cons": [
+        "Puede engancharse si mezclas ramas largas sin triturar",
+        "Menos eficaz en compostadores de más de 1 metro de profundidad"
+      ],
+      "analysis": "Incluso respetando las capas finas, el césped húmedo tiende a asentarse por su propio peso a los cinco días de entrar en la compostera. El Luster Leaf Compost Crank permite enroscar la espiral de acero inoxidable hasta el fondo del depósito y tirar hacia arriba para mezclar el pasto verde con las hojas secas situadas debajo. En comparación con una horca tradicional, no requiere espacio lateral para palear ni desmontar los paneles del compostador, lo que convierte la aireación semanal en una tarea de dos minutos.",
+      "queryES": "Luster Leaf Compost Crank aireador compost",
+      "queryUS": "Luster Leaf Compost Crank"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-cesped-huele-a-amoniaco",
+      "heading": "Por qué el césped fresco se pudre y huele a amoníaco",
+      "level": 2,
+      "paragraphs": [
+        "Cada corte de primavera aporta una masa vegetal blanda cargada de azúcares simples, clorofila y alrededor de un 80 % de agua en peso. Su relación Carbono:Nitrógeno ronda entre 12:1 y 17:1, muy lejos del equilibrio óptimo de 25:1 a 30:1 que necesitan las bacterias aerobias para respirar.",
+        "Al amontonar más de 10 centímetros seguidos de pasto en el compostador, las briznas húmedas se pegan entre sí formando una lámina impermeable al aire. Sin oxígeno, las bacterias anaerobias fermentan el nitrógeno sobrante y liberan gas amoníaco (olor picante a establo o lejía) junto con ácidos orgánicos de olor rancio. Además, esa torta verde supera con facilidad los 65 °C en el centro mientras los bordes quedan fríos y viscosos."
+      ],
+      "bullets": [
+        "Humedad del pasto recién segado: 75–85 % (el compost óptimo requiere 50–60 %).",
+        "Grosor máximo seguro por capa de césped verde: 3 a 5 cm.",
+        "Temperatura pico si se mezcla bien con marrón: 55–65 °C en 48 horas."
+      ]
+    },
+    {
+      "id": "tecnica-del-oreo-y-regla-del-sandwich",
+      "heading": "Técnica del oreo de 24 horas y regla del sándwich",
+      "level": 2,
+      "paragraphs": [
+        "Si dispones de un rincón soleado o pavimentado junto al jardín, extiende los recortes en una capa de 5 cm durante 24 a 36 horas antes de meterlos al compostador. Con ese simple oreo el césped pierde cerca de la mitad de su agua libre, cambia de verde brillante a tono pajizo claro y deja de pegarse en bloques compactos.",
+        "Cuando no puedes orearlo y tienes que vaciar el cestillo del cortacésped directamente en la compostera, aplica la regla del sándwich: por cada cubo de césped fresco, espolvorea encima dos o tres cubos de material marrón seco y remueve superficialmente con un rastrillo o aireador en espiral para romper la continuidad de la capa."
+      ],
+      "callout": {
+        "label": "Truco Rápido de Cortacésped",
+        "text": "Si tienes hojas secas acumuladas en otoño, pásales el cortacésped por encima con el recogedor puesto en primavera o mezcla un poco de hojarasca en la pradera antes de segar: el rotor las tritura y las mezcla con el césped al instante."
+      }
+    },
+    {
+      "id": "que-hacer-si-ya-huele-mal-y-esta-viscoso",
+      "heading": "Cómo rescatar una pila de césped ya apelmazada",
+      "level": 2,
+      "paragraphs": [
+        "Si al abrir la tapa notas vapor caliente con olor agrio o a amoníaco y encuentras una masa marrón-verdosa pegajosa, la pila ha entrado en pudrición anaeróbica. No hace falta tirar el contenido: basta con aportar estructura seca y oxígeno de golpe.",
+        "Extrae la mitad superior con una horca o remueve en profundidad con un aireador helicoidal mientras vas intercalando cartón de cajas rasgado en tiras, paja picada o viruta gruesa de madera sin barnizar. En 48 a 72 horas el olor picante desaparecerá y la temperatura volverá a subir de forma limpia."
+      ],
+      "bullets": [
+        "Nunca añadas más agua mientras haya masa verde viscosa.",
+        "Evita añadir restos de cocina húmedos durante una semana hasta estabilizar la textura.",
+        "Si usas serrín fino de carpintería, mézclalo muy bien para que no forme otra pasta impermeable."
+      ]
+    },
+    {
+      "id": "peligro-herbicidas-y-tratamientos-de-pradera",
+      "heading": "Precaución crítica: herbicidas de hoja ancha en el césped",
+      "level": 2,
+      "paragraphs": [
+        "Antes de compostar cualquier recorte de pradera, verifica qué productos se aplicaron en los últimos seis meses. Los herbicidas selectivos de hoja ancha basados en aminopiralida, clopiralida o picloram no se degradan con el calor del compostador ni en el intestino de las lombrices.",
+        "Si incorporas césped tratado con estos herbicidas persistentes y luego abonas tu huerto con ese compost, las tomateras, judías, pimientos y patatas desarrollarán hojas retorcidas en forma de helecho y perderán la cosecha. Ante la duda en céspedes recién abonados con productos comerciales 'césped + antimalas hierbas', deja pasar al menos cuatro o cinco cortes usando el método mulching sobre el propio terreno antes de llevar los recortes a la pila."
+      ]
+    },
+    {
+      "id": "alternativa-mulching-cuando-sobra-pasto",
+      "heading": "Cuándo conviene dejar el recorte sobre el propio césped (mulching)",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con un compostador grande, en los picos de crecimiento de mayo y junio un jardín puede producir más pasto del que consigues equilibrar con material marrón disponible. En esas semanas, alternar una recogida para el compost con un corte en modo mulching es la estrategia más limpia.",
+        "Al triturar la hierba en fragmentos milimétricos y dejarlos caer entre las raíces del propio césped (siempre que no cortes más de un tercio de la altura total ni la hierba esté mojada), devuelves nitrógeno y humedad de forma directa al suelo sin saturar tu compostera ni gastar reservas de hojas secas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos días tarda en descomponerse el césped en el compostador?",
+      "answer": "Si se mezcla correctamente con material marrón seco y se airea semanalmente, el césped cortado se degrada casi por completo en 4 a 6 semanas durante primavera y verano, convirtiéndose en compost aprovechable en unos 2 a 3 meses."
+    },
+    {
+      "question": "¿Puedo echar césped recién cortado a una vermicompostera de lombrices?",
+      "answer": "Solo en cantidades muy pequeñas (un puñado fino mezclado con cartón húmedo) o después de haberlo oreado y precompostado. Si añades una capa gruesa de césped fresco en una bandeja de lombrices, la temperatura subirá por encima de 35 °C y puede matar a las Eisenia fetida."
+    },
+    {
+      "question": "¿Sirve el serrín o la ceniza para quitar el mal olor del césped podrido?",
+      "answer": "La viruta gruesa y el cartón troceado son ideales porque absorben agua y crean huecos de aire. En cambio, la ceniza de madera en exceso alcaliniza demasiado la pila y libera aún más gas amoníaco al reaccionar con el nitrógeno del pasto fresco, por lo que no debe usarse como remedio de urgencia."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadores-jardin-exterior",
+    "graf-garantia-thermo-king-compostador-termico",
+    "keter-mega-composter-650l-analisis",
+    "prosperplast-compogreen-380l-analisis"
+  ]
+}

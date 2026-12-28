@@ -1,0 +1,206 @@
+{
+  "id": 278,
+  "slug": "estiercol-caballo-vaca-conejo-gallinaza-en-compost",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "compostadores-jardin",
+  "title": "Estiércol de Caballo, Vaca, Conejo y Gallinaza en el Compost",
+  "metaDescription": "Diferencias de calor y nitrógeno entre estiércoles 'calientes' (gallinaza) y 'fríos' (conejo), tiempos de curado sanitario y riesgo de herbicidas.",
+  "primaryKeyword": "compostar estiercol gallinaza caballo",
+  "secondaryKeywords": [
+    "compostar gallinaza fresca",
+    "estiercol caballo huerto",
+    "curar estiercol antes de plantar"
+  ],
+  "searchIntentSummary": "Guía técnica de compostaje con estiércoles de herbívoros.",
+  "amazonBrandsModels": [
+    "AL-KO Jumbo 800",
+    "REOTEMP Heavy Duty 36\""
+  ],
+  "compostSpecBadge": {
+    "capacityOrRatio": "C:N 7:1 (gallinaza) a 25:1 (caballo)",
+    "methodOrPhase": "Curado termófilo sanitario",
+    "cycleOrTemp": "55-65 °C y 3-6 meses de maduración"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-16",
+  "publishedAt": "2027-04-16",
+  "updatedAt": "2027-04-16",
+  "readTime": "5 min de lectura",
+  "wordCount": 1000,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los estiércoles animales no se comportan igual: la gallinaza es un estiércol 'caliente' muy rico en nitrógeno y amoníaco que quema las raíces si se usa fresca y exige mezclarse con abundante paja o serrín y compostarse 4-6 meses. El de caballo y vaca son intermedios ideales para activar pilas frías, mientras que el de conejo es un estiércol 'frío' y equilibrado que incluso puede aplicarse directo con moderación.",
+  "comparisonTable": {
+    "caption": "Perfil nutricional, relación C:N y tiempo de compostaje según el tipo de estiércol",
+    "headers": [
+      "Tipo de estiércol",
+      "Clasificación térmica",
+      "Relación C:N aprox.",
+      "Mezcla recomendada",
+      "Curado mínimo antes de plantar"
+    ],
+    "rows": [
+      [
+        "Gallinaza (gallinas / aves)",
+        "Muy caliente (alto amoníaco)",
+        "6:1 a 10:1",
+        "1 parte gallinaza + 3-4 partes paja/hojas",
+        "4 a 6 meses en pila caliente"
+      ],
+      [
+        "Caballo (con cama de paja)",
+        "Caliente / Equilibrado",
+        "20:1 a 30:1",
+        "Listo si lleva paja; añadir algo de agua",
+        "3 a 4 meses (vigilar semillas y herbicidas)"
+      ],
+      [
+        "Vaca / Oveja",
+        "Templado / Equilibrado",
+        "18:1 a 25:1",
+        "Alternar con hojas secas o rama picada",
+        "3 a 5 meses hasta perder olor"
+      ],
+      [
+        "Conejo",
+        "Frío (suave, no quema)",
+        "12:1 a 18:1",
+        "Ideal en compostador o directo con mantillo",
+        "0 a 2 meses (si está libre de orina concentrada)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "AL-KO Jumbo 800",
+      "badge": "Volumen para Estiércol",
+      "bestFor": "Mezclar sacos de estiércol con paja, hojas y restos de poda en lotes grandes",
+      "capacity": "800 litros",
+      "method": "Compostaje estático termófilo",
+      "cycleTime": "3 a 6 meses",
+      "priceRange": "€€€",
+      "keySpecs": [
+        "Gran capacidad hexagonal de 800 litros para alcanzar temperatura higienizante",
+        "Paredes gruesas resistentes a la humedad y amoníaco inicial",
+        "Dos trampillas inferiores para extraer el mantillo ya curado"
+      ],
+      "pros": [
+        "Permite diluir estiércoles fuertes como la gallinaza con suficiente material marrón",
+        "Retiene bien el calor para eliminar semillas de hierbas del estiércol de caballo",
+        "Apto para parcelas con gallinero doméstico o huerto grande"
+      ],
+      "cons": [
+        "Requiere espacio amplio en el jardín",
+        "Conviene remover cada 15 días para que no se apelmace el estiércol de vaca"
+      ],
+      "analysis": "Si tienes gallinas en casa o consigues sacos de estiércol de caballo de una hípica cercana, un compostador pequeño de 300 litros se satura en dos días. El AL-KO Jumbo 800 ofrece la masa crítica necesaria para alternar capas de gallinaza o estiércol con abundante paja, serrín u hojas secas, alcanzando los 55-65 °C que higienizan el lote en pocas semanas.",
+      "queryES": "AL-KO Jumbo 800 compostador",
+      "queryUS": "AL-KO Jumbo 800 composter"
+    },
+    {
+      "name": "REOTEMP Heavy Duty 36\"",
+      "badge": "Sonda Larga Profesional",
+      "bestFor": "Controlar la curva térmica de pilas grandes con estiércol y asegurar la higienización",
+      "capacity": "Vástago extralargo de 91 cm (36 pulgadas)",
+      "method": "Termómetro bimetálico reforzado",
+      "cycleTime": "Lectura en 30-45 s",
+      "priceRange": "€€€",
+      "keySpecs": [
+        "Varilla gruesa de 6,3 mm (1/4\") mucho más rígida que las sondas estándar",
+        "Longitud de 91 cm para llegar al núcleo de pilas de estiércol de 1 m³",
+        "Esfera hermética de acero inoxidable calibrable"
+      ],
+      "pros": [
+        "No se dobla al clavarlo en pilas densas de estiércol con paja",
+        "Imprescindible para verificar los 55-60 °C de seguridad sanitaria",
+        "Durabilidad profesional para años de trabajo en finca"
+      ],
+      "cons": [
+        "Demasiado largo para compostadores pequeños de menos de 400 L",
+        "Precio superior al modelo doméstico Backyard"
+      ],
+      "analysis": "Compostar estiércol exige confirmar que la pila ha pasado por fase termófila para reducir patógenos fecales (como E. coli o Salmonella) y matar semillas de pasto. El REOTEMP Heavy Duty de 91 cm llega sin doblarse hasta el centro mismo de grandes montones o compostadores de 800 litros.",
+      "queryES": "REOTEMP termometro compost 91 cm",
+      "queryUS": "REOTEMP Heavy Duty Compost Thermometer 36 Inch"
+    }
+  ],
+  "sections": [
+    {
+      "id": "estiercoles-calientes-vs-frios-por-que-queman",
+      "heading": "Estiércoles calientes frente a fríos: el papel del amoníaco y el nitrógeno",
+      "level": 2,
+      "paragraphs": [
+        "En horticultura se llama estiércol 'caliente' al que tiene una concentración altísima de nitrógeno soluble y sales minerales (sobre todo gallinaza y palomina, ya que las aves excretan urea y ácido úrico juntos). Si aplicas gallinaza fresca al pie de tus tomateras, las bacterias consumen el oxígeno del suelo y liberan amoníaco que quema literalmente las raíces jóvenes.",
+        "En el extremo opuesto, el estiércol de conejo (conejaza) es 'frío': sus bolitas secas tienen una relación C:N equilibrada, apenas desprenden amoníaco y pueden incorporarse en dosis moderadas directamente al suelo o como alimento directo para lombrices rojas."
+      ],
+      "bullets": [
+        "Gallinaza: úsala como acelerador potente mezclada al 20-25 % con mucha paja u hojas.",
+        "Caballo: aporta estructura y calienta muy bien pilas perezosas de invierno.",
+        "Vaca: más húmedo y pastoso; mézclalo siempre con material marrón seco para que no se compacte."
+      ]
+    },
+    {
+      "id": "tiempos-de-curado-sanitario-y-temperatura",
+      "heading": "Seguridad sanitaria: temperaturas y tiempos mínimos antes de cosechar",
+      "level": 2,
+      "paragraphs": [
+        "Todos los estiércoles frescos pueden contener bacterias entéricas o parásitos. Para usar ese abono con tranquilidad en hortalizas de consumo crudo (lechugas, zanahorias, rábanos, fresas), el compost debe pasar por una fase termófila superior a 55 °C durante al menos 3 a 5 días (con volteo) y completar un curado total de 4 a 6 meses.",
+        "Sabrás que el compost de estiércol está listo cuando haya perdido por completo el olor a cuadra o amoníaco, tenga un color marrón oscuro uniforme y su temperatura vuelva a igualarse con la del ambiente."
+      ]
+    },
+    {
+      "id": "riesgo-oculto-herbicidas-persistentes-en-paja-y-heno",
+      "heading": "El riesgo oculto: herbicidas persistentes (aminopiralida) en caballo y vaca",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los problemas más frustrantes al traer estiércol de caballo o vaca de fuera es la contaminación por herbicidas de hoja ancha (como aminopiralida o clopiralida) aplicados en los prados de heno o paja. Estos herbicidas sobreviven al aparato digestivo del animal y no se destruyen durante el compostaje.",
+        "Si notas que tus tomates o judías sacan hojas retorcidas en forma de helecho tras abonar, el estiércol tenía trazas de herbicida. Antes de usar un lote nuevo de estiércol desconocido en todo el huerto, haz la prueba del guisante o judía en una maceta de ensayo durante dos semanas."
+      ],
+      "callout": {
+        "label": "Test Rápido de Herbicidas",
+        "text": "Planta 4 semillas de judía o guisante en una mezcla 50/50 de tu compost de estiércol y turba limpia. Si las primeras hojas verdaderas crecen sanas y planas, el lote está libre de herbicidas."
+      }
+    },
+    {
+      "id": "como-compostar-la-cama-del-gallinero",
+      "heading": "Cómo compostar correctamente la cama de un gallinero doméstico",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes 4 o 6 gallinas en casa y usas viruta de madera o paja en el gallinero, la mezcla que limpias cada semana ya trae bastante carbono en la cama, pero aún suele ser muy rica en nitrógeno y algo seca.",
+        "Al vaciarla en tu compostador, añádele un volumen equivalente de hojas secas, cartón picado o restos vegetales húmedos y riégala hasta que tenga la humedad de una esponja escurrida. En 48 horas verás subir la temperatura a 60 °C."
+      ]
+    },
+    {
+      "id": "estiercol-y-lombrices-precaucion-con-desparasitantes",
+      "heading": "Cuidado con las lombrices y los desparasitantes veterinarios",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a usar estiércol de caballo o vaca para alimentar lombrices rojas californianas, asegúrate primero de que el animal no haya recibido desparasitantes (como ivermectina) en las últimas 4 semanas y deja que el estiércol pierda el calor inicial antes de meterlo en la bandeja."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede usar estiércol de perro o gato igual que el de herbívoros?",
+      "answer": "No. Perros y gatos son carnívoros/omnívoros y sus heces transmiten parásitos peligrosos para el ser humano (como Toxoplasma o Toxocara) que no se eliminan de forma segura en un compostador doméstico."
+    },
+    {
+      "question": "¿El estiércol de caballo trae muchas semillas de malas hierbas?",
+      "answer": "Sí, el sistema digestivo del caballo no destruye muchas semillas de pasto. Por eso es fundamental compostarlo en pila caliente (55-65 °C) antes de llevarlo al huerto."
+    },
+    {
+      "question": "¿Cuánto estiércol de gallina puedo echar en un compostador de cocina y jardín?",
+      "answer": "Úsalo como acelerador: no superes el 15-20 % del volumen total de la mezcla y compénsalo siempre con material seco rico en carbono."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-compostadores-jardin-exterior",
+    "graf-garantia-thermo-king-compostador-termico",
+    "keter-mega-composter-650l-analisis",
+    "prosperplast-compogreen-380l-analisis"
+  ]
+}
