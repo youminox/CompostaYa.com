@@ -40,7 +40,7 @@ export default function AmazonButton({
       <a
         href={href}
         target="_blank"
-        rel="nofollow sponsored"
+        rel="nofollow sponsored noopener noreferrer"
         className={
           className ||
           "inline-flex items-center justify-center gap-2 rounded-full bg-[#c8101a] px-6 py-3 text-sm font-bold text-white shadow-sm hover:bg-[#a90c15] hover:scale-[1.02] transition-all"

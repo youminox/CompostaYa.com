@@ -6,10 +6,12 @@ import {
   getPublishedArticleIndex,
 } from "@/lib/articles";
 import { CLUSTERS, LEGAL_OWNER, SITE_DOMAIN, SITE_NAME, SITE_URL } from "@/lib/site";
+import { FEATURED_AMAZON_CATALOG } from "@/lib/amazon";
 import { SUBTYPE_LABELS } from "@/lib/types";
 import RavelCompostScrollFilm from "@/components/home/RavelCompostScrollFilm";
 import RavelThreadShowcase from "@/components/home/RavelThreadShowcase";
 import CompostCalculator from "@/components/CompostCalculator";
+import AmazonLiveComparisonBlock from "@/components/AmazonLiveComparisonBlock";
 
 export const revalidate = 86400;
 
@@ -164,6 +166,22 @@ export default function HomePage() {
           </div>
         </section>
       )}
+
+      {/* 3b. Live Commercial Amazon Showcase connected to FEATURED_AMAZON_CATALOG */}
+      <section
+        id="vitrina-amazon"
+        className="scroll-mt-24 border-b border-[#d6c5b8] bg-[#ece0d8] py-16 sm:py-20"
+      >
+        <div className="wrap">
+          <AmazonLiveComparisonBlock
+            products={FEATURED_AMAZON_CATALOG}
+            eyebrow="Catálogo Verificado · Amazon Creators API"
+            title="Compostadores y accesorios destacados en Amazon."
+            subtitle="Precios oficiales actualizados en Amazon.es, disponibilidad en tiempo real y comparativa rápida entre Bokashi, vermicompostadoras, tambores giratorios, termocompostadores y biotrituradoras."
+            compactHomeMode
+          />
+        </div>
+      </section>
 
       {/* 4. 8 Thematic Silos Bento Grid */}
       <section id="categorias" className="scroll-mt-24 py-16 sm:py-24">

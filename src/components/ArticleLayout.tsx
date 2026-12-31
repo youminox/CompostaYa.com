@@ -1,6 +1,7 @@
 import Link from "next/link";
 import ReadingProgress from "@/components/ReadingProgress";
 import AmazonProductCard from "@/components/AmazonProductCard";
+import AmazonLiveComparisonBlock from "@/components/AmazonLiveComparisonBlock";
 import { getClusterById, LEGAL_OWNER, SITE_NAME, SITE_URL } from "@/lib/site";
 import { SUBTYPE_LABELS, type ArticleCardDTO, type ArticleData } from "@/lib/types";
 
@@ -360,22 +361,32 @@ export default function ArticleLayout({
 
             {article.products && article.products.length > 0 && (
               <section id="modelos-analizados" className="scroll-mt-24 space-y-5">
-                <h2 className="ravel-h text-2xl sm:text-3xl text-[#100d0c]">
-                  {article.type === "transactional"
-                    ? article.transactionalSubtype === "single-product"
-                      ? "Análisis Técnico del Modelo y Alternativas Directas"
-                      : "Análisis de Modelos Recomendados en Amazon"
-                    : "Equipamiento Recomendado en Amazon para Este Método"}
-                </h2>
-                <div className="space-y-5">
-                  {article.products.map((prod, idx) => (
-                    <AmazonProductCard
-                      key={`${prod.name}-${idx}`}
-                      product={prod}
-                      rank={article.products!.length > 1 ? idx + 1 : undefined}
-                    />
-                  ))}
-                </div>
+                {article.type === "transactional" ? (
+                  <AmazonLiveComparisonBlock
+                    products={article.products}
+                    title={
+                      article.transactionalSubtype === "single-product"
+                        ? "Análisis Técnico del Modelo y Alternativas Directas"
+                        : "Análisis de Modelos Recomendados en Amazon"
+                    }
+                    eyebrow="Precios, fotos y disponibilidad en tiempo real · Amazon.es"
+                  />
+                ) : (
+                  <>
+                    <h2 className="ravel-h text-2xl sm:text-3xl text-[#100d0c]">
+                      Equipamiento Recomendado en Amazon para Este Método
+                    </h2>
+                    <div className="space-y-5">
+                      {article.products.map((prod, idx) => (
+                        <AmazonProductCard
+                          key={`${prod.name}-${idx}`}
+                          product={prod}
+                          rank={article.products!.length > 1 ? idx + 1 : undefined}
+                        />
+                      ))}
+                    </div>
+                  </>
+                )}
               </section>
             )}
 
